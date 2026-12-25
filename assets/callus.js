@@ -51,7 +51,7 @@
   /* ---------- state ---------- */
   var S = {
     open: false, view: 'intro', mode: 'voice', opener: null,
-    token: '', tsReady: false, tsFailed: false, tsId: null, tsPending: false, unlockCtx: null, micProbe: null,
+    token: '', tsReady: false, tsFailed: false, tsId: null, tsPending: false, tsAsk: false, unlockCtx: null, micProbe: null,
     gen: 0, callId: null, conv: null, mock: false, mockTimers: [], agentName: 'Hannah', roster: {},
     muted: false, started: 0, tick: null, wake: null, connectTimer: null, ended: false, confirmClose: false,
     hadCall: false, helpfulSent: false, summaryText: '', waitingReply: false
@@ -266,17 +266,23 @@
       }, 100);
     });
   }
+  /* human-check:start */
   // A Turnstile token is single use. Every consumer takes it through obtainToken(), which clears it; the next attempt resets the widget (on screen) and waits up to 20 s for a new one, so no attempt (retry, switch to text, try again) ever posts a token that was already spent.
+  // Most visitors pass without seeing anything. Sometimes Cloudflare shows a tick box instead (tsAsk): say so, and give them time to tick it.
+  var TS_CHECKING = 'Checking you are human…', TS_ASK = 'Please tick the box above to continue.';
   function renderTurnstile() {
+    S.tsAsk = false;
     if (S.tsId != null) { S.tsPending = true; try { window.turnstile.reset(S.tsId); } catch (e) {} return; }
     S.tsPending = true;
     loadTurnstile().then(function () {
       if (S.tsId != null) return;
       S.tsId = window.turnstile.render(tsEl, {
-        sitekey: TURNSTILE_SITEKEY, action: 'call-start', theme: 'dark',
-        callback: function (t) { S.token = t; S.tsReady = true; S.tsFailed = false; S.tsPending = false; updateStart(); },
+        sitekey: TURNSTILE_SITEKEY, action: 'call-start', theme: document.documentElement.getAttribute('data-mode') === 'light' ? 'light' : 'dark',
+        callback: function (t) { S.token = t; S.tsReady = true; S.tsFailed = false; S.tsPending = false; S.tsAsk = false; updateStart(); },
+        'before-interactive-callback': function () { S.tsAsk = true; tr('ts_ask'); updateStart(); },
+        'after-interactive-callback': function () { S.tsAsk = false; updateStart(); },
         'expired-callback': function () { S.token = ''; S.tsReady = false; S.tsPending = false; updateStart(); },
-        'error-callback': function () { S.token = ''; S.tsReady = false; S.tsFailed = true; S.tsPending = false; updateStart(); return true; }
+        'error-callback': function () { S.token = ''; S.tsReady = false; S.tsFailed = true; S.tsPending = false; S.tsAsk = false; updateStart(); return true; }
       });
     }).catch(function () { S.tsFailed = true; S.tsPending = false; updateStart(); });
   }
@@ -287,32 +293,37 @@
       function take() { var t = S.token; S.token = ''; S.tsReady = false; S.tsPending = false; updateStart(); res(t); }
       if (S.tsReady && S.token) return take();
       if (isLocal && S.tsFailed) return res('');
-      var shown = false, n = 0;
+      var shown = false, n = 0, note = null;
       (function wait() {
         if (!S.open || S.view !== 'connecting') { var ea = new Error('abort'); ea.kind = 'abort'; return rej(ea); }
         if (S.tsReady && S.token) return take();
         if (isLocal && (S.tsFailed || n * 200 > 2500)) return res('');
         if (!shown) {
           shown = true;
-          bodyEl.appendChild(h('p', { class: 'callus-note', role: 'status', text: 'Checking you are human…' }));
           bodyEl.appendChild(tsEl);
+          note = h('p', { class: 'callus-note', role: 'status', text: TS_CHECKING });
+          bodyEl.appendChild(note);
           if (S.tsId == null) renderTurnstile();
           else if (!S.tsPending) { S.tsReady = false; renderTurnstile(); }
         }
-        // Still nothing after 8 s: ask for a new challenge once more now that the widget is on screen.
-        if (n === 40) { S.tsReady = false; renderTurnstile(); }
-        if (++n > 100) { var et = new Error('tscheck'); et.kind = 'tscheck'; return rej(et); }
+        var msg = S.tsAsk ? TS_ASK : TS_CHECKING;
+        if (note.textContent !== msg) note.textContent = msg;
+        // Still nothing after 8 s: ask for a new challenge once more now that the widget is on screen. Never while the visitor is
+        // looking at a tick box: a reset would take it away as they reach for it. They get 60 s, everyone else 20 s.
+        if (n === 40 && !S.tsAsk) { S.tsReady = false; renderTurnstile(); }
+        if (++n > (S.tsAsk ? 300 : 100)) { var et = new Error('tscheck'); et.kind = 'tscheck'; return rej(et); }
         setTimeout(wait, 200);
       })();
     });
   }
 
+  /* human-check:end */
   var startBtn, textBtn, tsHint;
   function updateStart() {
     if (!startBtn) return;
     var ok = S.tsReady || (isLocal && S.tsFailed);
     startBtn.disabled = !ok; textBtn.disabled = !ok;
-    tsHint.textContent = ok ? (S.tsReady ? '' : 'Local preview: human check skipped.') : (S.tsFailed ? 'The human check could not load. Please use the contact form instead.' : 'Checking you are human…');
+    tsHint.textContent = ok ? (S.tsReady ? '' : 'Local preview: human check skipped.') : (S.tsFailed ? 'The human check could not load. Please use the contact form instead.' : S.tsAsk ? TS_ASK : TS_CHECKING);
   }
 
   /* ---------- views ---------- */

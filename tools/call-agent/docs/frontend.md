@@ -66,6 +66,8 @@ The existing site pages have no responsive CSS (no media queries, fixed 40 px gu
 
 A Turnstile token is single use. `obtainToken()` hands out the current token and clears it; every `/api/call/start` attempt (first call, retry, text after a failed voice attempt, "Try again") calls it. If no token is ready it moves the widget into the connecting view (a widget detached from the page never finishes a new challenge, which was the cause of "The human check did not complete" after a failed voice attempt), resets it, and waits up to 20 s (one extra reset at 8 s). Timeout shows the fallback with "Try again". Only the server answer `challenge verification failed` maps to "The human check did not pass".
 
+Most visitors pass without doing anything. When Cloudflare shows its tick box instead (`before-interactive-callback`), the panel says "Please tick the box above to continue." and `obtainToken()` never resets the widget while the box is showing and waits up to 60 s. Before this the panel only said "Checking you are human…" with both buttons greyed out, so a visitor who was shown the box had no reason to think it was waiting for them.
+
 ## Safari: speech after the first word not reaching ElevenLabs (cycle 1 findings)
 
 Evidence: three voice calls where the transcript holds the greeting and one word ("It's"), then silence until the 30 s no-input end; two with only the greeting (7 s and 18 s); one where the page closed after 16 s. No Safari was available for a live reproduction, so the below is read from the vendored SDK (1.29.0) and callus.js, not observed.
