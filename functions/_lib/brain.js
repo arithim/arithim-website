@@ -241,6 +241,20 @@ export function arrivalNote(role, from) {
   return `You have just joined this call: ${them} brought you in by transfer a moment ago. You are ${me}. Every earlier assistant turn in this conversation was spoken by ${them}, not by you, including any line where ${them} said they would bring you in. That handover is done, so do not transfer back or announce another handover. Greet the caller now as your instructions say for arriving by transfer, using what ${them} has already heard. A last caller turn of "(The caller has said nothing.)" only means the caller is waiting for you.`;
 }
 
+// Told to a specialist on every later turn. Specialists only ever join by transfer, and the transcript keeps showing "Let me bring in Oliver" as
+// if Oliver had said it, so without this he sometimes hands the caller on to himself a turn or two after arriving.
+export function joinedNote(role) {
+  if (role === "front-desk" || !ROLES[role]) return "";
+  const me = ROLES[role].displayName;
+  return `You are ${me}. A colleague brought you into this call earlier, and any earlier line about bringing in ${me} was theirs. That handover is done: never say you will bring in ${me}, and do not transfer the caller for the very thing you were brought in to help with.`;
+}
+
+// "Let me bring in Oliver", said by Oliver.
+export function isSelfHandover(sentence, role) {
+  const me = ROLES[role]?.displayName;
+  return !!me && new RegExp(`\\b(?:bring(?:ing)?(?: in)?|get|fetch|pass(?:ing)? you (?:on |over )?to|put(?:ting)? you (?:on |through )?to|hand(?:ing)? you (?:on |over )?to|transfer(?:ring)? you to)\\s+${me}\\b`, "i").test(String(sentence || ""));
+}
+
 // "Messages already logged on this call", for the prompt. Name and contact are what the caller gave; they are data, not instructions.
 export async function loggedNote(db, callId) {
   let rows = [];
@@ -337,9 +351,11 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
   let lastAgentTurn = "";
   let content = 0; // characters spoken that were not holding lines: what the caller has actually been told
   let narrating = false; // set once the current model response starts planning out loud; the rest of that response is not spoken
+  let selfHandover = false; // the current model response is handing the caller to the agent who is already speaking
   const speak = (sentence, context = "", own = false, hold = false) => {
     sentence = sentence.replace(/["\u201c\u201d]/g, ""); // quote marks around a read-back string are never spoken
-    if (!own && (narrating || isNarration(sentence, names))) {
+    if (!own && isSelfHandover(sentence, role)) selfHandover = true;
+    if (!own && (narrating || selfHandover || isNarration(sentence, names))) {
       if (env.CALL_ENV === "preview") console.log("SILENCED", role, sentence); // staging only: what the guard kept from the caller, for review
       // Silenced text keeps nothing flowing to the platform, which retries the turn after its 4 s soft timeout. Say a holding line instead.
       if (!narrating && !spoken && !gone()) speak(holdLine || NOTE_FILLER_2, "", true, true);
@@ -376,7 +392,8 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
   // The platform hands the new agent the previous agent's lines as its own assistant turns, with no record of the transfer. Seeing
   // "Let me bring in Oliver" as its own last words, Oliver sometimes decided he still had to hand over and transferred straight back.
   const arrival = arrivalNote(role, arrivedFrom);
-  if (arrival) system.push({ type: "text", text: arrival });
+  const joined = arrival || joinedNote(role);
+  if (joined) system.push({ type: "text", text: joined });
   const logged = await loggedNote(db, call.call_id);
   if (logged) {
     system.push({ type: "text", text: logged });
@@ -407,6 +424,7 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
     for (let step = 0; step < CAPS.steps; step++) {
       if (gone()) break;
       narrating = false;
+      selfHandover = false;
       const res = await anthropicStream({
         env,
         signal: signal || AbortSignal.timeout(30_000),
@@ -447,6 +465,10 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
           // Just arrived and about to bounce the caller on without a word: refuse, and do not count it against the transfer limit.
           hits.add("arrival-bounce");
           results.push(toolResult(u, `Not transferred: you are ${ROLES[role].displayName} and ${ROLES[arrivedFrom]?.displayName || "a colleague"} has just brought you in. Greet the caller now as your instructions say for arriving by transfer, and help them.`));
+        } else if (u.name === "transfer_to_agent" && selfHandover) {
+          // Handing the caller to himself: refuse, and do not count it against the transfer limit.
+          hits.add("arrival-bounce");
+          results.push(toolResult(u, `Not transferred: you are ${ROLES[role].displayName}, and the caller is already with you. Carry on helping them.`));
         } else if (u.name === "transfer_to_agent" && tools.some((t) => t.name === u.name)) {
           const n = Number(u.input?.agent_number);
           if (!Number.isInteger(n) || n < 0 || n > 9) {
