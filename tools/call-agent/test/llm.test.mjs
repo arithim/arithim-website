@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { makeDb, seedCall, anthropicSse, mockFetch, llmRequest, readSse, EL_TOOLS } from "./helpers.mjs";
 import { handle } from "../../../functions/api/call/llm/[role].js";
 import { LINES_FIGURES } from "../../../functions/_lib/filter.js";
-import { FALLBACK_LINE, spokenRef, toolTakeMessage, cacheControl, loggedNote, isNarration, NOTE_FILLER, HOLD_LINES, callerNames } from "../../../functions/_lib/brain.js";
+import { FALLBACK_LINE, spokenRef, toolTakeMessage, cacheControl, loggedNote, isNarration, NOTE_FILLER, HOLD_LINES, callerNames, isSelfHandover } from "../../../functions/_lib/brain.js";
 import { anthropicStream } from "../../../functions/_lib/anthropic.js";
 
 const ID = "a".repeat(32);
@@ -128,7 +128,7 @@ test("take_message validates type and requires content", async () => {
 
 test("transfer_to_agent is passed to ElevenLabs as a tool call and counted; blocked at 2", async () => {
   const db = makeDb(); await seedCall(db); const env = baseEnv(db);
-  const tr = (n) => anthropicSse([{ type: "text", text: "I'll pass you to Oliver." }, { type: "tool_use", name: "transfer_to_agent", id: "toolu_t" + n, input: { agent_number: 0, reason: "needs consulting" } }], "tool_use");
+  const tr = (n, to = "Oliver") => anthropicSse([{ type: "text", text: `I'll pass you to ${to}.` }, { type: "tool_use", name: "transfer_to_agent", id: "toolu_t" + n, input: { agent_number: 0, reason: "needs consulting" } }], "tool_use");
   let m = mockFetch([tr(1)]);
   try {
     const out = await readSse(await call(env, "front-desk", [user("business problem")], { tools: EL_TOOLS }));
@@ -140,7 +140,7 @@ test("transfer_to_agent is passed to ElevenLabs as a tool call and counted; bloc
     assert.ok(!m.calls[0].body.tools.some((t) => t.name === "transfer_to_number"));
     assert.ok(m.calls[0].body.tools.some((t) => t.name === "transfer_to_agent"));
   } finally { m.restore(); }
-  m = mockFetch([tr(2)]);
+  m = mockFetch([tr(2, "Charlotte")]);
   try { assert.equal((await readSse(await call(env, "consulting", [user("again")], { tools: EL_TOOLS }))).finish, "tool_calls"); } finally { m.restore(); }
   assert.equal((await db.prepare("SELECT transfers, current_role FROM calls").first()).transfers, 2);
   // third attempt is refused inside the loop and the model is told to take a message
@@ -699,4 +699,28 @@ test("holding lines run out rather than repeat", async () => {
     const { text } = await readSse(await call(env, "consulting", [user("That's all")], { tools: EL_TOOLS }));
     for (const l of HOLD_LINES) assert.equal(text.split(l).length - 1, 1, l);
   } finally { m.restore(); }
+});
+
+test("a specialist who starts handing the caller to himself is stopped, unheard, and carries on", async () => {
+  const db = makeDb(); await seedCall(db); await db.prepare("UPDATE calls SET current_role = 'consulting'").run(); const env = baseEnv(db);
+  const m = mockFetch([
+    anthropicSse([{ type: "text", text: "Let me bring in Oliver, he's the one for month-end reporting." }, { type: "tool_use", name: "transfer_to_agent", input: { reason: "x", agent_number: 0 } }], "tool_use"),
+    anthropicSse([{ type: "text", text: "Thanks, Priya. Which systems does that run through?" }]),
+  ]);
+  try {
+    const out = await readSse(await call(env, "consulting", [user("Month-end takes a week."), { role: "assistant", content: "Let me bring in Oliver. Hi Priya, Oliver here." }, user("It's priya@n.co.uk.")], { tools: EL_TOOLS }));
+    assert.doesNotMatch(out.text, /bring in Oliver/);
+    assert.match(out.text, /Thanks, Priya\. Which systems does that run through\?$/);
+    assert.equal(out.finish, "stop");
+    assert.equal((await db.prepare("SELECT transfers FROM calls").first()).transfers, 0);
+    assert.match(m.calls[0].body.system.map((b) => b.text).join("\n"), /You are Oliver\. A colleague brought you into this call earlier/);
+  } finally { m.restore(); }
+});
+
+test("isSelfHandover: only the agent's own name, only when handing over", () => {
+  assert.equal(isSelfHandover("Let me bring in Oliver, he's the one for this.", "consulting"), true);
+  assert.equal(isSelfHandover("I'll pass you over to Oliver.", "consulting"), true);
+  assert.equal(isSelfHandover("Let me bring in Charlotte.", "consulting"), false);
+  assert.equal(isSelfHandover("Let me bring in Oliver, he's the one for this.", "front-desk"), false);
+  assert.equal(isSelfHandover("Hi Priya, Oliver here.", "consulting"), false);
 });
