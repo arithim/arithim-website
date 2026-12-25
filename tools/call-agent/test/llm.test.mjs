@@ -654,3 +654,9 @@ test("planning that gets silenced before anything is said still puts a holding l
     assert.match(out.text, /^One moment\. Your reference is A R C, .* within one working day\.$/);
   } finally { m.restore(); }
 });
+
+test("narration guard: planning is silenced, but an agent may tell the caller they need to take a message", () => {
+  assert.equal(isNarration("I should take a message."), true);
+  assert.equal(isNarration("I need to log this first."), true);
+  assert.equal(isNarration("I need to take a message for Tarun on that one."), false);
+});

@@ -93,7 +93,7 @@ export function isNarration(sentence, names = []) {
   if (/\bthe caller\b|\bcaller's\b/i.test(s)) return true;
   if (/\b(?:take_message|end_call|transfer_to_agent|agent_number)\b/i.test(s)) return true;
   if (/\bsignall?ing\b/i.test(s)) return true;
-  if (/\b(?:I have|I've got|we have) enough (?:to|for)\b|\bI (?:should|need to) (?:log|record|take a message)\b/i.test(s)) return true;
+  if (/\b(?:I have|I've got|we have) enough (?:to|for)\b|\bI (?:should|need to) (?:log|record)\b|\bI should take a message\b/i.test(s)) return true;
   if (/\b(?:has(?:n't| not)|have(?:n't| not)) (?:yet )?been read(?: out)?\b|\bread out yet\b|\bnot yet read\b/i.test(s)) return true;
   if (/\bbelongs (?:to|with) (?:Daniel|Oliver|Charlotte|Hannah|me)\b|\b(?:that's|this is|it's) (?:an? )?(?:existing customer|new prospect|prospect|lead|sales call|support call)\b/i.test(s)) return true;
   if (/\b(?:pressed|asked|called) only (?:for|about)\b|\bwith no (?:organisation|company|problem|reason) (?:given|or)\b/i.test(s)) return true;
