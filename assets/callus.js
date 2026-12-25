@@ -52,7 +52,7 @@
   var S = {
     open: false, view: 'intro', mode: 'voice', opener: null,
     token: '', tsReady: false, tsFailed: false, tsId: null, tsPending: false, tsAsk: false, unlockCtx: null, micProbe: null,
-    gen: 0, callId: null, conv: null, mock: false, mockTimers: [], agentName: 'Hannah', roster: {},
+    gen: 0, callId: null, conv: null, mock: false, mockTimers: [], agentName: 'Hannah', roster: {}, lastAgentLine: '', leftAgent: '',
     muted: false, started: 0, tick: null, wake: null, connectTimer: null, ended: false, confirmClose: false,
     hadCall: false, helpfulSent: false, summaryText: '', waitingReply: false
   };
@@ -466,7 +466,7 @@
   /* ---------- start flow ---------- */
   function startFlow(mode) {
     S.mode = mode; S.ended = false; S.muted = false; S.helpfulSent = false; S.mock = false;
-    S.agentName = 'Hannah'; S.callId = null; S.hadCall = true; S.gen++;
+    S.agentName = 'Hannah'; S.lastAgentLine = ''; S.leftAgent = ''; S.callId = null; S.hadCall = true; S.gen++;
     trReset();
     showConnecting();
     var micStep = Promise.resolve();
@@ -614,16 +614,32 @@
     });
   }
 
+  /* who:start */
   function onSdkMessage(m) {
     if (m && (m.role === 'agent' || m.source === 'ai')) T.agentMsgs++;
     var role = m.role || (m.source === 'user' ? 'user' : 'agent');
     if (role === 'user') { if (S.mode === 'text') return; addLine('user', m.message); return; }
     S.waitingReply = false;
+    if (S.agentName === 'Colleague') { var intro = colleagueIn(m.message, S.leftAgent); if (intro) setWho(intro); }
+    S.lastAgentLine = m.message;
     addLine('agent', m.message);
     if (S.mode === 'text') setStatus('Connected', 'live');
   }
+  // The transfer event does not say who took over, but the agents always do: "Let me bring in Oliver", then "Oliver here". Returns the
+  // first agent named in the line other than the one who is leaving, or '' if nobody is named.
+  function colleagueIn(line, leaving) {
+    var best = '', at = Infinity;
+    Object.keys(S.roster || {}).forEach(function (id) {
+      var n = S.roster[id] && (S.roster[id].name || S.roster[id]);
+      if (typeof n !== 'string' || !n || n === leaving) return;
+      var i = String(line || '').search(new RegExp('\\b' + n + '\\b'));
+      if (i !== -1 && i < at) { at = i; best = n; }
+    });
+    return best;
+  }
   function onToolResponse(t) {
     if (!/transfer/i.test(t.tool_name || '') || t.is_error) return;
+    S.leftAgent = S.agentName;
     var name = '';
     if (t.full_tool_result) {
       try {
@@ -632,9 +648,10 @@
         name = r.agent_name || r.to_agent_name || (S.roster[id] && (S.roster[id].name || S.roster[id])) || '';
       } catch (e) {}
     }
-    setWho(name || 'Colleague');
+    setWho(name || colleagueIn(S.lastAgentLine, S.leftAgent) || 'Colleague');
     setStatus('Listening', 'live');
   }
+  /* who:end */
 
   function noteDisconnect(d) {
     var o = {};
@@ -821,19 +838,20 @@
     });
   }
 
+  /* summary-poll:start */
   function fetchSummary(id) {
     if (S.mock) return new Promise(function (r) { setTimeout(function () { r(MOCK_SUMMARY); }, 900); });
     var n = 0;
     function once() {
       return fetch('/api/call/summary?callId=' + encodeURIComponent(id), { credentials: 'same-origin', headers: { accept: 'application/json' } })
         .then(function (res) {
-          if (res.status === 202 || res.status === 404 && n < 3) return retry();
+          if (res.status === 202 || res.status === 404 && n < 3) return retry(); // resolves with the finished text, so nothing after this may expect JSON
           if (!res.ok) throw new Error('summary');
-          return res.json();
-        }).then(function (j) {
-          if (j && typeof j.summary === 'string' && j.summary) return j.summary;
-          if (j && (j.status === 'pending' || j.pending)) return retry();
-          throw new Error('summary');
+          return res.json().then(function (j) {
+            if (j && typeof j.summary === 'string' && j.summary) return j.summary;
+            if (j && (j.status === 'pending' || j.pending)) return retry();
+            throw new Error('summary');
+          });
         });
     }
     function retry() {
@@ -842,6 +860,7 @@
     }
     return once();
   }
+  /* summary-poll:end */
 
   function renderSummary(holder, txt) {
     holder.textContent = '';
