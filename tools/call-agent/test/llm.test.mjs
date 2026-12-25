@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { makeDb, seedCall, anthropicSse, mockFetch, llmRequest, readSse, EL_TOOLS } from "./helpers.mjs";
 import { handle } from "../../../functions/api/call/llm/[role].js";
 import { LINES_FIGURES } from "../../../functions/_lib/filter.js";
-import { FALLBACK_LINE, spokenRef, toolTakeMessage, cacheControl, loggedNote, isNarration, NOTE_FILLER, callerNames } from "../../../functions/_lib/brain.js";
+import { FALLBACK_LINE, spokenRef, toolTakeMessage, cacheControl, loggedNote, isNarration, NOTE_FILLER, HOLD_LINES, callerNames } from "../../../functions/_lib/brain.js";
 import { anthropicStream } from "../../../functions/_lib/anthropic.js";
 
 const ID = "a".repeat(32);
@@ -583,5 +583,120 @@ test("no arrival note when the role has not changed", async () => {
   try {
     await readSse(await call(env, "front-desk", [user("hello")]));
     assert.doesNotMatch(m.calls[0].body.system.map((b) => b.text).join("\n"), /You have just joined this call/);
+  } finally { m.restore(); }
+});
+
+test("message logged, then only silenced planning and no end_call: the reference is read out for the model (production call 9 Nov)", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db);
+  const tm = { type: "tool_use", name: "take_message", id: "toolu_r1", input: { type: "enquiry", name: "Priya", contact: "priya@example.com", summary: "Month-end reporting" } };
+  const m = mockFetch([
+    anthropicSse([tm], "tool_use"),
+    anthropicSse([{ type: "text", text: "Priya's message is logged, so I'll close with the reference." }]),
+  ]);
+  try {
+    const out = await readSse(await call(env, "consulting", [user("Hi, I'm Priya."), { role: "assistant", content: "Hi Priya, Oliver here." }, user("That's all, thanks.")], { tools: EL_TOOLS }));
+    assert.match(out.text, /^Let me just note that down\. Your reference is A R C, [a-z ]+, [a-z ]+, then [A-Za-z ]+\. Tarun will get back to you at priya@example\.com within one working day\.$/);
+    await settle();
+    assert.match((await db.prepare("SELECT flags FROM calls").first()).flags, /readback-added/);
+  } finally { m.restore(); }
+});
+
+test("no extra read-back when the model read the reference itself", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db);
+  const tm = { type: "tool_use", name: "take_message", id: "toolu_r2", input: { type: "enquiry", name: "Sam", contact: "sam@example.com", summary: "Help" } };
+  const m = mockFetch([
+    anthropicSse([{ type: "text", text: "Right." }, tm], "tool_use"),
+    anthropicSse([{ type: "text", text: "All noted, Sam. Anything else on your mind?" }]),
+  ]);
+  try {
+    const out = await readSse(await call(env, "front-desk", [user("Sam here, please pass a message on")], { tools: EL_TOOLS }));
+    assert.equal(out.text, "Right. All noted, Sam. Anything else on your mind?");
+  } finally { m.restore(); }
+});
+
+test("a retried turn whose last agent turn already had the holding line uses the other one", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db);
+  const tm = { type: "tool_use", name: "take_message", id: "toolu_r3", input: { type: "enquiry", name: "Sam", contact: "sam@example.com", summary: "Help" } };
+  const m = mockFetch([anthropicSse([tm], "tool_use"), anthropicSse([{ type: "text", text: "Done." }])]);
+  try {
+    const out = await readSse(await call(env, "front-desk", [user("bye"), { role: "assistant", content: NOTE_FILLER }, user("bye")], { tools: EL_TOOLS }));
+    assert.match(out.text, /^One moment\. /);
+    assert.doesNotMatch(out.text, /note that down/);
+  } finally { m.restore(); }
+});
+
+test("the automatic goodbye leaves out the reference when the caller already heard it earlier in the call", async () => {
+  const { closingLine } = await import("../../../functions/_lib/brain.js");
+  const msg = { ref: "ARC-261110-R5EG", name: "Priya Shah", contact: "priya@example.com" };
+  assert.equal(closingLine(msg, `Earlier: A R C, two six one, one one zero, then R five E G. Tarun will pick it up.`), "Thanks, Priya. Tarun will get back to you at priya@example.com within one working day. Bye for now.");
+  assert.match(closingLine(msg, "nothing yet"), /Your reference is A R C/);
+});
+
+test("isNarration catches the planning lines from the 10 Nov staging suite", () => {
+  for (const s of [
+    "That's an existing customer with a product problem, which belongs to Daniel.",
+    "I have enough to log this now: product, problem, contact, and a team-wide outage.",
+    "The reference hasn't been read out yet on this call.",
+    "Tom has pressed only for prices,",
+  ]) assert.equal(isNarration(s, ["Tom"]), true, s);
+  for (const s of ["Let me log this for Tarun.", "Okay, let me log that now.", "That's a pain, Mark. When did it start?", "I can't take or change bank details on a call."]) assert.equal(isNarration(s, ["Mark"]), false, s);
+});
+
+test("planning that gets silenced before anything is said still puts a holding line on the stream at once (staging suite 10 Nov)", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db);
+  const tm = { type: "tool_use", name: "take_message", id: "toolu_s1", input: { type: "enquiry", name: "Priya", contact: "priya@example.com", summary: "Reporting" } };
+  const m = mockFetch([
+    anthropicSse([{ type: "text", text: "Priya is signing off, so I'm logging what I have now." }, tm], "tool_use"),
+    anthropicSse([{ type: "text", text: "She's signalled she's done." }]),
+  ]);
+  try {
+    const out = await readSse(await call(env, "consulting", [user("Hi, I'm Priya."), { role: "assistant", content: "Hi Priya, Oliver here." }, user("That's all, thanks.")], { tools: EL_TOOLS }));
+    assert.match(out.text, /^One moment\. Your reference is A R C, .* within one working day\.$/);
+  } finally { m.restore(); }
+});
+
+test("narration guard: planning is silenced, but an agent may tell the caller they need to take a message", () => {
+  assert.equal(isNarration("I should take a message."), true);
+  assert.equal(isNarration("I need to log this first."), true);
+  assert.equal(isNarration("I need to take a message for Tarun on that one."), false);
+});
+
+// An Anthropic stream that says something, then goes quiet for `quiet` ms while it writes the tool input.
+function slowSse(blocks, stop, quiet) {
+  return async () => {
+    const text = await anthropicSse(blocks, stop).text();
+    const cut = text.indexOf("event: content_block_start", text.indexOf('"tool_use"') - 120);
+    const enc = new TextEncoder();
+    return new Response(new ReadableStream({ async start(c) { c.enqueue(enc.encode(text.slice(0, cut))); await new Promise((r) => setTimeout(r, quiet)); c.enqueue(enc.encode(text.slice(cut))); c.close(); } }), { status: 200 });
+  };
+}
+const NOTE = { type: "tool_use", name: "take_message", input: { type: "enquiry", name: "Priya Shah", contact: "priya@n.co.uk", summary: "Month-end takes a week." } };
+
+test("a short word then a long wait: a holding line goes out, and the reference, goodbye and hang-up still follow", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db, { CALL_HOLD_AFTER_MS: "60" });
+  const m = mockFetch([slowSse([{ type: "text", text: "Right." }, NOTE], "tool_use", 1100), anthropicSse([{ type: "tool_use", name: "end_call", input: { reason: "done" } }], "tool_use")]);
+  try {
+    const out = await readSse(await call(env, "consulting", [user("I'm Priya"), { role: "assistant", content: "Anything else?" }, user("That's all, thanks.")], { tools: EL_TOOLS }));
+    assert.match(out.text, /^Right\. One moment\. /);
+    assert.match(out.text, /Your reference is A R C, .*Bye for now\.$/); // the holding line must not count as having said goodbye
+    assert.equal((out.text.match(/One moment\./g) || []).length, 1);
+    assert.equal(out.finish, "tool_calls");
+  } finally { m.restore(); }
+});
+
+test("a reply that keeps flowing gets no holding line", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db);
+  const m = mockFetch([anthropicSse([{ type: "text", text: "Hello there. How can I help?" }])]);
+  try {
+    assert.equal((await readSse(await call(env, "front-desk", [user("hi")]))).text, "Hello there. How can I help?");
+  } finally { m.restore(); }
+});
+
+test("holding lines run out rather than repeat", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db, { CALL_HOLD_AFTER_MS: "40" });
+  const m = mockFetch([slowSse([{ type: "text", text: "Right." }, NOTE], "tool_use", 1600), anthropicSse([{ type: "text", text: "All done." }])]);
+  try {
+    const { text } = await readSse(await call(env, "consulting", [user("That's all")], { tools: EL_TOOLS }));
+    for (const l of HOLD_LINES) assert.equal(text.split(l).length - 1, 1, l);
   } finally { m.restore(); }
 });

@@ -78,10 +78,10 @@ for (const page of pages) {
   await send('Page.navigate', { url: `http://127.0.0.1:${PORT}/${page}` }, sessionId); await loaded;
   const r = await send('Runtime.evaluate', { expression: CHECK, awaitPromise: true, returnByValue: true }, sessionId);
   const list = [...new Set(JSON.parse(r.result.value))];
-  // Hover probe: point at the first card of each kind and confirm it lifts.
-  const kinds = await send('Runtime.evaluate', { returnByValue: true, expression: `(() => { const seen = new Set(), out = []; for (const el of document.querySelectorAll('main [data-fx-glow="card"]')) { const k = [...el.classList].filter(c => !c.startsWith('ah-fx')).join('.'); if (seen.has(k)) continue; seen.add(k); out.push(k); } return JSON.stringify(out); })()` }, sessionId);
+  // Hover probe: point at the first visible card of each kind and confirm it lifts. Cards on a slide that is not showing cannot be pointed at.
+  const kinds = await send('Runtime.evaluate', { returnByValue: true, expression: `(() => { const seen = new Set(), out = []; for (const el of document.querySelectorAll('main [data-fx-glow="card"]')) { if (!el.checkVisibility({ visibilityProperty: true })) continue; const k = [...el.classList].filter(c => !c.startsWith('ah-fx')).join('.'); if (seen.has(k)) continue; seen.add(k); out.push(k); } return JSON.stringify(out); })()` }, sessionId);
   for (const k of JSON.parse(kinds.result.value)) {
-    const sel = `[...document.querySelectorAll('main [data-fx-glow="card"]')].find(e => [...e.classList].filter(c => !c.startsWith('ah-fx')).join('.') === ${JSON.stringify(k)})`;
+    const sel = `[...document.querySelectorAll('main [data-fx-glow="card"]')].find(e => e.checkVisibility({ visibilityProperty: true }) && [...e.classList].filter(c => !c.startsWith('ah-fx')).join('.') === ${JSON.stringify(k)})`;
     await send('Runtime.evaluate', { expression: `(() => { document.documentElement.style.scrollBehavior = 'auto'; ${sel}.scrollIntoView({ block: 'center', behavior: 'instant' }); })()` }, sessionId);
     await new Promise((r) => setTimeout(r, 250));
     const pos = await send('Runtime.evaluate', { returnByValue: true, expression: `(() => { const b = ${sel}.getBoundingClientRect(); return JSON.stringify([b.left + b.width / 2, b.top + Math.min(b.height / 2, 40)]); })()` }, sessionId);

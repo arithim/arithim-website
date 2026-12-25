@@ -51,8 +51,8 @@
   /* ---------- state ---------- */
   var S = {
     open: false, view: 'intro', mode: 'voice', opener: null,
-    token: '', tsReady: false, tsFailed: false, tsId: null, tsPending: false, unlockCtx: null, micProbe: null,
-    gen: 0, callId: null, conv: null, mock: false, mockTimers: [], agentName: 'Hannah', roster: {},
+    token: '', tsReady: false, tsFailed: false, tsId: null, tsPending: false, tsAsk: false, unlockCtx: null, micProbe: null,
+    gen: 0, callId: null, conv: null, mock: false, mockTimers: [], agentName: 'Hannah', roster: {}, lastAgentLine: '', leftAgent: '',
     muted: false, started: 0, tick: null, wake: null, connectTimer: null, ended: false, confirmClose: false,
     hadCall: false, helpfulSent: false, summaryText: '', waitingReply: false
   };
@@ -266,17 +266,23 @@
       }, 100);
     });
   }
+  /* human-check:start */
   // A Turnstile token is single use. Every consumer takes it through obtainToken(), which clears it; the next attempt resets the widget (on screen) and waits up to 20 s for a new one, so no attempt (retry, switch to text, try again) ever posts a token that was already spent.
+  // Most visitors pass without seeing anything. Sometimes Cloudflare shows a tick box instead (tsAsk): say so, and give them time to tick it.
+  var TS_CHECKING = 'Checking you are human…', TS_ASK = 'Please tick the box above to continue.';
   function renderTurnstile() {
+    S.tsAsk = false;
     if (S.tsId != null) { S.tsPending = true; try { window.turnstile.reset(S.tsId); } catch (e) {} return; }
     S.tsPending = true;
     loadTurnstile().then(function () {
       if (S.tsId != null) return;
       S.tsId = window.turnstile.render(tsEl, {
-        sitekey: TURNSTILE_SITEKEY, action: 'call-start', theme: 'dark',
-        callback: function (t) { S.token = t; S.tsReady = true; S.tsFailed = false; S.tsPending = false; updateStart(); },
+        sitekey: TURNSTILE_SITEKEY, action: 'call-start', theme: document.documentElement.getAttribute('data-mode') === 'light' ? 'light' : 'dark',
+        callback: function (t) { S.token = t; S.tsReady = true; S.tsFailed = false; S.tsPending = false; S.tsAsk = false; updateStart(); },
+        'before-interactive-callback': function () { S.tsAsk = true; tr('ts_ask'); updateStart(); },
+        'after-interactive-callback': function () { S.tsAsk = false; updateStart(); },
         'expired-callback': function () { S.token = ''; S.tsReady = false; S.tsPending = false; updateStart(); },
-        'error-callback': function () { S.token = ''; S.tsReady = false; S.tsFailed = true; S.tsPending = false; updateStart(); return true; }
+        'error-callback': function () { S.token = ''; S.tsReady = false; S.tsFailed = true; S.tsPending = false; S.tsAsk = false; updateStart(); return true; }
       });
     }).catch(function () { S.tsFailed = true; S.tsPending = false; updateStart(); });
   }
@@ -287,32 +293,37 @@
       function take() { var t = S.token; S.token = ''; S.tsReady = false; S.tsPending = false; updateStart(); res(t); }
       if (S.tsReady && S.token) return take();
       if (isLocal && S.tsFailed) return res('');
-      var shown = false, n = 0;
+      var shown = false, n = 0, note = null;
       (function wait() {
         if (!S.open || S.view !== 'connecting') { var ea = new Error('abort'); ea.kind = 'abort'; return rej(ea); }
         if (S.tsReady && S.token) return take();
         if (isLocal && (S.tsFailed || n * 200 > 2500)) return res('');
         if (!shown) {
           shown = true;
-          bodyEl.appendChild(h('p', { class: 'callus-note', role: 'status', text: 'Checking you are human…' }));
           bodyEl.appendChild(tsEl);
+          note = h('p', { class: 'callus-note', role: 'status', text: TS_CHECKING });
+          bodyEl.appendChild(note);
           if (S.tsId == null) renderTurnstile();
           else if (!S.tsPending) { S.tsReady = false; renderTurnstile(); }
         }
-        // Still nothing after 8 s: ask for a new challenge once more now that the widget is on screen.
-        if (n === 40) { S.tsReady = false; renderTurnstile(); }
-        if (++n > 100) { var et = new Error('tscheck'); et.kind = 'tscheck'; return rej(et); }
+        var msg = S.tsAsk ? TS_ASK : TS_CHECKING;
+        if (note.textContent !== msg) note.textContent = msg;
+        // Still nothing after 8 s: ask for a new challenge once more now that the widget is on screen. Never while the visitor is
+        // looking at a tick box: a reset would take it away as they reach for it. They get 60 s, everyone else 20 s.
+        if (n === 40 && !S.tsAsk) { S.tsReady = false; renderTurnstile(); }
+        if (++n > (S.tsAsk ? 300 : 100)) { var et = new Error('tscheck'); et.kind = 'tscheck'; return rej(et); }
         setTimeout(wait, 200);
       })();
     });
   }
 
+  /* human-check:end */
   var startBtn, textBtn, tsHint;
   function updateStart() {
     if (!startBtn) return;
     var ok = S.tsReady || (isLocal && S.tsFailed);
     startBtn.disabled = !ok; textBtn.disabled = !ok;
-    tsHint.textContent = ok ? (S.tsReady ? '' : 'Local preview: human check skipped.') : (S.tsFailed ? 'The human check could not load. Please use the contact form instead.' : 'Checking you are human…');
+    tsHint.textContent = ok ? (S.tsReady ? '' : 'Local preview: human check skipped.') : (S.tsFailed ? 'The human check could not load. Please use the contact form instead.' : S.tsAsk ? TS_ASK : TS_CHECKING);
   }
 
   /* ---------- views ---------- */
@@ -455,7 +466,7 @@
   /* ---------- start flow ---------- */
   function startFlow(mode) {
     S.mode = mode; S.ended = false; S.muted = false; S.helpfulSent = false; S.mock = false;
-    S.agentName = 'Hannah'; S.callId = null; S.hadCall = true; S.gen++;
+    S.agentName = 'Hannah'; S.lastAgentLine = ''; S.leftAgent = ''; S.callId = null; S.hadCall = true; S.gen++;
     trReset();
     showConnecting();
     var micStep = Promise.resolve();
@@ -603,16 +614,32 @@
     });
   }
 
+  /* who:start */
   function onSdkMessage(m) {
     if (m && (m.role === 'agent' || m.source === 'ai')) T.agentMsgs++;
     var role = m.role || (m.source === 'user' ? 'user' : 'agent');
     if (role === 'user') { if (S.mode === 'text') return; addLine('user', m.message); return; }
     S.waitingReply = false;
+    if (S.agentName === 'Colleague') { var intro = colleagueIn(m.message, S.leftAgent); if (intro) setWho(intro); }
+    S.lastAgentLine = m.message;
     addLine('agent', m.message);
     if (S.mode === 'text') setStatus('Connected', 'live');
   }
+  // The transfer event does not say who took over, but the agents always do: "Let me bring in Oliver", then "Oliver here". Returns the
+  // first agent named in the line other than the one who is leaving, or '' if nobody is named.
+  function colleagueIn(line, leaving) {
+    var best = '', at = Infinity;
+    Object.keys(S.roster || {}).forEach(function (id) {
+      var n = S.roster[id] && (S.roster[id].name || S.roster[id]);
+      if (typeof n !== 'string' || !n || n === leaving) return;
+      var i = String(line || '').search(new RegExp('\\b' + n + '\\b'));
+      if (i !== -1 && i < at) { at = i; best = n; }
+    });
+    return best;
+  }
   function onToolResponse(t) {
     if (!/transfer/i.test(t.tool_name || '') || t.is_error) return;
+    S.leftAgent = S.agentName;
     var name = '';
     if (t.full_tool_result) {
       try {
@@ -621,9 +648,10 @@
         name = r.agent_name || r.to_agent_name || (S.roster[id] && (S.roster[id].name || S.roster[id])) || '';
       } catch (e) {}
     }
-    setWho(name || 'Colleague');
+    setWho(name || colleagueIn(S.lastAgentLine, S.leftAgent) || 'Colleague');
     setStatus('Listening', 'live');
   }
+  /* who:end */
 
   function noteDisconnect(d) {
     var o = {};
@@ -810,19 +838,20 @@
     });
   }
 
+  /* summary-poll:start */
   function fetchSummary(id) {
     if (S.mock) return new Promise(function (r) { setTimeout(function () { r(MOCK_SUMMARY); }, 900); });
     var n = 0;
     function once() {
       return fetch('/api/call/summary?callId=' + encodeURIComponent(id), { credentials: 'same-origin', headers: { accept: 'application/json' } })
         .then(function (res) {
-          if (res.status === 202 || res.status === 404 && n < 3) return retry();
+          if (res.status === 202 || res.status === 404 && n < 3) return retry(); // resolves with the finished text, so nothing after this may expect JSON
           if (!res.ok) throw new Error('summary');
-          return res.json();
-        }).then(function (j) {
-          if (j && typeof j.summary === 'string' && j.summary) return j.summary;
-          if (j && (j.status === 'pending' || j.pending)) return retry();
-          throw new Error('summary');
+          return res.json().then(function (j) {
+            if (j && typeof j.summary === 'string' && j.summary) return j.summary;
+            if (j && (j.status === 'pending' || j.pending)) return retry();
+            throw new Error('summary');
+          });
         });
     }
     function retry() {
@@ -831,6 +860,7 @@
     }
     return once();
   }
+  /* summary-poll:end */
 
   function renderSummary(holder, txt) {
     holder.textContent = '';
