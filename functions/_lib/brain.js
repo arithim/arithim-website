@@ -15,6 +15,11 @@ export const THINK_FILLER = "Let me think about that... ";
 export const NOTE_FILLER = "Let me just note that down.";
 // Used instead when the agent's previous turn already had NOTE_FILLER (a platform retry replays it), so the caller never hears it twice running.
 export const NOTE_FILLER_2 = "One moment.";
+// ElevenLabs drops a reply that goes 4 s without new words: it says its own filler, asks for a new reply, and whatever the dropped one still
+// had to say (the reference, the goodbye, the hang-up) is lost. So whenever we are still working and nothing has gone out for HOLD_AFTER_MS,
+// say the next of these. Each is said at most once per reply. CALL_HOLD_AFTER_MS overrides the wait.
+export const HOLD_LINES = [NOTE_FILLER_2, "Nearly there.", "Thanks for bearing with me."];
+const HOLD_AFTER_MS = 2800;
 // A take_message this soon after the last one on the same call is a platform retry of the same turn (or a quick correction): update that row.
 const RETRY_WINDOW_SEC = 20;
 export const TEXT_CAP_LINE = "We've reached the limit for this chat. Please use the contact form or email hello@arithim.com and Tarun will reply within one working day.";
@@ -327,13 +332,17 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
   let lastMsg = null; // the most recent take_message that worked in this request
   let narratedAfterMsg = false; // the narration guard silenced something after that message
   let holdLine = ""; // the holding line for silenced planning, set once the conversation is known
+  let lastOut = Date.now(); // when words last went out
+  let lastDelta = 0; // when the model last streamed text, spoken or not
+  let lastAgentTurn = "";
+  let content = 0; // characters spoken that were not holding lines: what the caller has actually been told
   let narrating = false; // set once the current model response starts planning out loud; the rest of that response is not spoken
-  const speak = (sentence, context = "", own = false) => {
+  const speak = (sentence, context = "", own = false, hold = false) => {
     sentence = sentence.replace(/["\u201c\u201d]/g, ""); // quote marks around a read-back string are never spoken
     if (!own && (narrating || isNarration(sentence, names))) {
       if (env.CALL_ENV === "preview") console.log("SILENCED", role, sentence); // staging only: what the guard kept from the caller, for review
       // Silenced text keeps nothing flowing to the platform, which retries the turn after its 4 s soft timeout. Say a holding line instead.
-      if (!narrating && !spoken && !gone()) speak(holdLine || NOTE_FILLER_2, "", true);
+      if (!narrating && !spoken && !gone()) speak(holdLine || NOTE_FILLER_2, "", true, true);
       narrating = true; hits.add("narration"); if (lastMsg) narratedAfterMsg = true; return;
     }
     const f = filterSentence(sentence, denylist, context, callerText);
@@ -342,6 +351,8 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
     if (f.hits.length && f.text === lastReplacement) return; // do not repeat the same fixed line back to back
     lastReplacement = f.hits.length ? f.text : null;
     spoken += (spoken ? " " : "") + f.text;
+    if (!hold) content += f.text.length;
+    lastOut = Date.now();
     emit({ type: "text", text: f.text + " " });
   };
 
@@ -380,11 +391,18 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
   let finish = "stop";
   // What this agent's earlier turns said, as the platform replays them: used so a retry neither repeats a filler nor re-reads a reference.
   const priorAgent = conv.messages.filter((m) => m.role === "assistant").map((m) => (Array.isArray(m.content) ? m.content : []).filter((b) => b.type === "text").map((b) => b.text).join(" "));
-  const lastAgentTurn = priorAgent.at(-1) || "";
+  lastAgentTurn = priorAgent.at(-1) || "";
   holdLine = lastAgentTurn.includes(NOTE_FILLER_2) ? "Right, just a second." : NOTE_FILLER_2;
   let toRead = null; // {spoken, contact}: a reference the model was told to read out in this request and the caller has not yet heard
 
-  let spokenAtMsg = 0; // spoken.length when it did
+  let contentAtMsg = 0; // content when it did
+  const holdAfter = Number(env.CALL_HOLD_AFTER_MS) || HOLD_AFTER_MS;
+  const holdTimer = setInterval(() => {
+    const now = Date.now();
+    if (gone() || now - lastOut < holdAfter || now - lastDelta < 700) return; // a sentence is still arriving: do not talk over it
+    const line = HOLD_LINES.find((l) => !spoken.includes(l) && !lastAgentTurn.includes(l));
+    if (line) speak(line, "", true, true);
+  }, Math.min(200, holdAfter));
   try {
     for (let step = 0; step < CAPS.steps; step++) {
       if (gone()) break;
@@ -393,8 +411,8 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
         env,
         signal: signal || AbortSignal.timeout(30_000),
         params: talkerParams(env, system, messages, tools),
-        onText: (d) => { onRawText?.(d); const out = splitter.push(d); out.forEach((s, i) => speak(s, splitter.contexts[i])); },
-        onToolStart: (name) => { if (name === "take_message" && !spoken && !gone()) speak(lastAgentTurn.includes(NOTE_FILLER) ? NOTE_FILLER_2 : NOTE_FILLER, "", true); },
+        onText: (d) => { lastDelta = Date.now(); onRawText?.(d); const out = splitter.push(d); out.forEach((s, i) => speak(s, splitter.contexts[i])); },
+        onToolStart: (name) => { if (name === "take_message" && !spoken && !gone()) speak(lastAgentTurn.includes(NOTE_FILLER) ? NOTE_FILLER_2 : NOTE_FILLER, "", true, true); },
         // The text block is finished (a tool call may follow): say its last fragment now rather than after the tool input has streamed.
         onTextEnd: () => { const out = splitter.flush(); out.forEach((s, i) => speak(s, splitter.contexts[i])); },
       });
@@ -417,7 +435,7 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
           const rm = /Message recorded\. Reference (ARC-\d{6}-[A-Z0-9]{4})\./.exec(r);
           if (rm) {
             lastMsg = { ref: rm[1], name: clean(typeof u.input?.name === "string" ? u.input.name : "", 200), contact: clean(typeof u.input?.contact === "string" ? u.input.contact : "", 200) };
-            spokenAtMsg = spoken.length;
+            contentAtMsg = content;
             if (lastMsg.name) names.push(lastMsg.name);
             const sp = /say exactly this, word for word[^"]*"([^"]+)"/.exec(r);
             toRead = sp && !squash(priorAgent.join(" ")).includes(squash(sp[1])) ? { spoken: sp[1], contact: lastMsg.contact } : null;
@@ -454,7 +472,7 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
         if (pending.name === "end_call") {
           // The model ended the call without saying goodbye (or the reference): say it for it.
           let msg = lastMsg;
-          let silent = lastMsg ? spoken.length === spokenAtMsg : !spoken;
+          let silent = lastMsg ? content === contentAtMsg : !content;
           if (!msg && silent) {
             try {
               const row = await first(db, "SELECT ref, fields FROM messages WHERE call_id = ? ORDER BY created_at DESC, rowid DESC LIMIT 1", call.call_id);
@@ -471,8 +489,7 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
     }
     // Logged a message the caller should hear the reference for, then said nothing about it (or only planning that was silenced).
     if (toRead && finish !== "tool_calls" && !gone()) {
-      const after = spoken.slice(spokenAtMsg);
-      if (!after.trim() || (narratedAfterMsg && !squash(after).includes(squash(toRead.spoken)))) {
+      if (content === contentAtMsg || (narratedAfterMsg && !squash(spoken).includes(squash(toRead.spoken)))) {
         { const out = splitter.flush(); out.forEach((s, i) => speak(s, splitter.contexts[i])); }
         speak(readbackLine(toRead.spoken, toRead.contact), "", true);
         hits.add("readback-added");
@@ -483,7 +500,9 @@ export async function runBrain({ env, db, call, role, body, emit, denylist = [],
     console.error("brain error", e?.name, e?.status, e?.detail || e?.message);
     { const out = splitter.flush(); out.forEach((s, i) => speak(s, splitter.contexts[i])); }
     hits.add("brain-error");
-    if (!spoken) speak(FALLBACK_LINE);
+    if (!content) speak(FALLBACK_LINE);
+  } finally {
+    clearInterval(holdTimer);
   }
   return { finish, spoken, hits: [...hits] };
 }

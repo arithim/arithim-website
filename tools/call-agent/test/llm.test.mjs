@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { makeDb, seedCall, anthropicSse, mockFetch, llmRequest, readSse, EL_TOOLS } from "./helpers.mjs";
 import { handle } from "../../../functions/api/call/llm/[role].js";
 import { LINES_FIGURES } from "../../../functions/_lib/filter.js";
-import { FALLBACK_LINE, spokenRef, toolTakeMessage, cacheControl, loggedNote, isNarration, NOTE_FILLER, callerNames } from "../../../functions/_lib/brain.js";
+import { FALLBACK_LINE, spokenRef, toolTakeMessage, cacheControl, loggedNote, isNarration, NOTE_FILLER, HOLD_LINES, callerNames } from "../../../functions/_lib/brain.js";
 import { anthropicStream } from "../../../functions/_lib/anthropic.js";
 
 const ID = "a".repeat(32);
@@ -659,4 +659,44 @@ test("narration guard: planning is silenced, but an agent may tell the caller th
   assert.equal(isNarration("I should take a message."), true);
   assert.equal(isNarration("I need to log this first."), true);
   assert.equal(isNarration("I need to take a message for Tarun on that one."), false);
+});
+
+// An Anthropic stream that says something, then goes quiet for `quiet` ms while it writes the tool input.
+function slowSse(blocks, stop, quiet) {
+  return async () => {
+    const text = await anthropicSse(blocks, stop).text();
+    const cut = text.indexOf("event: content_block_start", text.indexOf('"tool_use"') - 120);
+    const enc = new TextEncoder();
+    return new Response(new ReadableStream({ async start(c) { c.enqueue(enc.encode(text.slice(0, cut))); await new Promise((r) => setTimeout(r, quiet)); c.enqueue(enc.encode(text.slice(cut))); c.close(); } }), { status: 200 });
+  };
+}
+const NOTE = { type: "tool_use", name: "take_message", input: { type: "enquiry", name: "Priya Shah", contact: "priya@n.co.uk", summary: "Month-end takes a week." } };
+
+test("a short word then a long wait: a holding line goes out, and the reference, goodbye and hang-up still follow", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db, { CALL_HOLD_AFTER_MS: "60" });
+  const m = mockFetch([slowSse([{ type: "text", text: "Right." }, NOTE], "tool_use", 1100), anthropicSse([{ type: "tool_use", name: "end_call", input: { reason: "done" } }], "tool_use")]);
+  try {
+    const out = await readSse(await call(env, "consulting", [user("I'm Priya"), { role: "assistant", content: "Anything else?" }, user("That's all, thanks.")], { tools: EL_TOOLS }));
+    assert.match(out.text, /^Right\. One moment\. /);
+    assert.match(out.text, /Your reference is A R C, .*Bye for now\.$/); // the holding line must not count as having said goodbye
+    assert.equal((out.text.match(/One moment\./g) || []).length, 1);
+    assert.equal(out.finish, "tool_calls");
+  } finally { m.restore(); }
+});
+
+test("a reply that keeps flowing gets no holding line", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db);
+  const m = mockFetch([anthropicSse([{ type: "text", text: "Hello there. How can I help?" }])]);
+  try {
+    assert.equal((await readSse(await call(env, "front-desk", [user("hi")]))).text, "Hello there. How can I help?");
+  } finally { m.restore(); }
+});
+
+test("holding lines run out rather than repeat", async () => {
+  const db = makeDb(); await seedCall(db); const env = baseEnv(db, { CALL_HOLD_AFTER_MS: "40" });
+  const m = mockFetch([slowSse([{ type: "text", text: "Right." }, NOTE], "tool_use", 1600), anthropicSse([{ type: "text", text: "All done." }])]);
+  try {
+    const { text } = await readSse(await call(env, "consulting", [user("That's all")], { tools: EL_TOOLS }));
+    for (const l of HOLD_LINES) assert.equal(text.split(l).length - 1, 1, l);
+  } finally { m.restore(); }
 });
