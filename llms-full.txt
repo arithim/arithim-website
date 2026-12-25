@@ -2520,11 +2520,27 @@ Read case study →
 
 WRITING
 
+## Which AI Coding Agent Should Our Engineering Team Use?
+
+What Gartner's May 2026 Magic Quadrant for Enterprise AI Coding Agents says about the four Leaders and eight other vendors, how pricing is changing, and the questions to settle before you pick a tool.
+
+AI ENGINEERING · RESEARCH
+
+17 NOV 2026
+
 ## Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 Why working AI pilots fail to reach production in regulated firms, the four questions an auditor asks before go-live, and what to put in place first.
 
 AI GOVERNANCE
+
+15 NOV 2026
+
+## What Is Process Intelligence, and How Is It Different From Process Mining?
+
+How Gartner defines process intelligence, how it differs from process mining, who the 13 rated vendors are, where the products fall short and how to choose.
+
+PROCESS · RESEARCH
 
 15 NOV 2026
 
@@ -2642,17 +2658,17 @@ AI discoverability starts with the same fundamentals that make a website better 
 
 MORE INSIGHTS
 
+### Which AI Coding Agent Should Our Engineering Team Use?
+
+AI ENGINEERING · RESEARCH · 17 NOV 2026
+
 ### Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 AI GOVERNANCE · 15 NOV 2026
 
-### How Do You Onboard AI Agents the Way You Onboard Staff?
+### What Is Process Intelligence, and How Is It Different From Process Mining?
 
-AI GOVERNANCE · 14 NOV 2026
-
-### How Should You Review AI-Written Code Before You Merge It?
-
-AI ENGINEERING · 13 NOV 2026
+PROCESS · RESEARCH · 15 NOV 2026
 
 ## Want a site that reads clearly to humans and machines?
 
@@ -2790,17 +2806,17 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
+### Which AI Coding Agent Should Our Engineering Team Use?
+
+AI ENGINEERING · RESEARCH · 17 NOV 2026
+
 ### Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 AI GOVERNANCE · 15 NOV 2026
 
-### How Do You Onboard AI Agents the Way You Onboard Staff?
+### What Is Process Intelligence, and How Is It Different From Process Mining?
 
-AI GOVERNANCE · 14 NOV 2026
-
-### How Should You Review AI-Written Code Before You Merge It?
-
-AI ENGINEERING · 13 NOV 2026
+PROCESS · RESEARCH · 15 NOV 2026
 
 ## Is your architecture repository out of date the week after it's updated?
 
@@ -3146,13 +3162,13 @@ MORE INSIGHTS
 
 AI GOVERNANCE · 15 NOV 2026
 
-### How Should You Review AI-Written Code Before You Merge It?
+### Which AI Coding Agent Should Our Engineering Team Use?
 
-AI ENGINEERING · 13 NOV 2026
+AI ENGINEERING · RESEARCH · 17 NOV 2026
 
-### What Is Agentic AI, and Where Is It Actually Working in 2026?
+### What Is Process Intelligence, and How Is It Different From Process Mining?
 
-AGENTIC AI · RESEARCH · 09 NOV 2026
+PROCESS · RESEARCH · 15 NOV 2026
 
 ## Not sure who owns the agents already running in your business?
 
@@ -3562,17 +3578,17 @@ Once I read the code and changed it to store each advert once, that table shrank
 
 MORE INSIGHTS
 
+### Which AI Coding Agent Should Our Engineering Team Use?
+
+AI ENGINEERING · RESEARCH · 17 NOV 2026
+
 ### Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 AI GOVERNANCE · 15 NOV 2026
 
-### How Do You Onboard AI Agents the Way You Onboard Staff?
+### What Is Process Intelligence, and How Is It Different From Process Mining?
 
-AI GOVERNANCE · 14 NOV 2026
-
-### What Is Agentic AI, and Where Is It Actually Working in 2026?
-
-AGENTIC AI · RESEARCH · 09 NOV 2026
+PROCESS · RESEARCH · 15 NOV 2026
 
 ## Want a review standard your team can use for AI-written code?
 
@@ -4130,17 +4146,17 @@ Strong systems usually contain both. The discipline is knowing which one a given
 
 MORE INSIGHTS
 
+### Which AI Coding Agent Should Our Engineering Team Use?
+
+AI ENGINEERING · RESEARCH · 17 NOV 2026
+
 ### Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 AI GOVERNANCE · 15 NOV 2026
 
-### How Do You Onboard AI Agents the Way You Onboard Staff?
+### What Is Process Intelligence, and How Is It Different From Process Mining?
 
-AI GOVERNANCE · 14 NOV 2026
-
-### How Should You Review AI-Written Code Before You Merge It?
-
-AI ENGINEERING · 13 NOV 2026
+PROCESS · RESEARCH · 15 NOV 2026
 
 ## Want help telling them apart for your operation?
 
@@ -4278,17 +4294,17 @@ That is the whole game. Not the model, not the demo, but the system around it th
 
 MORE INSIGHTS
 
+### Which AI Coding Agent Should Our Engineering Team Use?
+
+AI ENGINEERING · RESEARCH · 17 NOV 2026
+
 ### Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 AI GOVERNANCE · 15 NOV 2026
 
-### How Do You Onboard AI Agents the Way You Onboard Staff?
+### What Is Process Intelligence, and How Is It Different From Process Mining?
 
-AI GOVERNANCE · 14 NOV 2026
-
-### How Should You Review AI-Written Code Before You Merge It?
-
-AI ENGINEERING · 13 NOV 2026
+PROCESS · RESEARCH · 15 NOV 2026
 
 ## Ready to find the version that actually helps?
 
@@ -4644,6 +4660,136 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
+### Which AI Coding Agent Should Our Engineering Team Use?
+
+AI ENGINEERING · RESEARCH · 17 NOV 2026
+
+### Why Do AI Pilots Stall Before Production in Regulated Industries?
+
+AI GOVERNANCE · 15 NOV 2026
+
+### What Is Process Intelligence, and How Is It Different From Process Mining?
+
+PROCESS · RESEARCH · 15 NOV 2026
+
+## Want to know which of your processes an agent could take on first?
+
+Start a conversation →
+
+Call us
+
+---
+
+## What Is Process Intelligence, and How Is It Different From Process Mining?
+
+URL: https://arithim.com/insight-what-is-process-intelligence-vs-process-mining.html
+
+Insights / Process intelligence
+
+# What Is Process Intelligence, and How Is It Different From Process Mining?
+
+PROCESS INTELLIGENCE · RESEARCH·15 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+Process mining rebuilds how a process actually runs from the event logs in your systems. Process intelligence is the wider category Gartner now uses for platforms that put mining together with process modelling, simulation, KPI reporting, live monitoring and alerting, so the same tool can find a problem, test a redesign and watch the result. Mining is one mandatory feature of a process intelligence platform. Gartner's May 2026 Magic Quadrant rates 13 vendors and says the market grew 30% in 2025.
+
+This article belongs with our pieces on how to choose an enterprise architecture tool, where agentic AI is working in 2026 and operational intelligence and automation.
+
+## What process mining does
+
+Process mining starts from data your systems already keep. Every time an ERP, CRM or service desk records a step, such as an order created, an invoice approved or a ticket closed, it writes an event with a case reference and a timestamp. A mining tool reads those event logs and rebuilds the process that actually ran, with every variant, loop and delay. Microsoft's documentation describes it as extracting event data from a system of record to show how a business really operates and where it could improve, automate or digitise.
+
+Mining tells you what happened. Redesigning the process, testing whether the redesign would help and checking that the change holds once it is live all need more than a map of past events, and that wider set of work is what the newer category covers.
+
+## What Gartner means by process intelligence
+
+Gartner's 2026 Magic Quadrant defines process intelligence platforms as products that combine development and runtime tools to mine, analyse, model, design and monitor business processes. Its list of mandatory features is long. A platform must offer process mining, root cause analysis, process modelling and design, simulation and optimisation, customer journey mapping, KPI reporting, process monitoring and automated alerting. Task mining, business architecture views and integration features are optional.
+
+The important condition is that these parts are connected. To qualify, a vendor's mining, modelling and design have to work in one integrated environment, so a user can analyse a process, redesign it and validate the redesign without moving between products. Partner tools count only when they work together without manual hand-offs, the connection is publicly verifiable, and it comes in a standard licence. A process intelligence feature inside an automation suite also has to do more than check whether automated work followed the designed path.
+
+So the difference is one of scope. Process mining is a technique and one mandatory feature. Process intelligence is a platform category built around it, covering the loop from discovery through redesign to live monitoring. Gartner describes the result as an enterprise control tower that spots bottlenecks and raises alerts before issues escalate, and it tells buyers to stop treating these platforms as tools for one-off reporting projects.
+
+## Why the category is growing now
+
+Gartner puts the market at more than $1.5 billion in revenue in 2025, up 30% year over year, and calls it a hypergrowth phase. It describes a renaissance in business process management, driven by organisations that invested in automation and AI agents and then found they could not improve outcomes without knowing how their processes actually run.
+
+That is the main shift in the report. Vendors now position process intelligence as the context and control layer for agentic AI. Gartner lists six technology trends shaping the market, and two of them concern agents directly. One is supplying observability and machine-readable process rules that govern autonomous AI and support audit. The other is agent mining, which tracks and governs AI agents while they work. Several vendors are adding MCP servers to package process context for agents, and ARIS, mpmX, QPR and Microsoft have them on their roadmaps.
+
+Gartner's advice to buyers follows from this. It says to treat processes as the differentiator, because competitors can copy AI technology far more easily than optimised processes. It also says to use the output of process intelligence as the verified operational context that AI agents need.
+
+## Who Gartner rates
+
+Thirteen vendors are in the 2026 Magic Quadrant. The Leaders are ARIS, Celonis, Pegasystems and SAP Signavio. The Challengers are Appian, IBM, ServiceNow and UiPath. The Visionaries are mpmX, QPR Software and Salesforce, through Apromore. The Niche Players are iGrafx and Microsoft.
+
+Celonis has more than 50% market share and over 300 partners, and Gartner credits its Process Intelligence Graph with mature object-centric mining. ARIS is built around a central repository that links bottlenecks to roles, risks and controls, and runs on public cloud, managed private cloud or on premises with the same features in 16 regions. SAP Signavio offers mining, modelling, journey mapping and governance in one suite. Pegasystems links mined data to the design of the target application.
+
+Several products sit inside a larger platform. Microsoft includes process and task mining in Power Automate Premium and does not sell it on its own. ServiceNow mines data already in its platform without an extract step. UiPath and Appian connect findings to their own automation tools. Gartner notes that Microsoft, Pegasystems, UiPath and SAP Signavio favour their own ecosystems, which may put off buyers with a mixed estate.
+
+## Where the products fall short
+
+Gartner's cautions point to gaps that buyers end up filling with partners, extra contracts or manual work.
+
+Task mining is often a partner product. Task mining records what people do on their desktops, which system logs miss. ARIS, iGrafx, mpmX, QPR and SAP Signavio depend on partners for it, so buyers "must rely on third-party technology" and manage another contract.
+
+Native object-centric process mining (OCPM) is uncommon. OCPM analyses connected objects such as orders, invoices and shipments together, and Gartner says it is reaching a critical adoption phase. Appian has a prototype only. Pegasystems uses virtual joins, Apromore uses parent and child joins with manual data preparation, iGrafx relies on a KNIME pipeline, UiPath has no native OCPM data model and SAP Signavio's full OCPM is still in its Labs programme. Gartner cites Celonis and QPR as the more mature options.
+
+Moving from insight to action is still largely manual. Appian users have to act on AI recommendations themselves. UiPath's Maestro needs extra clicks and steps to turn a finding into action. iGrafx alerts use static thresholds that operations teams recalibrate by hand, and non-technical ARIS users still need modelling expertise to redesign a process.
+
+Modelling and repositories vary. mpmX uses Bizzdesign Hopex for modelling and simulation. Microsoft relies on Visio and SharePoint. Celonis keeps a separate repository for its process management product, UiPath's central repository only reached controlled general availability in March 2026, and IBM sells its mining and modelling products separately under different agreements.
+
+## How to choose
+
+Start with where your processes run. If most of a process lives in SAP or ServiceNow, that vendor's own platform will reach the data most easily, and Gartner's cautions about ecosystem focus matter less. If a process crosses several systems, look harder at vendor neutrality and at the integration limits Gartner notes, such as SAP Signavio needing data extraction for many external systems and ServiceNow charging consumption costs to bring in third-party data.
+
+Test object-centric mining on a real process. Gartner tells buyers to prioritise native OCPM, and the gap between vendors here is wide.
+
+Check deployment and data residency early. Apromore is SaaS only, mpmX and QPR can run on a customer's own infrastructure or query data where it sits in Snowflake, and ARIS and IBM support on-premises deployment.
+
+Compare pricing models, which differ more than usual. Celonis licenses by process, though Gartner reports frequent client concerns about complexity. iGrafx charges by users and case volume. mpmX sets no caps on processes or cases. Pegasystems prices mining by analysed work units and sells its AI features as add-ons. Apromore had not published pricing after its move to Salesforce.
+
+## Where agents help
+
+The weakest area in Gartner's cautions is the step from insight to action. A platform can show that invoices from one region wait longer for approval than the rest. Someone still has to find out why, decide what to change, make the change in the source systems and confirm it worked.
+
+That is the agent we would build beside the platform a customer already owns. It reads the alerts and root cause findings from Celonis, SAP Signavio or whichever tool is in place, and pulls the supporting records from the ERP or service desk. It drafts the proposed change, such as a revised approval rule or a reassigned queue, with the evidence attached, and sends it to the process owner. Once a person approves it, the agent makes the change and watches the platform's KPIs to confirm the effect, reporting back if they do not move.
+
+The same agent can feed process context to other agents, which is the role Gartner expects these platforms to play. Our article on where agentic AI is working in 2026 sets out the wider picture.
+
+## Common questions
+
+### What is the difference between process mining and process intelligence?
+
+Process mining reconstructs how a process really runs from the event logs in systems such as ERP or CRM. Process intelligence is Gartner's name for platforms that combine mining with process modelling and design, simulation, customer journey mapping, KPI reporting, monitoring and automated alerting. To count as process intelligence, the mining, modelling and design must be connected so a user can analyse, redesign and validate a process in one environment.
+
+### What is object-centric process mining?
+
+Object-centric process mining (OCPM) analyses related business objects, such as orders, invoices and shipments, together instead of following one case at a time. Gartner says OCPM is reaching a critical adoption phase and advises buyers to favour platforms that handle interconnected processes natively and in real time. In its 2026 Magic Quadrant, Gartner cites Celonis and QPR as the more mature OCPM options.
+
+### Who are the Leaders in Gartner's Magic Quadrant for Process Intelligence Platforms?
+
+In the May 2026 edition the Leaders are ARIS, Celonis, Pegasystems and SAP Signavio. The Challengers are Appian, IBM, ServiceNow and UiPath. The Visionaries are mpmX, QPR Software and Salesforce (Apromore), and the Niche Players are iGrafx and Microsoft.
+
+### How big is the process intelligence market?
+
+Gartner puts 2025 revenue at more than 1.5 billion US dollars, up 30% on the year before, and describes the market as in a hypergrowth phase. It says Celonis holds more than 50% market share.
+
+### Do we need task mining as well as process mining?
+
+Process mining reads system logs, so it misses work people do on their desktops between systems. Task mining records that desktop activity. In Gartner's 2026 research, Appian, Celonis, Microsoft, Pegasystems, ServiceNow, UiPath and Apromore offer native task mining, while ARIS, iGrafx, mpmX, QPR and SAP Signavio rely on partners, which means a second product and contract.
+
+## Sources
+
+Gartner, Magic Quadrant for Process Intelligence Platforms, Tushar Srivastava, David Sugden et al., 5 May 2026, ID G00840852. Complimentary reprint; the link may expire.
+
+Microsoft Learn, Overview of process mining in Power Automate. Vendor product pages for Celonis, SAP Signavio, ARIS, Pegasystems, UiPath, ServiceNow, IBM, Appian, QPR Software, mpmX, Apromore and iGrafx. Accessed 15 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### Which AI Coding Agent Should Our Engineering Team Use?
+
+AI ENGINEERING · RESEARCH · 17 NOV 2026
+
 ### Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 AI GOVERNANCE · 15 NOV 2026
@@ -4652,11 +4798,141 @@ AI GOVERNANCE · 15 NOV 2026
 
 AI GOVERNANCE · 14 NOV 2026
 
-### How Should You Review AI-Written Code Before You Merge It?
+## Do you know how your order-to-cash process really runs today?
 
-AI ENGINEERING · 13 NOV 2026
+Start a conversation →
 
-## Want to know which of your processes an agent could take on first?
+Call us
+
+---
+
+## Which AI Coding Agent Should Our Engineering Team Use?
+
+URL: https://arithim.com/insight-which-ai-coding-agent-should-our-engineering-team-use.html
+
+Insights / AI engineering
+
+# Which AI Coding Agent Should Our Engineering Team Use?
+
+AI ENGINEERING · RESEARCH·17 NOV 2026·9 MIN READ·BY TARUN BULCHANDANI
+
+Choose the agent your engineering organisation can govern and measure. Gartner's May 2026 Magic Quadrant for Enterprise AI Coding Agents names Anthropic, Cursor, GitHub and OpenAI as Leaders out of 12 vendors, and tells buyers to treat the choice as an operating-model decision. Agents pay off where a team can supply good context, enforce controls at generation, commit and CI/CD, and check the output automatically.
+
+Engineering leaders now have a dozen serious AI coding agents to choose from, and the product pages all promise much the same thing. This article answers the selection question from Gartner's Magic Quadrant for Enterprise AI Coding Agents, published on 20 May 2026. It evaluates 12 vendors.
+
+Arithim builds with Claude, made by Anthropic, which Gartner rates as a Leader in this report.
+
+## What counts as an AI coding agent
+
+Gartner defines enterprise AI coding agents as autonomous or semiautonomous software engineering tools. They interpret context, turn a person's intent into a multistep plan, and then carry out and verify the steps across code, tests and related files. They reach developers through IDEs, command lines, cloud environments and collaboration tools, and they can work in real time or in the background.
+
+Gartner treats the category as the next step after AI code assistants, which mostly suggest code and answer questions in chat. Agents connect to repositories, CI/CD pipelines, planning tools and third-party security and quality tools, and what they produce is version-controlled code and related artefacts.
+
+The market is already large. Gartner estimates it at roughly $9.8 billion to $11.0 billion annualised as of April 2026. A small number of large vendors lead it, though a second and third tier now earns meaningful enterprise revenue.
+
+## Gartner's advice on how to choose
+
+The report's central recommendation is to treat the choice of tool as an operating-model decision, grounded in how mature your engineering teams and platforms are. Gartner says enterprise AI coding agents should only be evaluated where an organisation can consistently supply high-quality context, enforce zero-trust controls at generation, commit and CI/CD, and validate the output automatically at scale. Without those conditions, it warns, agents add rework, security risk and architectural drift.
+
+Gartner also says that people, processes and governance hold teams back more than the tools do. It advises redesigning roles so that accountability moves from carrying out tasks to owning outcomes, because legacy approval paths and coordination that only people can do will eat into the speed agents bring.
+
+The productivity case is real but needs measuring properly. Gartner's 2026 Software Engineering Content Survey found that 90% of engineering leaders report productivity gains from AI, with a net average gain of 19.3%. Gartner recommends baselines built on DORA metrics and the SPACE framework, and warns against judging agents by lines of code, suggestion acceptance rates or narrow task metrics on their own.
+
+## The four Leaders
+
+Claude Code from Anthropic is credited with fast innovation and strong pull among developers, tight integration with Anthropic's own models, and a command-line design that can run several agents in parallel in the background. Gartner's cautions are service outages in early 2026 and how they were communicated, the lack of any third-party model choice, and a US Department of Defense supply-chain risk designation from March 2026 that was under appeal when the report was written.
+
+Cursor offers an IDE built around agents, with parallel and background cloud agents and access to third-party frontier models as well as its own Composer models. Gartner rates its enterprise sales highly. The cautions are margin pressure on a startup, enterprise support that is still maturing, and first-response targets that trail some other Leaders.
+
+GitHub Copilot spans the IDE, the command line, a cloud agent, pull requests and CI, with Microsoft's financial backing and strong governance and admin controls. GitHub reported more than 4.7 million licensed seats, up 75% year on year. Gartner says its more advanced agent workflows, such as event-driven and preconfigured orchestration, are less productised, so buyers should test them, and that its share of developer attention has weakened.
+
+OpenAI Codex is built around OpenAI's own models, with sandboxing at operating-system level, approval gates and role-based access control, plus a broad set of connectors and partners. OpenAI reported more than 4 million weekly Codex users. Gartner notes that Codex is optimised for GPT models, so setups using other models need validating, and it raises copyright and regulatory exposure and a later entry into the market.
+
+## The other eight vendors
+
+Four Challengers come from large cloud and platform companies. Alibaba Cloud's Qoder runs across IDEs, JetBrains, a CLI and GitHub Actions, holds more than 150 security and compliance certifications and can be deployed on premises, hybrid or in a private cloud, but 75% of its support partners are in China. AWS's Kiro has a spec-driven workflow and reached general availability in November 2025, though Gartner says it lacks the parallel agents the Leaders offer. Cognition sells the Devin cloud agent and the Windsurf IDE, with FedRAMP High for Windsurf and air-gapped options. Windsurf now redirects to Devin, whose site says Devin Desktop is the new name for Windsurf. Gartner questions how efficiently Cognition's model of forward-deployed engineers scales. Google has Gemini CLI and Antigravity, with hyperscaler governance and observability, but Gartner says its models and agent tooling are not yet cohesive and several of its agent tools overlap.
+
+Tabnine is the only Visionary, credited with its Enterprise Context Engine and a full range of deployment options, from SaaS and VPC to on premises and air-gapped. Its cautions are limited market traction and less visible progress on agents. Since the report, tabnine.com redirects to Tricentis, which says Tabnine is now part of Tricentis.
+
+The three Niche Players each suit a particular estate. Atlassian's Rovo Dev works with Jira, Confluence and Bitbucket and has a 99.95% uptime SLA on Cloud Enterprise, and its value is strongest for teams already on those tools. BytePlus's TRAE is free in China and has SOC 1, 2 and 3 and ISO compliance, but all its certified integration partners are in China. JetBrains (Junie and related products) has a large installed base of more than 15 million developers and is model-agnostic, but Gartner says its overlapping products make it hard for buyers to know which to standardise on.
+
+## How pricing is changing
+
+Gartner says pricing is moving from flat per-seat subscriptions to hybrid models that combine seats, shared pools and usage or credit charges. Agentic work uses far more tokens and compute than code completion did, so budgets are harder to predict. Vendors meter it in different units, such as task executions, premium requests, credits and compute or token usage. Cognition, for example, uses a single consumption unit across Windsurf and Devin.
+
+Gartner's planning assumption is that by 2028 AI coding costs will overtake the average developer's salary, driven by token use and consumption-based licensing. It tells buyers to check how each agent action maps to the cost of the model underneath it.
+
+## Questions to settle before you choose
+
+Start with your own engineering platform and treat the vendor list as a second step. These questions follow Gartner's recommendations.
+
+Can your repositories, documentation and architecture records give an agent good context, or will it be guessing?
+
+Do your branch protection, code review and CI/CD checks apply to agent commits as strictly as to human ones? The guide on how to review AI-written code covers the review side, and securing CI/CD pipelines and GitHub Actions covers the pipeline.
+
+Do you need a choice of models? Claude Code runs only Anthropic's models and Codex is tuned for GPT models, while Cursor, JetBrains and others work across providers.
+
+Where must the agent run? If you need on-premises, private cloud or air-gapped deployment, Gartner's profiles point to Tabnine, Cognition and Alibaba Cloud.
+
+How will you measure the gain? Set a DORA or SPACE baseline before rollout, so you can compare like with like afterwards.
+
+Which pricing unit will your finance team accept, and what happens when a team uses more than its pool?
+
+Gartner expects that by 2028 more than 70% of enterprise software engineers will use AI coding agents for both real-time and background work. Piloting two agents against the same baseline before committing gives you your own evidence alongside Gartner's.
+
+For the wider picture of where agents are already earning their keep, see what agentic AI is and where it is working in 2026.
+
+## Where agents help
+
+The coding agent writes the change, but someone still has to check that it fits the rules the organisation already has. We build agents that sit alongside the coding agent and the tools a customer already owns. One example is a review agent that runs on every pull request an AI coding agent opens. It reads the change, checks it against the team's architecture decisions, dependency policy and the findings from the security scanners already in the pipeline, and writes a short note on what the change touches and what it might break. A named engineer approves or rejects the pull request, and the agent records the decision so the team can see later which kinds of agent changes needed rework.
+
+The same agent can collect the DORA figures before and after a rollout from the repository and CI system the team already uses. That gives engineering leaders a measured answer to whether the coding agent is paying for itself, using the baselines Gartner recommends.
+
+## Common questions
+
+### What is the difference between an AI code assistant and an AI coding agent?
+
+Gartner describes AI code assistants as tools that mostly suggest code and answer questions in chat. An AI coding agent turns a person's intent into a multistep plan, then carries out and checks those steps across code, tests and related files. Agents can run in the IDE, a CLI, the cloud or a collaboration tool, and can work while the developer does something else.
+
+### Which vendors are Leaders in Gartner's 2026 Magic Quadrant for Enterprise AI Coding Agents?
+
+Gartner's May 2026 report names four Leaders out of 12 vendors: Anthropic, Cursor, GitHub (Microsoft) and OpenAI. Alibaba Cloud, AWS, Cognition and Google are Challengers, Tabnine is the only Visionary, and Atlassian, BytePlus and JetBrains are Niche Players.
+
+### How much do AI coding agents cost?
+
+Pricing is moving from flat per-seat subscriptions to mixes of seats, shared pools and usage or credit charges, because agentic work uses far more tokens and compute. Gartner expects that by 2028 AI coding costs will overtake the average developer's salary. Ask each vendor how an agent action maps to the underlying model cost.
+
+### How should we measure the productivity gain from AI coding agents?
+
+Gartner recommends setting baselines with recognised frameworks such as DORA and SPACE, then tying gains to team flow, quality, developer experience and business outcomes. It advises against relying on lines of code, suggestion acceptance rates or narrow task metrics alone.
+
+### Can we use more than one AI coding agent?
+
+Yes. Vendors differ on model choice and deployment options, and Gartner notes that few offerings cover the whole software lifecycle. If you run more than one, make each agent work through the same repository permissions, review rules and CI/CD checks.
+
+## Sources
+
+Gartner, Magic Quadrant for Enterprise AI Coding Agents, Philip Walsh, Keith Holloway et al., 20 May 2026, ID G00841434. Complimentary reprint; the link may expire.
+
+Vendor product pages for Claude Code, Cursor, GitHub Copilot, OpenAI Codex, Qoder, Kiro, Devin, Gemini CLI, Google Antigravity, Tricentis (Tabnine), Rovo Dev, TRAE and Junie; DORA; Model Context Protocol. Accessed 18 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates. Arithim builds with Claude, made by Anthropic, which Gartner rates as a Leader in this report.
+
+MORE INSIGHTS
+
+### Why Do AI Pilots Stall Before Production in Regulated Industries?
+
+AI GOVERNANCE · 15 NOV 2026
+
+### What Is Process Intelligence, and How Is It Different From Process Mining?
+
+PROCESS · RESEARCH · 15 NOV 2026
+
+### How Do You Onboard AI Agents the Way You Onboard Staff?
+
+AI GOVERNANCE · 14 NOV 2026
+
+## Want to know how a coding agent would fit the review and release controls you already run?
 
 Start a conversation →
 
@@ -5014,13 +5290,13 @@ MORE INSIGHTS
 
 AI GOVERNANCE · 14 NOV 2026
 
-### How Should You Review AI-Written Code Before You Merge It?
+### Which AI Coding Agent Should Our Engineering Team Use?
 
-AI ENGINEERING · 13 NOV 2026
+AI ENGINEERING · RESEARCH · 17 NOV 2026
 
-### What Is Agentic AI, and Where Is It Actually Working in 2026?
+### What Is Process Intelligence, and How Is It Different From Process Mining?
 
-AGENTIC AI · RESEARCH · 09 NOV 2026
+PROCESS · RESEARCH · 15 NOV 2026
 
 ## Have a pilot that works but can't get past risk and compliance?
 
@@ -5147,6 +5423,22 @@ Automation that carries its own audit trail, controls, and accountability by des
 Giving teams the visibility, context, and evidence they need to make good decisions across a changing environment.
 
 LATEST RESEARCH
+
+AI ENGINEERING · RESEARCH · 17 NOV 2026
+
+### Which AI Coding Agent Should Our Engineering Team Use?
+
+What Gartner's May 2026 Magic Quadrant for Enterprise AI Coding Agents says about the four Leaders and eight other vendors, how pricing is changing, and the questions to settle before you pick a tool.
+
+Read the research →
+
+PROCESS · RESEARCH · 15 NOV 2026
+
+### What Is Process Intelligence, and How Is It Different From Process Mining?
+
+How Gartner defines process intelligence, how it differs from process mining, who the 13 rated vendors are, where the products fall short and how to choose.
+
+Read the research →
 
 AGENTIC AI · RESEARCH · 09 NOV 2026
 
