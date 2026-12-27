@@ -2216,8 +2216,6 @@ THE OUTCOME
 
 Reduced approval ambiguity and improved evidence handling across operational teams. The system created a more dependable path for approvals while leaving room for human judgment where it mattered.
 
-"Approvals stopped being an argument about who saw what, and when."
-
 MORE WORK
 
 OPERATIONAL
@@ -2282,8 +2280,6 @@ WHY IT MATTERS
 
 Find Me A Job turns a demoralising scroll into a short list of roles a person can actually act on. It's a working example of Arithim's thesis: AI is most useful when it removes effort from a decision people already have to make.
 
-"Fewer, better matches beat an infinite feed every time."
-
 MORE WORK
 
 ARITHIM PRODUCT
@@ -2346,8 +2342,6 @@ THE OUTCOME
 
 An operational intelligence layer that made routine decisions easier to inspect, explain, and improve. Teams work from one live picture instead of reconciling spreadsheets.
 
-"The value was not the dashboard. It was finally trusting the number underneath it."
-
 MORE WORK
 
 WORKFLOW
@@ -2401,8 +2395,6 @@ The work centered on modernising the coordination layer between technical inputs
 THE OUTCOME
 
 A clearer infrastructure for managing billing dependencies, resolving issues, and supporting repeatable operational control. Fewer surprises, faster resolution, and a foundation that holds up as volume grows.
-
-"When something looked wrong, we could finally trace it in minutes, not days."
 
 MORE WORK
 
@@ -2467,8 +2459,6 @@ INTERVIEW
 WHY IT MATTERS
 
 Unrejectable moves the feedback loop to before the rejection, where it can still change the outcome. It's the companion product to Find Me A Job: one finds the right roles, and the other works on the application.
-
-"Rejection is usually a framing problem, not a talent problem."
 
 MORE WORK
 
