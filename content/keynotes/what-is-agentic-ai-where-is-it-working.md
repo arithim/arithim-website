@@ -5,7 +5,7 @@ speaker = "Tarun Bulchandani"
 +++
 
 --- title
-kicker: Keynote · Agentic AI
+kicker: Talk · Agentic AI
 # Agentic AI in 2026: where is it ==actually working==?
 notes: This talk draws on two Gartner reports: the Hype Cycle for Agentic AI, 2026, which profiles 33 technologies, and Predicts 2026: The New Era of Agentic Automation Begins.
 
