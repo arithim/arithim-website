@@ -1,0 +1,165 @@
+// The free check on product-landowner-check.html. The markup comes from tools/build_product_pages.py.
+// support.js re-renders the page with React after this module loads, so listeners sit on the document and
+// elements are looked up when an event happens. No cookie, no storage, and the postcode stays in the page.
+import { getPreview } from './landowner-preview-client.js';
+
+const MAIL = 'hello@arithim.com';
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const GB = ['England', 'Scotland', 'Wales'];
+const VERDICT = { fine: 'Looks workable', look: 'Needs a look', problem: 'Problem' };
+const HEADROOM = { lt5: 'less than 5 MW', '5to20': '5 to 20 MW', '20to50': '20 to 50 MW', gt50: 'more than 50 MW' };
+export const LEAVES_OUT = 'This check leaves out who the developer is, the reasons behind each verdict, the consent route, the terms in your letter, published rents and the sources.';
+export const MESSAGES = {
+  outside: 'We cover England, Scotland and Wales.',
+  notfound: 'We could not find that postcode.',
+  failed: 'The check did not work just now. Try again, or email us at',
+};
+
+export function formatDate(iso) {
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(iso || '');
+  if (!m || !MONTHS[m[2] - 1]) return '';
+  return `${m[3] ? Number(m[3]) + ' ' : ''}${MONTHS[m[2] - 1]} ${m[1]}`;
+}
+
+/** Postcode to {lat, lon}. Returns {state: 'notfound' | 'outside'} or throws when the lookup itself fails. */
+export async function lookupPostcode(postcode, fetchFn) {
+  const code = String(postcode || '').replace(/\s+/g, '').toUpperCase();
+  if (!/^[A-Z0-9]{5,7}$/.test(code)) return { state: 'notfound' };
+  const res = await fetchFn(`https://api.postcodes.io/postcodes/${code}`, { signal: AbortSignal.timeout(10000), credentials: 'omit', referrerPolicy: 'no-referrer' });
+  if (res.status === 404) return { state: 'notfound' };
+  if (!res.ok) throw new Error('postcode lookup ' + res.status);
+  const { result } = await res.json();
+  if (!GB.includes(result.country)) return { state: 'outside' };
+  if (result.latitude == null || result.longitude == null) return { state: 'notfound' };
+  return { lat: result.latitude, lon: result.longitude };
+}
+
+export function fetchJsonWith(fetchFn) {
+  return async (name) => {
+    const res = await fetchFn(`/live/data/${name}.json`, { signal: AbortSignal.timeout(10000) });
+    if (!res.ok) throw new Error(name + ' ' + res.status);
+    return res.json();
+  };
+}
+
+/** The whole check: {state: 'result', preview} or {state: 'outside' | 'notfound' | 'failed'}. */
+export async function runCheck(postcode, fetchFn, preview = getPreview) {
+  try {
+    const at = await lookupPostcode(postcode, fetchFn);
+    if (at.state) return at;
+    const p = await preview(at.lat, at.lon, fetchJsonWith(fetchFn));
+    if (p.status === 'ok') return { state: 'result', preview: p };
+    return { state: p.status === 'outside' ? 'outside' : 'failed' };
+  } catch {
+    return { state: 'failed' };
+  }
+}
+
+/** The words of a result: [label, sentence] rows and the small print. */
+export function describe(p) {
+  const g = p.grid;
+  let grid = 'We have no grid point to show for this place.';
+  let headroom = 'Not assessed.';
+  if (g) {
+    const km = g.km < 0.1 ? 'Less than 0.1 km' : `About ${g.km} km`;
+    grid = `${km} from ${g.kv ? `a ${g.kv} kV substation` : 'the nearest grid point'}.`;
+    const when = formatDate(g.headroomDate);
+    headroom = (g.headroom === 'none_published' || !HEADROOM[g.headroom]
+      ? 'No generation headroom figure is published for this grid point'
+      : `The network operator publishes ${HEADROOM[g.headroom]} of generation headroom there`) + (when ? ` (published ${when}).` : '.');
+  }
+  const n = p.nearby;
+  const others = !n ? 'Not assessed.'
+    : n.count === 0 ? `No live registered schemes within ${n.radiusKm} km.`
+    : `${n.count} live registered ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km.`;
+  const a = p.assumed;
+  return {
+    rows: [
+      ['Nearest grid point', grid],
+      ['Published headroom', headroom],
+      ['Other schemes nearby', others],
+      ['Land for solar', (VERDICT[p.land.solar] || 'Not assessed') + '.'],
+      ['Land for battery storage', (VERDICT[p.land.bess] || 'Not assessed') + '.'],
+      ['Land for wind', (VERDICT[p.land.wind] || 'Not assessed') + '.'],
+    ],
+    small: [
+      `The land verdicts assume ${a.solarMw} MW of solar, a ${a.bessMw} MW battery and ${a.windMw} MW of wind.`,
+      `Data as at ${formatDate(p.asAt)}.`,
+      ...p.credits,
+    ],
+  };
+}
+
+/** A short random reference so an order in Stripe can be told apart. It holds nothing about the visitor. */
+export function newReference(cryptoObj = globalThis.crypto) {
+  return 'lc-' + Array.from(cryptoObj.getRandomValues(new Uint8Array(4)), (b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+/** The pay button's target. With no Stripe link set, the email order. */
+export function payHref(link, mail, reference) {
+  if (!link) return mail;
+  const url = new URL(link);
+  url.searchParams.set('client_reference_id', reference);
+  return url.href;
+}
+
+export function render(box, outcome, config, doc) {
+  const el = (tag, cls, text) => {
+    const node = doc.createElement(tag);
+    if (cls) node.className = cls;
+    if (text) node.textContent = text;
+    return node;
+  };
+  if (outcome.state !== 'result') {
+    const p = el('p', 'ah-lc-msg', outcome.state === 'checking' ? 'Checking.' : MESSAGES[outcome.state]);
+    if (outcome.state === 'failed') {
+      const a = el('a', 'tsg-link', MAIL);
+      a.href = 'mailto:' + MAIL;
+      p.append(' ', a, '.');
+    }
+    box.replaceChildren(p);
+    return;
+  }
+  const { rows, small } = describe(outcome.preview);
+  const card = el('div', 'tsg-card ah-lc-card');
+  const list = el('dl', 'ah-lc-rows');
+  for (const [label, text] of rows) list.append(el('dt', '', label), el('dd', '', text));
+  const pay = el('a', 'ah-btn-ring');
+  pay.href = payHref(config.payLink, config.mail, newReference());
+  pay.setAttribute('data-lc-pay', '');
+  pay.append(el('span', 'ah-ring-spin'), el('span', 'ah-btn-face', 'Get the full page, £195'));
+  card.append(el('h2', 'ah-lc-h', 'What does the free check say about this land?'), list, el('p', 'ah-lc-out', LEAVES_OUT),
+    ...small.map((t) => el('p', 'ah-lc-small', t)), pay);
+  box.replaceChildren(card);
+}
+
+/** Counting must never affect the visitor, so every failure is swallowed. */
+export function count(event, nav = globalThis.navigator) {
+  try {
+    nav.sendBeacon('/api/count', JSON.stringify({ event }));
+  } catch { /* not counted */ }
+}
+
+export function start(doc, fetchFn, nav) {
+  let latest = 0;
+  doc.addEventListener('submit', async (ev) => {
+    const form = ev.target;
+    if (!form.hasAttribute || !form.hasAttribute('data-lc-form')) return;
+    ev.preventDefault();
+    const box = doc.getElementById('lc-result');
+    const config = { payLink: form.getAttribute('data-pay-link') || '', mail: form.getAttribute('data-mail') };
+    const mine = ++latest;
+    render(box, { state: 'checking' }, config, doc);
+    const outcome = await runCheck(doc.getElementById('lc-postcode').value, fetchFn);
+    if (mine !== latest) return; // a later check has started
+    render(box, outcome, config, doc);
+    if (outcome.state === 'result') count('check', nav);
+  });
+  const clicked = (ev) => {
+    if (ev.button <= 1 && ev.target.closest && ev.target.closest('[data-lc-pay]')) count('pay_click', nav);
+  };
+  doc.addEventListener('click', clicked);
+  doc.addEventListener('auxclick', clicked);
+}
+
+if (typeof document !== 'undefined') start(document, (...args) => fetch(...args), navigator);

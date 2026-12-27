@@ -1,0 +1,71 @@
+{
+ "stub": true,
+ "places": [
+  {
+   "name": "YO1 7HH York",
+   "lat": 53.962,
+   "lon": -1.082,
+   "preview": {
+    "status": "ok",
+    "asAt": "2026-12-20",
+    "grid": {
+     "km": 3.2,
+     "kv": 33,
+     "headroom": "5to20",
+     "headroomDate": "2026-10"
+    },
+    "nearby": {
+     "count": 6,
+     "radiusKm": 5
+    },
+    "land": {
+     "solar": "fine",
+     "bess": "look",
+     "wind": "problem"
+    },
+    "assumed": {
+     "solarMw": 30,
+     "bessMw": 50,
+     "windMw": 10
+    },
+    "credits": [
+     "Test fixture. Not real data.",
+     "Contains public sector information licensed under the Open Government Licence v3.0."
+    ]
+   }
+  },
+  {
+   "name": "EH1 2NG Edinburgh",
+   "lat": 55.949,
+   "lon": -3.2,
+   "preview": {
+    "status": "ok",
+    "asAt": "2026-12-20",
+    "grid": null,
+    "nearby": null,
+    "land": {
+     "solar": null,
+     "bess": null,
+     "wind": null
+    },
+    "assumed": {
+     "solarMw": 30,
+     "bessMw": 50,
+     "windMw": 10
+    },
+    "credits": [
+     "Test fixture. Not real data.",
+     "Contains public sector information licensed under the Open Government Licence v3.0."
+    ]
+   }
+  },
+  {
+   "name": "CF10 3NQ Cardiff",
+   "lat": 51.482,
+   "lon": -3.179,
+   "preview": {
+    "status": "unavailable"
+   }
+  }
+ ]
+}

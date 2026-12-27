@@ -66,7 +66,7 @@ def info(path: Path) -> dict:
 
 
 def all_pages() -> list[dict]:
-    return [info(p) for p in sorted(ROOT.glob("*.html")) if p.name != "404.html"]
+    return [info(p) for p in sorted(ROOT.glob("*.html")) if p.name not in ("404.html", "landowner-check-thank-you.html")]
 
 
 def jsonld(obj: dict) -> str:

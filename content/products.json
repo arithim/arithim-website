@@ -191,7 +191,7 @@
   "eyebrow": "LANDOWNER CHECK · GREAT BRITAIN",
   "h1": "Had a letter from a developer? Know where you stand before you reply.",
   "sub": "One page on your land for solar, battery or wind: the nearest grid point and how crowded it is, who the developer is and what else they hold nearby, the likely consent route, and any pressure terms in the letter.",
-  "status_note": "Order by email and receive your report in three working days.",
+  "status_note": "Run the free check, then pay by card. Your report arrives by email by the end of the next working day.",
   "benefits_h": "Why landowners use it",
   "benefits": [
    [
@@ -256,16 +256,20 @@
   "steps_h": "How it works",
   "steps": [
    [
-    "Send the details",
-    "A postcode or map pin, the developer's name and, if you have it, a copy of their letter."
+    "Run the free check",
+    "Type your postcode to see the grid and land lines straight away, with no sign-up."
    ],
    [
-    "We check",
-    "We look at the land, the grid, the developer and the letter."
+    "Pay by card",
+    "Stripe takes the payment. At checkout you give the postcode or grid reference, the developer's name and the technology."
+   ],
+   [
+    "Send the letter",
+    "If you have the developer's letter, reply to your receipt and attach it."
    ],
    [
     "You receive a page",
-    "A one page report in three working days."
+    "The report arrives by email by the end of the next working day."
    ]
   ],
   "know_h": "Good to know",
@@ -273,7 +277,9 @@
    "It is a screening aid. It is not legal advice, a valuation or a connection offer.",
    "It covers Great Britain.",
    "Grid and planning information comes from published sources, and the report says where each point comes from.",
-   "If you have a letter from the developer, attaching it lets us flag the terms in it."
+   "The free check shows less than the full page. It leaves out who the developer is and the reasons behind each verdict.",
+   "If you have a letter from the developer, sending it lets us flag the terms in it.",
+   "Ask within 14 days of paying and we refund the full price. If we cannot cover your location, we refund you without being asked."
   ],
   "faq": [
    [
@@ -281,8 +287,12 @@
     "A one page report on your land, the nearest grid point, the developer who approached you and any pressure terms in their letter, with questions for an adviser."
    ],
    [
+    "What does the free check show?",
+    "The nearest grid point, any published generation headroom, live registered schemes nearby and one verdict each on the land for solar, battery storage and wind."
+   ],
+   [
     "How much does it cost and how long does it take?",
-    "£195 a report, excluding VAT. We deliver it within three working days of a complete order."
+    "£195, paid by card. No VAT is added. We email the report by the end of the next working day."
    ],
    [
     "Does it tell me whether to sign?",
@@ -290,7 +300,7 @@
    ],
    [
     "What do I need to send?",
-    "A postcode or a map pin, the developer's name and, if you have it, their letter."
+    "At checkout, the postcode or grid reference, the developer's name and the technology. Afterwards, reply to your receipt with their letter if you have it."
    ],
    [
     "Does it cover Scotland and Wales?",
@@ -302,7 +312,11 @@
    ],
    [
     "How do I order?",
-    "Press Order and your email app opens a message with the details we need. We confirm the order by email."
+    "Run the free check and press Get the full page, £195. You pay by card through Stripe."
+   ],
+   [
+    "Can I get a refund?",
+    "Yes. Ask within 14 days of paying and we refund the full price. If we cannot cover your location, we refund you without being asked."
    ]
   ],
   "related": [
@@ -314,10 +328,10 @@
   "audience": "For landowners and land agents",
   "card_summary": "Had a letter from a developer? One page on your land, the grid, the developer and the terms.",
   "cta_h": "Had a letter you are unsure about?",
-  "cta_p": "Send us the postcode and the letter. We will return one page in three working days.",
+  "cta_p": "Type your postcode for the free check. The full page arrives by email by the end of the next working day.",
   "price": {
-   "line": "£195 a report, excluding VAT",
-   "note": "Delivered in three working days.",
+   "line": "£195. No VAT is added.",
+   "note": "Delivered by the end of the next working day.",
    "amount": "195"
   },
   "card_price": "£195 a report",
@@ -333,6 +347,35 @@
     "Developer's name:",
     "The developer's letter, if you have one (attach it):"
    ]
+  },
+  "preview": {
+   "payment_link": "",
+   "without_link": {
+    "status_note": "Run the free check, then order the full page by email. Your report arrives by the end of the next working day.",
+    "steps": [
+     [
+      "Run the free check",
+      "Type your postcode to see the grid and land lines straight away, with no sign-up."
+     ],
+     [
+      "Order by email",
+      "The button opens a message with the details we need, and we reply about payment."
+     ],
+     [
+      "Send the letter",
+      "If you have the developer's letter, attach it to your message."
+     ],
+     [
+      "You receive a page",
+      "The report arrives by email by the end of the next working day."
+     ]
+    ],
+    "faq": {
+     "How much does it cost and how long does it take?": "£195. No VAT is added. We email the report by the end of the next working day.",
+     "What do I need to send?": "The postcode or grid reference, the developer's name, the technology and, if you have it, their letter.",
+     "How do I order?": "Run the free check and press Get the full page, £195. Your email app opens a message with the details we need."
+    }
+   }
   }
  },
  {

@@ -41,6 +41,10 @@ jobs:
           git diff --exit-code functions/_lib/call-knowledge.generated.js
       - name: Live data function tests (Node)
         run: node --test tools/live/test/*.test.mjs
+      - name: Landowner check tests (Node)
+        run: node --test tools/landowner/test/*.test.mjs
+      - name: Landowner check page tests (Python)
+        run: python3 -m unittest tools/landowner/test_landowner_page.py
       - name: Unit tests
         run: python3 -m unittest tools/test_build_insights.py tools/test_build_keynotes.py
       - name: Generated files are up to date

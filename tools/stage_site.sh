@@ -27,6 +27,7 @@ rsync -a --delete \
   --exclude '/.claude/' \
   --exclude '/functions/' \
   --exclude '/migrations/' \
+  --exclude '/migrations-counts/' \
   --exclude '/docs/' \
   --exclude '.git' \
   --exclude '.gitignore' \
