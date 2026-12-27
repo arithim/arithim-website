@@ -1396,7 +1396,7 @@ body.live-page #dc-root { position: sticky; top: 0; z-index: 50; height: auto !i
 .ah-lc-form { margin-top: var(--ah-s-28); scroll-margin-top: var(--ah-s-80); }
 .ah-lc-form label { display: block; font-size: var(--ah-fs-15); color: var(--ah-text-1); }
 .ah-lc-row { margin-top: var(--ah-s-10); }
-.ah-lc-row .ah-price { margin: 0; }
+.ah-lc-row .ah-price { flex-basis: 100%; margin: 0; }
 .ah-lc-input { width: 11em; max-width: 100%; box-sizing: border-box; min-height: 52px; padding: var(--ah-s-10) var(--ah-s-16); font: inherit; font-size: var(--ah-fs-18); text-transform: uppercase; color: var(--ah-cream); background: var(--ah-card); border: 1px solid var(--ah-cream-20); border-radius: var(--ah-r-8); }
 .ah-lc-result { max-width: 760px; }
 .ah-lc-msg { margin: var(--ah-s-16) 0 0; font-size: var(--ah-fs-16); color: var(--ah-cream); }

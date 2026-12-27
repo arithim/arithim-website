@@ -191,7 +191,7 @@
   "eyebrow": "LANDOWNER CHECK · GREAT BRITAIN",
   "h1": "Had a letter from a developer? Know where you stand before you reply.",
   "sub": "One page on your land for solar, battery or wind: the nearest grid point and how crowded it is, who the developer is and what else they hold nearby, the likely consent route, and any pressure terms in the letter.",
-  "status_note": "Run the free check, then pay by card. Your report arrives by email by the end of the next working day.",
+  "status_note": "Run the free check first. To order the full page, pay by card.",
   "benefits_h": "Why landowners use it",
   "benefits": [
    [
@@ -345,13 +345,14 @@
    "needs": [
     "Postcode or map pin:",
     "Developer's name:",
+    "Technology (solar, battery or wind):",
     "The developer's letter, if you have one (attach it):"
    ]
   },
   "preview": {
    "payment_link": "",
    "without_link": {
-    "status_note": "Run the free check, then order the full page by email. Your report arrives by the end of the next working day.",
+    "status_note": "Run the free check first. To order the full page, send us an email.",
     "steps": [
      [
       "Run the free check",
