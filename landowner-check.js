@@ -85,6 +85,7 @@ export function describe(p) {
     ],
     small: [
       `The land verdicts assume ${a.solarMw} MW of solar, a ${a.bessMw} MW battery and ${a.windMw} MW of wind.`,
+      `The grid point and headroom are those for a ${a.solarMw} MW solar farm. A battery or wind project may connect elsewhere.`,
       `Data as at ${formatDate(p.asAt)}.`,
     ],
     credits: p.credits,
