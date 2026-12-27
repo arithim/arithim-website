@@ -5630,6 +5630,8 @@ ElevenLabs processes your voice and runs the voice conversation. Anthropic provi
 
 Each provider publishes the list of companies it uses to deliver its service: Cloudflare sub-processors, Resend sub-processors, Anthropic sub-processors and ElevenLabs sub-processors. Those lists change from time to time, and the provider is responsible for keeping its own up to date.
 
+Stripe takes card payments for the Landowner check and receives your email address and payment details.
+
 ## Where your data is processed
 
 Some of our providers handle data in the United States and other countries outside the UK. We use them only where the transfer is protected by the UK extension to the EU-US Data Privacy Framework (for certified providers) or by standard contractual clauses with the UK International Data Transfer Addendum, as set out in each provider's data processing terms. You can ask us for details of the safeguards.

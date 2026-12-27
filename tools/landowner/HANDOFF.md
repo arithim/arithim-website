@@ -88,6 +88,10 @@ Privacy policy, new section "Landowner check orders paid by card":
 - When you use the free check on the Landowner check page, your browser sends the postcode you type to postcodes.io to find its location.
 - The free check asks for no account or email address, and we do not save the postcode.
 
+Privacy policy, new paragraph at the end of "Who processes it for us":
+
+- Stripe takes card payments for the Landowner check and receives your email address and payment details.
+
 Legal notice, "Products and data":
 
 - The one exception is a Landowner check paid by card, which our terms of sale cover.
@@ -101,14 +105,15 @@ The "last updated" date on all three legal pages is now 27 December 2026. Change
 
 - The terms' licence ("use the report inside your business") and liability section ("You agree that these limits are reasonable") were written for business buyers and now also reach a private buyer. No solicitor has read any of this.
 - "Ordering" still says an agreement is made when we confirm by email. The new section overrides it only "where this section differs".
-- The privacy policy does not name Stripe under processors or overseas transfers, and does not mention the daily event counts.
+- The privacy policy names Stripe under "Who processes it for us" but says nothing about its overseas transfers, and does not mention the daily event counts.
 - The 24 month and six year periods should be checked with the accountant.
 
 ## Departures from the spec
 
 - Headroom is given in the contract's MW bands, not as amber or red.
 - Nearby schemes are "within 5 km", because the data counts a radius and not one grid point.
-- The pay button sits above the data credits, which run to about 40 entries with the real files. Sizes and date stay with the verdicts.
+- The data credits sit under the pay button in a closed "Data sources and licences" disclosure. Sizes and date stay with the verdicts.
+- Verdicts use the paid report's labels (Likely fine, Needs a closer look, Likely a problem), not the spec's examples.
 - The bottom call to action on the page scrolls back to the postcode box instead of ordering.
 - Privacy wording lists the technology, which the checkout collects.
 - The order email now asks for the technology.

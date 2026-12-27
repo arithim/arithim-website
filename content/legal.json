@@ -90,7 +90,8 @@
      "h": "Who processes it for us",
      "p": [
       "ElevenLabs processes your voice and runs the voice conversation. Anthropic provides the AI model that writes the assistants' replies. Cloudflare hosts this site, provides Turnstile and Web Analytics, and stores the call records. Resend delivers the messages from our forms and the internal notification emails to our inbox. Each acts as a processor on our instructions, under its data processing terms. We do not sell this information and do not use it for marketing.",
-      "Each provider publishes the list of companies it uses to deliver its service: <a href=\"https://www.cloudflare.com/gdpr/subprocessors/\" rel=\"noopener\">Cloudflare sub-processors</a>, <a href=\"https://resend.com/legal/subprocessors\" rel=\"noopener\">Resend sub-processors</a>, <a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener\">Anthropic sub-processors</a> and <a href=\"https://compliance.elevenlabs.io/subprocessors\" rel=\"noopener\">ElevenLabs sub-processors</a>. Those lists change from time to time, and the provider is responsible for keeping its own up to date."
+      "Each provider publishes the list of companies it uses to deliver its service: <a href=\"https://www.cloudflare.com/gdpr/subprocessors/\" rel=\"noopener\">Cloudflare sub-processors</a>, <a href=\"https://resend.com/legal/subprocessors\" rel=\"noopener\">Resend sub-processors</a>, <a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener\">Anthropic sub-processors</a> and <a href=\"https://compliance.elevenlabs.io/subprocessors\" rel=\"noopener\">ElevenLabs sub-processors</a>. Those lists change from time to time, and the provider is responsible for keeping its own up to date.",
+      "Stripe takes card payments for the Landowner check and receives your email address and payment details."
      ]
     },
     {

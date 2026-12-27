@@ -44,9 +44,17 @@ test('result: every line, the omissions, sizes, date, credits and one button', a
   const box = show(outcome);
   const text = box.textContent;
   for (const part of ['About 3.2 km from a 33 kV substation.', '5 to 20 MW of generation headroom there (published October 2026).',
-    '6 live registered schemes within 5 km.', 'Looks workable.', 'Needs a look.', 'Problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
+    '6 live registered schemes within 5 km.', 'Likely fine.', 'Needs a closer look.', 'Likely a problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
     'Data as at 20 December 2026.', 'Test fixture. Not real data.', 'Get the full page, £195']) assert.ok(text.includes(part), part);
   assert.equal(payLink(box).href, config.mail);
+  // The result ends at the pay button, then a closed disclosure holding the credits.
+  const [last, sources] = box.children[0].children.slice(-2);
+  assert.ok('data-lc-pay' in last.attrs);
+  assert.equal(sources.tag, 'details');
+  assert.ok(!sources.open && !('open' in sources.attrs));
+  assert.equal(sources.children[0].tag, 'summary');
+  assert.equal(sources.children[0].textContent, 'Data sources and licences');
+  assert.deepEqual(sources.children.slice(1).map((c) => c.textContent), OK.credits);
 });
 
 test('result: parts the data does not have say so', () => {

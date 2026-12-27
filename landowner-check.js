@@ -6,7 +6,8 @@ import { getPreview } from './landowner-preview-client.js';
 const MAIL = 'hello@arithim.com';
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const GB = ['England', 'Scotland', 'Wales'];
-const VERDICT = { fine: 'Looks workable', look: 'Needs a look', problem: 'Problem' };
+// The paid report's labels (VERDICT_LABEL in the Site Finder's web/lib/journeys/types.ts), so the two agree.
+const VERDICT = { fine: 'Likely fine', look: 'Needs a closer look', problem: 'Likely a problem' };
 const HEADROOM = { lt5: 'less than 5 MW', '5to20': '5 to 20 MW', '20to50': '20 to 50 MW', gt50: 'more than 50 MW' };
 export const LEAVES_OUT = 'This check leaves out who the developer is, the reasons behind each verdict, the consent route, the terms in your letter, published rents and the sources.';
 export const MESSAGES = {
@@ -86,8 +87,7 @@ export function describe(p) {
       `The land verdicts assume ${a.solarMw} MW of solar, a ${a.bessMw} MW battery and ${a.windMw} MW of wind.`,
       `Data as at ${formatDate(p.asAt)}.`,
     ],
-    // The real data carries dozens of attributions, so they run as one block under the button.
-    credits: p.credits.join(' · '),
+    credits: p.credits,
   };
 }
 
@@ -130,7 +130,10 @@ export function render(box, outcome, config, doc) {
   pay.setAttribute('data-lc-pay', '');
   pay.append(el('span', 'ah-ring-spin'), el('span', 'ah-btn-face', 'Get the full page, £195'));
   card.append(el('h2', 'ah-lc-h', 'What does the free check say about this land?'), list,
-    ...small.map((t) => el('p', 'ah-lc-small', t)), el('p', 'ah-lc-out', LEAVES_OUT), pay, el('p', 'ah-lc-small ah-lc-credits', credits));
+    ...small.map((t) => el('p', 'ah-lc-small', t)), el('p', 'ah-lc-out', LEAVES_OUT), pay);
+  const sources = el('details', 'ah-lc-credits');
+  sources.append(el('summary', '', 'Data sources and licences'), ...credits.map((t) => el('p', 'ah-lc-small', t)));
+  card.append(sources);
   box.replaceChildren(card);
 }
 
