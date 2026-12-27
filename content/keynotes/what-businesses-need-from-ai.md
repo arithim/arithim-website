@@ -5,7 +5,7 @@ speaker = "Tarun Bulchandani"
 +++
 
 --- title
-kicker: Keynote · AI implementation
+kicker: Talk · AI implementation
 # What most businesses ==actually need== from AI
 notes: Most organisations do not need a louder AI strategy. They need a clearer operating model for where AI can reduce friction and support better decisions.
 

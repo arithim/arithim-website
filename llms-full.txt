@@ -2836,9 +2836,9 @@ Insights / AI governance
 
 AI GOVERNANCE·14 NOV 2026·7 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·25 MIN TALK·14 SLIDES
+TALK·25 MIN·14 SLIDES
 
-Keynote · AI governance
+Talk · AI governance
 
 ## Hiring the machine workforce
 
@@ -3298,9 +3298,9 @@ Insights / AI engineering
 
 AI ENGINEERING·13 NOV 2026·6 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·20 MIN TALK·13 SLIDES
+TALK·20 MIN·13 SLIDES
 
-Keynote · AI engineering
+Talk · AI engineering
 
 ## Don't ship slop
 
@@ -4032,9 +4032,9 @@ Insights / Operational intelligence
 
 OPERATIONAL INTELLIGENCE·18 JAN 2026·2 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·10 MIN TALK·7 SLIDES
+TALK·10 MIN·7 SLIDES
 
-Keynote · Operational intelligence
+Talk · Operational intelligence
 
 ## Operational intelligence vs automation
 
@@ -4176,9 +4176,9 @@ Insights / AI implementation
 
 AI IMPLEMENTATION·08 JAN 2026·2 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·10 MIN TALK·7 SLIDES
+TALK·10 MIN·7 SLIDES
 
-Keynote · AI implementation
+Talk · AI implementation
 
 ## What most businesses actually need from AI
 
@@ -4324,9 +4324,9 @@ Insights / Agentic AI
 
 AGENTIC AI · RESEARCH·09 NOV 2026·7 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·20 MIN TALK·14 SLIDES
+TALK·20 MIN·14 SLIDES
 
-Keynote · Agentic AI
+Talk · Agentic AI
 
 ## Agentic AI in 2026: where is it actually working?
 
@@ -4950,9 +4950,9 @@ Insights / AI governance
 
 AI GOVERNANCE·15 NOV 2026·7 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·25 MIN TALK·14 SLIDES
+TALK·25 MIN·14 SLIDES
 
-Keynote · AI governance
+Talk · AI governance
 
 ## From pilot to production in regulated industries
 
@@ -5314,7 +5314,7 @@ AI speaker · Fractional Chief AI Officer · London
 
 # Tarun Bulchandani
 
-Tarun Bulchandani gets AI agents out of the pilot stage and into real work at companies where an auditor will ask questions. He runs Arithim, a London AI consultancy in Anthropic's Claude Partner Network, and works as a fractional Chief AI Officer. He's now taking bookings for keynotes, workshops and leadership coaching on agentic AI and AI governance.
+Tarun Bulchandani gets AI agents out of the pilot stage and into real work at companies where an auditor will ask questions. He runs Arithim, a London AI consultancy in Anthropic's Claude Partner Network, and works as a fractional Chief AI Officer. He's now taking bookings for panels, roundtables, workshops and leadership coaching on agentic AI and AI governance.
 
 17mBritish Gas customer accounts moved onto one SAP billing system
 
@@ -5348,7 +5348,7 @@ Arithim builds and sells agentic AI and conventional software, publishes its own
 
 ## Talks
 
-Keynote or fireside · CAIO, CIO, HR
+Panel or fireside · CAIO, CIO, HR
 
 ### Hiring the Machine Workforce
 
@@ -5356,7 +5356,7 @@ Run AI agents through the same lifecycle as staff, from requisition to retiremen
 
 View the slides
 
-Workshop or short keynote · Engineering leaders
+Workshop or short talk · Engineering leaders
 
 ### Don't Ship Slop
 
@@ -5364,7 +5364,7 @@ How skipping one code review bloated a production database, and the checklist th
 
 View the slides
 
-Keynote or panel · CAIO, CIO, risk committees
+Panel or roundtable · CAIO, CIO, risk committees
 
 ### From Pilot to Production in Regulated Industries
 
@@ -5374,7 +5374,7 @@ View the slides
 
 ## Book Tarun
 
-Keynotes and fireside chats on agentic AI and the agentic workforce, agentic development, AI transformation, enterprise architecture, AI governance and ISO 42001
+Panels, roundtables and fireside chats on agentic AI and the agentic workforce, agentic development, AI transformation, enterprise architecture, AI governance and ISO 42001
 
 Workshops for leadership and engineering teams
 

@@ -5,7 +5,7 @@ speaker = "Tarun Bulchandani"
 +++
 
 --- title
-kicker: Keynote · AI governance
+kicker: Talk · AI governance
 # From pilot to production in ==regulated industries==
 notes: This talk is about why working AI pilots get stuck before go-live in banks, insurers, energy companies and other regulated firms, and what to put in place so they don't.
 

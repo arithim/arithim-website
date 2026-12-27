@@ -5,7 +5,7 @@ speaker = "Tarun Bulchandani"
 +++
 
 --- title
-kicker: Keynote · Operational intelligence
+kicker: Talk · Operational intelligence
 # Operational intelligence vs ==automation==
 notes: Both matter, and they solve different problems. Confusing the two is how AI projects end up impressive in a demo and useless in production.
 

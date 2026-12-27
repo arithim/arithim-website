@@ -47,7 +47,7 @@ Every field is optional.
 
 | Field | What it is |
 |---|---|
-| `kind` | `keynote` (default), `workshop`, `panel` or `case-study`. Sets the label above the deck and on the slides. |
+| `kind` | `keynote` (default), `workshop`, `panel` or `case-study`. Sets the label above the deck and on the slides; the default `keynote` shows as "Talk". |
 | `minutes`, `speaker` | Talk length; speaker (defaults to Tarun). |
 | `event`, `event_date`, `event_place` | Where it was given. Shown above the deck and on the title slide. |
 | `audio`, `audio_title`, `audio_minutes` | An audio version (see below). |
