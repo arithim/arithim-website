@@ -187,11 +187,11 @@
   "name": "Landowner check",
   "label": "landowner-check",
   "title": "What should I do if a developer wants to build solar or a battery on my land? | Arithim",
-  "description": "A one page check for landowners and land agents: what the land looks like, how crowded the nearest grid point is, who the developer is and what the letter asks of you.",
+  "description": "A check for landowners and land agents. One page on your land, the grid, the developer and the letter, and a second with published solar or battery rents and the connection queue.",
   "eyebrow": "LANDOWNER CHECK · GREAT BRITAIN",
   "h1": "Had a letter from a developer? Know where you stand before you reply.",
-  "sub": "One page on your land for solar, battery or wind: the nearest grid point and how crowded it is, who the developer is and what else they hold nearby, the likely consent route, and any pressure terms in the letter.",
-  "status_note": "Run the free check first. To order the full page, pay by card.",
+  "sub": "One page on your land for solar, battery or wind: the nearest grid point and how crowded it is, who the developer is and what else they hold nearby, the likely consent route, and any pressure terms in the letter. A second page gives published solar or battery rents and a note on the grid connection queue.",
+  "status_note": "Run the free check first. To order the full report, pay by card.",
   "benefits_h": "Why landowners use it",
   "benefits": [
    [
@@ -211,7 +211,7 @@
     "Specific points to take to a solicitor or land agent."
    ]
   ],
-  "gets_h": "What is on the page",
+  "gets_h": "What is in the report",
   "gets": [
    [
     "The land",
@@ -236,6 +236,14 @@
    [
     "Next steps",
     "Questions to ask an adviser before you reply."
+   ],
+   [
+    "Published rents",
+    "On the second page, for solar or battery storage, with dates and sources. None are given for wind."
+   ],
+   [
+    "The connection queue",
+    "A dated note on the grid connection queue, also on the second page."
    ]
   ],
   "who_h": "Who is it for?",
@@ -268,8 +276,8 @@
     "If you have the developer's letter, reply to your receipt and attach it."
    ],
    [
-    "You receive a page",
-    "The report arrives by email by the end of the next working day."
+    "You receive the report",
+    "The two page report arrives by email by the end of the next working day."
    ]
   ],
   "know_h": "Good to know",
@@ -277,18 +285,18 @@
    "It is a screening aid. It is not legal advice, a valuation or a connection offer.",
    "It covers Great Britain.",
    "Grid and planning information comes from published sources, and the report says where each point comes from.",
-   "The free check shows less than the full page. It leaves out who the developer is and the reasons behind each verdict.",
+   "The free check shows less than the full report. It leaves out who the developer is and the reasons behind each verdict.",
    "If you have a letter from the developer, sending it lets us flag the terms in it.",
    "Ask within 14 days of paying and we refund the full price. If we cannot cover your location, we refund you without being asked."
   ],
   "faq": [
    [
     "What is a landowner check?",
-    "A one page report on your land, the nearest grid point, the developer who approached you and any pressure terms in their letter, with questions for an adviser."
+    "A two page report. The first page covers your land, the nearest grid point, the developer who approached you and any pressure terms in their letter, with questions for an adviser. The second gives published solar or battery rents with their dates and sources, and a dated note on the grid connection queue. A wind report has no rents."
    ],
    [
     "What does the free check show?",
-    "The nearest grid point, any published generation headroom, live registered schemes nearby and one verdict each on the land for solar, battery storage and wind."
+    "The nearest grid point, any published generation headroom, live registered solar and battery schemes nearby and one verdict each on the land for solar, battery storage and wind."
    ],
    [
     "How much does it cost and how long does it take?",
@@ -312,7 +320,7 @@
    ],
    [
     "How do I order?",
-    "Run the free check and press Get the full page, £195. You pay by card through Stripe."
+    "Run the free check and press Get the full report, £195. You pay by card through Stripe."
    ],
    [
     "Can I get a refund?",
@@ -326,9 +334,9 @@
   "service_type": "Landowner check report",
   "audience_type": "Landowners and land agents in Great Britain",
   "audience": "For landowners and land agents",
-  "card_summary": "Had a letter from a developer? One page on your land, the grid, the developer and the terms.",
+  "card_summary": "Had a letter from a developer? One page on your land, and a second with published rents and the connection queue.",
   "cta_h": "Had a letter you are unsure about?",
-  "cta_p": "Type your postcode for the free check. The full page arrives by email by the end of the next working day.",
+  "cta_p": "Type your postcode for the free check. The full report arrives by email by the end of the next working day.",
   "price": {
    "line": "£195. No VAT is added.",
    "note": "Delivered by the end of the next working day.",
@@ -352,7 +360,7 @@
   "preview": {
    "payment_link": "",
    "without_link": {
-    "status_note": "Run the free check first. To order the full page, send us an email.",
+    "status_note": "Run the free check first. To order the full report, send us an email.",
     "steps": [
      [
       "Run the free check",
@@ -367,14 +375,14 @@
       "If you have the developer's letter, attach it to your message."
      ],
      [
-      "You receive a page",
-      "The report arrives by email by the end of the next working day."
+      "You receive the report",
+      "The two page report arrives by email by the end of the next working day."
      ]
     ],
     "faq": {
      "How much does it cost and how long does it take?": "£195. No VAT is added. We email the report by the end of the next working day.",
      "What do I need to send?": "The postcode or grid reference, the developer's name, the technology and, if you have it, their letter.",
-     "How do I order?": "Run the free check and press Get the full page, £195. Your email app opens a message with the details we need."
+     "How do I order?": "Run the free check and press Get the full report, £195. Your email app opens a message with the details we need."
     }
    }
   }

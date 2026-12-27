@@ -36,7 +36,7 @@ At 375 px the shared header cuts off the edge of "Let's talk". It comes from the
 2. Stripe Payment Link: £195, tax collection off, no VAT on the receipt, fields for postcode or grid reference, developer's name and technology, terms checkbox, and redirect after payment to `https://arithim.com/landowner-check-thank-you.html`. Turn on the email receipt, since the page asks buyers to reply to it.
 3. Put the link in `content/products.json` at `preview.payment_link`, run `python3 tools/build_all.py`, and keep only the changes to the landowner page and `llms-full.txt`. `build_all` also rewrites unrelated parts of `site.css`, `sitemap.xml` and `tools/style_classes.json` (this already happens on `main`), so restore those with `git checkout`.
 4. While the link is empty the button opens the order email, and the page's status note, steps and FAQ say email, not card (`preview.without_link`). The terms and privacy pages describe card orders either way.
-5. The result says the full page adds published rents, as the spec words it. Check that the app's report has the rents sheet before taking money. "What is on the page" does not list rents or the connection queue note yet.
+5. The page sells a two page report with published solar or battery rents and a connection queue note. Check that the deployed app produces both, including battery rents, before taking money. The Site Finder page's card for the landowner check (`tools/build_site_finder.py`) still says "One page".
 6. Cloudflare Web Analytics gives the visit count. I did not check that it is switched on for this site.
 
 ## Counting: what to run

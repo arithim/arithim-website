@@ -126,7 +126,7 @@ DATA PRODUCTS · AVAILABLE
 
 Landowner check
 
-Had a letter from a developer? One page on your land, the grid, the developer and the terms.
+Had a letter from a developer? One page on your land, and a second with published rents and the connection queue.
 
 DATA PRODUCTS · AVAILABLE
 
@@ -372,7 +372,7 @@ For landowners and land agents
 
 Available
 
-Had a letter from a developer? One page on your land, the grid, the developer and the terms.
+Had a letter from a developer? One page on your land, and a second with published rents and the connection queue.
 
 £195 a reportLearn more →For developers, consultants and funds
 
@@ -2092,7 +2092,7 @@ DATA PRODUCTS · AVAILABLE
 
 Landowner check
 
-Had a letter from a developer? One page on your land, the grid, the developer and the terms.
+Had a letter from a developer? One page on your land, and a second with published rents and the connection queue.
 
 DATA PRODUCTS · AVAILABLE
 

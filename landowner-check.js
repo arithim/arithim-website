@@ -71,8 +71,8 @@ export function describe(p) {
   }
   const n = p.nearby;
   const others = !n ? 'Not assessed.'
-    : n.count === 0 ? `No live registered schemes within ${n.radiusKm} km.`
-    : `${n.count} live registered ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km.`;
+    : n.count === 0 ? `No live registered solar or battery schemes within ${n.radiusKm} km.`
+    : `${n.count} live registered solar or battery ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km.`;
   const a = p.assumed;
   return {
     rows: [
@@ -128,7 +128,7 @@ export function render(box, outcome, config, doc) {
   const pay = el('a', 'ah-btn-ring');
   pay.href = payHref(config.payLink, config.mail, newReference());
   pay.setAttribute('data-lc-pay', '');
-  pay.append(el('span', 'ah-ring-spin'), el('span', 'ah-btn-face', 'Get the full page, £195'));
+  pay.append(el('span', 'ah-ring-spin'), el('span', 'ah-btn-face', 'Get the full report, £195'));
   card.append(el('h2', 'ah-lc-h', 'What does the free check say about this land?'), list,
     ...small.map((t) => el('p', 'ah-lc-small', t)), el('p', 'ah-lc-out', LEAVES_OUT), pay);
   const sources = el('details', 'ah-lc-credits');

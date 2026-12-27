@@ -44,8 +44,8 @@ test('result: every line, the omissions, sizes, date, credits and one button', a
   const box = show(outcome);
   const text = box.textContent;
   for (const part of ['About 3.2 km from a 33 kV substation.', '5 to 20 MW of generation headroom there (published October 2026).',
-    '6 live registered schemes within 5 km.', 'Likely fine.', 'Needs a closer look.', 'Likely a problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
-    'Data as at 20 December 2026.', 'Test fixture. Not real data.', 'Get the full page, £195']) assert.ok(text.includes(part), part);
+    '6 live registered solar or battery schemes within 5 km.', 'Likely fine.', 'Needs a closer look.', 'Likely a problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
+    'Data as at 20 December 2026.', 'Test fixture. Not real data.', 'Get the full report, £195']) assert.ok(text.includes(part), part);
   assert.equal(payLink(box).href, config.mail);
   // The result ends at the pay button, then a closed disclosure holding the credits.
   const [last, sources] = box.children[0].children.slice(-2);
@@ -63,7 +63,8 @@ test('result: parts the data does not have say so', () => {
   const none = describe({ ...OK, grid: { km: 0, kv: null, headroom: 'none_published', headroomDate: null }, nearby: { count: 1, radiusKm: 5 } });
   assert.equal(none.rows[0][1], 'Less than 0.1 km from the nearest grid point.');
   assert.equal(none.rows[1][1], 'No generation headroom figure is published for this grid point.');
-  assert.equal(none.rows[2][1], '1 live registered scheme within 5 km.');
+  assert.equal(none.rows[2][1], '1 live registered solar or battery scheme within 5 km.');
+  assert.equal(describe({ ...OK, nearby: { count: 0, radiusKm: 5 } }).rows[2][1], 'No live registered solar or battery schemes within 5 km.');
 });
 
 test('pay link carries a short random reference and never the postcode', () => {
