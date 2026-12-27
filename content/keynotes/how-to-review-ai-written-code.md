@@ -5,7 +5,7 @@ speaker = "Tarun Bulchandani"
 +++
 
 --- title
-kicker: Keynote · AI engineering
+kicker: Talk · AI engineering
 # Don't ship ==slop==
 notes: A talk about reviewing code that AI assistants write, built on one mistake in a product I built myself. It ends with three questions to ask before you merge, and what to change in your team on Monday.
 

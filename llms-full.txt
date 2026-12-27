@@ -2216,8 +2216,6 @@ THE OUTCOME
 
 Reduced approval ambiguity and improved evidence handling across operational teams. The system created a more dependable path for approvals while leaving room for human judgment where it mattered.
 
-"Approvals stopped being an argument about who saw what, and when."
-
 MORE WORK
 
 OPERATIONAL
@@ -2282,8 +2280,6 @@ WHY IT MATTERS
 
 Find Me A Job turns a demoralising scroll into a short list of roles a person can actually act on. It's a working example of Arithim's thesis: AI is most useful when it removes effort from a decision people already have to make.
 
-"Fewer, better matches beat an infinite feed every time."
-
 MORE WORK
 
 ARITHIM PRODUCT
@@ -2346,8 +2342,6 @@ THE OUTCOME
 
 An operational intelligence layer that made routine decisions easier to inspect, explain, and improve. Teams work from one live picture instead of reconciling spreadsheets.
 
-"The value was not the dashboard. It was finally trusting the number underneath it."
-
 MORE WORK
 
 WORKFLOW
@@ -2401,8 +2395,6 @@ The work centered on modernising the coordination layer between technical inputs
 THE OUTCOME
 
 A clearer infrastructure for managing billing dependencies, resolving issues, and supporting repeatable operational control. Fewer surprises, faster resolution, and a foundation that holds up as volume grows.
-
-"When something looked wrong, we could finally trace it in minutes, not days."
 
 MORE WORK
 
@@ -2467,8 +2459,6 @@ INTERVIEW
 WHY IT MATTERS
 
 Unrejectable moves the feedback loop to before the rejection, where it can still change the outcome. It's the companion product to Find Me A Job: one finds the right roles, and the other works on the application.
-
-"Rejection is usually a framing problem, not a talent problem."
 
 MORE WORK
 
@@ -2836,9 +2826,9 @@ Insights / AI governance
 
 AI GOVERNANCE·14 NOV 2026·7 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·25 MIN TALK·14 SLIDES
+TALK·25 MIN·14 SLIDES
 
-Keynote · AI governance
+Talk · AI governance
 
 ## Hiring the machine workforce
 
@@ -3298,9 +3288,9 @@ Insights / AI engineering
 
 AI ENGINEERING·13 NOV 2026·6 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·20 MIN TALK·13 SLIDES
+TALK·20 MIN·13 SLIDES
 
-Keynote · AI engineering
+Talk · AI engineering
 
 ## Don't ship slop
 
@@ -4032,9 +4022,9 @@ Insights / Operational intelligence
 
 OPERATIONAL INTELLIGENCE·18 JAN 2026·2 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·10 MIN TALK·7 SLIDES
+TALK·10 MIN·7 SLIDES
 
-Keynote · Operational intelligence
+Talk · Operational intelligence
 
 ## Operational intelligence vs automation
 
@@ -4176,9 +4166,9 @@ Insights / AI implementation
 
 AI IMPLEMENTATION·08 JAN 2026·2 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·10 MIN TALK·7 SLIDES
+TALK·10 MIN·7 SLIDES
 
-Keynote · AI implementation
+Talk · AI implementation
 
 ## What most businesses actually need from AI
 
@@ -4324,9 +4314,9 @@ Insights / Agentic AI
 
 AGENTIC AI · RESEARCH·09 NOV 2026·7 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·20 MIN TALK·14 SLIDES
+TALK·20 MIN·14 SLIDES
 
-Keynote · Agentic AI
+Talk · Agentic AI
 
 ## Agentic AI in 2026: where is it actually working?
 
@@ -4950,9 +4940,9 @@ Insights / AI governance
 
 AI GOVERNANCE·15 NOV 2026·7 MIN READ·BY TARUN BULCHANDANI
 
-KEYNOTE·25 MIN TALK·14 SLIDES
+TALK·25 MIN·14 SLIDES
 
-Keynote · AI governance
+Talk · AI governance
 
 ## From pilot to production in regulated industries
 
@@ -5314,7 +5304,7 @@ AI speaker · Fractional Chief AI Officer · London
 
 # Tarun Bulchandani
 
-Tarun Bulchandani gets AI agents out of the pilot stage and into real work at companies where an auditor will ask questions. He runs Arithim, a London AI consultancy in Anthropic's Claude Partner Network, and works as a fractional Chief AI Officer. He's now taking bookings for keynotes, workshops and leadership coaching on agentic AI and AI governance.
+Tarun Bulchandani gets AI agents out of the pilot stage and into real work at companies where an auditor will ask questions. He runs Arithim, a London AI consultancy in Anthropic's Claude Partner Network, and works as a fractional Chief AI Officer. He's now taking bookings for panels, roundtables, workshops and leadership coaching on agentic AI and AI governance.
 
 17mBritish Gas customer accounts moved onto one SAP billing system
 
@@ -5348,7 +5338,7 @@ Arithim builds and sells agentic AI and conventional software, publishes its own
 
 ## Talks
 
-Keynote or fireside · CAIO, CIO, HR
+Panel or fireside · CAIO, CIO, HR
 
 ### Hiring the Machine Workforce
 
@@ -5356,7 +5346,7 @@ Run AI agents through the same lifecycle as staff, from requisition to retiremen
 
 View the slides
 
-Workshop or short keynote · Engineering leaders
+Workshop or short talk · Engineering leaders
 
 ### Don't Ship Slop
 
@@ -5364,7 +5354,7 @@ How skipping one code review bloated a production database, and the checklist th
 
 View the slides
 
-Keynote or panel · CAIO, CIO, risk committees
+Panel or roundtable · CAIO, CIO, risk committees
 
 ### From Pilot to Production in Regulated Industries
 
@@ -5374,11 +5364,9 @@ View the slides
 
 ## Book Tarun
 
-Keynotes and fireside chats on agentic AI and the agentic workforce, agentic development, AI transformation, enterprise architecture, AI governance and ISO 42001
+Panels, roundtables, podcasts and fireside chats on agentic AI and the agentic workforce, agentic development, AI transformation, enterprise architecture, AI governance and ISO 42001
 
 Workshops for leadership and engineering teams
-
-Panels, roundtables and podcasts
 
 Fractional or interim Chief AI Officer, and coaching for executive teams
 

@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_keynotes as bk  # noqa: E402
 
 DECK = """--- title
-kicker: Keynote
+kicker: Talk
 # A ==big== idea
 notes: First note.
 Second line of the note.

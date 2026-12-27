@@ -33,7 +33,7 @@ SITE = bi.SITE
 LICENCE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
 LICENCE_NAME = "CC BY-NC 4.0"
 
-KINDS = {"keynote": "Keynote", "workshop": "Workshop", "panel": "Panel", "case-study": "Case study"}
+KINDS = {"keynote": "Talk", "workshop": "Workshop", "panel": "Panel", "case-study": "Case study"}
 OPTIONAL = ("kind", "minutes", "speaker", "event", "event_date", "event_place", "audio", "audio_title", "audio_minutes")
 LAYOUTS = ("title", "statement", "list", "cards", "stats", "quote")
 
@@ -247,7 +247,7 @@ def render_block(d: dict, article: dict) -> str:
         when = f" · {bi.fmt_date(d['event_date'])}" if d.get("event_date") else ""
         meta.append(bi.esc(f"{d['event']}{where}".upper()) + when)
     if d.get("minutes"):
-        meta.append(f"{int(d['minutes'])} MIN TALK")
+        meta.append(f"{int(d['minutes'])} MIN")
     meta.append(f"{total} SLIDES")
     meta_html = '<span class="ah-rule">·</span>'.join(f"<span>{m}</span>" for m in meta)
     notes = render_notes(d)

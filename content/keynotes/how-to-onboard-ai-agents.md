@@ -5,7 +5,7 @@ speaker = "Tarun Bulchandani"
 +++
 
 --- title
-kicker: Keynote · AI governance
+kicker: Talk · AI governance
 # Hiring the ==machine workforce==
 notes: This talk sets out a lifecycle for AI agents borrowed from the way organisations already hire and manage staff, from requisition to retirement.
 
