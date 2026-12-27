@@ -3,17 +3,21 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { runCheck, render, describe, payHref, newReference, formatDate, start, lookupPostcode, LEAVES_OUT, MESSAGES } from '../../../landowner-check.js';
 
-const manifest = JSON.parse(await readFile(new URL('../fixtures/lc_manifest.json', import.meta.url), 'utf8'));
-const OK = manifest.places[0].preview;
+const fixture = async (name) => JSON.parse(await readFile(new URL(`../fixtures/${name}.json`, import.meta.url), 'utf8'));
+const assumed = { solarMw: 30, bessMw: 50, windMw: 20 };
+const OK = { status: 'ok', asAt: '2026-12-20', grid: { km: 3.2, kv: 33, headroom: '5to20', headroomDate: '2026-10' },
+  nearby: { count: 6, radiusKm: 5 }, land: { solar: 'fine', bess: 'look', wind: 'problem' }, assumed, credits: ['Test fixture. Not real data.'] };
+const THIN = { ...OK, grid: null, nearby: null, land: { solar: null, bess: null, wind: null } };
 
 // A fetch that answers postcodes.io and /live/data from the fixtures, and records every address asked for.
-function fakeFetch({ lat = 53.962, lon = -1.082, country = 'England', status = 200, data = manifest, calls = [] } = {}) {
+function fakeFetch({ lat = 53.962, lon = -1.082, country = 'England', status = 200, noData = false, calls = [] } = {}) {
   return async (url) => {
     calls.push(url);
     if (url.startsWith('https://api.postcodes.io/')) {
       return { ok: status === 200, status, json: async () => ({ result: { latitude: lat, longitude: lon, country } }) };
     }
-    return data ? { ok: true, status: 200, json: async () => data } : { ok: false, status: 404 };
+    const body = noData ? null : await fixture(url.replace(/^\/live\/data\/|\.json$/g, '')).catch(() => null);
+    return body ? { ok: true, status: 200, json: async () => body } : { ok: false, status: 404 };
   };
 }
 
@@ -40,13 +44,13 @@ test('result: every line, the omissions, sizes, date, credits and one button', a
   const box = show(outcome);
   const text = box.textContent;
   for (const part of ['About 3.2 km from a 33 kV substation.', '5 to 20 MW of generation headroom there (published October 2026).',
-    '6 live registered schemes within 5 km.', 'Looks workable.', 'Needs a look.', 'Problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 10 MW of wind',
-    'Data as at 20 December 2026.', ...OK.credits, 'Get the full page, £195']) assert.ok(text.includes(part), part);
+    '6 live registered schemes within 5 km.', 'Looks workable.', 'Needs a look.', 'Problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
+    'Data as at 20 December 2026.', 'Test fixture. Not real data.', 'Get the full page, £195']) assert.ok(text.includes(part), part);
   assert.equal(payLink(box).href, config.mail);
 });
 
 test('result: parts the data does not have say so', () => {
-  const { rows } = describe(manifest.places[1].preview);
+  const { rows } = describe(THIN);
   assert.deepEqual(rows.map((r) => r[1]), ['We have no grid point to show for this place.', 'Not assessed.', 'Not assessed.', 'Not assessed.', 'Not assessed.', 'Not assessed.']);
   const none = describe({ ...OK, grid: { km: 0, kv: null, headroom: 'none_published', headroomDate: null }, nearby: { count: 1, radiusKm: 5 } });
   assert.equal(none.rows[0][1], 'Less than 0.1 km from the nearest grid point.');
@@ -84,7 +88,7 @@ test('lookup failed: server error, network error, missing file and unavailable d
   const failed = [
     fakeFetch({ status: 500 }),
     async () => { throw new TypeError('offline'); },
-    fakeFetch({ data: null }),
+    fakeFetch({ noData: true }),
     fakeFetch({ lat: 51.482, lon: -3.179 }),
   ];
   for (const f of failed) assert.deepEqual(await runCheck('CF10 3NQ', f), { state: 'failed' });

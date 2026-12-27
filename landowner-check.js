@@ -85,8 +85,9 @@ export function describe(p) {
     small: [
       `The land verdicts assume ${a.solarMw} MW of solar, a ${a.bessMw} MW battery and ${a.windMw} MW of wind.`,
       `Data as at ${formatDate(p.asAt)}.`,
-      ...p.credits,
     ],
+    // The real data carries dozens of attributions, so they run as one block under the button.
+    credits: p.credits.join(' · '),
   };
 }
 
@@ -120,7 +121,7 @@ export function render(box, outcome, config, doc) {
     box.replaceChildren(p);
     return;
   }
-  const { rows, small } = describe(outcome.preview);
+  const { rows, small, credits } = describe(outcome.preview);
   const card = el('div', 'tsg-card ah-lc-card');
   const list = el('dl', 'ah-lc-rows');
   for (const [label, text] of rows) list.append(el('dt', '', label), el('dd', '', text));
@@ -128,8 +129,8 @@ export function render(box, outcome, config, doc) {
   pay.href = payHref(config.payLink, config.mail, newReference());
   pay.setAttribute('data-lc-pay', '');
   pay.append(el('span', 'ah-ring-spin'), el('span', 'ah-btn-face', 'Get the full page, £195'));
-  card.append(el('h2', 'ah-lc-h', 'What does the free check say about this land?'), list, el('p', 'ah-lc-out', LEAVES_OUT),
-    ...small.map((t) => el('p', 'ah-lc-small', t)), pay);
+  card.append(el('h2', 'ah-lc-h', 'What does the free check say about this land?'), list,
+    ...small.map((t) => el('p', 'ah-lc-small', t)), el('p', 'ah-lc-out', LEAVES_OUT), pay, el('p', 'ah-lc-small ah-lc-credits', credits));
   box.replaceChildren(card);
 }
 
