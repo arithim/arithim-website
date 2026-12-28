@@ -9,7 +9,7 @@ const GB = ['England', 'Scotland', 'Wales'];
 // The paid report's labels (VERDICT_LABEL in the Site Finder's web/lib/journeys/types.ts), so the two agree.
 const VERDICT = { fine: 'Likely fine', look: 'Needs a closer look', problem: 'Likely a problem' };
 const HEADROOM = { lt5: 'less than 5 MW', '5to20': '5 to 20 MW', '20to50': '20 to 50 MW', gt50: 'more than 50 MW' };
-export const LEAVES_OUT = 'This check leaves out who the developer is, the reasons behind each verdict, the consent route, the terms in your letter, published rents and the sources.';
+export const LEAVES_OUT = 'This check leaves out the search for the developer\'s name, the reasons behind each verdict, the consent route, the terms in your letter, published rents and the sources.';
 export const MESSAGES = {
   outside: 'We cover England, Scotland and Wales.',
   notfound: 'We could not find that postcode.',
@@ -63,7 +63,7 @@ export function describe(p) {
   let headroom = 'Not assessed.';
   if (g) {
     const km = g.km < 0.1 ? 'Less than 0.1 km' : `About ${g.km} km`;
-    grid = `${km} from ${g.kv ? `a ${g.kv} kV substation` : 'the nearest grid point'}.`;
+    grid = `${km} from ${g.kv ? `a ${g.kv} kV substation` : 'a grid point'}.`;
     const when = formatDate(g.headroomDate);
     headroom = (g.headroom === 'none_published' || !HEADROOM[g.headroom]
       ? 'No generation headroom figure is published for this grid point'
@@ -71,12 +71,12 @@ export function describe(p) {
   }
   const n = p.nearby;
   const others = !n ? 'Not assessed.'
-    : n.count === 0 ? `No live registered solar or battery schemes within ${n.radiusKm} km.`
-    : `${n.count} live registered solar or battery ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km.`;
+    : n.count === 0 ? `No live registered solar, battery or wind schemes within ${n.radiusKm} km.`
+    : `${n.count} live registered solar, battery or wind ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km.`;
   const a = p.assumed;
   return {
     rows: [
-      ['Nearest grid point', grid],
+      ['Grid point checked', grid],
       ['Published headroom', headroom],
       ['Other schemes nearby', others],
       ['Land for solar', (VERDICT[p.land.solar] || 'Not assessed') + '.'],
@@ -84,8 +84,11 @@ export function describe(p) {
       ['Land for wind', (VERDICT[p.land.wind] || 'Not assessed') + '.'],
     ],
     small: [
+      'This result is for one map cell of about 0.7 square km at the centre of your postcode. It is not for your field.',
       `The land verdicts assume ${a.solarMw} MW of solar, a ${a.bessMw} MW battery and ${a.windMw} MW of wind.`,
-      `The grid point and headroom are those for a ${a.solarMw} MW solar farm. A battery or wind project may connect elsewhere.`,
+      `The grid point and headroom are those for a ${a.solarMw} MW solar farm. A battery or wind project may connect elsewhere. It is not a connection offer and need not be the nearest one.`,
+      'A battery needs import headroom, which this check does not show. The network operator\'s published figure for the nearest substation that publishes one may be zero.',
+      'We hold no wind planning applications or refusals, so ask the council.',
       `Data as at ${formatDate(p.asAt)}.`,
     ],
     credits: p.credits,
@@ -130,7 +133,7 @@ export function render(box, outcome, config, doc) {
   pay.href = payHref(config.payLink, config.mail, newReference());
   pay.setAttribute('data-lc-pay', '');
   pay.append(el('span', 'ah-ring-spin'), el('span', 'ah-btn-face', 'Get the full report, £195'));
-  card.append(el('h2', 'ah-lc-h', 'What does the free check say about this land?'), list,
+  card.append(el('h2', 'ah-lc-h', 'What does the free check say about this area?'), list,
     ...small.map((t) => el('p', 'ah-lc-small', t)), el('p', 'ah-lc-out', LEAVES_OUT), pay);
   const sources = el('details', 'ah-lc-credits');
   sources.append(el('summary', '', 'Data sources and licences'), ...credits.map((t) => el('p', 'ah-lc-small', t)));
