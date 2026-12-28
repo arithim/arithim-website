@@ -1,6 +1,6 @@
 # Landowner check test, website side
 
-Branch `feat/landowner-check-preview`, committed, not pushed. Nothing is deployed, and nothing has been created in Cloudflare or Stripe.
+Branch `feat/landowner-check-preview`. As of 28 December 2026 it is pushed as PR 113, the 125 preview files are uploaded to the R2 bucket `arithim-live-data` under `public/` and served at `/live/data/lc_*.json` (all 125 checked byte for byte against the export), and the D1 database `arithim-landowner-counts` exists with its table. Nothing is merged or deployed to production, and nothing has been created in Stripe.
 
 ## What is built
 
@@ -32,7 +32,7 @@ At 375 px the shared header cuts off the edge of "Let's talk". It comes from the
 
 ## Before it goes live
 
-1. Merging to `main` deploys to production. The free check needs the preview files in R2 under `public/` first, or every visitor gets "The check did not work just now". Publishing them is not part of this branch.
+1. Merging to `main` deploys to production. The preview files the free check reads are uploaded, and are as old as the export of 27 December 2026. Upload a new export with `web/scripts/publish_landowner_preview.py <folder> --upload` in the Site Finder repository.
 2. Stripe Payment Link: £195, tax collection off, no VAT on the receipt, fields for postcode or grid reference, developer's name and technology, terms checkbox, and redirect after payment to `https://arithim.com/landowner-check-thank-you.html`. Turn on the email receipt, since the page asks buyers to reply to it.
 3. Put the link in `content/products.json` at `preview.payment_link`, run `python3 tools/build_all.py`, and keep only the changes to the landowner page and `llms-full.txt`. `build_all` also rewrites unrelated parts of `site.css`, `sitemap.xml` and `tools/style_classes.json` (this already happens on `main`), so restore those with `git checkout`.
 4. While the link is empty the button opens the order email, and the page's status note, steps and FAQ say email, not card (`preview.without_link`). The terms and privacy pages describe card orders either way.
@@ -41,12 +41,10 @@ At 375 px the shared header cuts off the edge of "Let's talk". It comes from the
 
 ## Counting: what to run
 
+The database `arithim-landowner-counts` and its table exist, and `wrangler.toml` binds it. After a production deploy, read the totals with
+
 ```
 cd ~/code/arithim-website
-npx wrangler d1 create arithim-landowner-counts
-# in wrangler.toml, uncomment the COUNTS_DB block and paste the database_id
-npx wrangler d1 migrations apply arithim-landowner-counts --remote
-# deploy, then read the totals with
 npx wrangler d1 execute arithim-landowner-counts --remote --command "SELECT * FROM counts ORDER BY day, event"
 ```
 
