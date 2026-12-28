@@ -155,7 +155,7 @@ def order_mailto(o: dict) -> str:
     lines = [first, "", "What we need:" if quote_only else "Order details:"] + [f"- {n}" for n in o["needs"]] + ["", "My details:"] + [f"- {d}" for d in details]
     subject = f"{o['product']} {'quote' if quote_only else 'order'}"
     body = "\r\n".join(lines) + "\r\n"
-    return f"mailto:{ORDER_EMAIL}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
+    return f"mailto:{o.get('email', ORDER_EMAIL)}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
 
 
 def preview_block(pv: dict, mail: str, price_html: str) -> str:

@@ -34,7 +34,7 @@ class Node {
   find(fn) { if (fn(this)) return this; for (const c of this.children) { const f = c.find?.(fn); if (f) return f; } return null; }
 }
 const doc = () => ({ createElement: (t) => new Node(t) });
-const config = { payLink: '', mail: 'mailto:tarun@arithim.com?subject=x' };
+const config = { payLink: '', mail: 'mailto:hello@arithim.com?subject=x' };
 const show = (outcome, cfg = config) => { const box = new Node('div'); render(box, outcome, cfg, doc()); return box; };
 const payLink = (box) => box.find((n) => n.attrs && 'data-lc-pay' in n.attrs);
 

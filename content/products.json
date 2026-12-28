@@ -352,6 +352,7 @@
   },
   "order": {
    "product": "Landowner check",
+   "email": "hello@arithim.com",
    "needs": [
     "Postcode or map pin:",
     "Developer's name:",
