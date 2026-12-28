@@ -1182,7 +1182,7 @@ Each has its own page, a fixed price and an order button. No demo needed.
 
 ### Landowner check
 
-Had a letter from a developer? One page on your land, the grid and the developer.
+Had a letter from a developer? Two pages on the area at your postcode, the grid and the developer.
 
 £195 a reportLearn more →
 

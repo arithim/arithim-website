@@ -100,7 +100,7 @@ AUDIENCE = [
 
 # Products that sell on their own, one page each: (name, page, what for, price)
 ALSO = [
-    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? One page on your land, the grid and the developer.", "£195 a report"),
+    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? Two pages on the area at your postcode, the grid and the developer.", "£195 a report"),
     ("Site feasibility report", "product-site-feasibility-report.html", "A verdict on one solar, battery or wind site, with the reasons and sources.", "£1,950 a site"),
     ("Portfolio screen", "product-portfolio-screen.html", "Check every claim in a seller's site list against the public record.", "From £7,500"),
     ("Market Watch", "product-market-watch.html", "Who holds the grid and what changed, with a weekly digest.", "From £15,000 a year"),
