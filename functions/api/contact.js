@@ -103,7 +103,8 @@ export async function onRequestPost({ request, env }) {
     if (!/^[a-z0-9-]{1,60}$/.test(product) || !PRICE_VIEWS.has((form.price_view || "").toString())) {
       return json(400, { error: "please answer the question about the price" });
     }
-    // The page's form also requires an organisation, except on household products, so it is not checked here.
+    // Shortcut: the page's form also requires an organisation, except on household products, so it is not checked here.
+    // Worth checking here, from a list of products and their fields, if enquiries start arriving without one.
     if (!name || !challenge || em.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) {
       return json(400, { error: "name, email and your answer are required" });
     }

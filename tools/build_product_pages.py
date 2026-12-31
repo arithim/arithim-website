@@ -232,6 +232,8 @@ def enquiry_form(p: dict, status: str) -> str:
 
 TURNSTILE_KEY = "0x4AAAAAAFddwijZvXOLiEH1"  # the public site key contact.html uses
 
+# Shortcut: the Turnstile and submit logic below is a copy of the script in contact.html, which is written by hand and not
+# generated. Worth sharing in one script once a third form needs it, or when either copy has to change.
 ENQUIRY_JS = """class Component extends DCLogic {
   state = { submitted: false, sending: false, errored: false, errorMsg: '' };
   componentDidMount() {

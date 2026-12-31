@@ -1415,7 +1415,8 @@ body.live-page #dc-root { position: sticky; top: 0; z-index: 50; height: auto !i
 .ah-form-error { color: var(--ah-amber-light); font-size: var(--ah-fs-15); margin-bottom: var(--ah-s-16); }
 .ah-sources li { overflow-wrap: anywhere; }
 /* Nothing floats over the price or the status line on a phone. The theme picker is added by theme.js on preview hosts only; the
-   Call us button is left off these pages at phone width, where the header and the form already give a way to get in touch. */
+   Call us button is left off these pages at phone width, where the header and the form already give a way to get in touch.
+   Shortcut: worth replacing with a button that moves out of the way if visitors on phones ask to call from these pages. */
 @media (max-width: 600px) {
   body:has(.ah-concept) .callus-link:not(.callus-cta), body:has(.ah-concept) .ah-theme-picker, body:has(.ah-develop) .ah-theme-picker { display: none; }
 }
