@@ -133,4 +133,4 @@ Most of this process is repetitive coordination. Someone has to watch the discov
 
 This is one of the agents we described in our [application security research](insight-more-than-one-application-security-testing-tool.html). As far as we can see, no vendor covers it end to end yet. Several discover AI assets, but finding an app is only the first step.
 
-To find the apps and AI tools nobody told IT about in the first place, see shadow app discovery in [Arithim Estate](product-estate.html).
+To find the apps and AI tools nobody told IT about in the first place, see how [Estate](product-estate.html), which we have not built yet, would find them.
