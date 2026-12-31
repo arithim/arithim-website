@@ -480,13 +480,101 @@ Find the fixable reasons your CV could be turned down, before anyone sees it.
 
 Visit the site →
 
+NOT BUILT YET
+
+## In development
+
+We have not built these. Each page shows what the product would look like, with sample data and a price to test. We build one for the first customers who ask.
+
+### Energy and land
+
+#### Grid claim check
+
+How do I check if a solar or battery site really has a grid connection?
+
+Expected price: £120 a site, for up to five sitesNot built yet
+
+#### Developer check
+
+A solar developer has written to me about my land. Who are they?
+
+Expected price: £95 a developerNot built yet
+
+#### Portfolio watch
+
+How do I know when a project in my pipeline loses its grid date or its planning consent?
+
+Expected price: £250 a month for up to 50 sitesNot built yet
+
+#### Power for data centres and depots
+
+Where in Great Britain can a data centre get a grid connection?
+
+Expected price: £2,500 a screen for up to 20 sitesNot built yet
+
+#### Home energy check
+
+What is using electricity in my house at night?
+
+Expected price: £9 a reportNot built yet
+
+### Chemicals and trade
+
+#### UK REACH position report
+
+Do I need a UK REACH registration to export chemicals to Britain?
+
+Expected price: £395 for up to 5 substances, £695 for up to 15Not built yet
+
+#### Restriction exposure check
+
+Which of our products are affected by the PFAS restriction and the latest SVHC list?
+
+Expected price: £1,500 for up to 200 productsNot built yet
+
+#### UK CBAM check
+
+Does the UK carbon border tax apply to what I import?
+
+Expected price: £450 a checkNot built yet
+
+### Suppliers
+
+#### AI vendor check
+
+Is it safe to let staff use this AI tool at work?
+
+Expected price: £49 a vendor, or £99 a month to watch up to 20Not built yet
+
+### Find
+
+#### Find Me A Tender
+
+How do I find public tenders my company can actually win?
+
+Expected price: £49 a monthNot built yet
+
+### Run
+
+#### Agent register
+
+How do I keep track of what the AI agents in my company are allowed to do?
+
+Expected price: from £400 a monthNot built yet
+
+#### Front desk
+
+Can an AI answer my company's phone and website enquiries?
+
+Expected price: £99 a month plus call minutesNot built yet
+
 FREQUENTLY ASKED
 
 ## Questions about our products
 
 Which Arithim products can I try or buy now?
 
-Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned.
+Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet.
 
 What is the difference between enterprise software, data products and SaaS?
 
