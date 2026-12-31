@@ -1406,7 +1406,7 @@ body.live-page #dc-root { position: sticky; top: 0; z-index: 50; height: auto !i
 .ah-report th { text-align: left; vertical-align: bottom; font: 500 11px var(--ah-font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ah-text-4); padding: var(--ah-s-12) var(--ah-s-12) var(--ah-s-10) 0; border-bottom: 1px solid var(--ah-cream-16); }
 .ah-report td { vertical-align: top; padding: var(--ah-s-12) var(--ah-s-12) var(--ah-s-12) 0; border-bottom: 1px solid var(--ah-cream-08); overflow-wrap: anywhere; }
 .ah-report td:first-child { color: var(--ah-cream); font-weight: 600; }
-.ah-enquiry { margin-top: var(--ah-s-28); max-width: 640px; border: 1px solid var(--ah-cream-08); }
+.ah-enquiry { margin-top: var(--ah-s-28); max-width: 640px; }
 .ah-enquiry input[type="radio"] { width: 18px; height: 18px; margin: 0; accent-color: var(--ah-amber); }
 .ah-choices { border: 0; padding: 0; margin: 0 0 var(--ah-s-20); min-width: 0; }
 .ah-choices .ah-price { margin: 0 0 var(--ah-s-8); }
@@ -1414,6 +1414,11 @@ body.live-page #dc-root { position: sticky; top: 0; z-index: 50; height: auto !i
 .ah-enquiry button:focus-visible, .ah-enquiry input:focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 3px; }
 .ah-form-error { color: var(--ah-amber-light); font-size: var(--ah-fs-15); margin-bottom: var(--ah-s-16); }
 .ah-sources li { overflow-wrap: anywhere; }
+/* Nothing floats over the price or the status line on a phone. The theme picker is added by theme.js on preview hosts only; the
+   Call us button is left off these pages at phone width, where the header and the form already give a way to get in touch. */
+@media (max-width: 600px) {
+  body:has(.ah-concept) .callus-link:not(.callus-cta), body:has(.ah-concept) .ah-theme-picker, body:has(.ah-develop) .ah-theme-picker { display: none; }
+}
 .ah-develop { padding-top: var(--ah-s-80); }
 .ah-develop .tsg-wrap { border-top: 1px solid var(--ah-cream-12); padding-top: var(--ah-s-40); }
 .ah-develop .ah-pcard h4 { font-weight: 600; font-size: var(--ah-fs-19); letter-spacing: -0.015em; color: var(--ah-cream); margin: 0 0 var(--ah-s-10); line-height: 1.25; }

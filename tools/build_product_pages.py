@@ -181,8 +181,8 @@ def price_text(p: dict) -> str:
 
 
 def live_links(products: list[dict]) -> dict:
-    """slug -> (name, url) for every product that exists, so a page for an unbuilt one can point at what does."""
-    links = {x["slug"]: (x["name"], f"product-{x['slug']}.html") for x in products if x["status"] != NOT_BUILT}
+    """slug -> (name, url) for the pages an unbuilt product may point at. Another unbuilt one is always labelled as such."""
+    links = {x["slug"]: (x["name"] + (", not built yet" if x["status"] == NOT_BUILT else ""), f"product-{x['slug']}.html") for x in products}
     links["site-finder"] = ("Site Finder", "product-site-finder.html")
     links["technical-sales-guide"] = ("Technical Sales Guide", "technical-sales-guide.html")
     links["find-me-a-job"] = ("Find Me A Job", "https://findmeajob.uk/")
@@ -327,7 +327,7 @@ def render_concept(p: dict, products: list[dict]) -> str:
     if sources:
         sections.append(section("sources", "SOURCES", "What did we check, and when?", tail))
     if related:
-        sections.append(section("related", "RELATED", "What can you use today?", f'<p class="tsg-lead">{related}</p>'))
+        sections.append(section("related", "RELATED", "What else should you look at?", f'<p class="tsg-lead">{related}</p>'))
     label = p.get("label") or p["slug"]
     cta = p.get("cta") or "Ask for this product"
     return f"""<!DOCTYPE html>
@@ -439,7 +439,7 @@ def render(p: dict, products: list[dict]) -> str:
                      f'</figure></div></section>'
                      f'<script src="/assets/solar-contours.js?v=2" defer></script>' if c else "")
     know = "".join(f"<li>{r(x)}</li>" for x in p["know"])
-    related = " · ".join(f'<a class="tsg-link" href="product-{r["slug"]}.html">{e(r["name"])}</a>' for r in products if r["slug"] in p.get("related", []) and r["slug"] != p["slug"] and r["status"] != NOT_BUILT)
+    related = " · ".join(f'<a class="tsg-link" href="product-{r["slug"]}.html">{e(r["name"])}</a>' for r in products if r["slug"] in p.get("related", []) and r["slug"] != p["slug"])
     faq_html = "".join(f'<details><summary>{e(q)}</summary><div class="ans"><p>{r(a)}</p></div></details>' for q, a in p["faq"])
     lead = lambda k: f'<p class="tsg-lead">{r(p[k])}</p>' if p.get(k) else ""
     note = lambda k: f'<p class="as-note">{r(p[k])}</p>' if p.get(k) else ""

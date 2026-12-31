@@ -1603,785 +1603,6 @@
   }
  },
  {
-  "slug": "estate",
-  "name": "Arithim Estate",
-  "label": "estate",
-  "area": "Worldwide",
-  "title": "How do I find shadow AI and manage enterprise architecture and SaaS in one system? | Arithim",
-  "description": "Arithim Estate finds the shadow AI, AI agents and shadow IT nobody registered, then keeps one record of the applications you run, what they cost and what will change them. Enterprise architecture, SaaS management and portfolio management on the same data. In early access.",
-  "eyebrow": "ARITHIM ESTATE · FOR CIOS, CISOS, ARCHITECTS AND PMOS",
-  "h1": "One record of what you run, what it costs and what is changing it.",
-  "sub": "Find the shadow AI, AI agents and shadow IT nobody registered, then keep one record of what you run, what it costs and what is changing it. It fills itself from your identity, finance and contract systems, so your first report arrives before anyone has typed a thing.",
-  "status": "Early access",
-  "status_note": "Opening first to a small group of design partners. The SaaS management core comes first and the architecture and portfolio tiers follow. Every feature below carries its own status, and we have not dated any of them.",
-  "cta": "Talk to us about early access",
-  "video": {
-   "mp4": "/assets/estate/hero.mp4",
-   "webm": "/assets/estate/hero.webm",
-   "poster": "/assets/estate/hero-poster.jpg",
-   "title": "Arithim Estate in twelve seconds",
-   "desc": "Feeds from identity, finance and card systems fill an application list and a spend total. Each application gets a business capability and a position of Tolerate, Invest, Migrate or Eliminate. A chat request is answered with something the company already owns. A renewal clock counts down 120, 90, 60 and 30 days. A saving is signed once and lands on a benefit line."
-  },
-  "status_key_h": "How to read the status on each feature",
-  "status_key": [
-   [
-    "Early access",
-    "Opens first, to design partners. These parts make up the SaaS management core."
-   ],
-   [
-    "Soon",
-    "Part of the first full release. The architecture and portfolio tiers sit here."
-   ],
-   [
-    "Planned",
-    "Designed and agreed for the release after that."
-   ],
-   [
-    "Later",
-    "On the roadmap with no release set."
-   ]
-  ],
-  "benefits_h": "Why teams choose it",
-  "benefits": [
-   [
-    "Shadow AI and shadow IT, found in days",
-    "Connect read-only to the systems you already run. Within about two weeks you see the AI tools, agents and applications nobody registered, with spend, unused seats and renewals alongside."
-   ],
-   [
-    "Records that keep themselves current",
-    "The portfolio fills from identity, finance, card and contract feeds. People are asked only for judgement: who owns this, how critical it is and what should happen next."
-   ],
-   [
-    "One answer for the CIO, the architect, the PMO and finance",
-    "Each person opens on the screen that answers their question, from the same records. The capability map, the renewal board, the project funnel and the savings ledger never disagree. The idea behind it is [operational intelligence](insight-operational-intelligence-vs-automation.html)."
-   ],
-   [
-    "Decisions that reach the work",
-    "A board decision becomes a record that gates, renewals and project plans read. A retirement counts as a saving only when the spend has actually stopped."
-   ]
-  ],
-  "steps_h": "One loop: discover, decide, change, prove",
-  "steps": [
-   [
-    "Discover",
-    "Find what the company runs and pays for, including applications and AI agents nobody registered."
-   ],
-   [
-    "Decide",
-    "Route every request by size and risk, set an architecture position and make the renewal decision with the facts in front of you."
-   ],
-   [
-    "Change",
-    "Carry the decision through a request, a renewal or a project, with owners, gates and a roadmap."
-   ],
-   [
-    "Prove",
-    "Show that the money moved. Finance signs each saving once, and every figure links back to its source."
-   ]
-  ],
-  "features_h": "The large features, and how each one works",
-  "features_lead": "Ten parts carry most of the product. Each animation shows one in a few seconds, and the points beside it say what it does in practice.",
-  "features": [
-   {
-    "id": "shadow-ai",
-    "anim": "ai",
-    "title": "Shadow AI: every AI tool and agent, found and owned",
-    "status": "Early access",
-    "status_note": "Discovery, cost and owners come first. Risk tiers and re-attestation arrive with the architecture tier.",
-    "text": "Find the AI tools, assistants and agents your people use that nobody registered, and the ones your suppliers' products bring in. Each gets an owner, a business purpose, a cost and a risk tier, in the same portfolio as everything else.",
-    "points": [
-     "Found through sign-ins, OAuth grants, vendor usage reports and spend, including personal accounts used on work data",
-     "Each agent is tiered by autonomy, data reach and external effect",
-     "Ownerless and dormant AI is flagged, and people are offered an approved alternative",
-     "Metadata only. Prompts and outputs are never read",
-     "An inventory to start AI governance and EU AI Act work from"
-    ],
-    "anim_title": "An unregistered agent found, tiered and given an owner",
-    "anim_desc": "A new agent appears in the portfolio. Arrows show the data it can reach, a risk tier is assigned and an owner is asked to confirm.",
-    "link": {
-     "href": "product-ai-model-inventory.html",
-     "text": "Need proof of which AI models you depend on? See the AI model inventory."
-    }
-   },
-   {
-    "id": "report",
-    "anim": "report",
-    "title": "Your first report in ten working days",
-    "status": "Early access",
-    "text": "Connect read-only to your identity provider, finance system, card feed and contract folder. Within ten working days you have a reconciled inventory of what you run and pay for, before anyone has typed a record.",
-    "points": [
-     "Spend by application, vendor and cost centre",
-     "Unused seats, and licences paid for but not used",
-     "A shadow IT and shadow AI list, ranked by risk and spend",
-     "Renewals by notice date, suggested owners and a draft capability map"
-    ],
-    "anim_title": "Feeds filling an application inventory",
-    "anim_desc": "Identity, finance and card feeds flow into an inventory list. Applications appear, a spend total counts up and a shadow IT flag lands on one of them."
-   },
-   {
-    "id": "trust",
-    "anim": "trust",
-    "title": "Every number shows where it came from",
-    "status": "Early access",
-    "text": "Each value carries its source, its age and how sure the product is. When two systems disagree, both stay on screen and the difference becomes an exception for a person to resolve.",
-    "points": [
-     "Confidence is Confirmed, Likely or Inferred, and says why",
-     "Out-of-date values are greyed out, with the reason",
-     "Conflicting figures sit side by side and are never picked silently",
-     "A person's judgement is recorded the same way, under their name"
-    ],
-    "anim_title": "A figure with its source, age and a conflict",
-    "anim_desc": "A seat count appears with chips for source, age and confidence. A second source disagrees, and both figures stay visible beside a reconciliation flag."
-   },
-   {
-    "id": "door",
-    "anim": "door",
-    "title": "One front door in chat, portal and email",
-    "status": "Early access",
-    "text": "People ask for a tool in Slack, Teams, a portal or by email. The product checks whether you already own something that does the job, offers a spare seat first and routes everything else by size and risk.",
-    "points": [
-     "At most five questions, mapped to a business capability",
-     "A pooled seat or a sanctioned alternative is offered before any purchase",
-     "One thread and one status for the requester",
-     "Three requests for the same unsanctioned app in 30 days raise a demand"
-    ],
-    "anim_title": "A chat request answered with something you already own",
-    "anim_desc": "An employee asks for a diagramming tool in chat. The reply offers a licensed tool with a spare seat, and the request is routed as access."
-   },
-   {
-    "id": "renewal",
-    "anim": "renewal",
-    "title": "Renewals start 120 days before the notice deadline",
-    "status": "Early access",
-    "text": "One clock runs per contract, anchored on the date by which you must give notice. Decisions get made in time, with the architecture position and the usage data in front of the person deciding.",
-    "points": [
-     "Day 120: reclamation batch runs, and the architecture position is posted",
-     "Day 90: a brief with renew, right-size, renegotiate, replace or cancel",
-     "Day 60: decision due. Day 30: escalation, and a drafted notice for a person to send",
-     "Unconfirmed contract dates stay red, and the product never sends notice to a vendor"
-    ],
-    "anim_title": "A renewal clock counting 120, 90, 60 and 30 days",
-    "anim_desc": "A timeline shows the four points before the notice deadline. At each point an action appears: reclaim, brief, decide, escalate."
-   },
-   {
-    "id": "reclaim",
-    "anim": "reclaim",
-    "title": "Licence reclamation with a safety net",
-    "status": "Early access",
-    "text": "Unused seats go back into a pool, and the person decides first. Nothing is removed in the first 30 days of a new rule, and every change can be undone.",
-    "points": [
-     "Candidates come with a reason and the annual cost",
-     "Leave, new joiners, admins, service accounts and named executives are exempt",
-     "The user sees Keep or Release, then their manager is asked after 5 working days",
-     "Batches are capped at 25 changes or 5% of a contract, with undo for 14 days"
-    ],
-    "anim_title": "Seats released into a pool, with undo",
-    "anim_desc": "A grid of seats shows some unused. A Keep or Release card goes to a user, the seat moves to a pool, and an undo control stays visible."
-   },
-   {
-    "id": "map",
-    "anim": "map",
-    "title": "A capability map with a TIME position on every application",
-    "status": "Soon",
-    "text": "Start from a map of a starter map of business capabilities. The product proposes which capability each application serves and whether to Tolerate, Invest, Migrate or Eliminate it, showing the evidence. Architects confirm in an afternoon, and nothing waits on the map.",
-    "points": [
-     "Heatmap lenses for spend, TIME mix, risk, overlap, investment and coverage",
-     "\"Unmapped\" is allowed, so the map is useful from day one",
-     "TIME is proposed from the evidence, and people confirm it",
-     "A confirmed position never changes silently"
-    ],
-    "anim_title": "A capability heatmap switching lens",
-    "anim_desc": "A grid of business capabilities is shaded by spend, then by TIME position. A single application is placed in the Migrate quadrant with its evidence."
-   },
-   {
-    "id": "review",
-    "anim": "review",
-    "title": "Architecture reviews sized to the risk",
-    "status": "Soon",
-    "text": "Small, low-risk requests are approved on a clock. Larger ones go to one architect. The few that carry real risk go to a design authority with a pack already assembled.",
-    "points": [
-     "Tier 1 auto-approves unless the architect stops it",
-     "Tier 2 goes to one named architect, Tier 3 to the design authority",
-     "The pack shows overlap, standards, vendor risk, data classes and interfaces",
-     "One decision, with conditions tracked as tasks and exceptions that expire"
-    ],
-    "anim_title": "Requests routed to three review tiers",
-    "anim_desc": "Three requests arrive. One is approved on a clock, one goes to a single architect and one is added to a design authority agenda, each with a decision stamped."
-   },
-   {
-    "id": "portfolio",
-    "anim": "portfolio",
-    "title": "From request to delivery on one record",
-    "status": "Soon",
-    "text": "A demand becomes a business case, then a funded initiative, then a set of gates, with status drawn from the delivery tool your teams already use. Nothing is copied from one record to the next.",
-    "points": [
-     "Fast track, one-screen case or full case, depending on value and risk",
-     "Scored for strategic fit, return, cost removed, risk reduction and confidence",
-     "Status is derived from schedule, cost, scope and adoption, with the project manager's override beside it",
-     "Every initiative declares which applications it introduces, changes, replaces or retires"
-    ],
-    "anim_title": "A demand moving through case, gates and status",
-    "anim_desc": "A demand card passes through triage, a business case and three gates, then shows a derived status with an override beside it."
-   },
-   {
-    "id": "ledger",
-    "anim": "ledger",
-    "title": "A savings ledger that finance signs once",
-    "status": "Early access",
-    "status_note": "The ledger is in the core. Benefit lines on projects arrive with the portfolio tier.",
-    "text": "Every saving has one cause and one class, and finance signs it once. The same money can never be claimed by a reclamation, a renegotiation and a project at the same time.",
-    "points": [
-     "Realised and avoided savings are totalled on separate lines",
-     "Potential savings are shown and never added in",
-     "A retirement counts only when assignments are zero and spend has stopped for two billing cycles",
-     "Project benefits refer to savings and never copy them"
-    ],
-    "anim_title": "One saving signed once and landing on a benefit line",
-    "anim_desc": "A saving is created with a cause and class, finance signs it, and it links to a benefit line while the ledger total ticks up."
-   }
-  ],
-  "tiers_h": "One core, with two tiers on the same data",
-  "tiers_lead": "The SaaS management core is always included. The architecture and portfolio tiers read the same records, so adding one never means another import. Choosing between tools? Read [how to choose an enterprise architecture tool](insight-how-to-choose-an-enterprise-architecture-tool.html).",
-  "tiers": [
-   [
-    "SaaS management core",
-    "Early access",
-    "For the CIO, head of IT operations, procurement and finance. Discovery, spend and contract matching, the front door, fulfilment and seat pool, renewals, licence reclamation, offboarding, access reviews, the savings ledger and the IT pack. It also includes a read API, a read-only MCP server and continuous export to a bucket you own."
-   ],
-   [
-    "Architecture tier",
-    "Soon",
-    "For the head of architecture. Capability mapping, TIME assessment, technology risk and standards, tiered architecture reviews, the decision log, derived lifecycle, observed interfaces, the rationalisation workbench, the roadmap and the architecture pack."
-   ],
-   [
-    "Portfolio tier",
-    "Soon",
-    "For the PMO lead and head of IT portfolio. Demand triage, business cases, prioritisation, stage gates, derived status, RAID, benefit lines, weighted objectives, the portfolio pack, and import from spreadsheets and legacy project plans."
-   ]
-  ],
-  "tiers_note": "A company that buys only the core still gets a working front door. Requests that would go to the demand path wait in a named approver queue, and Tier 2 and 3 reviews go to a named IT or security reviewer. Adding a tier swaps those queues for the review board and the portfolio.",
-  "details_h": "How the smaller features work",
-  "details_lead": "Thirty-two smaller features sit around the ten above, grouped by the loop. Each says what it does and how it behaves when it runs.",
-  "details": [
-   {
-    "name": "Discover",
-    "items": [
-     [
-      "Shadow app and risk triage",
-      "Early access",
-      "On the first sighting of an unapproved app, the product scores its risk, checks for overlap and asks the first user what it is for and what data goes in. A free, low-risk app with five users or fewer and no overlap is marked Allowed. Overlap triggers an offer of the approved app. Blocking is advisory, and revoking access is always a ticket. This is the same discovery that catches [vibe-coded apps built outside IT](insight-how-to-secure-vibe-coded-apps.html)."
-     ],
-     [
-      "Spend matching and contract capture",
-      "Early access",
-      "Card descriptors and invoices are cleaned and matched to vendors, invoices are split by line, and currency is converted at the transaction-date rate. Contract terms are extracted by AI and stay Inferred until a named person confirms them. The product never reads full card numbers and never makes payments."
-     ],
-     [
-      "Ownership and freshness chase",
-      "Early access",
-      "Each application has a business, technical and budget owner. The product suggests an owner with the reason, such as \"212 active users in Marketing, renews 14 March\", and asks Accept, Not me or Ask a question. Leavers' apps move to their manager the same day, and nobody gets more than one question or nudge per app a week."
-     ],
-     [
-      "Technology risk and standards",
-      "Soon",
-      "For custom, hosted and desktop software, the product joins versions to end-of-support dates and to your adopt, trial, contain and retire standards. The technical owner picks Plan upgrade, Accept risk until a date or Already handled. Accepted risk expires and re-triggers."
-     ],
-     [
-      "Observed interfaces",
-      "Soon",
-      "App-to-app OAuth grants, API connections and MCP links seen by the feeds are recorded as interfaces, so the impact of retiring an application shows what depends on it."
-     ]
-    ]
-   },
-   {
-    "name": "Decide",
-    "items": [
-     [
-      "Seat pool, access and purchase",
-      "Early access",
-      "Access requests pick a tier, role and duration and follow the policy's approval chain. A pooled seat is used first, and the seat expires by ticket. Use is checked after 30 days. Purchases go in parallel to the budget owner, security, the architect and procurement, and the signed contract creates the vendor, application and renewal. Privileged roles never self-serve."
-     ],
-     [
-      "Demand triage",
-      "Soon",
-      "A daily digest proposes a route for each demand: fast track, one-screen case, full case, merge or reject with a reason. The demand manager accepts or changes it in one click. Findings and renewals never create initiatives on their own."
-     ],
-     [
-      "Business case",
-      "Soon",
-      "The product drafts options, cost lines and benefit lines, each bound to a measure such as \"matched spend reaches zero\". The project manager writes up to 300 words and a sponsor confirms. Above the board threshold, finance reviews and the portfolio board approves."
-     ],
-     [
-      "Prioritisation and scoring",
-      "Soon",
-      "Initiatives are scored for strategic fit, financial return, cost removed, risk reduction and delivery confidence, ranked, and a funding line is drawn. Manual moves need a visible reason, and the board approves the funded list. Estimated effort is totalled by team per quarter."
-     ],
-     [
-      "Rationalisation and retirement proposals",
-      "Soon",
-      "Candidates are ranked by saving multiplied by confidence, with a target app. The impact view shows users, interfaces, data to export and the last safe notice day. On approval it raises a demand carrying the evidence, fast-tracked if small."
-     ]
-    ]
-   },
-   {
-    "name": "Change",
-    "items": [
-     [
-      "Stage gates and change control",
-      "Soon",
-      "Each gate pack marks every item evidenced, attested or missing. At the build gate the product checks that the review passed with no open conditions, that security and data protection are signed off and that a baseline exists. Variance opens a pre-filled change request, and impact changes reopen architecture review."
-     ],
-     [
-      "Derived status",
-      "Soon",
-      "Schedule, cost, scope, adoption, risk and overdue conditions each get a rating from the data. The project manager gets a card to confirm, edit or override with a reason. After Friday noon an unconfirmed status is published marked \"not confirmed by PM\". Adoption turns red only on Likely or Confirmed usage."
-     ],
-     [
-      "Roadmap, risks and conflicts",
-      "Soon",
-      "The roadmap is derived from each initiative's impacts and milestones. The product detects conflicts such as a retirement after a notice date, a capability left with no Invest app, or two initiatives on one app in a quarter, and posts each to the risk log as a suggestion with evidence."
-     ],
-     [
-      "Offboarding",
-      "Early access",
-      "For each leaver the product computes their footprint, checks identity deactivation, raises one ticket per non-SSO account, returns licences to the pool and proposes ownership transfer to the manager. It also flags agents, keys and card subscriptions under the leaver's identity. It deactivates and never deletes, and a legal hold stops destructive steps."
-     ],
-     [
-      "Access reviews",
-      "Early access",
-      "A campaign recommends keep or revoke with a reason: leaver, unused for 90 days, policy deviation or moved. Reviewers act from a chat or email card without logging in. Leaver revocations are accepted automatically, privileged access needs a second reviewer, and there is no approve-all on it. The campaign closes with an evidence pack for auditors."
-     ]
-    ]
-   },
-   {
-    "name": "Prove",
-    "items": [
-     [
-      "Close and retirement confirmation",
-      "Soon",
-      "For each retired app the product checks zero assignments, no sign-ins for 30 days, unassigned licences, evidence of non-renewal and two billing cycles without spend. Nobody sets Retired by hand. The owner attests data archiving and retention, and benefits are handed over with 3, 6 and 12-month reviews."
-     ],
-     [
-      "Packs for boards and reviews",
-      "Early access",
-      "The IT pack covers spend, savings, renewals, shadow AI and coverage. The architecture pack and the portfolio pack follow with their tiers. Each opens with the decisions needed, links every figure to evidence and carries an AI-drafted narrative labelled a draft until the author releases it. They share as a page without a login, with PDF and slide exports."
-     ],
-     [
-      "Read API, MCP server and continuous export",
-      "Early access",
-      "A read API and a read-only MCP server answer questions over your data, and any proposal they make needs a person to approve it. The full dataset exports continuously to a bucket you own, with a documented schema."
-     ],
-     [
-      "Spreadsheet and legacy project import",
-      "Soon",
-      "A one-off upload with column mapping brings in project registers, project plans and spreadsheets, so the portfolio starts with history. Imported rows are marked as imported."
-     ],
-     [
-      "Browser, device and AI-vendor feeds",
-      "Soon",
-      "After the first value report you can add a browser extension, device management and AI vendor usage reports. The product shows a scope manifest for each, and an aggregate-only mode and a works council pack are available for Europe."
-     ]
-    ]
-   },
-   {
-    "name": "Next and later",
-    "items": [
-     [
-      "Team-level capacity on the prioritisation board",
-      "Planned",
-      "Capacity by team and quarter, with no named people, so the funding line reflects what teams can deliver."
-     ],
-     [
-      "Cloud account and code-host feeds",
-      "Planned",
-      "Technology components for custom software are read from cloud accounts and code hosts, so the standards and obsolescence views stay current without manual entry."
-     ],
-     [
-      "More agent platforms and connectors",
-      "Planned",
-      "Discovery for further agent and automation platforms, more procurement connectors, a planning-tool connector for status and a ticketing connector for incidents."
-     ],
-     [
-      "Access fulfilment by group add",
-      "Planned",
-      "Where pilots ask for it and security teams accept it, access can be granted by adding a person to an allow-listed group instead of by ticket."
-     ],
-     [
-      "Birthright access, joiners and movers",
-      "Later",
-      "Access that follows a person's role when they join or move, starting with the ten applications that hold the most seats."
-     ],
-     [
-      "App-level provisioning and revocation",
-      "Later",
-      "Provisioning and deprovisioning inside applications, and approved revocation of OAuth grants and API keys."
-     ],
-     [
-      "More status and planning connectors",
-      "Later",
-      "Status from further work-management tools, and read and write-back with financial planning tools."
-     ],
-     [
-      "Price benchmarks and custom dashboards",
-      "Later",
-      "Opt-in, anonymised price benchmarks across customers, and a dashboard builder for views we have not thought of."
-     ],
-     [
-      "Sovereign deployment in your own estate",
-      "Planned",
-      "Run Arithim Estate inside your own cloud or data centre as an independent application. AI features use endpoints you control: your own GPU clusters, or models through your [AWS Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html) or [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) account, so the AI calls stay within the boundary you set."
-     ],
-     [
-      "Your own workflows",
-      "Later",
-      "Build your own workflows on the same records, with the same guardrails: review-only first, undo, and an exportable log. The ready-made workflows we ship stay as starting points."
-     ],
-     [
-      "Your own data model",
-      "Later",
-      "Add your own object types, fields and relationships, so the product can hold what is specific to your organisation. The standard model stays as the default."
-     ],
-     [
-      "Diagrams from your records and from code",
-      "Later",
-      "Architecture, process and value stream diagrams generated from your records and from code, the way coding assistants draw them today, and kept in step with the data. It works with the diagramming, scheduling and task tools you already use through their APIs, instead of replacing them."
-     ]
-    ]
-   }
-  ],
-  "connect_h": "What it connects to, and what it can do there",
-  "connect_lead": "Most connections are read-only. The product writes messages in chat and email, tickets in one queue you name and, if you switch it on, epics in one delivery project. It never writes to finance, ERP or HR systems.",
-  "connect": [
-   [
-    "Identity provider",
-    "Early access",
-    "Microsoft Entra ID, Okta, Google Workspace, JumpCloud and OneLogin. Read-only at first. Removal from allow-listed licence groups is opt-in under the second consent."
-   ],
-   [
-    "Microsoft 365 and Google Workspace",
-    "Early access",
-    "Licences, usage reports, OAuth grants and Copilot or Gemini usage, through the same read-only consent."
-   ],
-   [
-    "HR system",
-    "Early access",
-    "Workday, SuccessFactors, BambooHR, HiBob, Personio, UKG and Rippling. Named fields only. No salary, address or protected characteristics. Required before reclamation goes live."
-   ],
-   [
-    "Finance and ERP",
-    "Early access",
-    "NetSuite, Oracle Fusion, Dynamics 365, Sage Intacct and Xero, by read-only role or saved report, with file export accepted and 24 months of backfill."
-   ],
-   [
-    "Cards and expenses",
-    "Early access",
-    "Amex, Ramp, Brex, Navan, Expensify, Pleo, Spendesk and Payhawk, filtered to software merchants, with a CSV fallback. Card numbers are dropped."
-   ],
-   [
-    "Contracts",
-    "Early access",
-    "Bulk upload from day one, then a connector to one named SharePoint or Drive folder, or to Box, DocuSign or a contract platform."
-   ],
-   [
-    "Chat and email",
-    "Early access",
-    "Slack and Microsoft Teams for the front door and every card, with no channel history read. A forwarding address takes request and invoice mailboxes without mailbox access."
-   ],
-   [
-    "Ticketing",
-    "Early access",
-    "Jira Service Management, Zendesk and other service desks, through an integration user limited to one queue."
-   ],
-   [
-    "Delivery tools",
-    "Soon",
-    "Jira Cloud and Azure DevOps. Read work items and, if you switch it on, create epics in one project. Fields only."
-   ],
-   [
-    "Vendor admin APIs",
-    "Early access",
-    "Read-only admin tokens for Microsoft 365, Slack, Zoom, Atlassian, Salesforce, Adobe, GitHub, Miro, Figma and DocuSign. Your ten biggest by spend first."
-   ],
-   [
-    "Devices, browsers and network security",
-    "Soon",
-    "Intune and Jamf, a browser extension for Chrome, Edge and Firefox, and summaries from Netskope, Zscaler, Defender for Cloud Apps and Cloudflare. All optional."
-   ],
-   [
-    "AI vendor admin APIs",
-    "Soon",
-    "OpenAI, Anthropic, GitHub Copilot, Cursor and Copilot Studio usage, cost, seat and agent listings. Never prompts or outputs."
-   ],
-   [
-    "Your own bucket, and your sign-in",
-    "Early access",
-    "Write-only export to your S3, Azure Blob or Google Cloud Storage bucket, and SAML or OIDC sign-in with SCIM from your identity provider."
-   ]
-  ],
-  "connect_note": "These are the connectors we are building first, in the order design partners ask for them. If a system you rely on is missing, tell us. A file export is the fallback for most finance, card and HR sources. If your ERP is SAP, we also build [read-only reporting on SAP ERP](services-sap.html).",
-  "rollout_h": "What happens from day 1 to day 90",
-  "rollout_lead": "A company that stops at day 10 has a working SaaS management product, and the architecture and portfolio screens open already filled with its data.",
-  "rollout": [
-   [
-    "Day 1",
-    "Connect",
-    "You sign the first consent. Identity, Microsoft 365 or Google, a finance export, the card feed, chat, a ticket queue and our sign-in are connected, and contracts are uploaded. You see a connector board with freshness for each source and an inventory filling within hours."
-   ],
-   [
-    "Day 5",
-    "Reconcile",
-    "Our onboarding lead works the merge queue with you and connects your ten biggest vendor accounts. You see the first reconciled inventory with confidence on each field and a list of exceptions."
-   ],
-   [
-    "Day 10",
-    "First value report",
-    "Spend by application and cost centre, unused seats, shadow IT and shadow AI, renewals by notice date, suggested owners and a draft capability map. The project funnel already shows renewal demands from the clock."
-   ],
-   [
-    "Day 15",
-    "Second consent",
-    "Offered on the strength of the report: browser extension, device management and AI vendor reports, each with a scope manifest, and a works council pack where one is needed."
-   ],
-   [
-    "Day 30",
-    "Front door live",
-    "The lead architect confirms the starter map for the top 50 applications in an afternoon. The front door goes live with the capability check and the seat pool, and reclamation rules run in review-only mode. Owner coverage passes 60%."
-   ],
-   [
-    "Day 45",
-    "Reviews and demand",
-    "Tiered architecture reviews and demand triage go live, and you see the first derived project status with the project manager's override beside it."
-   ],
-   [
-    "Day 60",
-    "TIME and first release of seats",
-    "TIME proposals appear with their evidence, the first access review runs on audit-scope apps and reclamation goes live where the HR system is connected."
-   ],
-   [
-    "Day 90",
-    "First signed saving",
-    "The first renewal is decided with an architecture position, finance signs the first saving and the first portfolio pack goes out with every figure linked to its source."
-   ]
-  ],
-  "ai_h": "Where AI helps, and who decides",
-  "ai_lead": "AI drafts, suggests and summarises inside each flow. It acts alone only on a reversible change to the product's own records, above a confidence threshold. A named person decides everything else, and every AI suggestion is labelled as one.",
-  "ai": [
-   [
-    "Matching names and spend",
-    "Decides only when it is very sure, and suggests otherwise. Every merge can be split."
-   ],
-   [
-    "Reading contracts",
-    "Drafts the dates, notice period, value and terms. A named person confirms them before any clock uses them."
-   ],
-   [
-    "Mapping capabilities and TIME",
-    "Suggests links and positions, marked Inferred. Owners and the architect confirm the ones that matter."
-   ],
-   [
-    "Review packs, business cases and status",
-    "Drafts options, cases and up to 120 words of weekly status. The architect, the project manager or the sponsor decides."
-   ],
-   [
-    "Access review recommendations",
-    "Suggests keep or revoke with a reason, and accepts leaver revocations. A reviewer decides the rest."
-   ],
-   [
-    "The MCP server and packs",
-    "Answers questions over your data and drafts the narrative of a pack. A person approves any proposal and releases any pack."
-   ]
-  ],
-  "ai_note": "AI never sends anything to a vendor, never approves a write to one of your systems, never reads prompt content and never changes a Confirmed value. If your people need help owning these decisions, see our [AI readiness assessment](services-ai-readiness.html) and [AI training](services-training.html).",
-  "trust_h": "Security, data and control",
-  "trust_lead": "We give your security team a scope manifest for each connector on the first call: every scope, the fields it yields, why we need it, how long we keep it and which feature uses it. For regulated teams we also build [compliance workflows with an audit trail](services-regulatory.html).",
-  "trust": [
-   [
-    "Two consents, not one",
-    "The first covers read-only access to your systems of record, plus messages, tickets and, if you choose, epics. The second follows your first report and covers the browser extension, device management, AI vendor reports and opt-in group removal after 30 days in review-only mode."
-   ],
-   [
-    "What we never ask for",
-    "Mailbox or calendar content, chat history, salary or protected characteristics, prompts or outputs from AI tools, full card numbers, write access to finance, ERP or HR systems, passwords, or network scanners on your estate."
-   ],
-   [
-    "Guardrails on every write",
-    "30 days review-only for a new rule, allow-listed apps and groups, deactivate and never delete, capped batches, exemptions, one-click undo for 14 days, a kill switch per rule and an exportable log of who approved what."
-   ],
-   [
-    "Your region, your retention",
-    "Tenant data stays in its region: the EU and the US at launch, with the UK and Australia on request. Raw usage events are kept for 90 days and daily roll-ups for 25 months."
-   ],
-   [
-    "Leaving is designed in",
-    "Continuous export of the full dataset to a bucket you own, a documented schema, a read API and a contractual wind-down of at least 90 days."
-   ],
-   [
-    "Security paperwork",
-    "A completed CAIQ and SIG Lite, a data processing agreement with standard contractual clauses, a sub-processor list and a penetration test summary. SOC 2 Type I is planned for launch, with Type II and ISO 27001 within twelve months."
-   ]
-  ],
-  "who_h": "What each person sees first",
-  "who": [
-   [
-    "CIO",
-    "A capability heatmap with lenses for spend, TIME mix, risk and overlap, a feed of what changed this week and the decisions due at the next board."
-   ],
-   [
-    "Enterprise architect",
-    "The capability map and a queue of reviews, low-confidence mappings, contested TIME proposals and expiring exceptions, each with one-click accept."
-   ],
-   [
-    "PMO lead",
-    "A funnel from request to realised benefit with value at every stage, an exceptions inbox, the prioritisation board and the pack builder."
-   ],
-   [
-    "Project manager",
-    "One scroll: derived status with evidence, milestones, risks, the gate checklist, budget against actuals, the applications in scope and the benefits."
-   ],
-   [
-    "IT and SaaS operations",
-    "A decisions inbox sorted by money at stake and deadline: renewals, shadow apps, reclaim batches, ownerless apps with spend and connector failures. See [a connected reporting layer we built](case-operational-intelligence-platform.html)."
-   ],
-   [
-    "Procurement and finance",
-    "The renewal board by notice month, the matching queue, renewal briefs and negotiation packs, and the savings ledger with sign-off cards."
-   ],
-   [
-    "Budget owner",
-    "\"My money\": the apps, spend, renewals, initiatives and benefits for their cost centres, readable on a phone."
-   ],
-   [
-    "Anyone in Slack or Teams",
-    "No screen at all. The app answers \"I need a tool for X\", shows what they already have and carries every card for requests, owner confirmations and reviews."
-   ]
-  ],
-  "know_h": "Good to know before you talk to us",
-  "know": [
-   "This page describes a product being built. The status beside each feature is our current intention, not a delivery date, and it may change as design partners tell us what matters.",
-   "It does not scan mailboxes or calendars, inspect prompts, handle payments or virtual cards, or send anything to a vendor on your behalf.",
-   "It is delivered as a service. It can also be deployed inside your own estate as an independent, sovereign application, using your own AI endpoints: models on your own GPU clusters, or through your own [AWS Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html) or [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) account. Talk to us about what that needs."
-  ],
-  "faq": [
-   [
-    "What is Arithim Estate?",
-    "A system of record for the technology a company runs, what it pays for, why it has it and what will change it. It combines SaaS management, enterprise architecture and portfolio management on one set of records, so the three views agree."
-   ],
-   [
-    "How do I find shadow AI in my company?",
-    "Connect read-only to your identity provider, finance and card feeds and the AI vendors' admin reports. Arithim Estate finds AI tools, assistants and agents that nobody registered, shows who uses them, what they cost and what data they can reach, and asks the owner to confirm. It records metadata only and never reads prompts or outputs."
-   ],
-   [
-    "Does it help with AI governance and the EU AI Act?",
-    "It gives you the inventory and the owner, risk tier and review records those programmes start from. It is not legal advice. If you also need dated proof of which AI models you depend on, pair it with the AI model inventory."
-   ],
-   [
-    "Is it SaaS management, enterprise architecture or PMO software?",
-    "All three, on the same data. The SaaS management core is always included. The architecture and portfolio tiers add capability mapping, reviews and decisions on one side and demand, cases, gates and benefits on the other."
-   ],
-   [
-    "How long until I see value?",
-    "The first report arrives within ten working days of connecting read-only to your identity provider, finance export, card feed and contracts. It shows spend, unused seats, shadow IT and shadow AI, and renewals by notice date."
-   ],
-   [
-    "Does it change anything in our systems?",
-    "In the first release it writes messages in Slack, Teams and email, tickets in one queue you name and, if you switch it on, epics in one delivery project. With your second consent it can also remove people from allow-listed licence groups after 30 days in review-only mode. It never writes to finance, ERP or HR systems."
-   ],
-   [
-    "Can we start with only the SaaS management core?",
-    "Yes. You still get the front door, the seat pool, the renewal clock, licence reclamation and the savings ledger. Requests that need a bigger decision wait with a named approver until you add a tier."
-   ],
-   [
-    "How does it find AI tools and agents we did not register?",
-    "From sign-ins, OAuth grants, vendor usage reports, browser signals and spend. It records metadata only and never reads prompts or outputs. Each agent gets an owner, a risk tier and a re-attestation date."
-   ],
-   [
-    "How does it work with Jira or Azure DevOps?",
-    "It reads work items and dates to derive project status and, if you switch it on, creates epics in one project you name. It never edits tasks or plans."
-   ],
-   [
-    "Where is our data kept?",
-    "In your region. The EU and the US are available at launch, and the UK and Australia on request. You can export everything continuously to a bucket you own."
-   ],
-   [
-    "What happens if we want to leave?",
-    "Your data is already in your bucket in a documented schema, and we commit to a wind-down of at least 90 days."
-   ],
-   [
-    "Which features can I use today?",
-    "None of them are generally available yet. The status on each feature shows what opens first to design partners (Early access), what follows in the first full release (Soon), and what is Planned or Later. Talk to us and we will tell you where your needs fall."
-   ],
-   [
-    "Can we run it inside our own environment?",
-    "That is planned. Arithim Estate can run inside your own estate as an independent application, with AI features using endpoints you control: your own GPU clusters, or your [AWS Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html) or [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry) account. Today it is delivered as a service, and we can talk through what a sovereign deployment would need."
-   ]
-  ],
-  "related": [
-   "ai-model-inventory"
-  ],
-  "service_type": "Enterprise architecture, SaaS management and portfolio management software",
-  "audience_type": "CIOs, enterprise architects, PMO leads and IT operations teams",
-  "audience": "For CIOs, architects and PMOs at companies of 1,000 to 10,000 people",
-  "card_summary": "Find shadow AI and shadow IT, then keep one record of the applications you run, what they cost and what will change them. SaaS management, enterprise architecture and portfolio management on the same data.",
-  "cta_h": "Tell us what your estate looks like today.",
-  "cta_p": "Tell us how many applications and AI tools you think you run, who keeps the architecture records and how projects reach the PMO. We will say where Arithim Estate would help first, and which parts are ready for you.",
-  "nature": {
-   "scene": "estate",
-   "title": "A skyline of applications lighting up",
-   "desc": "A scan line sweeps across a dotted skyline at dusk and towers appear, each window a dot: bright where an application is in use and faint where it is hardly used. Light packets travel along the road at the foot. One window in the tallest tower flickers in amber, and a small drone in the sky is ringed in amber, both standing for something nobody registered. A sample, not a real estate."
-  },
-  "see": {
-   "eyebrow": "SEE IT WORK",
-   "heading": "What does Arithim Estate do in twelve seconds?",
-   "text": "Feeds fill the inventory, every application gets a business capability and a position, a chat request is answered with something you already own, a renewal clock runs down and a saving is signed once. Names and figures are made up to show the idea."
-  },
-  "usecases_h": "Start with the question that worries you most",
-  "usecases_lead": "Most customers begin with one of these. All of them run on the same records, so the second one is already half answered when you reach it.",
-  "usecases": [
-   [
-    "CISOs and heads of cybersecurity",
-    "Shadow AI and AI agents",
-    "Which AI tools and agents are in use, who owns them and what data can they reach? Find the ones nobody registered, tier them by risk and give your board a current answer.",
-    "#f-shadow-ai",
-    "See shadow AI discovery"
-   ],
-   [
-    "CIOs and heads of IT operations",
-    "Shadow IT and SaaS sprawl",
-    "See every application your people use and pay for, including the ones bought on a card, and decide which to keep, merge or retire.",
-    "#f-report",
-    "See the first report"
-   ],
-   [
-    "Procurement and finance",
-    "Renewals and wasted licences",
-    "Never miss a notice date again, and get unused seats back into a pool before the renewal, with finance signing each saving once.",
-    "#f-renewal",
-    "See the renewal clock"
-   ],
-   [
-    "Enterprise architects",
-    "A portfolio that keeps itself current",
-    "A capability map and a position on every application, filled from live data so it stops going stale, with reviews sized to the risk.",
-    "#f-map",
-    "See the capability map"
-   ],
-   [
-    "PMO leads",
-    "One view of change",
-    "Requests, renewals and projects on one record, with status drawn from the delivery tool and benefits measured from real spend.",
-    "#f-portfolio",
-    "See request to delivery"
-   ],
-   [
-    "Security and audit teams",
-    "Evidence on request",
-    "Access reviews, leaver checks and a log of who approved what, ready for an auditor without a scramble. See a [regulated approval workflow we built](case-compliance-vendor-approval.html).",
-    "#details",
-    "See the smaller features"
-   ]
-  ]
- },
- {
   "slug": "grid-claim-check",
   "family": "Energy and land",
   "name": "Grid claim check",
@@ -4210,7 +3431,7 @@
   "form_question": "Which kind of AI tool are staff asking for, and what would they put into it?",
   "cta_h": "Would you use an AI vendor check?",
   "cta_p": "Tell us what you do today when someone asks for a new tool.",
-  "related": [],
+  "related": ["approval-desk"],
   "service_type": "AI vendor terms check",
   "audience_type": "IT, security and data protection leads at firms of 50 to 500 people",
   "audience": "For IT, security and data protection leads",
@@ -4397,9 +3618,7 @@
   "form_question": "Are you after tenders, grants or both, and what does your company do?",
   "cta_h": "Would you use Find Me A Tender?",
   "cta_p": "Tell us about the last tender you wished you had seen sooner.",
-  "related": [
-   "find-me-a-job"
-  ],
+  "related": ["find-me-a-job", "bid-desk"],
   "service_type": "Public tender and grant matching",
   "audience_type": "Founders and bid leads at small UK companies",
   "audience": "For small companies that bid",
@@ -4825,5 +4044,1059 @@
   "status": "Not built yet",
   "status_note": "Not built yet. Arithim builds this for the first customers who ask for it, and nobody can buy it today.",
   "card_price": "Expected price: £99 a month plus call minutes"
+ },
+ {
+  "slug": "estate",
+  "family": "Enterprise software",
+  "name": "Estate",
+  "label": "estate",
+  "area": "United Kingdom",
+  "h1": "What is an alternative to LeanIX and Ardoq that shows the source of every fact?",
+  "description": "An enterprise architecture record kept by agents that read your own systems, with a source and a date on every fact and a list of what it cannot verify.",
+  "eyebrow": "ESTATE · FOR HEADS OF ARCHITECTURE AND IT DIRECTORS",
+  "definition": "One record of your applications, owners, costs, data and integrations, kept by agents that read the systems where those facts already sit.",
+  "answer": "Estate would be one. Its agents would read the systems that already hold the facts, such as your identity provider, finance ledger and contracts, and keep the architecture record from them. Every entry would show its source and the date it was read. SAP LeanIX and Ardoq also collect data automatically, so ask any vendor to show you both.",
+  "price": "Expected price: from £18,000 a year",
+  "cta": "Ask for this product",
+  "who_h": "Who is it for?",
+  "who": [
+   [
+    "Heads of enterprise architecture",
+    "Your team spends its week asking people to update records, and the board still doubts the application list."
+   ],
+   [
+    "IT directors",
+    "You run a group of 500 to 10,000 people and cannot say with confidence what you own, who answers for it and what it costs."
+   ]
+  ],
+  "needs_h": "What would you connect?",
+  "inputs": [
+   [
+    "Your identity provider",
+    "Read only, to see which applications people sign in to."
+   ],
+   [
+    "Your finance ledger and contracts",
+    "To see what you pay for, to whom and until when."
+   ],
+   [
+    "Your cloud accounts and service desk",
+    "To see what is running and what people report against it."
+   ],
+   [
+    "Your current list",
+    "A spreadsheet or an export from the tool you have now, as a starting point."
+   ]
+  ],
+  "gets_h": "What would you get?",
+  "gets_lead": "A web application for architects, and answers that other people can check for themselves.",
+  "gets": [
+   [
+    "One record",
+    "Applications, owners, costs, data and integrations, each entry with its source and the date it was read."
+   ],
+   [
+    "Flags on weak entries",
+    "Facts that have gone stale are marked. Where two systems disagree, both values stay on screen until a person settles it."
+   ],
+   [
+    "Software nobody registered",
+    "Applications and AI tools that show up in sign-ins or spending and are missing from your list."
+   ],
+   [
+    "The views architects expect",
+    "A capability map, an application portfolio and roadmaps, all drawn from the same record."
+   ],
+   [
+    "What it cannot verify",
+    "A list of the facts with no source behind them, so you know which questions still need a person."
+   ]
+  ],
+  "steps_h": "How would it work?",
+  "steps": [
+   [
+    "Connect two systems first",
+    "We would start with sign-ins and spending, both read only, and compare them with the list you have."
+   ],
+   [
+    "Settle the differences",
+    "Owners are asked to confirm the entries the agents could not settle."
+   ],
+   [
+    "Add the rest",
+    "Each new source fills gaps and tests what is already in the record."
+   ]
+  ],
+  "limits_h": "What will it not do?",
+  "limits": [
+   "It sees only the systems you connect. Software used on a personal account and paid for privately may stay hidden.",
+   "A source can be wrong. Estate would show where a fact came from and when it was read, and it could not promise that the ledger was right.",
+   "Some facts are judgements, such as how critical an application is. Those would still come from a named person.",
+   "It would only read your systems. It would not cancel a contract, remove a user or change a setting.",
+   "It does not certify that you comply with any law or standard."
+  ],
+  "sample": {
+   "caption": "Marlwick Planner, one application in the record at Harrowmere Group",
+   "columns": [
+    "Fact",
+    "Value",
+    "Source",
+    "Date read",
+    "State"
+   ],
+   "rows": [
+    [
+     "Annual cost",
+     "£48,200",
+     "Finance ledger",
+     "14 January 2027",
+     "Current"
+    ],
+    [
+     "Active users",
+     "187",
+     "Identity provider",
+     "14 January 2027",
+     "Current"
+    ],
+    [
+     "Contract end",
+     "31 March 2027 or 30 April 2027",
+     "Contract file, service desk",
+     "14 January 2027",
+     "Contradicted"
+    ],
+    [
+     "Data held",
+     "Customer names and addresses",
+     "Answer from the owner",
+     "3 June 2025",
+     "Stale"
+    ],
+    [
+     "Sends data to payroll",
+     "Listed in the old spreadsheet",
+     "No system confirms it",
+     "14 January 2027",
+     "Not verified"
+    ]
+   ],
+   "note": "Sample data. The company, the application and the figures are invented."
+  },
+  "faq": [
+   [
+    "How would Estate differ from SAP LeanIX and Ardoq?",
+    "SAP says LeanIX finds cloud applications through sign-in and security tools and places them in an inbox for review. Ardoq says its AI agents bring in data from documents, contracts and existing sources, and flag stale data. Estate would put a source and a read date on every fact, keep conflicting values side by side and list what it could not verify. Ask each vendor to show you how it handles those three."
+   ],
+   [
+    "Has Arithim built an architecture tool before?",
+    "Arithim has no finished product of this kind. Its founder has run enterprise architecture governance inside large organisations and has built an architecture system for one of them. Estate would be designed and written from scratch."
+   ],
+   [
+    "Would it find AI tools that staff use without telling us?",
+    "It would find those that leave a trace in sign-ins or spending, and ask an owner to confirm each one. It would not read what people type into them."
+   ],
+   [
+    "Could we move from the tool we have now?",
+    "That is the plan. An export from your current tool would be the starting list, and each entry would be tested against the systems you connect. We would try it on your export before you committed."
+   ],
+   [
+    "What would the price depend on?",
+    "We have not settled that. We expect it to start at £18,000 a year. Ardoq, for comparison, says it prices by the number of applications and does not charge for each user. Tell us which way would suit you."
+   ]
+  ],
+  "form_question": "Which facts about your applications do you trust least today, and which tool holds them?",
+  "cta_h": "Would you use Estate?",
+  "cta_p": "Tell us how your architecture record is kept today and when somebody last caught it out.",
+  "related": [],
+  "service_type": "Enterprise architecture software",
+  "audience_type": "Heads of enterprise architecture and IT directors in groups of 500 to 10,000 people",
+  "audience": "For heads of architecture and IT directors",
+  "card_summary": "An architecture record with a source and a date on every fact.",
+  "data_note": "Would read the systems you connect, and only read them. The approach comes from Site Finder, our energy product, which compares a claim with a source and records the date. The connections to your systems still have to be built. For projects on the same record, see [Project Office](product-project-office.html).",
+  "sources": [
+   {
+    "claim": "SAP says LeanIX connects to sign-in providers and cloud security tools to discover SaaS applications, which appear in an inbox for review. It also says LeanIX can discover SAP systems and AI agents.",
+    "url": "https://learning.sap.com/courses/mastering-advanced-sap-leanix-knowledge-for-enterprise-architecture-success/understanding-discovery-capabilities-and-integrations_efa3a131-de57-4a60-8836-e8e117fb57f5",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "Ardoq says its AI agents bring in data from documents, contracts and existing sources, and monitor for risks, gaps and stale data.",
+    "url": "https://www.ardoq.com/",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "Ardoq says its pricing is based on the number of applications managed and that all plans include unlimited users.",
+    "url": "https://www.ardoq.com/plans",
+    "read_on": "2026-12-31"
+   }
+  ],
+  "title": "What is an alternative to LeanIX and Ardoq that shows the source of every fact? | Arithim",
+  "sub": "One record of your applications, owners, costs, data and integrations, kept by agents that read the systems where those facts already sit.",
+  "send_h": "What would you connect?",
+  "send": [
+   [
+    "Your identity provider",
+    "Read only, to see which applications people sign in to."
+   ],
+   [
+    "Your finance ledger and contracts",
+    "To see what you pay for, to whom and until when."
+   ],
+   [
+    "Your cloud accounts and service desk",
+    "To see what is running and what people report against it."
+   ],
+   [
+    "Your current list",
+    "A spreadsheet or an export from the tool you have now, as a starting point."
+   ]
+  ],
+  "know_h": "What will it not do?",
+  "know": [
+   "It sees only the systems you connect. Software used on a personal account and paid for privately may stay hidden.",
+   "A source can be wrong. Estate would show where a fact came from and when it was read, and it could not promise that the ledger was right.",
+   "Some facts are judgements, such as how critical an application is. Those would still come from a named person.",
+   "It would only read your systems. It would not cancel a contract, remove a user or change a setting.",
+   "It does not certify that you comply with any law or standard."
+  ],
+  "status": "Not built yet",
+  "status_note": "Not built yet. Arithim builds this with the first customers who ask for it, and nobody can buy it today.",
+  "wildcard": false,
+  "card_price": "Expected price: from £18,000 a year"
+ },
+ {
+  "slug": "project-office",
+  "family": "Enterprise software",
+  "name": "Project Office",
+  "label": "project-office",
+  "area": "United Kingdom",
+  "h1": "What PMO software shows which projects change which systems?",
+  "description": "A project register where every project names the applications and data it will change, so clashes show up before two teams reach the same system.",
+  "eyebrow": "PROJECT OFFICE · FOR PMO AND PORTFOLIO LEADS",
+  "definition": "A project register with gates, business cases, risks and benefits, where every project is tied to the applications and data it will change.",
+  "answer": "Look for software that holds projects and applications on one record and asks each project to name the systems it will change. Without that link, a clash depends on somebody remembering. Project Office would ask for it at the first gate, show every project heading for the same system, and draft status reports from what the record says.",
+  "price": "Expected price: from £24,000 a year",
+  "cta": "Ask for this product",
+  "who_h": "Who is it for?",
+  "who": [
+   [
+    "Heads of PMO",
+    "You chase status every month and find out about clashes from the project managers involved."
+   ],
+   [
+    "Portfolio managers",
+    "You need to know what can start, with the people you have, before you agree another date."
+   ],
+   [
+    "IT directors",
+    "Three projects want the same finance system in the same quarter and you hear about it in week ten."
+   ]
+  ],
+  "needs_h": "What would you put in?",
+  "inputs": [
+   [
+    "Your projects",
+    "The list you keep now, with owners, dates and budgets, in whatever state it is in."
+   ],
+   [
+    "Your gates",
+    "The stages a project passes through and who decides at each one."
+   ],
+   [
+    "Your systems",
+    "A list of applications. If you used [Estate](product-estate.html), the two would share one record."
+   ]
+  ],
+  "gets_h": "What would you get?",
+  "gets_lead": "One place for the project office, and one page for the people who approve the spending.",
+  "gets": [
+   [
+    "The project register",
+    "Each project with its gate, business case, risks and dependencies."
+   ],
+   [
+    "Links to systems",
+    "The applications and data each project adds, changes or retires."
+   ],
+   [
+    "Clashes and capacity",
+    "Projects that touch the same system in the same period, and teams that are promised twice."
+   ],
+   [
+    "Draft status reports",
+    "Written from the record, then corrected by the project manager. Both versions are kept."
+   ],
+   [
+    "Benefits after go-live",
+    "What the business case promised, what was measured later and who confirmed it."
+   ]
+  ],
+  "steps_h": "How would it work?",
+  "steps": [
+   [
+    "Load the current portfolio",
+    "We would bring in your list and show you the gaps."
+   ],
+   [
+    "Name the systems",
+    "Each project manager picks the applications their project will change."
+   ],
+   [
+    "Run one reporting cycle",
+    "You compare the drafted reports with the ones your team would have written."
+   ]
+  ],
+  "limits_h": "What will it not do?",
+  "limits": [
+   "It shows a clash only when both projects have named the system. A project that leaves one out will be missed until somebody corrects it.",
+   "It does not replace the tool your teams plan their daily work in.",
+   "A drafted report can be wrong. The project manager stays responsible for what is sent.",
+   "It shows where people are over-promised and does not decide which project should wait.",
+   "Benefits can be measured only where somebody agreed a measure before the project started."
+  ],
+  "sample": {
+   "caption": "Clashes in the Harrowmere Group portfolio, April to June 2027",
+   "columns": [
+    "System",
+    "Projects changing it",
+    "When",
+    "What the record shows",
+    "Who decides"
+   ],
+   "rows": [
+    [
+     "Finance ledger",
+     "Supplier portal, Year-end close",
+     "May 2027",
+     "Both plan a release in the same week",
+     "Finance director"
+    ],
+    [
+     "Customer database",
+     "Contact centre move, Consent clean-up",
+     "April to June 2027",
+     "One renames fields the other reads",
+     "Data owner"
+    ],
+    [
+     "Marlwick Planner",
+     "Depot scheduling",
+     "June 2027",
+     "The contract ends before go-live",
+     "Head of operations"
+    ],
+    [
+     "Integration team",
+     "Four projects",
+     "May 2027",
+     "Six people needed, four available",
+     "Portfolio board"
+    ]
+   ],
+   "note": "Sample data. The company, projects, systems and figures are invented."
+  },
+  "faq": [
+   [
+    "Do existing tools link projects to systems?",
+    "Some do. Planview, for example, says its enterprise architecture product shows how a change affects applications, capabilities and infrastructure as well as programmes and projects. Project Office would make naming the systems a condition of the first gate, and draft the status report from the same record. If you own a tool that can do this, it may be worth switching that part on first."
+   ],
+   [
+    "Would our project managers have to enter everything twice?",
+    "We would try to avoid it. We would like to read dates and progress from the tool your teams use now. Which tools we could read would be settled with the first customers."
+   ],
+   [
+    "How would the draft reports be written?",
+    "A model would write them from dates, risks, decisions and spending in the record. Each statement would point to its entry, and nothing would be sent until the project manager had corrected it."
+   ],
+   [
+    "Would we need Estate as well?",
+    "No. A list of applications would be enough to start. With [Estate](product-estate.html), the list would be kept up to date from your own systems."
+   ],
+   [
+    "Has Arithim built anything like this?",
+    "Arithim has no finished product of this kind. Its founder has built a system inside a large organisation that held projects and applications on one record, and has worked in investment governance. Project Office would be written from scratch."
+   ]
+  ],
+  "form_question": "How many projects do you run at once, and when did two of them last collide?",
+  "cta_h": "Would you use Project Office?",
+  "cta_p": "Tell us how you find out today that two projects are about to change the same system.",
+  "related": [],
+  "service_type": "Project portfolio management software",
+  "audience_type": "Heads of PMO, portfolio managers and IT directors",
+  "audience": "For PMO and portfolio leads",
+  "card_summary": "See which projects are heading for the same system.",
+  "data_note": "Would hold what your project managers enter and what we can read from the tools you connect. It would be built on the registers in HQ, the system Arithim uses to run its own agents, and on the record behind Estate, which is also not built yet.",
+  "sources": [
+   {
+    "claim": "Planview says its enterprise architecture product gives a picture of how a change affects applications, capabilities and infrastructure, as well as programmes, products and projects.",
+    "url": "https://www.planview.com/products-solutions/products/enterprise-architecture/",
+    "read_on": "2026-12-31"
+   }
+  ],
+  "title": "What PMO software shows which projects change which systems? | Arithim",
+  "sub": "A project register with gates, business cases, risks and benefits, where every project is tied to the applications and data it will change.",
+  "send_h": "What would you put in?",
+  "send": [
+   [
+    "Your projects",
+    "The list you keep now, with owners, dates and budgets, in whatever state it is in."
+   ],
+   [
+    "Your gates",
+    "The stages a project passes through and who decides at each one."
+   ],
+   [
+    "Your systems",
+    "A list of applications. If you used [Estate](product-estate.html), the two would share one record."
+   ]
+  ],
+  "know_h": "What will it not do?",
+  "know": [
+   "It shows a clash only when both projects have named the system. A project that leaves one out will be missed until somebody corrects it.",
+   "It does not replace the tool your teams plan their daily work in.",
+   "A drafted report can be wrong. The project manager stays responsible for what is sent.",
+   "It shows where people are over-promised and does not decide which project should wait.",
+   "Benefits can be measured only where somebody agreed a measure before the project started."
+  ],
+  "status": "Not built yet",
+  "status_note": "Not built yet. Arithim builds this with the first customers who ask for it, and nobody can buy it today.",
+  "wildcard": false,
+  "card_price": "Expected price: from £24,000 a year"
+ },
+ {
+  "slug": "bid-desk",
+  "family": "Enterprise software",
+  "name": "Bid Desk",
+  "label": "bid-desk",
+  "area": "United Kingdom",
+  "h1": "How do we decide which tenders to bid for?",
+  "description": "Tenders from the sources you follow, scored against your own criteria, with the case for and against each one ready for the bid or no-bid meeting.",
+  "eyebrow": "BID DESK · FOR BID DIRECTORS AND BID LEADS",
+  "definition": "One list of the opportunities you follow, each scored against your own rules, with a pack for the meeting that decides whether to bid.",
+  "answer": "Score each tender against the same rules before anyone starts writing. Check the sector, the value, your history with the client, the people you have free and the margin. Write down the case for and against, decide in one meeting and record why. Bid Desk would collect the tenders, score them and prepare that pack.",
+  "price": "Expected price: from £15,000 a year",
+  "cta": "Ask for this product",
+  "who_h": "Who is it for?",
+  "who": [
+   [
+    "Bid directors",
+    "Your team writes more bids than it should, and the decision to start is often made by whoever saw the notice first."
+   ],
+   [
+    "Bid leads at contractors",
+    "You follow several portals and frameworks and need one list with one set of rules."
+   ],
+   [
+    "Partners in professional services firms",
+    "You want the reasons for a no-bid on file when a client asks about it later."
+   ]
+  ],
+  "needs_h": "What would you put in?",
+  "inputs": [
+   [
+    "Your criteria",
+    "What you look for, what rules a tender out and how much each point counts."
+   ],
+   [
+    "Your sources",
+    "The portals and frameworks you follow, and any opportunities your own people bring in."
+   ],
+   [
+    "Your record",
+    "Past bids with the result, the value and the client, as far back as you have them."
+   ],
+   [
+    "Your capacity",
+    "Who can write, who can deliver and when they are free."
+   ]
+  ],
+  "gets_h": "What would you get?",
+  "gets_lead": "A web application for the bid team and a short pack for each decision meeting.",
+  "gets": [
+   [
+    "One list",
+    "Opportunities from the sources you follow, with duplicates joined and deadlines shown."
+   ],
+   [
+    "A score with reasons",
+    "Each point traced to your rule and to the line in the notice that triggered it."
+   ],
+   [
+    "A bid or no-bid pack",
+    "The case for, the case against, what is unknown and what the bid would cost you in days."
+   ],
+   [
+    "The pipeline",
+    "What you are writing, what you are waiting on and what was decided, with the reason."
+   ],
+   [
+    "A check on your scoring",
+    "Whether the tenders you scored highly are the ones you went on to win."
+   ]
+  ],
+  "steps_h": "How would it work?",
+  "steps": [
+   [
+    "Write down your rules",
+    "We would turn the way you decide now into a list you can argue with."
+   ],
+   [
+    "Score last year",
+    "Your past bids are scored first, so you can see where the rules would have been wrong."
+   ],
+   [
+    "Use it in one meeting",
+    "The next bid meeting works from the pack, and we change what did not help."
+   ]
+  ],
+  "limits_h": "What will it not do?",
+  "limits": [
+   "It does not write or submit the bid.",
+   "A score says how well a tender fits your rules. It is not the chance of winning.",
+   "Some portals need a login or do not allow automated reading. We would check each of yours and list the ones that need a person.",
+   "With only a few past bids, wins and losses say little about your scoring, and the page would tell you so.",
+   "Read the official documents before you decide, because terms and deadlines change."
+  ],
+  "sample": {
+   "caption": "Pack for the bid meeting at Aldersey Civil Works, 18 January 2027",
+   "columns": [
+    "Opportunity",
+    "Value",
+    "Score",
+    "For",
+    "Against",
+    "Suggested"
+   ],
+   "rows": [
+    [
+     "Flood wall repairs, Harrowmere Council",
+     "£2.4 million",
+     "34 of 40",
+     "Two similar jobs delivered for this client",
+     "Site manager free only from June",
+     "Bid"
+    ],
+    [
+     "Depot resurfacing, Carrowby Transport",
+     "£650,000",
+     "22 of 40",
+     "Close to the yard",
+     "Margin below your 8% floor",
+     "No bid"
+    ],
+    [
+     "Footbridge design and build, Thornwick Trust",
+     "£1.1 million",
+     "27 of 40",
+     "Few firms hold the accreditation",
+     "No history with this client",
+     "Discuss"
+    ],
+    [
+     "School car parks framework, Larkmere Schools",
+     "Not published",
+     "Not scored",
+     "Four-year term",
+     "Value and volume unknown",
+     "Ask the buyer"
+    ]
+   ],
+   "note": "Sample data. The companies, buyers, scores and figures are invented."
+  },
+  "faq": [
+   [
+    "What should a bid or no-bid decision include?",
+    "The reasons on both sides, what is still unknown, the cost of writing the bid and a named person who decided. Bid Desk would keep those four together, so you can go back to them when the result arrives."
+   ],
+   [
+    "Can we see public work before the tender comes out?",
+    "Sometimes. Under the Procurement Act 2023, a contracting authority that expects to pay more than £100 million under its contracts in the coming financial year must publish a pipeline notice. It lists planned contracts worth more than £2 million over 18 months, and some bodies are exempt. Bid Desk would read those notices too."
+   ],
+   [
+    "How is this different from Find Me A Tender?",
+    "[Find Me A Tender](product-find-me-a-tender.html) is planned for small companies and would send up to three notices a morning. Bid Desk is for a bid team, with your own scoring, a decision pack and a pipeline. Neither is built yet."
+   ],
+   [
+    "Would our bid history be used for other customers?",
+    "No. Your criteria, results and prices would be used for your scoring and nobody else's."
+   ],
+   [
+    "What would it be built from?",
+    "Find Me A Job, our live service for people looking for work. It reads each advert once, removes those that break a person's rules and has a model judge the rest. The scoring, the pack and the pipeline would be new work."
+   ]
+  ],
+  "form_question": "How many tenders do you consider in a month, and who decides which ones to bid for?",
+  "cta_h": "Would you use Bid Desk?",
+  "cta_p": "Tell us about a bid you wish you had turned down, and what you knew at the time.",
+  "related": [],
+  "service_type": "Tender qualification and bid pipeline software",
+  "audience_type": "Bid directors and bid leads at contractors and professional services firms",
+  "audience": "For bid directors and bid leads",
+  "card_summary": "Score every tender against your own rules before anyone starts writing.",
+  "data_note": "Would read published notices, the sources you follow where their terms allow it, and the bid history you provide. The matching method comes from Find Me A Job.",
+  "sources": [
+   {
+    "claim": "A contracting authority that considers it will pay more than £100 million under relevant contracts in the coming financial year must publish a pipeline notice covering planned public contracts worth more than £2 million. The reporting period is 18 months.",
+    "url": "https://www.legislation.gov.uk/ukpga/2023/54/section/93",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "Government guidance says private utilities and transferred Northern Ireland authorities are not required to publish a pipeline notice.",
+    "url": "https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-pipeline-notice-html",
+    "read_on": "2026-12-31"
+   }
+  ],
+  "title": "How do we decide which tenders to bid for? | Arithim",
+  "sub": "One list of the opportunities you follow, each scored against your own rules, with a pack for the meeting that decides whether to bid.",
+  "send_h": "What would you put in?",
+  "send": [
+   [
+    "Your criteria",
+    "What you look for, what rules a tender out and how much each point counts."
+   ],
+   [
+    "Your sources",
+    "The portals and frameworks you follow, and any opportunities your own people bring in."
+   ],
+   [
+    "Your record",
+    "Past bids with the result, the value and the client, as far back as you have them."
+   ],
+   [
+    "Your capacity",
+    "Who can write, who can deliver and when they are free."
+   ]
+  ],
+  "know_h": "What will it not do?",
+  "know": [
+   "It does not write or submit the bid.",
+   "A score says how well a tender fits your rules. It is not the chance of winning.",
+   "Some portals need a login or do not allow automated reading. We would check each of yours and list the ones that need a person.",
+   "With only a few past bids, wins and losses say little about your scoring, and the page would tell you so.",
+   "Read the official documents before you decide, because terms and deadlines change."
+  ],
+  "status": "Not built yet",
+  "status_note": "Not built yet. Arithim builds this with the first customers who ask for it, and nobody can buy it today.",
+  "wildcard": false,
+  "card_price": "Expected price: from £15,000 a year"
+ },
+ {
+  "slug": "approval-desk",
+  "family": "Enterprise software",
+  "name": "Approval Desk",
+  "label": "approval-desk",
+  "area": "United Kingdom",
+  "h1": "How do we approve new software and AI tools quickly without losing control?",
+  "description": "One place for staff to ask for a tool. The checks run first, the right people decide, and the decision is kept with its reasons and an end date.",
+  "eyebrow": "APPROVAL DESK · FOR IT, SECURITY AND DATA PROTECTION LEADS",
+  "definition": "One place where staff ask for software, the checks are done before a person looks, and every decision is kept with its reasons.",
+  "answer": "Take every request through one form and do the checking before it reaches an approver. Look at the security and data terms, whether you already own something that does the job, the fit with your systems and the cost. Then send it only to the people whose decision it is. Approval Desk would run those checks and record the decision.",
+  "price": "Expected price: from £9,000 a year",
+  "cta": "Ask for this product",
+  "who_h": "Who is it for?",
+  "who": [
+   [
+    "IT directors",
+    "Requests arrive by email, chat and corridor, and people buy the tool while they wait."
+   ],
+   [
+    "Security leads",
+    "You are asked to approve a product on the day somebody wants to use it."
+   ],
+   [
+    "Data protection officers",
+    "You need to see which tools hold personal data, and who agreed to it."
+   ]
+  ],
+  "needs_h": "What would you put in?",
+  "inputs": [
+   [
+    "Your rules",
+    "What needs a decision, who makes it and what can never be approved."
+   ],
+   [
+    "What you already own",
+    "A list of your software, so a request can be answered with something you have."
+   ],
+   [
+    "Each request",
+    "The tool, the plan, what it is for and what data would go into it, asked in a few questions."
+   ]
+  ],
+  "gets_h": "What would you get?",
+  "gets_lead": "A form for staff, a short brief for approvers and a register for everyone.",
+  "gets": [
+   [
+    "One place to ask",
+    "Staff see where their request is and who has it."
+   ],
+   [
+    "Checks done first",
+    "The vendor's published security and data terms, fit with your architecture, overlap with what you own, and cost."
+   ],
+   [
+    "The right approvers",
+    "A request goes to the people your rules name, at the same time where they do not depend on each other."
+   ],
+   [
+    "A decision with reasons",
+    "Who decided, when, on what evidence and with which conditions."
+   ],
+   [
+    "A register",
+    "What is approved, for whom and until when, with a reminder before each approval runs out."
+   ]
+  ],
+  "steps_h": "How would it work?",
+  "steps": [
+   [
+    "Agree the rules",
+    "We would write down who decides what, starting from how you do it now."
+   ],
+   [
+    "Run old requests through it",
+    "Ten past requests would show whether the checks find what your reviewers found."
+   ],
+   [
+    "Open it to one team",
+    "You watch how long decisions take before everyone uses it."
+   ]
+  ],
+  "limits_h": "What will it not do?",
+  "limits": [
+   "It does not approve anything by itself. A named person makes each decision.",
+   "It cannot stop somebody buying a tool on a card or signing up with a personal account.",
+   "The checks read what a vendor publishes. They are not a security test, and a vendor's statement can be out of date.",
+   "It does not replace a data protection impact assessment or legal advice. It would show the approver where one may be needed."
+  ],
+  "sample": {
+   "caption": "Request from the marketing team at Harrowmere Group: Quillmere Notes, team plan, 14 people",
+   "columns": [
+    "Check",
+    "What was found",
+    "Source",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Do we own something similar?",
+     "Marlwick Workspace has a notes feature, 40 seats unused",
+     "Software register, 14 January 2027",
+     "Offer this first"
+    ],
+    [
+     "Does it train on our data?",
+     "Terms say no for team plans",
+     "Vendor terms, 14 January 2027",
+     "Pass"
+    ],
+    [
+     "Where is data hosted?",
+     "No country named",
+     "Vendor privacy notice, 14 January 2027",
+     "Ask the vendor"
+    ],
+    [
+     "Does it use our sign-in?",
+     "Only on the enterprise plan",
+     "Vendor plan page, 14 January 2027",
+     "Fails your rule"
+    ],
+    [
+     "What would it cost?",
+     "£2,016 a year",
+     "Vendor plan page, 14 January 2027",
+     "Within team budget"
+    ]
+   ],
+   "note": "Sample data. The company, the products and the figures are invented."
+  },
+  "faq": [
+   [
+    "Which checks should a new tool go through?",
+    "At least four: what happens to your data, whether you already own something that does the job, whether it fits the systems you run, and what it costs. The depth can vary. A diagram tool with no personal data needs less than a tool that reads customer emails."
+   ],
+   [
+    "Do we need a contract with the vendor?",
+    "If the vendor handles personal data on your behalf, the ICO says there must be a written contract that binds it. Approval Desk would show whether the vendor publishes a data processing agreement. Whether its terms are good enough is for you and your adviser."
+   ],
+   [
+    "When does a request need a data protection impact assessment?",
+    "The ICO says you must do one where the processing is likely to result in a high risk to people. Approval Desk would ask questions that help your data protection lead spot those requests. It would not make that judgement."
+   ],
+   [
+    "Can I have the check on one tool without the system?",
+    "That is the idea behind the [AI vendor check](product-ai-vendor-check.html), a single report on one AI tool. It is not built yet either."
+   ],
+   [
+    "Has Arithim built anything like this?",
+    "Arithim has no finished product of this kind. Its founder designed and built an approval process for applications and vendors inside a large organisation, with IT, security, legal and commercial sign-off. Approval Desk would be written from scratch."
+   ]
+  ],
+  "form_question": "How many requests for new tools do you get in a month, and where do they get stuck?",
+  "cta_h": "Would you use Approval Desk?",
+  "cta_p": "Tell us how long the last request took and what it was waiting for.",
+  "related": [],
+  "service_type": "Software and AI tool approval workflow",
+  "audience_type": "IT directors, security leads and data protection officers",
+  "audience": "For IT, security and data protection leads",
+  "card_summary": "The checks are done before the approver opens the request.",
+  "data_note": "Would read what vendors publish, the rules you set and your own software list. It would use the same approach as our energy product Site Finder, which compares a claim with a source and records the date. For AI agents once they are running, see the [Agent register](product-agent-register.html), which is also not built yet.",
+  "sources": [
+   {
+    "claim": "The ICO says that every time a controller uses a processor to process personal data, there must be a written contract that binds the processor. The guidance is marked as under review following the Data (Use and Access) Act.",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "The ICO says a data protection impact assessment is required where processing is likely to result in a high risk to the rights and freedoms of individuals. The guidance is marked as under review following the Data (Use and Access) Act.",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia/",
+    "read_on": "2026-12-31"
+   }
+  ],
+  "title": "How do we approve new software and AI tools quickly without losing control? | Arithim",
+  "sub": "One place where staff ask for software, the checks are done before a person looks, and every decision is kept with its reasons.",
+  "send_h": "What would you put in?",
+  "send": [
+   [
+    "Your rules",
+    "What needs a decision, who makes it and what can never be approved."
+   ],
+   [
+    "What you already own",
+    "A list of your software, so a request can be answered with something you have."
+   ],
+   [
+    "Each request",
+    "The tool, the plan, what it is for and what data would go into it, asked in a few questions."
+   ]
+  ],
+  "know_h": "What will it not do?",
+  "know": [
+   "It does not approve anything by itself. A named person makes each decision.",
+   "It cannot stop somebody buying a tool on a card or signing up with a personal account.",
+   "The checks read what a vendor publishes. They are not a security test, and a vendor's statement can be out of date.",
+   "It does not replace a data protection impact assessment or legal advice. It would show the approver where one may be needed."
+  ],
+  "status": "Not built yet",
+  "status_note": "Not built yet. Arithim builds this with the first customers who ask for it, and nobody can buy it today.",
+  "wildcard": false,
+  "card_price": "Expected price: from £9,000 a year"
+ },
+ {
+  "slug": "service-desk-review",
+  "family": "Enterprise software",
+  "name": "Service desk review",
+  "label": "service-desk-review",
+  "area": "United Kingdom",
+  "h1": "Why is our IT service desk slow?",
+  "description": "A fixed-price report from one ticket export: what is really in the queue, where tickets wait, how old the backlog is, and a plan for the next 90 days.",
+  "eyebrow": "SERVICE DESK REVIEW · FOR IT DIRECTORS AND SERVICE LEADS",
+  "definition": "A fixed-price report that reads one export of your tickets and shows what is in the queue, where it waits and what to change first.",
+  "answer": "Start by finding out what is in the queue. Count how many tickets are real faults, how many are requests and how many are automatic emails, because each needs a different route. Then measure how long tickets wait at each handoff and how old the backlog is. This review would do that from one export of your tickets.",
+  "price": "Expected price: £3,500, fixed",
+  "cta": "Ask for this review",
+  "who_h": "Who is it for?",
+  "who": [
+   [
+    "IT directors",
+    "People complain about the service desk, and the monthly report says the targets were met."
+   ],
+   [
+    "Heads of service delivery",
+    "You suspect the queue is full of work that should never have been an incident, and you want the count."
+   ]
+  ],
+  "needs_h": "What would you send?",
+  "inputs": [
+   [
+    "A ticket export",
+    "From ServiceNow, Jira Service Management or Freshservice, covering a period we agree with you."
+   ],
+   [
+    "The history of each ticket",
+    "When it changed hands and between which teams, if your tool can export it."
+   ],
+   [
+    "Your plan",
+    "The name of the plan you pay for and the features switched on, so we can compare the two."
+   ]
+  ],
+  "gets_h": "What would the report show?",
+  "gets_lead": "One report, written for the person who has to fix it.",
+  "gets": [
+   [
+    "What is in the queue",
+    "How many incidents are real faults, how many are requests and how many were sent by a machine."
+   ],
+   [
+    "Time lost at handoffs",
+    "How long tickets wait each time they move from one team to another."
+   ],
+   [
+    "The backlog by age",
+    "What is still open, how old it is and how much of it nobody has touched."
+   ],
+   [
+    "What you pay for and do not use",
+    "Features in your plan that show no sign of use."
+   ],
+   [
+    "A 90-day plan",
+    "What to change first, who would need to do it and which number should move."
+   ]
+  ],
+  "steps_h": "How would it work?",
+  "steps": [
+   [
+    "Sign the agreement",
+    "A data processing agreement comes first. Nothing is sent before it is signed."
+   ],
+   [
+    "Send the export",
+    "You ask us to remove names if you want that done, and we do it before the analysis."
+   ],
+   [
+    "Read the report together",
+    "We go through the findings with you, including the ones we are unsure of."
+   ]
+  ],
+  "limits_h": "What will it not tell you?",
+  "limits": [
+   "It reads tickets. It cannot see the calls and corridor conversations nobody logged.",
+   "Sorting tickets into faults and requests involves judgement. The report would give the rule used and the number it could not place.",
+   "If the export has no history of handoffs, the report cannot measure them. It would say so and tell you what to ask for.",
+   "It measures the process. It does not score or rank the people on the desk.",
+   "It is a single report. It does not change your settings or run your desk."
+  ],
+  "sample": {
+   "caption": "12,000 tickets logged as incidents at Harrowmere Group, July to December 2026",
+   "columns": [
+    "What the ticket was",
+    "Tickets",
+    "Share",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "A real fault",
+     "3,480",
+     "29%",
+     "Keep in the incident queue"
+    ],
+    [
+     "A request for something",
+     "5,040",
+     "42%",
+     "Move to a request form with its own route"
+    ],
+    [
+     "An automatic email",
+     "2,760",
+     "23%",
+     "Filter it, or send it to the team that owns the alert"
+    ],
+    [
+     "Could not be placed",
+     "720",
+     "6%",
+     "Read a sample with the desk"
+    ]
+   ],
+   "note": "Sample data. The company and the figures are invented and do not come from any real service desk."
+  },
+  "faq": [
+   [
+    "What is the difference between an incident and a request?",
+    "Atlassian describes an incident as an unplanned disruption to a service, and a service request as a formal request for something to be provided. A broken laptop is the first and a new laptop is the second. When both sit in one queue, your response times mix two different jobs."
+   ],
+   [
+    "How would you handle the personal data in our tickets?",
+    "There would be a data processing agreement before you send anything. We would remove names before the analysis if you ask us to, and delete the files after 30 days. Please do not send any ticket data with the form on this page."
+   ],
+   [
+    "Can our tool export what you need?",
+    "ServiceNow, Jira and Freshservice all document an export to CSV. The contents differ. Freshservice says a standard export has ticket fields only, without conversations or the fields inside a service request. Atlassian says Jira Cloud supports up to 10,000 work items in one CSV export. We would tell you which export to run."
+   ],
+   [
+    "Why is the price fixed?",
+    "The work is one export and one report, so you should know the cost before you start. If your data would need more than that, we would say so before you agreed to anything."
+   ],
+   [
+    "Would you try to sell us a new tool?",
+    "No. We do not sell a service desk tool. The plan would start with what you already pay for."
+   ]
+  ],
+  "form_question": "Which tool runs your service desk, and what do people complain about most?",
+  "cta_h": "Would you use a service desk review?",
+  "cta_p": "Tell us what your monthly report says and what your colleagues say. Please leave out any ticket data.",
+  "related": [],
+  "service_type": "IT service desk review",
+  "audience_type": "IT directors and heads of service delivery",
+  "audience": "For IT directors and heads of service",
+  "card_summary": "What is in your ticket queue, and where does it wait?",
+  "data_note": "Would read one ticket export and the plan details you give us. Ticket exports hold personal data: there would be a data processing agreement, names removed on request before analysis, and files deleted after 30 days. The method still has to be built and tested.",
+  "sources": [
+   {
+    "claim": "Atlassian describes a service request as a formal request from a user for something to be provided, and an incident as an unplanned disruption to a service.",
+    "url": "https://www.atlassian.com/itsm/service-request-management",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "ServiceNow documents a web address that exports all incidents to a comma-separated text file.",
+    "url": "https://www.servicenow.com/docs/r/zurich/platform-administration/table-administration-and-data-management/t_ExportDirectlyFromTheURL.html",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "Atlassian says work items can be exported from Jira Cloud to a CSV file. The article covers Jira and Jira Service Management.",
+    "url": "https://support.atlassian.com/jira/kb/how-to-export-issues-from-jira-cloud-in-csv-format/",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "Atlassian says a Jira Cloud CSV export supports up to 10,000 work items.",
+    "url": "https://support.atlassian.com/jira/kb/export-over-10-000-work-items-in-jira-cloud/",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "Freshservice says tickets can be exported in CSV or Excel format, and that standard exports leave out conversations, internal notes and service request item fields.",
+    "url": "https://support.freshservice.com/support/solutions/articles/50000006341-exporting-tickets",
+    "read_on": "2026-12-31"
+   },
+   {
+    "claim": "The ICO says that every time a controller uses a processor to process personal data, there must be a written contract that binds the processor. The guidance is marked as under review following the Data (Use and Access) Act.",
+    "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/when-is-a-contract-needed-and-why-is-it-important/",
+    "read_on": "2026-12-31"
+   }
+  ],
+  "title": "Why is our IT service desk slow? | Arithim",
+  "sub": "A fixed-price report that reads one export of your tickets and shows what is in the queue, where it waits and what to change first.",
+  "send_h": "What would you send?",
+  "send": [
+   [
+    "A ticket export",
+    "From ServiceNow, Jira Service Management or Freshservice, covering a period we agree with you."
+   ],
+   [
+    "The history of each ticket",
+    "When it changed hands and between which teams, if your tool can export it."
+   ],
+   [
+    "Your plan",
+    "The name of the plan you pay for and the features switched on, so we can compare the two."
+   ]
+  ],
+  "know_h": "What will it not tell you?",
+  "know": [
+   "It reads tickets. It cannot see the calls and corridor conversations nobody logged.",
+   "Sorting tickets into faults and requests involves judgement. The report would give the rule used and the number it could not place.",
+   "If the export has no history of handoffs, the report cannot measure them. It would say so and tell you what to ask for.",
+   "It measures the process. It does not score or rank the people on the desk.",
+   "It is a single report. It does not change your settings or run your desk."
+  ],
+  "status": "Not built yet",
+  "status_note": "Not built yet. Arithim builds this with the first customers who ask for it, and nobody can buy it today.",
+  "wildcard": true,
+  "card_price": "Expected price: £3,500, fixed"
  }
 ]
