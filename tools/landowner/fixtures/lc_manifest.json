@@ -1,0 +1,27 @@
+{
+ "v": 3,
+ "ver": "fixture",
+ "asAt": "2026-12-20",
+ "origin": [
+  49,
+  -9
+ ],
+ "tile": [
+  0.5,
+  1
+ ],
+ "tiles": [
+  "9_7",
+  "13_5",
+  "4_5"
+ ],
+ "radiusKm": 5,
+ "assumed": {
+  "solarMw": 30,
+  "bessMw": 50,
+  "windMw": 20
+ },
+ "credits": [
+  "Test fixture. Not real data."
+ ]
+}

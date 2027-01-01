@@ -23,6 +23,10 @@ the same for every product and live here and in site.css. Each entry in content/
   nature                       {scene, title, desc}: the dotted nature scene drawn beside the hero text (assets/dotscene.js).
                                scene names one of the scenes in that file; title and desc are its text alternative
   globe                        optional {eyebrow, heading, text, alt}: adds the dotted-globe section under the hero (tools/globe.py)
+  preview                      optional {payment_link, without_link}: a postcode box in the hero with the free land check under it
+                               (landowner-check.js), in place of the order button. payment_link is the Stripe Payment Link; while it
+                               is empty the pay button opens the order email and without_link {status_note, steps, faq} replaces the
+                               card payment wording
 
 A larger product (a "full" page) adds any of these, and the page then reads in the order below. Every part is optional except where noted.
   usecases_h, usecases_lead, usecases
@@ -82,6 +86,7 @@ def plain(text: str) -> str:
 DOTSCENE_VERSION = "1"
 FANIM_VERSION = "3"
 HEROVIDEO_VERSION = "1"
+LANDOWNER_VERSION = "7"
 
 
 def ld(obj):
@@ -150,13 +155,36 @@ def order_mailto(o: dict) -> str:
     lines = [first, "", "What we need:" if quote_only else "Order details:"] + [f"- {n}" for n in o["needs"]] + ["", "My details:"] + [f"- {d}" for d in details]
     subject = f"{o['product']} {'quote' if quote_only else 'order'}"
     body = "\r\n".join(lines) + "\r\n"
-    return f"mailto:{ORDER_EMAIL}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
+    return f"mailto:{o.get('email', ORDER_EMAIL)}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
+
+
+def preview_block(pv: dict, mail: str, price_html: str) -> str:
+    """The postcode box, the price beside it and the empty live region the result is written into."""
+    return (f'<form class="ah-lc-form" id="free-check" data-lc-form data-pay-link="{e(pv.get("payment_link", ""), quote=True)}" data-mail="{e(mail, quote=True)}">'
+            f'<label for="lc-postcode">Your postcode, for a free check of the land</label>'
+            f'<div class="ah-actions ah-lc-row"><input id="lc-postcode" class="ah-lc-input" type="text" autocomplete="postal-code" autocapitalize="characters" spellcheck="false" maxlength="10" required>'
+            f'<button type="submit" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Check my land</span></button>{price_html}</div>'
+            f'<p class="as-note">No sign-up. Your postcode goes to postcodes.io to find its location. <a class="tsg-link" href="privacy.html">Privacy policy</a></p></form>'
+            f'<noscript><p class="as-note">The free check needs JavaScript. Email <a class="tsg-link" href="mailto:hello@arithim.com">hello@arithim.com</a>.</p></noscript>'
+            f'<div id="lc-result" class="ah-lc-result" aria-live="polite"></div>')
+
+
+def without_payment_link(p: dict) -> dict:
+    """Until the Stripe link is set, the page must not tell anyone they will pay by card."""
+    pv = p.get("preview")
+    if not pv or pv.get("payment_link"):
+        return p
+    other = pv["without_link"]
+    faq = [[q, other["faq"].get(q, a)] for q, a in p["faq"]]
+    return {**p, "status_note": other["status_note"], "steps": other["steps"], "faq": faq}
 
 
 def render(p: dict, products: list[dict]) -> str:
+    p = without_payment_link(p)
     url = f"{SITE}/product-{p['slug']}.html"
     contact = order_mailto(p["order"]) if p.get("order") else f"contact.html?product={p['slug']}"
     cta = p["cta"]
+    pv = p.get("preview")
     service = {"@context": "https://schema.org", "@type": "Service", "name": p["name"], "serviceType": p["service_type"], "url": url, "description": p["description"],
                "provider": {"@type": "Organization", "name": "Arithim Ltd", "url": f"{SITE}/"}, "areaServed": {"@type": "Place" if p.get("area") == "Worldwide" else "Country", "name": p.get("area", "United Kingdom")},
                "audience": {"@type": "Audience", "audienceType": p["audience_type"]}}
@@ -167,7 +195,7 @@ def render(p: dict, products: list[dict]) -> str:
     price = p.get("price")
     price_html = f'<p class="ah-price"><strong>{e(price["line"])}</strong> <span>{e(price["note"])}</span></p>' if price else ""
     if price:
-        service["offers"] = {"@type": "Offer", "priceCurrency": "GBP", "price": price["amount"], "description": price["line"] + ". " + price["note"], "url": url}
+        service["offers"] = {"@type": "Offer", "priceCurrency": "GBP", "price": price["amount"], "description": price["line"].rstrip(".") + ". " + price["note"], "url": url}
     n = p.get("nature")
     nature_html = (f'</div><figure class="ah-nature"><canvas class="ah-nature-cv" data-dotscene="{e(n["scene"])}" role="img" aria-label="{e(n["title"] + ". " + n["desc"], quote=True)}">{e(n["desc"])}</canvas>'
                    f'</figure>' if n else "")
@@ -230,6 +258,16 @@ def render(p: dict, products: list[dict]) -> str:
             section("know", "GOOD TO KNOW", p["know_h"], f'<ul class="as-list">{know}</ul>'),
         ]
     page_js = (f'<script src="/assets/fanim.js?v={FANIM_VERSION}" defer></script>' if full else "") + (f'<script src="/assets/herovideo.js?v={HEROVIDEO_VERSION}" defer></script>' if p.get("video") else "")
+    if pv:
+        hero = preview_block(pv, contact, price_html)
+        hero_foot = f'<p class="as-note">{e(p["status_note"])}</p>'
+        cta_button = BTN.format(href="#free-check", label="Run the free check →")
+        preview_js = f'<script type="module" src="/landowner-check.js?v={LANDOWNER_VERSION}"></script>\n'
+    else:
+        hero = f'<div class="ah-actions">{BTN.format(href=contact, label=e(cta) + " →")}<span class="pp-st">{e(p["status"])}</span></div>'
+        hero_foot = f'{price_html}<p class="as-note">{e(p["status_note"])}</p>'
+        cta_button = BTN.format(href=contact, label=e(cta) + " →")
+        preview_js = ""
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -270,8 +308,8 @@ def render(p: dict, products: list[dict]) -> str:
       {'<div class="ah-hero-copy">' if n else ''}<div class="ah-eyebrow-amber">{e(p['eyebrow'])}</div>
       <h1 id="pp-h1" class="tsg-hero-h ah-h1">{e(p['h1'])}</h1>
       <p class="as-def">{e(p['sub'])}</p>
-      <div class="ah-actions">{BTN.format(href=contact, label=e(cta) + " →")}<span class="pp-st">{e(p['status'])}</span></div>
-      <div class="ah-hero-foot">{price_html}<p class="as-note">{e(p['status_note'])}</p></div>{nature_html}
+      {hero}
+      <div class="ah-hero-foot">{hero_foot}</div>{nature_html}
     </div>
   </section>{nature_js}{contours_html}{page_js}
 
@@ -291,7 +329,7 @@ def render(p: dict, products: list[dict]) -> str:
     <div class="tsg-wrap ah-rel">
       <h2 id="contact-h">{e(p['cta_h'])}</h2>
       <p>{e(p['cta_p'])}</p>
-      {BTN.format(href=contact, label=e(cta) + " →")}
+      {cta_button}
       <p class="tsg-note ah-note-c">Prefer email? Write to <a class="tsg-link" href="mailto:hello@arithim.com">hello@arithim.com</a>.</p>
     </div>
   </section>
@@ -302,7 +340,7 @@ def render(p: dict, products: list[dict]) -> str:
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script>
+{preview_js}<script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {{
   componentDidMount() {{
     import('./arithim-fx.js?v=5').then((m) => {{ this._stop = m.initFx(document); }}).catch((e) => console.error('fx load failed', e));

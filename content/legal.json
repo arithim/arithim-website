@@ -7,7 +7,7 @@
    "title": "Privacy Policy | Arithim",
    "h1": "Privacy policy",
    "description": "What limited information Arithim Ltd collects through this website, and how we handle it.",
-   "updated": "28 OCTOBER 2026",
+   "updated": "27 DECEMBER 2026",
    "note": "Retention periods approved by Tarun on 28 October 2026 (enquiries 24 months, orders 6 years, ElevenLabs 30 days, call records 90 days). Tarun decided not to file or monitor provider data processing agreements; the policy links to each provider's published sub-processor list instead and makes no claim about model training. ICO fee and record of processing are Tarun's to-do items (via the chief of staff). Agentic legal review accepted for now.",
    "sections": [
     {
@@ -48,7 +48,17 @@
     {
      "h": "Reports, ordering and early access",
      "p": [
-      "If you ask about a report or a product, register interest in an early access product, or order a report by email, we use what you send to reply, to supply the report and to keep a record of the order. Reports are sold to businesses only. Order and invoice records are kept for six years after the end of the tax year, which is what the law requires for accounting and tax."
+      "If you ask about a report or a product, register interest in an early access product, or order a report by email, we use what you send to reply, to supply the report and to keep a record of the order. Reports are sold to businesses only. The one exception is a Landowner check paid by card, covered in the next section. Order and invoice records are kept for six years after the end of the tax year, which is what the law requires for accounting and tax."
+     ]
+    },
+    {
+     "id": "landowner-check",
+     "h": "Landowner check orders paid by card",
+     "p": [
+      "When you order a <a href=\"product-landowner-check.html\">Landowner check</a> by card we collect your email address, the postcode or grid reference, the developer's name, the technology and, if you send it, the text of the developer's letter. We use them to make and send your report.",
+      "Stripe takes the payment.",
+      "We keep the details of a card order for 24 months. This replaces the six years given under How long we keep it, except for the payment records we need for accounting and tax.",
+      "When you use the free check on the Landowner check page, your browser sends the postcode you type to postcodes.io to find its location. The free check asks for no account or email address, and we do not save the postcode."
      ]
     },
     {
@@ -80,7 +90,8 @@
      "h": "Who processes it for us",
      "p": [
       "ElevenLabs processes your voice and runs the voice conversation. Anthropic provides the AI model that writes the assistants' replies. Cloudflare hosts this site, provides Turnstile and Web Analytics, and stores the call records. Resend delivers the messages from our forms and the internal notification emails to our inbox. Each acts as a processor on our instructions, under its data processing terms. We do not sell this information and do not use it for marketing.",
-      "Each provider publishes the list of companies it uses to deliver its service: <a href=\"https://www.cloudflare.com/gdpr/subprocessors/\" rel=\"noopener\">Cloudflare sub-processors</a>, <a href=\"https://resend.com/legal/subprocessors\" rel=\"noopener\">Resend sub-processors</a>, <a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener\">Anthropic sub-processors</a> and <a href=\"https://compliance.elevenlabs.io/subprocessors\" rel=\"noopener\">ElevenLabs sub-processors</a>. Those lists change from time to time, and the provider is responsible for keeping its own up to date."
+      "Each provider publishes the list of companies it uses to deliver its service: <a href=\"https://www.cloudflare.com/gdpr/subprocessors/\" rel=\"noopener\">Cloudflare sub-processors</a>, <a href=\"https://resend.com/legal/subprocessors\" rel=\"noopener\">Resend sub-processors</a>, <a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener\">Anthropic sub-processors</a> and <a href=\"https://compliance.elevenlabs.io/subprocessors\" rel=\"noopener\">ElevenLabs sub-processors</a>. Those lists change from time to time, and the provider is responsible for keeping its own up to date.",
+      "Stripe takes card payments for the Landowner check and receives your email address and payment details."
      ]
     },
     {
@@ -123,7 +134,7 @@
    "title": "Legal Notice | Arithim",
    "h1": "Legal notice",
    "description": "Who runs this website, the terms for using it, and the limits of the information and data on it.",
-   "updated": "15 NOVEMBER 2026",
+   "updated": "27 DECEMBER 2026",
    "note": "VAT registration applied for (28 October 2026). Add the VAT number here once issued. A solicitor should review this notice and the terms of sale before reliance. The registered office address is published with Tarun's approval (28 October 2026). The slide licence section was added on 15 November 2026 at Tarun's request; a solicitor should review its wording.",
    "sections": [
     {
@@ -147,9 +158,9 @@
     {
      "h": "Products and data",
      "p": [
-      "Early access products are offered as they are, may contain faults and may change or be withdrawn. Planned products describe what we intend to offer, and a planned product may not be released. Nothing on this site is an offer you can accept. An agreement is made only when we confirm your order by email.",
+      "Early access products are offered as they are, may contain faults and may change or be withdrawn. Planned products describe what we intend to offer, and a planned product may not be released. Nothing on this site is an offer you can accept. An agreement is made only when we confirm your order by email. The one exception is a Landowner check paid by card, which our <a href=\"terms.html#landowner-check\">terms of sale</a> cover.",
       "Our reports, screens and data products are screening aids. They rest on published data as it stood on the date shown, and they are not a grid connection offer, a planning decision, a credit decision, an identity verification or an opinion on whether you meet a legal duty. Check anything important with the body that decides it, such as the network operator, the planning authority or Companies House.",
-      "We do not promise that the data is complete, current or free from error, and a report reflects the data on the date shown. Reports are for business use only, and not for making decisions about individuals' creditworthiness. They are supplied under our <a href=\"terms.html\">terms of sale</a>, which prevail over this notice if they conflict."
+      "We do not promise that the data is complete, current or free from error, and a report reflects the data on the date shown. Apart from a Landowner check paid by card, reports are for business use only, and not for making decisions about individuals' creditworthiness. They are supplied under our <a href=\"terms.html\">terms of sale</a>, which prevail over this notice if they conflict."
      ]
     },
     {
@@ -212,14 +223,24 @@
    "eyebrow": "TERMS",
    "title": "Terms of Sale for Reports and Data Products | Arithim",
    "h1": "Terms of sale",
-   "description": "The terms on which Arithim Ltd supplies reports, screens and data products to businesses.",
-   "updated": "28 OCTOBER 2026",
+   "description": "The terms on which Arithim Ltd supplies reports, screens and data products to businesses, and the Landowner check paid by card.",
+   "updated": "27 DECEMBER 2026",
    "note": "Solicitor review before first paid order. VAT registration applied for; prices are quoted excluding VAT, which is added where it applies.",
    "sections": [
     {
      "h": "Who these terms apply to",
      "p": [
-      "These terms apply when Arithim Ltd (company number 17209022, registered office 6 Dorchester Court, Greenlands Road, Staines-Upon-Thames, England, TW18 4LS) supplies a report, screen, subscription or data product to you. We sell to businesses only. By ordering you confirm that you are acting for a business and not as a consumer. If you are a consumer, do not order."
+      "These terms apply when Arithim Ltd (company number 17209022, registered office 6 Dorchester Court, Greenlands Road, Staines-Upon-Thames, England, TW18 4LS) supplies a report, screen, subscription or data product to you. We sell to businesses only. By ordering you confirm that you are acting for a business and not as a consumer. If you are a consumer, do not order. The one exception is a Landowner check paid by card, covered under Landowner check paid by card."
+     ]
+    },
+    {
+     "id": "landowner-check",
+     "h": "Landowner check paid by card",
+     "p": [
+      "You can order a <a href=\"product-landowner-check.html\">Landowner check</a> by paying by card on its page. A private landowner may order it as well as a business. Stripe takes the payment. The price is £195 and no VAT is added. We email the report by the end of the next working day.",
+      "The report is information from public records. It is not legal, financial or valuation advice.",
+      "If you ask within 14 days of paying, we refund the full price. If we cannot cover your location, we refund you without being asked. To ask for a refund, email <a href=\"mailto:hello@arithim.com\">hello@arithim.com</a>.",
+      "Where this section differs from the rest of these terms, this section applies to a Landowner check paid by card."
      ]
     },
     {
@@ -293,6 +314,45 @@
      "h": "Contact",
      "p": [
       "Questions about these terms can be sent to <a href=\"mailto:hello@arithim.com\">hello@arithim.com</a>."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "landowner-check-thank-you",
+   "label": "/landowner-check",
+   "eyebrow": "LANDOWNER CHECK",
+   "title": "When will my landowner check arrive? | Arithim",
+   "h1": "Thank you, we have your payment",
+   "description": "What happens after you pay for a landowner check.",
+   "noindex": true,
+   "back": [
+    "product-landowner-check.html",
+    "← BACK TO THE LANDOWNER CHECK"
+   ],
+   "sections": [
+    {
+     "h": "When will my report arrive?",
+     "p": [
+      "We will email your report by the end of the next working day."
+     ]
+    },
+    {
+     "h": "Can I send the developer's letter?",
+     "p": [
+      "Yes. Reply to your receipt and attach the letter, so we can look for pressure terms in it."
+     ]
+    },
+    {
+     "h": "Can I get a refund?",
+     "p": [
+      "Ask within 14 days of paying and we refund the full price. If we cannot cover your location, we refund you without being asked."
+     ]
+    },
+    {
+     "h": "How do I contact you?",
+     "p": [
+      "Email <a href=\"mailto:hello@arithim.com\">hello@arithim.com</a>."
      ]
     }
    ]

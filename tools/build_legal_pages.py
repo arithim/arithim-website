@@ -4,7 +4,8 @@
 A legal page is its text and nothing else. Each page in content/legal.json has a slug, a label (the word after
 /arithim in the header), an eyebrow, title, h1, description, an "updated" date, an optional "note" (written
 into the page as an HTML comment for the owner) and sections of {h, p: [paragraphs]}. Paragraphs are trusted
-HTML so they can hold a link. Run `python3 tools/build_legal_pages.py`, then `python3 tools/build_insights.py`
+HTML so they can hold a link. A page shown only after an action can set "noindex": true, drop "updated" and set
+"back": [href, text] for the footer link. Run `python3 tools/build_legal_pages.py`, then `python3 tools/build_insights.py`
 to stamp the shared head, header and footer. `--check` fails if a page is stale.
 """
 from __future__ import annotations
@@ -32,6 +33,9 @@ def render(p: dict) -> str:
         {"@type": "ListItem", "position": 1, "name": "Arithim", "item": f"{SITE}/"}, {"@type": "ListItem", "position": 2, "name": p["h1"], "item": url}]}
     secs = "".join(f'<div class="ah-doc-sec"' + (f' id="{e(s["id"])}"' if s.get("id") else "") + f'><h2>{e(s["h"])}</h2>' + "".join(f"<p>{x}</p>" for x in s["p"]) + "</div>\n    " for s in p["sections"])
     note = f"\n    <!-- {p['note']} -->" if p.get("note") else ""
+    robots = '<meta name="robots" content="noindex">\n' if p.get("noindex") else ""
+    dated = f'\n    <p class="ah-doc-date">LAST UPDATED · {e(p["updated"])}</p>' if p.get("updated") else ""
+    back_href, back_text = p.get("back", ["index.html", "← BACK TO HOME"])
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -39,7 +43,7 @@ def render(p: dict) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(p['title'])}</title>
 <meta name="description" content="{e(p['description'])}">
-<meta property="og:type" content="website">
+{robots}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Arithim">
 <meta property="og:title" content="{e(p['title'])}">
 <meta property="og:description" content="{e(p['description'])}">
@@ -67,14 +71,13 @@ def render(p: dict) -> str:
 <main id="main">
   <div class="r-gut ah-doc-hero">
     <div class="ah-doc-eyebrow">{e(p['eyebrow'])}</div>
-    <h1 class="r-f3 ah-doc-h1">{e(p['h1'])}</h1>
-    <p class="ah-doc-date">LAST UPDATED · {e(p['updated'])}</p>
+    <h1 class="r-f3 ah-doc-h1">{e(p['h1'])}</h1>{dated}
   </div>
   <div class="r-gut ah-doc-body">{note}
     {secs}</div>
 </main>
 
-<!-- partial:footer {{"back_href": "index.html", "back_text": "← BACK TO HOME"}} -->
+<!-- partial:footer {{"back_href": "{back_href}", "back_text": "{back_text}"}} -->
 <!-- /partial:footer -->
 
 </div>
