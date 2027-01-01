@@ -8,8 +8,13 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 const GB = ['England', 'Scotland', 'Wales'];
 // The paid report's labels (VERDICT_LABEL in the Site Finder's web/lib/journeys/types.ts), so the two agree.
 const VERDICT = { fine: 'Likely fine', look: 'Needs a closer look', problem: 'Likely a problem' };
-const HEADROOM = { lt5: 'less than 5 MW', '5to20': '5 to 20 MW', '20to50': '20 to 50 MW', gt50: 'more than 50 MW' };
-export const LEAVES_OUT = 'This check leaves out who the developer is, the reasons behind each verdict, the consent route, the terms in your letter, published rents and the sources.';
+const HEADROOM = { lt5: 'less than 5', '5to20': '5 to 20', '20to50': '20 to 50', gt50: 'more than 50' };
+// Said where the operator's file gives no unit, in the words the paid report uses.
+export const NO_UNIT = 'The operator\'s file gives no unit and we read it as MW.';
+// The preview files give one band, `none_published`, to three different cases, so the sentence names all three. Northern Powergrid's figure is published
+// and withheld (HEADROOM_WITHHELD_NOTE in the Site Finder).
+export const NO_FIGURE = 'We show no figure here. Either we hold no figure we can apply to this connection point, or it is a Northern Powergrid figure, which we are not printing while we check it, or the published figure did not count for a project of the size we assumed. The full report says which.';
+export const LEAVES_OUT = 'This check leaves out the search for the developer\'s name, the reasons behind each verdict, the consent route, the terms in your letter, published rents and the days we read each source.';
 export const MESSAGES = {
   outside: 'We cover England, Scotland and Wales.',
   notfound: 'We could not find that postcode.',
@@ -63,20 +68,20 @@ export function describe(p) {
   let headroom = 'Not assessed.';
   if (g) {
     const km = g.km < 0.1 ? 'Less than 0.1 km' : `About ${g.km} km`;
-    grid = `${km} from ${g.kv ? `a ${g.kv} kV substation` : 'the nearest grid point'}.`;
-    const when = formatDate(g.headroomDate);
-    headroom = (g.headroom === 'none_published' || !HEADROOM[g.headroom]
-      ? 'No generation headroom figure is published for this grid point'
-      : `The network operator publishes ${HEADROOM[g.headroom]} of generation headroom there`) + (when ? ` (published ${when}).` : '.');
+    grid = `${km} from your postcode, in a straight line, to ${g.kv ? `a ${g.kv} kV substation` : 'a grid point'}.`;
+    headroom = HEADROOM[g.headroom]
+      ? `The network operator publishes ${HEADROOM[g.headroom]} ${g.headroomUnit || 'MW'} of generation headroom there.${g.headroomUnit ? '' : ` ${NO_UNIT}`}`
+      : NO_FIGURE;
   }
   const n = p.nearby;
+  // The files count applications that are consented, applied for or being built, not operating ones (liveSchemes in the Site Finder).
   const others = !n ? 'Not assessed.'
-    : n.count === 0 ? `No live registered solar or battery schemes within ${n.radiusKm} km.`
-    : `${n.count} live registered solar or battery ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km.`;
+    : n.count === 0 ? `The register shows no scheme within ${n.radiusKm} km that is applied for, consented or being built.`
+    : `The register shows ${n.count} ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km ${n.count === 1 ? 'that is' : 'that are'} applied for, consented or being built.`;
   const a = p.assumed;
   return {
     rows: [
-      ['Nearest grid point', grid],
+      ['Grid point checked', grid],
       ['Published headroom', headroom],
       ['Other schemes nearby', others],
       ['Land for solar', (VERDICT[p.land.solar] || 'Not assessed') + '.'],
@@ -84,9 +89,13 @@ export function describe(p) {
       ['Land for wind', (VERDICT[p.land.wind] || 'Not assessed') + '.'],
     ],
     small: [
+      'The land verdicts and the choice of grid point are for one map cell of about 0.7 square km at the centre of your postcode, not for your field. Distances are in a straight line from the centre of your postcode.',
       `The land verdicts assume ${a.solarMw} MW of solar, a ${a.bessMw} MW battery and ${a.windMw} MW of wind.`,
-      `The grid point and headroom are those for a ${a.solarMw} MW solar farm. A battery or wind project may connect elsewhere.`,
-      `Data as at ${formatDate(p.asAt)}.`,
+      `The grid point and headroom are those for a ${a.solarMw} MW solar farm. A battery or wind project may connect elsewhere. It is not a connection offer and need not be the nearest one.`,
+      'Where the operator also gives a figure after contracted schemes, the band is for the lower one. A figure can be shared by several substations and may not allow for capacity already promised to other schemes.',
+      'A battery needs spare capacity to draw power, which this check does not show.',
+      'The scheme count is of solar and battery schemes, leaving out rooftop solar, and wind farms of 1 MW or more only once they are consented. A scheme is left out once all of it is operating. Wind applications and refusals near the site, and wind turbines under 1 MW, are not in it, so ask the council.',
+      `The planning register behind the scheme count is dated ${formatDate(p.asAt)}.`,
     ],
     credits: p.credits,
   };
@@ -130,7 +139,7 @@ export function render(box, outcome, config, doc) {
   pay.href = payHref(config.payLink, config.mail, newReference());
   pay.setAttribute('data-lc-pay', '');
   pay.append(el('span', 'ah-ring-spin'), el('span', 'ah-btn-face', 'Get the full report, £195'));
-  card.append(el('h2', 'ah-lc-h', 'What does the free check say about this land?'), list,
+  card.append(el('h2', 'ah-lc-h', 'What does the free check say about this area?'), list,
     ...small.map((t) => el('p', 'ah-lc-small', t)), el('p', 'ah-lc-out', LEAVES_OUT), pay);
   const sources = el('details', 'ah-lc-credits');
   sources.append(el('summary', '', 'Data sources and licences'), ...credits.map((t) => el('p', 'ah-lc-small', t)));

@@ -38,7 +38,7 @@ class LandownerPage(unittest.TestCase):
     def test_link_empty_keeps_the_email_order_and_does_not_promise_card_payment(self):
         page = landowner("")
         self.assertIn('data-pay-link=""', page)
-        self.assertIn('data-mail="mailto:tarun@arithim.com?subject=Landowner%20check%20order', page)
+        self.assertIn('data-mail="mailto:hello@arithim.com?subject=Landowner%20check%20order', page)
         self.assertNotIn("Stripe", page)
         self.assertNotIn("by card", page)
 
