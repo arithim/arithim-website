@@ -1,123 +1,81 @@
-# Landowner check page: copy brought into line with the report
+# Landowner check: what the website says and what supports it
 
-Branch `fix/landowner-presale-copy`, from `feat/landowner-check-preview` at fa0583d (pull request 113). Committed locally. Nothing is pushed, deployed or sent.
+Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder branch `int/landowner-on-evidence` at cf16915, bundle 2027-01-01-41d2b186, and its sample reports. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
 
-The report facts come from the sample PDFs in `~/code/next-things/evidence/landowner-samples-after-fix-2/` and the report code on the Site Finder branch in `~/code/solar-siting-wt-landowner-fix` (26ab16f). The page is only true once that code is deployed.
+## Before this goes live
 
-## Commits
+1. The preview export fails its agreement test on 5 of 1,000 points. The free check counts one scheme fewer than the report does. `preview/build.ts` `liveSchemes` groups rows into applications across the whole country and takes the first row's position and the leading status. `journeys/schemes.ts` `schemesFrom` takes the rows within 5 km first. Where one application has a solar or wind part and a battery part in different places or at different stages, the two disagree. Fix that in the Site Finder and export again before any upload.
+2. One sample with a developer's letter runs to three pages (`first50/41_dev_known`). The website no longer says "two pages". The Site Finder's own catalogue still says "PDF (two pages)".
+3. The developer line says "ground-mounted solar and battery schemes", and its count (`journeys/operator.ts`) does not leave out wind farms.
 
-| Commit | What |
+## Claims about the report
+
+| Claim on the site | Support |
 |---|---|
-| 3c3ffa2 | Page copy in `content/products.json` |
-| ce7c5b2 | Free check result in `landowner-check.js` |
-| 6413f67 | Landowner card on the Site Finder page |
-| c4a085e | Order email address |
+| For solar, battery or wind, on the area at your postcode or grid reference | `journeys/artefact.ts:147` `checkedLine`: one map cell of about 0.7 square km |
+| What is recorded on the land, such as designations and farmland grade | `journeys/check.ts:130`, "Recorded on or near this map cell" |
+| A grid point, its distance, the operator's figure where we can match one and show it; need not be the nearest | `journeys/check.ts:143` to 245; `headroomNote.ts:6` for the withheld Northern Powergrid figure |
+| Who decides, where confirmed, and what the register shows about past decisions | `journeys/check.ts:247`, `planningCard` |
+| Nearby schemes | `journeys/check.ts:293`, within 5 km |
+| Schemes listed under exactly the developer's name, which may be none; Companies House if none | `journeys/operator.ts:35`, `journeys/artefact.ts:209` to 211 |
+| Pressure terms in the letter, if sent, such as a deadline | `journeys/letter.ts:60`, set phrases only |
+| Questions for the developer, solicitor and adviser | `journeys/artefact.ts:182` and 183 |
+| Published solar or battery rents with dates and sources, none for wind, after the site check | `orders/secondSheet.ts:70` to 75 |
+| A dated note on the grid connection queue | `orders/secondSheet.ts:77`; dropped once the note is past its review date (`gridPauseApplies`) |
+| We assume a size if none is given, and say so | `journeys/artefact.ts:223` |
+| Sources and the days we read them; data can be older | `journeys/artefact.ts:171` and 85 |
+| Information, not legal advice, a valuation or a connection offer | `journeys/questions.ts` disclaimers, printed as "Please read" |
+| Wording on the Site Finder page, Products, home and Case Studies cards, `llms*.txt` and the call agent's pack | The same claims, shortened; all built from `content/products.json` and `tools/build_site_finder.py` |
 
-## Page copy
+## Claims in the free check
 
-Sample lines are from `solar.pdf` unless named.
-
-| Where | Old | New | Support |
-|---|---|---|---|
-| Meta description | One page on your land, the grid, the developer and the letter, and a second with published solar or battery rents and the connection queue. | Two pages on the area at your postcode, the grid, planning and the developer's name, with published solar or battery rents and the connection queue. | 2 pages; "one map cell of about 0.7 square km" |
-| Top paragraph | One page on your land for solar, battery or wind: the nearest grid point and how crowded it is, who the developer is and what else they hold nearby, the likely consent route, and any pressure terms in the letter. A second page gives published solar or battery rents and a note on the grid connection queue. | A two page report for solar, battery or wind on the area at your postcode. It shows what is recorded on the land, a grid point, planning, nearby schemes and what the open planning register lists under the developer's name. It gives questions to ask, a note on the grid connection queue and, for solar or battery, published rents. | "Grid point: Melton Mowbray Substation"; "It need not be the nearest one"; `wind.pdf` "We list no published rents for wind farms" |
-| Know what you have | A plain view of what your land looks like for solar, battery storage or wind. | A first view of the area at your postcode for solar, battery storage or wind. | "They are not of your field" |
-| Know who is asking | Who the developer is and what else they hold nearby. | What the open planning register lists under the developer's name, which may be nothing. | "the open planning register lists no solar or battery project under that name" |
-| Spot pressure | Terms in the letter that push you to sign quickly are flagged. | If you send the letter, we look in it for terms that push you, such as a deadline. | `journeys/letter.ts` (no sample has a letter) |
-| Questions for your adviser | Specific points to take to a solicitor or land agent. | Questions to ask before you sign, to take to a solicitor or land agent. | "Take this to your adviser" |
-| The land | What it looks like for solar, battery or wind. | What is recorded on or near one map cell at your postcode, such as designations and farmland grade. | "Recorded on or near this map cell: best and most versatile farmland: grade 3a 96%" |
-| The grid | The nearest grid point and how crowded it is. | A grid point, its distance and what the network operator has published about spare capacity. It need not be the nearest one. | "has not published a usable headroom figure here"; "It need not be the nearest one" |
-| The developer | Who they are and what else they hold nearby. | Whether the open planning register lists solar or battery projects under their name. | as "Know who is asking"; `journeys/operator.ts` |
-| The route to consent | The likely route, and what it means for timing. | Who decides the application, where we have confirmed it, and what the planning register shows about past decisions. | "A council route, read from the primary text. Of 4 ground solar schemes..." |
-| The letter | Any pressure terms, in plain words. | If you send it, the pressure terms we find in it, in plain words. | `journeys/artefact.ts` "Terms in the letter to raise with your adviser" |
-| Next steps | Questions to ask an adviser before you reply. | Questions to put to the developer and your solicitor before you sign. | "Questions to ask the developer"; "Your solicitor, before you sign" |
-| Farm and estate managers | Comparing an offer with what the land could support. | Looking into a developer's approach before replying. | The report takes no offer |
-| Good to know | Grid and planning information comes from published sources, and the report says where each point comes from. | The report lists its sources and the days we read them. The data itself can be older. | "Days we read the data, which can itself be older"; "Sources and licences" |
-| Good to know | (new) | The land, planning and title checks are of one map cell of about 0.7 square km at your postcode or grid reference. They are not of your field. | the same sentence in the report |
-| Good to know | (new) | If you give no project size, we assume one and the report says so. | "30 MW solar farm, the size we assumed" |
-| Good to know | It leaves out who the developer is and the reasons behind each verdict. | It leaves out the search for the developer's name and the reasons behind each verdict. | as "Know who is asking" |
-| Good to know | ...sending it lets us flag the terms in it. | ...sending it lets us look for pressure terms in it. | `journeys/letter.ts` matches set phrases only |
-| What is a landowner check? | The first page covers your land, the nearest grid point, the developer who approached you and any pressure terms in their letter... | A two page report on the area at your postcode. It covers the land, a grid point, planning, nearby schemes and the developer's name on the open planning register, with questions to ask. It has a dated note on the grid connection queue and published solar or battery rents with their dates and sources. A wind report has no rents. | both pages; no page is named for the questions, because a long report moves them to page two |
-| What does the free check show? | The nearest grid point, ... live registered solar and battery schemes nearby ... | For the area at your postcode: a grid point, ... live registered solar, battery and wind schemes nearby ... | `preview/build.ts` `liveSchemes` counts all three |
-| Company I cannot find | We say what we could and could not find about them. We do not guess. | The report says the open planning register lists no project under that name, and asks you to search Companies House. We do not guess. | "Search Companies House for the company number" |
-| Card on Products, home and Case Studies menus | One page on your land, and a second with published rents and the connection queue. | Two pages on the area at your postcode, the grid and the connection queue. | 2 pages |
-
-## Free check result
-
-| Old | New |
+| Claim | Support |
 |---|---|
-| What does the free check say about this land? | What does the free check say about this area? |
-| Nearest grid point | Grid point checked |
-| from the nearest grid point (no voltage known) | from a grid point |
-| solar or battery schemes | solar, battery or wind schemes |
-| (new) | This result is for one map cell of about 0.7 square km at the centre of your postcode. It is not for your field. |
-| (added to the grid point note) | It is not a connection offer and need not be the nearest one. |
-| (new) | A battery needs import headroom, which this check does not show. The network operator's published figure for the nearest substation that publishes one may be zero. |
-| (new) | We hold no wind planning applications or refusals, so ask the council. |
-| leaves out who the developer is | leaves out the search for the developer's name |
+| Grid point distance and voltage, for a 30 MW solar farm | `preview/build.ts` `deriveCells`, solar run |
+| Headroom band, the lower of the two figures | `preview/build.ts:79` |
+| No figure: not matched, or Northern Powergrid's withheld figure, or not counted for this size | `journeys/check.ts:231` and the two sentences above it. The files hold one band for all three |
+| Count of ground-mounted solar, battery and wind schemes applied for, consented or being built | `journeys/schemes.ts:11` `LIVE`; see item 1 above |
+| Operating schemes, wind applications and refusals and turbines under 1 MW are not counted | `journeys/schemes.ts:11`; `orders/dataset.ts:35`; `journeys/check.ts:291` |
+| Land verdicts at 30 MW solar, 50 MW battery, 20 MW wind | `journeys/scale.ts` `DEFAULT_MW`; the agreement test found no land difference |
+| A figure can be shared and may not allow for promised capacity | `journeys/check.ts` `gridCard`; `journeys/capacityBasis.ts` |
+| Planning register date, 13 November 2026 | `preview/build.ts:178` `dataDate` |
+| What the check leaves out | The report sections above that `landowner-check.js` does not show |
 
-The script's version went from 1 to 2 so browsers fetch the new copy.
+## Removed or changed
 
-The free check's wind count is only right with preview files exported from the corrected Site Finder code, which loads wind farms. The files must be exported again before upload anyway.
-
-## Other changes
-
-- Site Finder page card: "One page on your land, the grid and the developer." is now "Two pages on the area at your postcode, the grid and the developer."
-- The landowner check order email goes to hello@arithim.com. `ORDER_EMAIL` still serves the other products, which were out of scope. The landowner order has its own `email` in `content/products.json`.
-
-`sitemap.xml` is not committed: the builder rewrites the date of every page.
+- "Two page report" and "Two pages on" everywhere.
+- "No generation headroom figure is published for this grid point", and the date printed after a headroom band, which could belong to the other of two files.
+- "Live registered" schemes, which did not say that operating schemes are left out.
+- "We hold no wind planning applications or refusals". The count includes consented wind farms.
+- "The network operator's published figure for the nearest substation that publishes one may be zero."
+- "Data as at". The date is the planning register's.
+- "Solar or battery projects under their name" is now "under exactly their name".
+- "What the network operator has published about spare capacity" now says where we can match a figure and show it.
+- "The report says the open planning register lists no project under that name" now follows the report's words.
+- "Flag the terms" on the thank-you page is now "look for pressure terms".
+- "One for each question answered" in the picture's description.
+- "The sources" in the list of what the free check leaves out, since it does show the data credits.
 
 ## For the owner to decide
 
-The page is unchanged on both.
-
 ### 1. Delivery time
 
-The page and terms say the end of the next working day. The app says 3 days, so its order screen shows a later due date.
+The page and terms say the end of the next working day. The app's order screen says 3 days (`orders/catalogue.ts:20`).
 
-Option A, keep next working day. No website change. In the Site Finder repository:
-- `web/lib/orders/catalogue.ts:20`, `days: 3` becomes `days: 1` for `landowner_check`.
-- `docs/PRODUCTS.md:11`, "3 working days" becomes "next working day".
+To keep next working day, change `days: 3` to `days: 1` there and "3 working days" in the Site Finder's `docs/PRODUCTS.md`.
 
-Option B, three working days. "by the end of the next working day" becomes "within three working days" at:
-- `content/products.json` lines 280, 305, 341, 344 ("Delivered by..."), 382 and 386.
-- `content/legal.json` line 240 (terms) and line 337 (thank-you page).
-- `tools/landowner/test_landowner_page.py` lines 27 and 62.
+To move to three working days, change "by the end of the next working day" at `content/products.json` lines 280, 305, 341, 344, 382 and 386, `content/legal.json` lines 240 and 337, and `tools/landowner/test_landowner_page.py` lines 27 and 62.
 
 ### 2. Order route while there is no Stripe link
 
-The page offers email orders to landowners. The terms (`content/legal.json:233`) let a consumer order only by card.
+The page offers email orders to landowners. The terms let a consumer order only by card. Either create the Stripe Payment Link, put it at `content/products.json:364` and rebuild, or have a solicitor extend the terms, privacy policy and legal notice to email orders.
 
-Option A, card only. Create the Stripe Payment Link and put it at `content/products.json:364`, `"payment_link": ""`. Rebuild. The email wording goes by itself. Keep the page unpublished until then. No legal change.
+## Checks
 
-Option B, let consumers order by email. A solicitor should write this. The lines that would change:
-- `content/legal.json:233`, "The one exception is a Landowner check paid by card" drops "paid by card".
-- Lines 238 to 243, the section "Landowner check paid by card" also covers email orders, including how a consumer pays.
-- Lines 56 to 58 (privacy, card orders) and 51.
-- Lines 161 and 163 (legal notice) and 226 (terms description).
+Every step of `.github/workflows/deploy.yml` that tests or checks, plus `build_all.py --check`, passed locally (call-agent 166 and 30, live data 5, landowner 14 and 6, insights and keynotes 57). The two deploy jobs were not run.
 
-## Tests
+Preview export: 125 files, 8.0 MB, dry run only. Agreement: 995 of 1,000 points agree; the 5 differences are all the scheme count. The licence test on the export passed, and so did the 12 real orders' land verdicts.
 
-The CI steps from `.github/workflows/deploy.yml`, apart from the call-agent knowledge pack build, plus `build_all.py --check`.
+Page and free check viewed at 1280 and 375 px with the new files and a faked postcode lookup. At 375 px the landowner and thank-you pages are 396 px wide because of the shared header's "Let's talk" button. `main` does the same.
 
-| Step | Before | After |
-|---|---|---|
-| Call-agent, Node | 166 passed | 166 passed |
-| Call-agent, Python | 30 passed | 30 passed |
-| Live data | 5 passed | 5 passed |
-| Landowner, Node | 14 passed | 14 passed |
-| Landowner page, Python | 6 passed | 6 passed |
-| Insights and keynotes | 57 passed | 57 passed |
-| Staleness checks, style lint, card audit, `build_all.py --check` | all passed | all passed |
-
-Tests changed because they asserted the old words or address: `page.test.mjs` and `test_landowner_page.py`.
-
-## Rendered
-
-`tools/landowner/serve.sh` on port 8765 with the preview files in `~/code/data-products/build-out/landowner-preview`, in headless Chromium. The postcode lookup was faked, so the figures in the result are not for LE14 2QS. Screenshots at 1280 and 375 px are in `~/code/next-things/evidence/landowner-page-after-copy-fix/`. At 375 px the page is 396 px wide because the shared header's "Let's talk" button sticks out, as `HANDOFF.md` already records. Nothing in the changed text overflows.
-
-## Not checked
-
-- No sample has a letter, a developer found on the register, or a place in Scotland or Wales. Those claims rest on the report code.
-- The deployed app, Stripe, R2 and the live site.
-- The farm gate illustration's description still says a tick appears "for each question answered". It describes the drawing and was left.
+Not checked: the deployed app, Stripe, R2, the live site, a screen reader, or a report for every sentence in the tables (the support for letters and developers rests on the samples that have them and on the code).
