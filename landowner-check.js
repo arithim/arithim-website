@@ -13,7 +13,7 @@ const HEADROOM = { lt5: 'less than 5', '5to20': '5 to 20', '20to50': '20 to 50',
 export const NO_UNIT = 'The operator\'s file gives no unit and we read it as MW.';
 // The preview files give one band, `none_published`, to three different cases, so the sentence names all three. Northern Powergrid's figure is published
 // and withheld (HEADROOM_WITHHELD_NOTE in the Site Finder).
-export const NO_FIGURE = 'We show no figure here. Either we hold no figure for this substation, or it is a Northern Powergrid figure, which we are not printing while we check it, or the published figure did not count for a project of the size we assumed. The full report says which.';
+export const NO_FIGURE = 'We show no figure here. Either we hold no figure we can apply to this connection point, or it is a Northern Powergrid figure, which we are not printing while we check it, or the published figure did not count for a project of the size we assumed. The full report says which.';
 export const LEAVES_OUT = 'This check leaves out the search for the developer\'s name, the reasons behind each verdict, the consent route, the terms in your letter, published rents and the days we read each source.';
 export const MESSAGES = {
   outside: 'We cover England, Scotland and Wales.',
