@@ -1,24 +1,26 @@
 # Landowner check: what the website says and what supports it
 
-Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder branch `int/landowner-on-evidence` at a5beb17, bundle 2027-01-01-a8236581, and its sample reports. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
+Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder code at 3aa5a8f, bundle 2027-01-01-dd957404. Sample reports were read for the earlier rounds; the latest changes were checked against the code. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
 
 ## Before this goes live
 
-The preview files are version 2. Upload them with the new `landowner-preview-client.js`, which the old files and the old client cannot be mixed with.
+The preview files are version 3. Upload them with the new `landowner-preview-client.js`. An old client would leave out the schemes that have parts in more than one place.
 
-Two edges remain. For a very long letter or developer line, `orders/landowner.ts:128` `layOut` can replace the printed questions with one line asking the reader to ask us for them, and can cut the rent table to three rows. The page still says the report gives questions to ask. In the free check, the unit comes from the file of the operator's headroom figure (`preview/build.ts:86` on) even where the band shown is for the figure after contracted schemes. Where a National Grid band comes from its Network Opportunity Map file, which is in MW, the check can still say the file gives no unit.
+One edge remains. For a very long letter or developer line, `orders/landowner.ts:129` `layOut` can replace the printed questions with one line asking the reader to ask us for them, and can cut the rent table to three rows. The page still says the report gives questions to ask.
+
+The edge recorded earlier, where the free check could take the unit from the wrong file, was fixed in afa046c.
 
 ## Claims about the report
 
 | Claim on the site | Support |
 |---|---|
-| A two page report | `orders/landowner.ts:128` `layOut`; the Site Finder's `pipeline/checks/pages.ts` |
+| A two page report | `orders/landowner.ts:129` `layOut`; the Site Finder's `pipeline/checks/pages.ts` |
 | For solar, battery or wind, on the area at your postcode or grid reference | `journeys/artefact.ts:154` `checkedLine`: one map cell of about 0.7 square km |
-| What is recorded on the land, such as designations and farmland grade | `journeys/check.ts:165`, "Recorded on or near this map cell" |
-| A grid point, its straight-line distance from your point, the operator's figure where we can match one and show it; need not be the nearest | `journeys/check.ts:178`, `gridCard`; `headroomNote.ts:6` for the withheld Northern Powergrid figure |
-| Who decides, where confirmed, and what the register shows about past decisions | `journeys/check.ts:302`, `planningCard` |
-| Nearby schemes | `journeys/check.ts:349`, within 5 km |
-| Solar and battery schemes listed under exactly the developer's name, which may be none; wind farms not searched; Companies House if none | `journeys/operator.ts:37` and 66, `journeys/artefact.ts:240` |
+| What is recorded on the land, such as designations and farmland grade | `journeys/check.ts:168`, "Recorded on or near this map cell" |
+| A grid point, its straight-line distance from your point, the operator's figure where we can match one and show it; need not be the nearest | `journeys/check.ts:181`, `gridCard`; `headroomNote.ts:6` for the withheld Northern Powergrid figure |
+| Who decides, where confirmed, and what the register shows about past decisions | `journeys/check.ts:314`, `planningCard` |
+| Nearby schemes | `journeys/check.ts:368`, within 5 km |
+| Solar and battery schemes listed under exactly the developer's name, which may be none; rooftop solar and wind farms not searched; Companies House if none | `journeys/operator.ts:44` and 73, `journeys/artefact.ts:240` |
 | Pressure terms in the letter, if sent, such as a deadline | `journeys/letter.ts:66`, set phrases only |
 | Questions for the developer, solicitor and adviser | `journeys/artefact.ts:199`; see the edge above |
 | Published solar or battery rents with dates and sources, none for wind, after the site check | `orders/secondSheet.ts:69` to 74 |
@@ -32,20 +34,21 @@ Two edges remain. For a very long letter or developer line, `orders/landowner.ts
 
 | Claim | Support |
 |---|---|
-| Grid point voltage and its straight-line distance from the centre of the postcode, for a 30 MW solar farm | `preview/build.ts` `deriveCells`, solar run; `preview/landowner-preview-client.js:40` |
+| Grid point voltage and its straight-line distance from the centre of the postcode, for a 30 MW solar farm | `preview/build.ts` `deriveCells`, solar run; `preview/landowner-preview-client.js:43` |
 | The headroom unit: MW or MVA, and where the file gives none it is read as MW | `journeys/units.ts:12`, in the report's words |
-| Headroom band, the lower of the two figures | `preview/build.ts:86` on |
-| No figure: not matched, or Northern Powergrid's withheld figure, or not counted for this size | `journeys/check.ts:272` and the two sentences above it. The files hold one band for all three |
-| Count of schemes applied for, consented or being built: ground-mounted solar and battery, and wind farms of 1 MW or more once consented | `journeys/schemes.ts:11` `LIVE`, placed by `schemes.ts:75` as the report places them |
-| Operating schemes, wind applications and refusals and turbines under 1 MW are not counted | `journeys/schemes.ts:11`; `orders/dataset.ts:35`; `journeys/check.ts:347` and 360 |
+| Headroom band, the lower of the two figures | `preview/build.ts:99` and the lines above it |
+| No figure: not matched, or Northern Powergrid's withheld figure, or not counted for this size | `journeys/check.ts:280` and the two sentences above it. The files hold one band for all three |
+| Count of schemes applied for, consented or being built: solar and battery (rooftop solar left out), and wind farms of 1 MW or more once consented | `preview/build.ts:111` `liveSchemes`, from `schemes.ts:157` `placedApplications`; `journeys/check.ts:383` for the report's words |
+| A scheme is left out once all of it is operating; wind applications and refusals and turbines under 1 MW are not counted | `journeys/schemes.ts:11`; `orders/dataset.ts:35`; `journeys/check.ts:366` |
 | Land verdicts at 30 MW solar, 50 MW battery, 20 MW wind | `journeys/scale.ts` `DEFAULT_MW`; the agreement test found no land difference |
 | A figure can be shared and may not allow for promised capacity | `journeys/check.ts` `gridCard`; `journeys/capacityBasis.ts` |
-| Planning register date, 13 November 2026 | `preview/build.ts:182` `dataDate` |
+| Planning register date, 13 November 2026 | `preview/build.ts:206` `dataDate` |
 | What the check leaves out | The report sections above that `landowner-check.js` does not show |
 
 ## Removed or changed
 
-- The developer search is now said to cover solar and battery schemes, and not wind farms.
+- The developer search is now said to cover solar and battery schemes, and not rooftop solar or wind farms.
+- The free check's count is no longer called "ground-mounted": it leaves out rooftop solar only.
 - The free check prints the operator's unit, and gives the distance from the postcode in a straight line.
 - No wording on the website said the report reads a company name from a letter, so none was removed for that.
 - "Two pages on" on the product cards. "Two page report" stays in the page description, the line under the heading and the first question.
@@ -77,9 +80,9 @@ The page offers email orders to landowners. The terms let a consumer order only 
 
 ## Checks
 
-Every step of `.github/workflows/deploy.yml` that tests or checks, plus `build_all.py --check`, passed locally (call-agent 166 and 30, live data 5, landowner 15 and 6, insights and keynotes 57). The two deploy jobs were not run.
+Every step of `.github/workflows/deploy.yml` that tests or checks, plus `build_all.py --check`, passed locally (call-agent 166 and 30, live data 5, landowner 16 and 6, insights and keynotes 57). The two deploy jobs were not run.
 
-Preview files from a5beb17: 125 files, 4.8 MB, upload as a dry run only. Agreement: 5,000 of 5,000 points. The licence test on the export passed, and so did the 12 real orders' land verdicts.
+Preview files in `landowner-preview-7` (version 3): 125 files, 4.8 MB, upload as a dry run only. Agreement: 1,000 of 1,000 points. The licence test on the export passed, and so did the 12 real orders' land verdicts.
 
 Page viewed at 1280 and 375 px with the new files, with free check results for a place in England, one in Scotland, one in Northern Powergrid's area, one with an MVA figure and one with no unit, using a faked postcode lookup. At 375 px the landowner and thank-you pages are 396 px wide because of the shared header's "Let's talk" button. `main` does the same.
 
