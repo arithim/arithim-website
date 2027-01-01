@@ -2380,5 +2380,122 @@
     "See the smaller features"
    ]
   ]
+ },
+ {
+  "slug": "portfolio-screen-sample",
+  "name": "Portfolio screen sample",
+  "label": "sample",
+  "faq_h": "Questions about the sample",
+  "area": "Great Britain",
+  "status": "Sample",
+  "cta": "Read the sample PDF",
+  "cta_href": "assets/samples/portfolio-screen-sample.pdf?v=1",
+  "title": "What does due diligence on a solar or battery site list look like? | Arithim",
+  "description": "A sample portfolio screen: an invented seller's list of 12 solar and battery sites checked against the public record, with the PDF and workbook.",
+  "eyebrow": "SAMPLE \u00b7 GREAT BRITAIN",
+  "h1": "What does due diligence on a solar or battery site list look like?",
+  "sub": "A portfolio screen sets each claim in a seller's site list beside the public record. This sample checks an invented list of 12 sites. The seller and the site names are made up.",
+  "status_note": "[Sample PDF, 18 pages](assets/samples/portfolio-screen-sample.pdf?v=1) \u00b7 [Sample workbook (Excel)](assets/samples/portfolio-screen-sample.xlsx?v=1)",
+  "price": {
+   "line": "\u00a37,500 for up to 50 sites, excluding VAT",
+   "note": "\u00a3120 for each extra site.",
+   "amount": "7500"
+  },
+  "sections": [
+   {
+    "id": "shows",
+    "eyebrow": "THE SCREEN",
+    "heading": "What does the screen show?",
+    "lead": "Each claim about a site gets one of five marks, and shows the record it was set beside, with the source and the date it was read. There is no overall score. The sample has 12 sites: 8 lines confirmed, 5 contradicted, 78 not verifiable, 42 seller supplied and 28 outstanding.",
+    "list": [
+     "Confirmed: the record shows the same thing.",
+     "Contradicted: the record differs from the list. Both values are shown.",
+     "Not verifiable: a public source could answer it, but the record held cannot.",
+     "Seller supplied: no public source exists, such as land terms.",
+     "Outstanding: the list does not say, and the request list asks."
+    ]
+   },
+   {
+    "id": "lines",
+    "eyebrow": "FROM THE SAMPLE",
+    "heading": "Three lines",
+    "lead": "The sites are invented, so no register holds them. Every confirmed and contradicted line in this sample comes from the consent rules or the substation list.",
+    "cards": [
+     [
+      "Confirmed",
+      "Fernwhistle Solar, consent route. The seller says: Local planning authority. The record column reads: \u201cRule: Local planning authority at 35 MW (England)\u201d."
+     ],
+     [
+      "Contradicted",
+      "Saltbracken Battery, consent route. The seller says: Local planning authority. The record column reads: \u201cRule: Section 36 (Scottish Ministers) at 200 MW (Scotland)\u201d."
+     ],
+     [
+      "Not verifiable",
+      "Cobblemere Battery, grid connection status. The seller says: Offer accepted. The record column reads: \u201cThe site looks distribution-connected and no export capacity register (ECR) row was found for it.\u201d"
+     ]
+    ]
+   },
+   {
+    "id": "cannot",
+    "eyebrow": "LIMITS",
+    "heading": "What can a screen not do?",
+    "list": [
+     "It does not verify every grid claim. In our tests on 30-site lists without register names, about one site in 30 got a register row.",
+     "Confirmed on a grid status does not mean a connection offer was accepted.",
+     "Confirmed on a consent does not mean the consent is still in date.",
+     "Confirmed on a project company does not mean ownership was checked.",
+     "Contradicted does not mean the seller is wrong. It means the record differs.",
+     "It is a planning and site check with a request list. It does not replace legal, technical or commercial diligence."
+    ]
+   },
+   {
+    "id": "send",
+    "eyebrow": "WHAT TO SEND",
+    "heading": "What do I need to send?",
+    "lead": "The seller's site list as a spreadsheet, KML or GeoJSON, and the number of sites. Add each site's NESO project name and connection site, or its PRO number from the TEC or embedded register. They let far more grid claims be checked: in the same tests, 22 or 23 sites in 30 then got a register row.",
+    "list": [
+     "The price is \u00a37,500 for up to 50 sites and \u00a3120 for each extra site, excluding VAT. The screen comes as a PDF and an Excel workbook in five working days.",
+     "[Write to order a screen](mailto:tarun@arithim.com?subject=Portfolio%20screen%20order&body=I%20would%20like%20to%20order%3A%20Portfolio%20screen%0D%0A%0D%0AOrder%20details%3A%0D%0A-%20The%20seller%27s%20site%20list%20%28spreadsheet%2C%20KML%20or%20GeoJSON%20attached%29%3A%0D%0A-%20For%20each%20site%2C%20the%20NESO%20project%20name%20and%20connection%20site%2C%20or%20the%20PRO%20number%3A%0D%0A-%20Number%20of%20sites%3A%0D%0A%0D%0AMy%20details%3A%0D%0A-%20Name%3A%0D%0A-%20Company%3A%0D%0A-%20Invoice%20address%3A%0D%0A-%20Purchase%20order%20number%20%28if%20any%29%3A%0D%0A)."
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Are the seller and the sites real?",
+    "No. The seller, Quillbarrow Land and Power, and the 12 site names are invented. The positions, council areas, consent rules and substations are real."
+   ],
+   [
+    "Why are so many lines in the sample not verifiable?",
+    "An invented site is in no planning database or connection register, so there is nothing to compare most claims with. A list of real sites with their register names gives more confirmed and contradicted lines."
+   ],
+   [
+    "Does a contradicted line mean the seller is wrong?",
+    "No. It means the record and the list differ on the date the record was read. Ask the seller to explain the difference."
+   ],
+   [
+    "Does confirmed mean the project can connect?",
+    "No. It means one record shows the same thing as the list. It is not an accepted offer, and it says nothing about when a connection will be ready."
+   ],
+   [
+    "How current is the record?",
+    "Each line gives the date its source was read, and the PDF and workbook list every source with its licence. The sample is dated 1 January 2027."
+   ]
+  ],
+  "cta_h": "",
+  "cta_p": "",
+  "know": [],
+  "related": [],
+  "service_type": "Portfolio screen",
+  "audience_type": "Buyers, lenders and advisers looking at solar and battery sites in Great Britain",
+  "audience": "For funds, lenders and developers",
+  "card_summary": "",
+  "order": {
+   "product": "Portfolio screen",
+   "needs": [
+    "The seller's site list (spreadsheet, KML or GeoJSON attached):",
+    "For each site, the NESO project name and connection site, or the PRO number:",
+    "Number of sites:"
+   ]
+  }
  }
 ]
