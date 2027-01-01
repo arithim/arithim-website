@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { runCheck, render, describe, payHref, newReference, formatDate, start, lookupPostcode, LEAVES_OUT, MESSAGES, NO_FIGURE } from '../../../landowner-check.js';
+import { runCheck, render, describe, payHref, newReference, formatDate, start, lookupPostcode, LEAVES_OUT, MESSAGES, NO_FIGURE, NO_UNIT } from '../../../landowner-check.js';
 
 const fixture = async (name) => JSON.parse(await readFile(new URL(`../fixtures/${name}.json`, import.meta.url), 'utf8'));
 const assumed = { solarMw: 30, bessMw: 50, windMw: 20 };
-const OK = { status: 'ok', asAt: '2026-12-20', grid: { km: 3.2, kv: 33, headroom: '5to20', headroomDate: '2026-10' },
+const OK = { status: 'ok', asAt: '2026-12-20', grid: { km: 3.2, kv: 33, headroom: '5to20', headroomDate: '2026-10', headroomUnit: 'MW' },
   nearby: { count: 6, radiusKm: 5 }, land: { solar: 'fine', bess: 'look', wind: 'problem' }, assumed, credits: ['Test fixture. Not real data.'] };
 const THIN = { ...OK, grid: null, nearby: null, land: { solar: null, bess: null, wind: null } };
 
@@ -43,10 +43,10 @@ test('result: every line, the omissions, sizes, date, credits and one button', a
   assert.equal(outcome.state, 'result');
   const box = show(outcome);
   const text = box.textContent;
-  for (const part of ['About 3.2 km from a 33 kV substation.', '5 to 20 MW of generation headroom there.',
-    '6 ground-mounted solar, battery or wind schemes within 5 km are applied for, consented or being built, on the register.', 'Likely fine.', 'Needs a closer look.', 'Likely a problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
+  for (const part of ['About 3.2 km from your postcode, in a straight line, to a 33 kV substation.', '5 to 20 MW of generation headroom there.',
+    'The register shows 6 schemes within 5 km that are applied for, consented or being built.', 'Likely fine.', 'Needs a closer look.', 'Likely a problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
     'The grid point and headroom are those for a 30 MW solar farm. A battery or wind project may connect elsewhere.',
-    'It is not for your field.', 'spare capacity to draw power', 'are not in it, so ask the council.',
+    'not for your field.', 'spare capacity to draw power', 'are not in it, so ask the council.',
     'is dated 20 December 2026.', 'Test fixture. Not real data.', 'Get the full report, £195']) assert.ok(text.includes(part), part);
   assert.equal(payLink(box).href, config.mail);
   // The result ends at the pay button, then a closed disclosure holding the credits.
@@ -63,10 +63,16 @@ test('result: parts the data does not have say so', () => {
   const { rows } = describe(THIN);
   assert.deepEqual(rows.map((r) => r[1]), ['We have no grid point to show for this place.', 'Not assessed.', 'Not assessed.', 'Not assessed.', 'Not assessed.', 'Not assessed.']);
   const none = describe({ ...OK, grid: { km: 0, kv: null, headroom: 'none_published', headroomDate: null }, nearby: { count: 1, radiusKm: 5 } });
-  assert.equal(none.rows[0][1], 'Less than 0.1 km from a grid point.');
+  assert.equal(none.rows[0][1], 'Less than 0.1 km from your postcode, in a straight line, to a grid point.');
   assert.equal(none.rows[1][1], NO_FIGURE);
-  assert.equal(none.rows[2][1], '1 ground-mounted solar, battery or wind scheme within 5 km is applied for, consented or being built, on the register.');
-  assert.equal(describe({ ...OK, nearby: { count: 0, radiusKm: 5 } }).rows[2][1], 'The register shows no ground-mounted solar, battery or wind scheme within 5 km that is applied for, consented or being built.');
+  assert.equal(none.rows[2][1], 'The register shows 1 scheme within 5 km that is applied for, consented or being built.');
+  assert.equal(describe({ ...OK, nearby: { count: 0, radiusKm: 5 } }).rows[2][1], 'The register shows no scheme within 5 km that is applied for, consented or being built.');
+});
+
+test('the headroom line prints the operator\'s unit, and says so where the file gives none', () => {
+  const line = (headroomUnit) => describe({ ...OK, grid: { ...OK.grid, headroomUnit } }).rows[1][1];
+  assert.equal(line('MVA'), 'The network operator publishes 5 to 20 MVA of generation headroom there.');
+  assert.equal(line(null), `The network operator publishes 5 to 20 MW of generation headroom there. ${NO_UNIT}`);
 });
 
 test('the grid sentence takes its size from the data', () => {

@@ -1,6 +1,7 @@
 // Free landowner check. No dependencies. Built by the Site Finder and copied unchanged into the website.
 // getPreview(lat, lon, fetchJson) reads lc_manifest and at most one tile file.
 const VERDICTS = ['fine', 'look', 'problem', null];
+const UNITS = ['MW', 'MVA', null];
 const BANDS = ['none_published', 'lt5', '5to20', '20to50', 'gt50'];
 const RAD = Math.PI / 180;
 
@@ -35,9 +36,10 @@ export async function getPreview(lat, lon, fetchJson) {
     return {
       status: 'ok',
       asAt: m.asAt,
-      grid: r[0] === null ? null : { km: r[0], kv: r[1], headroom: BANDS[r[2]], headroomDate: r[3] },
+      // the distance is from the visitor's point; the unit is the operator's own, null where its file gives none (read it as MW)
+      grid: r[0] === null ? null : { km: Math.round(km(lat, lon, r[0] / 1e6, r[1] / 1e6) * 10) / 10, kv: r[2], headroom: BANDS[r[3]], headroomDate: r[4], headroomUnit: r[3] === 0 ? null : UNITS[r[5]] },
       nearby: { count, radiusKm: m.radiusKm },
-      land: { solar: VERDICTS[r[4]], bess: VERDICTS[r[5]], wind: VERDICTS[r[6]] },
+      land: { solar: VERDICTS[r[6]], bess: VERDICTS[r[7]], wind: VERDICTS[r[8]] },
       assumed: m.assumed,
       credits: m.credits,
     };

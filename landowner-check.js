@@ -8,7 +8,9 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 const GB = ['England', 'Scotland', 'Wales'];
 // The paid report's labels (VERDICT_LABEL in the Site Finder's web/lib/journeys/types.ts), so the two agree.
 const VERDICT = { fine: 'Likely fine', look: 'Needs a closer look', problem: 'Likely a problem' };
-const HEADROOM = { lt5: 'less than 5 MW', '5to20': '5 to 20 MW', '20to50': '20 to 50 MW', gt50: 'more than 50 MW' };
+const HEADROOM = { lt5: 'less than 5', '5to20': '5 to 20', '20to50': '20 to 50', gt50: 'more than 50' };
+// Said where the operator's file gives no unit, in the words the paid report uses.
+export const NO_UNIT = 'The operator\'s file gives no unit and we read it as MW.';
 // The preview files give one band, `none_published`, to three different cases, so the sentence names all three. Northern Powergrid's figure is published
 // and withheld (HEADROOM_WITHHELD_NOTE in the Site Finder).
 export const NO_FIGURE = 'We show no figure here. Either we could not match a published figure to this substation, or it is a Northern Powergrid figure, which we are not printing while we check it, or the published figure did not count for a project of the size we assumed. The full report says which.';
@@ -66,16 +68,16 @@ export function describe(p) {
   let headroom = 'Not assessed.';
   if (g) {
     const km = g.km < 0.1 ? 'Less than 0.1 km' : `About ${g.km} km`;
-    grid = `${km} from ${g.kv ? `a ${g.kv} kV substation` : 'a grid point'}.`;
+    grid = `${km} from your postcode, in a straight line, to ${g.kv ? `a ${g.kv} kV substation` : 'a grid point'}.`;
     headroom = HEADROOM[g.headroom]
-      ? `The network operator publishes ${HEADROOM[g.headroom]} of generation headroom there.`
+      ? `The network operator publishes ${HEADROOM[g.headroom]} ${g.headroomUnit || 'MW'} of generation headroom there.${g.headroomUnit ? '' : ` ${NO_UNIT}`}`
       : NO_FIGURE;
   }
   const n = p.nearby;
   // The files count applications that are consented, applied for or being built, not operating ones (liveSchemes in the Site Finder).
   const others = !n ? 'Not assessed.'
-    : n.count === 0 ? `The register shows no ground-mounted solar, battery or wind scheme within ${n.radiusKm} km that is applied for, consented or being built.`
-    : `${n.count} ground-mounted solar, battery or wind ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km ${n.count === 1 ? 'is' : 'are'} applied for, consented or being built, on the register.`;
+    : n.count === 0 ? `The register shows no scheme within ${n.radiusKm} km that is applied for, consented or being built.`
+    : `The register shows ${n.count} ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km ${n.count === 1 ? 'that is' : 'that are'} applied for, consented or being built.`;
   const a = p.assumed;
   return {
     rows: [
@@ -87,12 +89,12 @@ export function describe(p) {
       ['Land for wind', (VERDICT[p.land.wind] || 'Not assessed') + '.'],
     ],
     small: [
-      'This result is for one map cell of about 0.7 square km at the centre of your postcode. It is not for your field.',
+      'The land verdicts and the choice of grid point are for one map cell of about 0.7 square km at the centre of your postcode, not for your field. Distances are in a straight line from the centre of your postcode.',
       `The land verdicts assume ${a.solarMw} MW of solar, a ${a.bessMw} MW battery and ${a.windMw} MW of wind.`,
       `The grid point and headroom are those for a ${a.solarMw} MW solar farm. A battery or wind project may connect elsewhere. It is not a connection offer and need not be the nearest one.`,
       'Where the operator also gives a figure after contracted schemes, the band is for the lower one. A figure can be shared by several substations and may not allow for capacity already promised to other schemes.',
       'A battery needs spare capacity to draw power, which this check does not show.',
-      'The scheme count leaves out schemes already operating. Wind applications and refusals near the site, and wind turbines under 1 MW, are not in it, so ask the council.',
+      'The scheme count is of ground-mounted solar and battery schemes, and wind farms of 1 MW or more only once they are consented. It leaves out schemes already operating. Wind applications and refusals near the site, and wind turbines under 1 MW, are not in it, so ask the council.',
       `The planning register behind the scheme count is dated ${formatDate(p.asAt)}.`,
     ],
     credits: p.credits,
