@@ -94,7 +94,7 @@ export function describe(p) {
       `The grid point and headroom are those for a ${a.solarMw} MW solar farm. A battery or wind project may connect elsewhere. It is not a connection offer and need not be the nearest one.`,
       'Where the operator also gives a figure after contracted schemes, the band is for the lower one. A figure can be shared by several substations and may not allow for capacity already promised to other schemes.',
       'A battery needs spare capacity to draw power, which this check does not show.',
-      'The scheme count is of ground-mounted solar and battery schemes, and wind farms of 1 MW or more only once they are consented. It leaves out schemes already operating. Wind applications and refusals near the site, and wind turbines under 1 MW, are not in it, so ask the council.',
+      'The scheme count is of solar and battery schemes, leaving out rooftop solar, and wind farms of 1 MW or more only once they are consented. A scheme is left out once all of it is operating. Wind applications and refusals near the site, and wind turbines under 1 MW, are not in it, so ask the council.',
       `The planning register behind the scheme count is dated ${formatDate(p.asAt)}.`,
     ],
     credits: p.credits,

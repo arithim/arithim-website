@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { getPreview } from '../../../landowner-preview-client.js';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { runCheck, render, describe, payHref, newReference, formatDate, start, lookupPostcode, LEAVES_OUT, MESSAGES, NO_FIGURE, NO_UNIT } from '../../../landowner-check.js';
@@ -73,6 +74,14 @@ test('the headroom line prints the operator\'s unit, and says so where the file 
   const line = (headroomUnit) => describe({ ...OK, grid: { ...OK.grid, headroomUnit } }).rows[1][1];
   assert.equal(line('MVA'), 'The network operator publishes 5 to 20 MVA of generation headroom there.');
   assert.equal(line(null), `The network operator publishes 5 to 20 MW of generation headroom there. ${NO_UNIT}`);
+});
+
+test('a scheme with parts in several places is counted once if any part is within the radius', async () => {
+  const tile = await fixture('lc_t_fixture_9_7');
+  const near = [53962000, -1082000], far = [54500000, -1082000];
+  const files = { lc_manifest: await fixture('lc_manifest'), lc_t_fixture_9_7: { ...tile, n: [], g: [[...far, ...near], [...near, ...near], [...far, ...far]] } };
+  const p = await getPreview(53.962, -1.082, async (name) => files[name]);
+  assert.equal(p.nearby.count, 2);
 });
 
 test('the grid sentence takes its size from the data', () => {

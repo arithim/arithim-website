@@ -31,7 +31,10 @@ export async function getPreview(lat, lon, fetchJson) {
     // more than 2 km from the nearest land cell is sea, as in the paid check
     if (rec < 0 || Math.sqrt(best) * 111.2 > 2) return { status: 'outside' };
     let count = 0;
-    for (let i = 0; i < t.n.length; i += 2) if (km(lat, lon, t.n[i] / 1e6, t.n[i + 1] / 1e6) <= m.radiusKm) count++;
+    const inside = (p, i) => km(lat, lon, p[i] / 1e6, p[i + 1] / 1e6) <= m.radiusKm;
+    for (let i = 0; i < t.n.length; i += 2) if (inside(t.n, i)) count++;
+    // a scheme with parts in several places is counted once, if any of them is within the radius
+    for (const p of t.g ?? []) for (let i = 0; i < p.length; i += 2) if (inside(p, i)) { count++; break; }
     const r = t.r[rec];
     return {
       status: 'ok',
