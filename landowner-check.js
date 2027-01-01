@@ -74,8 +74,8 @@ export function describe(p) {
   const n = p.nearby;
   // The files count applications that are consented, applied for or being built, not operating ones (liveSchemes in the Site Finder).
   const others = !n ? 'Not assessed.'
-    : n.count === 0 ? `The register shows no solar, battery or wind scheme within ${n.radiusKm} km that is applied for, consented or being built.`
-    : `${n.count} solar, battery or wind ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km ${n.count === 1 ? 'is' : 'are'} applied for, consented or being built, on the register.`;
+    : n.count === 0 ? `The register shows no ground-mounted solar, battery or wind scheme within ${n.radiusKm} km that is applied for, consented or being built.`
+    : `${n.count} ground-mounted solar, battery or wind ${n.count === 1 ? 'scheme' : 'schemes'} within ${n.radiusKm} km ${n.count === 1 ? 'is' : 'are'} applied for, consented or being built, on the register.`;
   const a = p.assumed;
   return {
     rows: [

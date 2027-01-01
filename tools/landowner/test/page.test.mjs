@@ -44,7 +44,7 @@ test('result: every line, the omissions, sizes, date, credits and one button', a
   const box = show(outcome);
   const text = box.textContent;
   for (const part of ['About 3.2 km from a 33 kV substation.', '5 to 20 MW of generation headroom there.',
-    '6 solar, battery or wind schemes within 5 km are applied for, consented or being built, on the register.', 'Likely fine.', 'Needs a closer look.', 'Likely a problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
+    '6 ground-mounted solar, battery or wind schemes within 5 km are applied for, consented or being built, on the register.', 'Likely fine.', 'Needs a closer look.', 'Likely a problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
     'The grid point and headroom are those for a 30 MW solar farm. A battery or wind project may connect elsewhere.',
     'It is not for your field.', 'spare capacity to draw power', 'are not in it, so ask the council.',
     'dated 20 December 2026.', 'Test fixture. Not real data.', 'Get the full report, £195']) assert.ok(text.includes(part), part);
@@ -65,8 +65,8 @@ test('result: parts the data does not have say so', () => {
   const none = describe({ ...OK, grid: { km: 0, kv: null, headroom: 'none_published', headroomDate: null }, nearby: { count: 1, radiusKm: 5 } });
   assert.equal(none.rows[0][1], 'Less than 0.1 km from a grid point.');
   assert.equal(none.rows[1][1], NO_FIGURE);
-  assert.equal(none.rows[2][1], '1 solar, battery or wind scheme within 5 km is applied for, consented or being built, on the register.');
-  assert.equal(describe({ ...OK, nearby: { count: 0, radiusKm: 5 } }).rows[2][1], 'The register shows no solar, battery or wind scheme within 5 km that is applied for, consented or being built.');
+  assert.equal(none.rows[2][1], '1 ground-mounted solar, battery or wind scheme within 5 km is applied for, consented or being built, on the register.');
+  assert.equal(describe({ ...OK, nearby: { count: 0, radiusKm: 5 } }).rows[2][1], 'The register shows no ground-mounted solar, battery or wind scheme within 5 km that is applied for, consented or being built.');
 });
 
 test('the grid sentence takes its size from the data', () => {
