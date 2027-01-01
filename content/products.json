@@ -187,10 +187,10 @@
   "name": "Landowner check",
   "label": "landowner-check",
   "title": "What should I do if a developer wants to build solar or a battery on my land? | Arithim",
-  "description": "A check for landowners and land agents. A report on the area at your postcode, the grid, planning and the developer's name, with a note on the grid connection queue and, for solar or battery, published rents.",
+  "description": "A check for landowners and land agents. A two page report on the area at your postcode, the grid, planning and the developer's name, with a note on the grid connection queue and, for solar or battery, published rents.",
   "eyebrow": "LANDOWNER CHECK · GREAT BRITAIN",
   "h1": "Had a letter from a developer? Know where you stand before you reply.",
-  "sub": "A report for solar, battery or wind on the area at your postcode. It shows what is recorded on the land, a grid point, planning, nearby schemes and what the open planning register lists under exactly the developer's name. It gives questions to ask, a note on the grid connection queue and, for solar or battery, published rents.",
+  "sub": "A two page report for solar, battery or wind on the area at your postcode. It shows what is recorded on the land, a grid point, planning, nearby schemes and what the open planning register lists under exactly the developer's name. It gives questions to ask, a note on the grid connection queue and, for solar or battery, published rents.",
   "status_note": "Run the free check first. To order the full report, pay by card.",
   "benefits_h": "Why landowners use it",
   "benefits": [
@@ -294,7 +294,7 @@
   "faq": [
    [
     "What is a landowner check?",
-    "A report on the area at your postcode. It covers the land, a grid point, planning, nearby schemes and the developer's name on the open planning register, with questions to ask. It has a dated note on the grid connection queue and published solar or battery rents with their dates and sources. A wind report has no rents."
+    "A two page report on the area at your postcode. It covers the land, a grid point, planning, nearby schemes and the developer's name on the open planning register, with questions to ask. It has a dated note on the grid connection queue and published solar or battery rents with their dates and sources. A wind report has no rents."
    ],
    [
     "What does the free check show?",
@@ -318,7 +318,7 @@
    ],
    [
     "What if the developer is a company I cannot find?",
-    "The report says we found no scheme under exactly that name in the open planning register, and asks you to search Companies House. We do not guess."
+    "The report says we found no solar or battery scheme under exactly that name in the open planning register, and asks you to search Companies House. We do not guess."
    ],
    [
     "How do I order?",
