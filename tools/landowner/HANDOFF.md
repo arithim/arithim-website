@@ -1,6 +1,6 @@
 # Landowner check test, website side
 
-Branch `feat/landowner-check-preview`. As of 28 December 2026 it is pushed as PR 113, the 125 preview files are uploaded to the R2 bucket `arithim-live-data` under `public/` and served at `/live/data/lc_*.json` (all 125 checked byte for byte against the export), and the D1 database `arithim-landowner-counts` exists with its table. Nothing is merged or deployed to production, and nothing has been created in Stripe.
+Branch `feat/landowner-check-preview`. As of 28 December 2026 it is pushed as PR 113, the preview files are in the R2 bucket `arithim-live-data` under `public/` and served at `/live/data/lc_*.json` (replaced on 1 January 2027 with version `ee58983b`; 124 files of the December version `df47a435` are still there and unused), and the D1 database `arithim-landowner-counts` exists with its table. Nothing is merged or deployed to production, and nothing has been created in Stripe.
 
 ## What is built
 
@@ -32,7 +32,7 @@ At 375 px the shared header cuts off the edge of "Let's talk". It comes from the
 
 ## Before it goes live
 
-1. Merging to `main` deploys to production. The preview files the free check reads are uploaded, and are as old as the export of 27 December 2026. Upload a new export with `web/scripts/publish_landowner_preview.py <folder> --upload` in the Site Finder repository.
+1. Merging to `main` deploys to production. The preview files the free check reads are uploaded, and are as old as the export of 1 January 2027. Upload a new export with `web/scripts/publish_landowner_preview.py <folder> --upload` in the Site Finder repository.
 2. Stripe Payment Link: £195, tax collection off, no VAT on the receipt, fields for postcode or grid reference, developer's name and technology, terms checkbox, and redirect after payment to `https://arithim.com/landowner-check-thank-you.html`. Turn on the email receipt, since the page asks buyers to reply to it.
 3. Put the link in `content/products.json` at `preview.payment_link`, run `python3 tools/build_all.py`, and keep only the changes to the landowner page and `llms-full.txt`. `build_all` also rewrites unrelated parts of `site.css`, `sitemap.xml` and `tools/style_classes.json` (this already happens on `main`), so restore those with `git checkout`.
 4. While the link is empty the button opens the order email, and the page's status note, steps and FAQ say email, not card (`preview.without_link`). The terms and privacy pages describe card orders either way.
