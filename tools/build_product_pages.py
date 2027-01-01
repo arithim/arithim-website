@@ -86,7 +86,7 @@ def plain(text: str) -> str:
 DOTSCENE_VERSION = "1"
 FANIM_VERSION = "3"
 HEROVIDEO_VERSION = "1"
-LANDOWNER_VERSION = "5"
+LANDOWNER_VERSION = "6"
 
 
 def ld(obj):

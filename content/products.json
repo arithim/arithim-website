@@ -219,7 +219,7 @@
    ],
    [
     "The grid",
-    "A grid point, its straight-line distance from your point and the network operator's figure for spare capacity, where we can match one and show it. It need not be the nearest one."
+    "A grid point, its straight-line distance from your point and the network operator's figure for spare capacity, where we hold one and show it. It need not be the nearest one."
    ],
    [
     "The developer",
