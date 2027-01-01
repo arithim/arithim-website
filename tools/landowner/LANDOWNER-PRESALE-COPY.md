@@ -1,6 +1,6 @@
 # Landowner check: what the website says and what supports it
 
-Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder code at 5053e8d (`fix/bess-cell-headroom`), with preview files in `landowner-preview-11`. Sample reports were read for the earlier rounds; the latest changes were checked against the code. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
+Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder code at ead3e0e (`fix/bess-cell-headroom`), with preview files in `landowner-preview-12`. Sample reports were read for the earlier rounds; the latest changes were checked against the code. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
 
 ## Before this goes live
 
@@ -86,7 +86,7 @@ The page offers email orders to landowners. The terms let a consumer order only 
 
 Every step of `.github/workflows/deploy.yml` that tests or checks, plus `build_all.py --check`, passed locally (call-agent 166 and 30, live data 5, landowner 16 and 6, insights and keynotes 57). The two deploy jobs were not run.
 
-Preview files in `landowner-preview-11` (version 3): 125 files, 4.8 MB, upload as a dry run only. Agreement: 1,000 of 1,000 points on these files. The licence test on the export passed, and so did the 12 real orders' land verdicts.
+Preview files in `landowner-preview-12` (version 3): 125 files, 4.8 MB, upload as a dry run only. Agreement: 1,000 of 1,000 points on these files. The licence test on the export passed, and so did the 12 real orders' land verdicts.
 
 Page viewed at 1280 and 375 px with the new files, with free check results for a place in England, one in Scotland, one in Northern Powergrid's area, one with an MVA figure and one with no unit, using a faked postcode lookup. At 375 px the landowner and thank-you pages are 396 px wide because of the shared header's "Let's talk" button. `main` does the same.
 
