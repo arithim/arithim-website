@@ -1,6 +1,6 @@
 # Landowner check: what the website says and what supports it
 
-Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder release candidate at 543a7f8, with preview files in `landowner-preview-10`. Sample reports were read for the earlier rounds; the latest changes were checked against the code. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
+Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder code at 5053e8d (`fix/bess-cell-headroom`), with preview files in `landowner-preview-11`. Sample reports were read for the earlier rounds; the latest changes were checked against the code. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
 
 ## Before this goes live
 
@@ -16,10 +16,10 @@ The edge recorded earlier, where the free check could take the unit from the wro
 |---|---|
 | A two page report | `orders/landowner.ts:129` `layOut`; the Site Finder's `pipeline/checks/pages.ts` |
 | For solar, battery or wind, on the area at your postcode or grid reference | `journeys/artefact.ts:155` `checkedLine`: one map cell of about 0.7 square km |
-| What is recorded on the land, such as designations and farmland grade | `journeys/check.ts:168`, "Recorded on or near this map cell" |
-| A grid point, its straight-line distance from your point, the operator's figure where we hold one and show it; need not be the nearest | `journeys/check.ts:181`, `gridCard`; `headroomNote.ts:6` for the withheld Northern Powergrid figure |
-| Who decides, where confirmed, and what the register shows about past decisions | `journeys/check.ts:324`, `planningCard` |
-| Nearby schemes | `journeys/check.ts:378`, within 5 km |
+| What is recorded on the land, such as designations and farmland grade | `journeys/check.ts:169`, "Recorded on or near this map cell" |
+| A grid point, its straight-line distance from your point, the operator's figure where we hold one and show it; need not be the nearest | `journeys/check.ts:182`, `gridCard`; `headroomNote.ts:6` for the withheld Northern Powergrid figure |
+| Who decides, where confirmed, and what the register shows about past decisions | `journeys/check.ts:343`, `planningCard` |
+| Nearby schemes | `journeys/check.ts:397`, within 5 km |
 | Solar and battery schemes listed under exactly the developer's name, which may be none; rooftop solar and wind farms not searched; Companies House if none | `journeys/operator.ts:44` and 73, `journeys/artefact.ts:241` |
 | Pressure terms in the letter, if sent, such as a deadline | `journeys/letter.ts:66`, set phrases only |
 | Questions for the developer, solicitor and adviser | `journeys/artefact.ts:200`; see the edge above |
@@ -30,7 +30,7 @@ The edge recorded earlier, where the free check could take the unit from the wro
 | Information, not legal advice, a valuation or a connection offer | `journeys/questions.ts` disclaimers, printed as "Please read" |
 | Wording on the Site Finder page, Products, home and Case Studies cards, `llms*.txt` and the call agent's pack | The same claims, shortened; all built from `content/products.json` and `tools/build_site_finder.py` |
 
-The report can now name a nearer substation whose figure is too small for the project. The free check does not show it; the page says the grid point need not be the nearest one.
+The report can now name a nearer substation whose figure is too small for the project. The free check does not show it; the page says the grid point need not be the nearest one. It can also give figures the operator publishes for another record of the same site, or say that a group names the substation and no figure can be tied to it. The free check shows neither.
 
 ## Claims in the free check
 
@@ -39,9 +39,9 @@ The report can now name a nearer substation whose figure is too small for the pr
 | Grid point voltage and its straight-line distance from the centre of the postcode, for a 30 MW solar farm | `preview/build.ts` `deriveCells`, solar run; `preview/landowner-preview-client.js:43` |
 | The headroom unit: MW or MVA, and where the file gives none it is read as MW | `journeys/units.ts:12`, in the report's words |
 | Headroom band, the lower of the two figures | `preview/build.ts:99` and the lines above it |
-| No figure: we hold none, or Northern Powergrid's withheld figure, or not counted for this size | `journeys/check.ts:280` and the two sentences above it. The files hold one band for all three |
-| Count of schemes applied for, consented or being built: solar and battery (rooftop solar left out), and wind farms of 1 MW or more once consented | `preview/build.ts:111` `liveSchemes`, from `schemes.ts:160` `placedApplications`; `journeys/check.ts:393` for the report's words |
-| A scheme is left out once all of it is operating; wind applications and refusals and turbines under 1 MW are not counted | `journeys/schemes.ts:11`; `orders/dataset.ts:35`; `journeys/check.ts:376` |
+| No figure: none we can apply to this connection point, or Northern Powergrid's withheld figure, or not counted for this size | `journeys/check.ts:292` and the cases above it. The files hold one band for all three |
+| Count of schemes applied for, consented or being built: solar and battery (rooftop solar left out), and wind farms of 1 MW or more once consented | `preview/build.ts:111` `liveSchemes`, from `schemes.ts:160` `placedApplications`; `journeys/check.ts:412` for the report's words |
+| A scheme is left out once all of it is operating; wind applications and refusals and turbines under 1 MW are not counted | `journeys/schemes.ts:11`; `orders/dataset.ts:35`; `journeys/check.ts:395` |
 | Land verdicts at 30 MW solar, 50 MW battery, 20 MW wind | `journeys/scale.ts` `DEFAULT_MW`; the agreement test found no land difference |
 | A figure can be shared and may not allow for promised capacity | `journeys/check.ts` `gridCard`; `journeys/capacityBasis.ts` |
 | Planning register date, 13 November 2026 | `preview/build.ts:206` `dataDate` |
@@ -49,6 +49,7 @@ The report can now name a nearer substation whose figure is too small for the pr
 
 ## Removed or changed
 
+- "We hold no figure for this substation" in the free check is now "we hold no figure we can apply to this connection point", because the report may hold one for another record of the same site.
 - "We could not match a published figure" in the free check is now "we hold no figure for this substation", as the report says. The grid card says "where we hold one".
 - The developer search is now said to cover solar and battery schemes, and not rooftop solar or wind farms.
 - The free check's count is no longer called "ground-mounted": it leaves out rooftop solar only.
@@ -85,7 +86,7 @@ The page offers email orders to landowners. The terms let a consumer order only 
 
 Every step of `.github/workflows/deploy.yml` that tests or checks, plus `build_all.py --check`, passed locally (call-agent 166 and 30, live data 5, landowner 16 and 6, insights and keynotes 57). The two deploy jobs were not run.
 
-Preview files in `landowner-preview-10` (version 3): 125 files, 4.8 MB, upload as a dry run only. Agreement: 1,000 of 1,000 points on these files. The licence test on the export passed, and so did the 12 real orders' land verdicts.
+Preview files in `landowner-preview-11` (version 3): 125 files, 4.8 MB, upload as a dry run only. Agreement: 1,000 of 1,000 points on these files. The licence test on the export passed, and so did the 12 real orders' land verdicts.
 
 Page viewed at 1280 and 375 px with the new files, with free check results for a place in England, one in Scotland, one in Northern Powergrid's area, one with an MVA figure and one with no unit, using a faked postcode lookup. At 375 px the landowner and thank-you pages are 396 px wide because of the shared header's "Let's talk" button. `main` does the same.
 
