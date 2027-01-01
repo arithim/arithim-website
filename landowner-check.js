@@ -93,7 +93,7 @@ export function describe(p) {
       'Where the operator also gives a figure after contracted schemes, the band is for the lower one. A figure can be shared by several substations and may not allow for capacity already promised to other schemes.',
       'A battery needs spare capacity to draw power, which this check does not show.',
       'The scheme count leaves out schemes already operating. Wind applications and refusals near the site, and wind turbines under 1 MW, are not in it, so ask the council.',
-      `The files behind this check are dated ${formatDate(p.asAt)}. Some of the data is older.`,
+      `The planning register behind the scheme count is dated ${formatDate(p.asAt)}.`,
     ],
     credits: p.credits,
   };

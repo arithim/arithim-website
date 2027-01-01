@@ -47,7 +47,7 @@ test('result: every line, the omissions, sizes, date, credits and one button', a
     '6 ground-mounted solar, battery or wind schemes within 5 km are applied for, consented or being built, on the register.', 'Likely fine.', 'Needs a closer look.', 'Likely a problem.', LEAVES_OUT, '30 MW of solar, a 50 MW battery and 20 MW of wind',
     'The grid point and headroom are those for a 30 MW solar farm. A battery or wind project may connect elsewhere.',
     'It is not for your field.', 'spare capacity to draw power', 'are not in it, so ask the council.',
-    'dated 20 December 2026.', 'Test fixture. Not real data.', 'Get the full report, £195']) assert.ok(text.includes(part), part);
+    'is dated 20 December 2026.', 'Test fixture. Not real data.', 'Get the full report, £195']) assert.ok(text.includes(part), part);
   assert.equal(payLink(box).href, config.mail);
   // The result ends at the pay button, then a closed disclosure holding the credits.
   const [last, sources] = box.children[0].children.slice(-2);
