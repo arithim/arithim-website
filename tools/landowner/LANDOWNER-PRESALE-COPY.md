@@ -1,29 +1,28 @@
 # Landowner check: what the website says and what supports it
 
-Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder branch `int/landowner-on-evidence` at cf16915, bundle 2027-01-01-41d2b186, and its sample reports. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
+Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site Finder branch `int/landowner-on-evidence` at c3eac6a, bundle 2027-01-01-41d2b186, and its sample reports. Paths below are in `web/lib` of that repository unless they say otherwise. The website is only true once that code is deployed.
 
 ## Before this goes live
 
-1. The preview export fails its agreement test on 5 of 1,000 points. The free check counts one scheme fewer than the report does. `preview/build.ts` `liveSchemes` groups rows into applications across the whole country and takes the first row's position and the leading status. `journeys/schemes.ts` `schemesFrom` takes the rows within 5 km first. Where one application has a solar or wind part and a battery part in different places or at different stages, the two disagree. Fix that in the Site Finder and export again before any upload.
-2. One sample with a developer's letter runs to three pages (`first50/41_dev_known`). The website no longer says "two pages". The Site Finder's own catalogue still says "PDF (two pages)".
-3. The developer line says "ground-mounted solar and battery schemes", and its count (`journeys/operator.ts`) does not leave out wind farms.
+The three faults found at cf16915 are fixed in c3eac6a: the preview count agrees with the report, every report is two pages and the developer line names only what it counts. One edge remains. For a very long letter or developer line, `orders/landowner.ts:130` `layOut` can replace the printed questions with one line asking the reader to ask us for them, and can cut the rent table to three rows. The page still says the report gives questions to ask.
 
 ## Claims about the report
 
 | Claim on the site | Support |
 |---|---|
-| For solar, battery or wind, on the area at your postcode or grid reference | `journeys/artefact.ts:147` `checkedLine`: one map cell of about 0.7 square km |
-| What is recorded on the land, such as designations and farmland grade | `journeys/check.ts:130`, "Recorded on or near this map cell" |
-| A grid point, its distance, the operator's figure where we can match one and show it; need not be the nearest | `journeys/check.ts:143` to 245; `headroomNote.ts:6` for the withheld Northern Powergrid figure |
-| Who decides, where confirmed, and what the register shows about past decisions | `journeys/check.ts:247`, `planningCard` |
-| Nearby schemes | `journeys/check.ts:293`, within 5 km |
-| Schemes listed under exactly the developer's name, which may be none; Companies House if none | `journeys/operator.ts:35`, `journeys/artefact.ts:209` to 211 |
-| Pressure terms in the letter, if sent, such as a deadline | `journeys/letter.ts:60`, set phrases only |
-| Questions for the developer, solicitor and adviser | `journeys/artefact.ts:182` and 183 |
+| A two page report | `orders/landowner.ts:130` `layOut`; the Site Finder's `pipeline/checks/pages.ts` |
+| For solar, battery or wind, on the area at your postcode or grid reference | `journeys/artefact.ts:155` `checkedLine`: one map cell of about 0.7 square km |
+| What is recorded on the land, such as designations and farmland grade | `journeys/check.ts:161`, "Recorded on or near this map cell" |
+| A grid point, its distance, the operator's figure where we can match one and show it; need not be the nearest | `journeys/check.ts:174`, `gridCard`; `headroomNote.ts:6` for the withheld Northern Powergrid figure |
+| Who decides, where confirmed, and what the register shows about past decisions | `journeys/check.ts:290`, `planningCard` |
+| Nearby schemes | `journeys/check.ts:337`, within 5 km |
+| Schemes listed under exactly the developer's name, which may be none; Companies House if none | `journeys/operator.ts:39`, `journeys/artefact.ts:231` |
+| Pressure terms in the letter, if sent, such as a deadline | `journeys/letter.ts:68`, set phrases only |
+| Questions for the developer, solicitor and adviser | `journeys/artefact.ts:199`; see the edge above |
 | Published solar or battery rents with dates and sources, none for wind, after the site check | `orders/secondSheet.ts:70` to 75 |
 | A dated note on the grid connection queue | `orders/secondSheet.ts:77`; dropped once the note is past its review date (`gridPauseApplies`) |
-| We assume a size if none is given, and say so | `journeys/artefact.ts:223` |
-| Sources and the days we read them; data can be older | `journeys/artefact.ts:171` and 85 |
+| We assume a size if none is given, and say so | `journeys/artefact.ts:245` |
+| Sources and the days we read them; data can be older | `journeys/artefact.ts:173` and 85 |
 | Information, not legal advice, a valuation or a connection offer | `journeys/questions.ts` disclaimers, printed as "Please read" |
 | Wording on the Site Finder page, Products, home and Case Studies cards, `llms*.txt` and the call agent's pack | The same claims, shortened; all built from `content/products.json` and `tools/build_site_finder.py` |
 
@@ -32,18 +31,18 @@ Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site 
 | Claim | Support |
 |---|---|
 | Grid point distance and voltage, for a 30 MW solar farm | `preview/build.ts` `deriveCells`, solar run |
-| Headroom band, the lower of the two figures | `preview/build.ts:79` |
-| No figure: not matched, or Northern Powergrid's withheld figure, or not counted for this size | `journeys/check.ts:231` and the two sentences above it. The files hold one band for all three |
-| Count of ground-mounted solar, battery and wind schemes applied for, consented or being built | `journeys/schemes.ts:11` `LIVE`; see item 1 above |
-| Operating schemes, wind applications and refusals and turbines under 1 MW are not counted | `journeys/schemes.ts:11`; `orders/dataset.ts:35`; `journeys/check.ts:291` |
+| Headroom band, the lower of the two figures | `preview/build.ts:80` |
+| No figure: not matched, or Northern Powergrid's withheld figure, or not counted for this size | `journeys/check.ts:264` and the two sentences above it. The files hold one band for all three |
+| Count of ground-mounted solar, battery and wind schemes applied for, consented or being built | `journeys/schemes.ts:11` `LIVE`, placed by `schemes.ts:74` as the report places them |
+| Operating schemes, wind applications and refusals and turbines under 1 MW are not counted | `journeys/schemes.ts:11`; `orders/dataset.ts:35`; `journeys/check.ts:335` |
 | Land verdicts at 30 MW solar, 50 MW battery, 20 MW wind | `journeys/scale.ts` `DEFAULT_MW`; the agreement test found no land difference |
 | A figure can be shared and may not allow for promised capacity | `journeys/check.ts` `gridCard`; `journeys/capacityBasis.ts` |
-| Planning register date, 13 November 2026 | `preview/build.ts:178` `dataDate` |
+| Planning register date, 13 November 2026 | `preview/build.ts:175` `dataDate` |
 | What the check leaves out | The report sections above that `landowner-check.js` does not show |
 
 ## Removed or changed
 
-- "Two page report" and "Two pages on" everywhere.
+- "Two pages on" on the product cards. "Two page report" stays in the page description, the line under the heading and the first question.
 - "No generation headroom figure is published for this grid point", and the date printed after a headroom band, which could belong to the other of two files.
 - "Live registered" schemes, which did not say that operating schemes are left out.
 - "We hold no wind planning applications or refusals". The count includes consented wind farms.
@@ -51,7 +50,7 @@ Branch `fix/landowner-presale-copy`. Checked on 1 January 2027 against the Site 
 - "Data as at". The date is the planning register's.
 - "Solar or battery projects under their name" is now "under exactly their name".
 - "What the network operator has published about spare capacity" now says where we can match a figure and show it.
-- "The report says the open planning register lists no project under that name" now follows the report's words.
+- "The report says the open planning register lists no project under that name" now follows the report's words, including that the search is of solar and battery schemes.
 - "Flag the terms" on the thank-you page is now "look for pressure terms".
 - "One for each question answered" in the picture's description.
 - "The sources" in the list of what the free check leaves out, since it does show the data credits.
@@ -74,8 +73,8 @@ The page offers email orders to landowners. The terms let a consumer order only 
 
 Every step of `.github/workflows/deploy.yml` that tests or checks, plus `build_all.py --check`, passed locally (call-agent 166 and 30, live data 5, landowner 14 and 6, insights and keynotes 57). The two deploy jobs were not run.
 
-Preview export: 125 files, 8.0 MB, dry run only. Agreement: 995 of 1,000 points agree; the 5 differences are all the scheme count. The licence test on the export passed, and so did the 12 real orders' land verdicts.
+Preview files from c3eac6a: 125 files, 8.0 MB, upload as a dry run only. Agreement: 1,000 of 1,000 points. The licence test on the export passed, and so did the 12 real orders' land verdicts.
 
-Page and free check viewed at 1280 and 375 px with the new files and a faked postcode lookup. At 375 px the landowner and thank-you pages are 396 px wide because of the shared header's "Let's talk" button. `main` does the same.
+Page viewed at 1280 and 375 px with the new files, with free check results for a place in England, one in Scotland and one in Northern Powergrid's area, using a faked postcode lookup. At 375 px the landowner and thank-you pages are 396 px wide because of the shared header's "Let's talk" button. `main` does the same.
 
 Not checked: the deployed app, Stripe, R2, the live site, a screen reader, or a report for every sentence in the tables (the support for letters and developers rests on the samples that have them and on the code).
