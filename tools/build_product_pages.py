@@ -45,6 +45,8 @@ A larger product (a "full" page) adds any of these, and the page then reads in t
 A sample page (what one of our reports shows) gives its own sections instead of the usual five, and may leave out the closing call to action:
   sections                     [{id, eyebrow, heading, lead?, cards?: [title, text], list?: [text]}]
   cta_href                     where the hero button goes, when it is not the order email
+  figures                      a JSON file of numbers, relative to the repository root; {name} in any text of the entry is replaced by that number.
+                               The sample page's file is written by the generator of the sample, so its counts cannot drift from the PDF
   faq_h                        heading of the questions, when "Questions about <name>" does not read well
 Statuses are exactly Early access, Soon, Planned or Later. gets_h and gets are optional on a full page.
 
@@ -328,8 +330,22 @@ class Component extends DCLogic {{
 """
 
 
+def fill(value, figures: dict):
+    """Replace {name} in every string of a product entry with its figure."""
+    if isinstance(value, str):
+        for k, v in figures.items():
+            value = value.replace("{" + k + "}", f"{v:,}")
+        return value
+    if isinstance(value, list):
+        return [fill(x, figures) for x in value]
+    if isinstance(value, dict):
+        return {k: fill(x, figures) for k, x in value.items()}
+    return value
+
+
 def main():
     products = json.loads(DATA.read_text(encoding="utf-8"))
+    products = [fill(p, json.loads((ROOT / p["figures"]).read_text(encoding="utf-8"))) if p.get("figures") else p for p in products]
     sys.path.insert(0, str(ROOT / "tools"))
     import centralise_styles as cs
     registry = cs.load_registry()

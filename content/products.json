@@ -2386,16 +2386,17 @@
   "name": "Portfolio screen sample",
   "label": "sample",
   "faq_h": "Questions about the sample",
+  "figures": "content/sample-portfolio-screen.json",
   "area": "Great Britain",
   "status": "Sample",
   "cta": "Read the sample PDF",
   "cta_href": "assets/samples/portfolio-screen-sample.pdf?v=1",
   "title": "What does due diligence on a solar or battery site list look like? | Arithim",
-  "description": "A sample portfolio screen: an invented seller's list of 12 solar and battery sites checked against the public record, with the PDF and workbook.",
+  "description": "A sample portfolio screen: an invented seller's list of {sites} solar and battery sites checked against the public record, with the PDF and workbook.",
   "eyebrow": "SAMPLE \u00b7 GREAT BRITAIN",
   "h1": "What does due diligence on a solar or battery site list look like?",
-  "sub": "A portfolio screen sets each claim in a seller's site list beside the public record. This sample checks an invented list of 12 sites. The seller and the site names are made up.",
-  "status_note": "[Sample PDF, 18 pages](assets/samples/portfolio-screen-sample.pdf?v=1) \u00b7 [Sample workbook (Excel)](assets/samples/portfolio-screen-sample.xlsx?v=1)",
+  "sub": "A portfolio screen sets each claim in a seller's site list beside the public record. This sample checks an invented list of {sites} sites. The seller and the site names are made up.",
+  "status_note": "[Sample PDF, {pages} pages](assets/samples/portfolio-screen-sample.pdf?v=1) \u00b7 [Sample workbook (Excel)](assets/samples/portfolio-screen-sample.xlsx?v=1)",
   "price": {
    "line": "\u00a37,500 for up to 50 sites, excluding VAT",
    "note": "\u00a3120 for each extra site.",
@@ -2406,7 +2407,7 @@
     "id": "shows",
     "eyebrow": "THE SCREEN",
     "heading": "What does the screen show?",
-    "lead": "Each claim about a site gets one of five marks, and shows the record it was set beside, with the source and the date it was read. There is no overall score. The sample has 12 sites: 8 lines confirmed, 5 contradicted, 78 not verifiable, 42 seller supplied and 28 outstanding.",
+    "lead": "Each claim about a site gets one of five marks, and shows the record it was set beside, with the source and the date it was read. There is no overall score. The sample has {sites} sites: {confirmed} lines confirmed, {contradicted} contradicted, {not_verifiable} not verifiable, {seller_supplied} seller supplied and {outstanding} outstanding.",
     "list": [
      "Confirmed: the record shows the same thing.",
      "Contradicted: the record differs from the list. Both values are shown.",
@@ -2462,7 +2463,7 @@
   "faq": [
    [
     "Are the seller and the sites real?",
-    "No. The seller, Quillbarrow Land and Power, and the 12 site names are invented. The positions, council areas, consent rules and substations are real."
+    "No. The seller, Quillbarrow Land and Power, and the {sites} site names are invented. The positions, council areas, consent rules and substations are real."
    ],
    [
     "Why are so many lines in the sample not verifiable?",
