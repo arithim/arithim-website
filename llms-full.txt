@@ -126,7 +126,7 @@ DATA PRODUCTS · AVAILABLE
 
 Landowner check
 
-Had a letter from a developer? Two pages on the area at your postcode, the grid and the connection queue.
+Had a letter from a developer? A report on the area at your postcode, the grid and the connection queue.
 
 DATA PRODUCTS · AVAILABLE
 
@@ -372,7 +372,7 @@ For landowners and land agents
 
 Available
 
-Had a letter from a developer? Two pages on the area at your postcode, the grid and the connection queue.
+Had a letter from a developer? A report on the area at your postcode, the grid and the connection queue.
 
 £195 a reportLearn more →For developers, consultants and funds
 
@@ -1182,7 +1182,7 @@ Each has its own page, a fixed price and an order button. No demo needed.
 
 ### Landowner check
 
-Had a letter from a developer? Two pages on the area at your postcode, the grid and the developer.
+Had a letter from a developer? A report on the area at your postcode, the grid and the developer's name.
 
 £195 a reportLearn more →
 
@@ -2092,7 +2092,7 @@ DATA PRODUCTS · AVAILABLE
 
 Landowner check
 
-Had a letter from a developer? Two pages on the area at your postcode, the grid and the connection queue.
+Had a letter from a developer? A report on the area at your postcode, the grid and the connection queue.
 
 DATA PRODUCTS · AVAILABLE
 

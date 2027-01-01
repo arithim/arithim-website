@@ -187,10 +187,10 @@
   "name": "Landowner check",
   "label": "landowner-check",
   "title": "What should I do if a developer wants to build solar or a battery on my land? | Arithim",
-  "description": "A check for landowners and land agents. Two pages on the area at your postcode, the grid, planning and the developer's name, with published solar or battery rents and the connection queue.",
+  "description": "A check for landowners and land agents. A report on the area at your postcode, the grid, planning and the developer's name, with a note on the grid connection queue and, for solar or battery, published rents.",
   "eyebrow": "LANDOWNER CHECK · GREAT BRITAIN",
   "h1": "Had a letter from a developer? Know where you stand before you reply.",
-  "sub": "A two page report for solar, battery or wind on the area at your postcode. It shows what is recorded on the land, a grid point, planning, nearby schemes and what the open planning register lists under the developer's name. It gives questions to ask, a note on the grid connection queue and, for solar or battery, published rents.",
+  "sub": "A report for solar, battery or wind on the area at your postcode. It shows what is recorded on the land, a grid point, planning, nearby schemes and what the open planning register lists under exactly the developer's name. It gives questions to ask, a note on the grid connection queue and, for solar or battery, published rents.",
   "status_note": "Run the free check first. To order the full report, pay by card.",
   "benefits_h": "Why landowners use it",
   "benefits": [
@@ -200,7 +200,7 @@
    ],
    [
     "Know who is asking",
-    "What the open planning register lists under the developer's name, which may be nothing."
+    "What the open planning register lists under exactly the developer's name, which may be nothing."
    ],
    [
     "Spot pressure",
@@ -219,11 +219,11 @@
    ],
    [
     "The grid",
-    "A grid point, its distance and what the network operator has published about spare capacity. It need not be the nearest one."
+    "A grid point, its distance and the network operator's figure for spare capacity, where we can match one and show it. It need not be the nearest one."
    ],
    [
     "The developer",
-    "Whether the open planning register lists solar or battery projects under their name."
+    "Whether the open planning register lists solar or battery schemes under exactly their name."
    ],
    [
     "The route to consent",
@@ -277,7 +277,7 @@
    ],
    [
     "You receive the report",
-    "The two page report arrives by email by the end of the next working day."
+    "The report arrives by email by the end of the next working day."
    ]
   ],
   "know_h": "Good to know",
@@ -294,11 +294,11 @@
   "faq": [
    [
     "What is a landowner check?",
-    "A two page report on the area at your postcode. It covers the land, a grid point, planning, nearby schemes and the developer's name on the open planning register, with questions to ask. It has a dated note on the grid connection queue and published solar or battery rents with their dates and sources. A wind report has no rents."
+    "A report on the area at your postcode. It covers the land, a grid point, planning, nearby schemes and the developer's name on the open planning register, with questions to ask. It has a dated note on the grid connection queue and published solar or battery rents with their dates and sources. A wind report has no rents."
    ],
    [
     "What does the free check show?",
-    "For the area at your postcode: a grid point, any published generation headroom, live registered solar, battery and wind schemes nearby and one verdict each on the land for solar, battery storage and wind."
+    "For the area at your postcode: a grid point, a generation headroom figure where we can show one, the number of registered schemes within 5 km that are applied for, consented or being built, and one verdict each on the land for solar, battery storage and wind."
    ],
    [
     "How much does it cost and how long does it take?",
@@ -318,7 +318,7 @@
    ],
    [
     "What if the developer is a company I cannot find?",
-    "The report says the open planning register lists no project under that name, and asks you to search Companies House. We do not guess."
+    "The report says we found no scheme under exactly that name in the open planning register, and asks you to search Companies House. We do not guess."
    ],
    [
     "How do I order?",
@@ -336,7 +336,7 @@
   "service_type": "Landowner check report",
   "audience_type": "Landowners and land agents in Great Britain",
   "audience": "For landowners and land agents",
-  "card_summary": "Had a letter from a developer? Two pages on the area at your postcode, the grid and the connection queue.",
+  "card_summary": "Had a letter from a developer? A report on the area at your postcode, the grid and the connection queue.",
   "cta_h": "Had a letter you are unsure about?",
   "cta_p": "Type your postcode for the free check. The full report arrives by email by the end of the next working day.",
   "price": {
@@ -348,7 +348,7 @@
   "nature": {
    "scene": "farmgate",
    "title": "A letter arriving at a farm gate",
-   "desc": "A dotted field with a gate, a fence and a farmhouse. A letter drifts in on the breeze and lands on the gate, then ticks appear along the fence, one for each question answered. One tick carries an amber dot, for a pressure term. A sample, not a real address."
+   "desc": "A dotted field with a gate, a fence and a farmhouse. A letter drifts in on the breeze and lands on the gate, then ticks appear along the fence. One tick carries an amber dot, for a pressure term. A sample, not a real address."
   },
   "order": {
    "product": "Landowner check",
@@ -379,7 +379,7 @@
      ],
      [
       "You receive the report",
-      "The two page report arrives by email by the end of the next working day."
+      "The report arrives by email by the end of the next working day."
      ]
     ],
     "faq": {
