@@ -190,7 +190,7 @@
   "description": "A check for landowners and land agents. A two page report on the area at your postcode, the grid, planning and the developer's name, with a note on the grid connection queue and, for solar or battery, published rents.",
   "eyebrow": "LANDOWNER CHECK · GREAT BRITAIN",
   "h1": "Had a letter from a developer? Know where you stand before you reply.",
-  "sub": "A two page report for solar, battery or wind on the area at your postcode. It shows what is recorded on the land, a grid point, planning, nearby schemes and what the open planning register lists under exactly the developer's name. It gives questions to ask, a note on the grid connection queue and, for solar or battery, published rents.",
+  "sub": "A two page report for solar, battery or wind on the area at your postcode. It shows what is recorded on the land, a grid point, planning, nearby schemes and the solar and battery schemes the open planning register lists under exactly the developer's name. It gives questions to ask, a note on the grid connection queue and, for solar or battery, published rents.",
   "status_note": "Run the free check first. To order the full report, pay by card.",
   "benefits_h": "Why landowners use it",
   "benefits": [
@@ -200,7 +200,7 @@
    ],
    [
     "Know who is asking",
-    "What the open planning register lists under exactly the developer's name, which may be nothing."
+    "The solar and battery schemes the open planning register lists under exactly the developer's name, which may be none."
    ],
    [
     "Spot pressure",
@@ -219,11 +219,11 @@
    ],
    [
     "The grid",
-    "A grid point, its distance and the network operator's figure for spare capacity, where we can match one and show it. It need not be the nearest one."
+    "A grid point, its straight-line distance from your point and the network operator's figure for spare capacity, where we can match one and show it. It need not be the nearest one."
    ],
    [
     "The developer",
-    "Whether the open planning register lists solar or battery schemes under exactly their name."
+    "Whether the open planning register lists solar or battery schemes under exactly their name. Wind farms are not searched."
    ],
    [
     "The route to consent",
