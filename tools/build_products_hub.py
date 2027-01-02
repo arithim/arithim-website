@@ -131,10 +131,10 @@ def render(groups: list[dict]) -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{SITE}/products.html">
 <meta property="og:url" content="{SITE}/products.html">
-<meta property="og:image" content="{SITE}/assets/og-image.png">
+<meta property="og:image" content="{SITE}/assets/og/site-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="{SITE}/assets/og-image.png">
+<meta name="twitter:image" content="{SITE}/assets/og/site-1.png">
 {ld(itemlist)}
 {ld(faq)}
 {ld(crumbs)}

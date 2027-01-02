@@ -17,7 +17,6 @@ import enquiry_form as ef
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "product-site-finder.html"
 URL = "https://arithim.com/product-site-finder.html"
-A = "/assets/site-finder/"
 
 TITLE = "Where to build solar, battery or wind in Great Britain | Arithim"
 DESC = ("Screen land in Great Britain for solar, battery and onshore wind, and see the grid, planning and "
@@ -178,6 +177,23 @@ def scene(key: str, *, hero: bool = False) -> str:
             f'<div class="sf-sc-t"><h4>{e(title)}</h4><p class="sf-cap">{e(cap)}</p>{desc_html}</div></figure>')
 
 
+def fold(sid: str, eyebrow: str, heading: str, inner: str) -> str:
+    """A section closed under its question. The words stay in the page; a press opens them."""
+    return f"""  <section class="tsg-sec ev-sec" id="{sid}" aria-labelledby="{sid}-h">
+    <div class="tsg-wrap">
+      <details class="ev-fold"><summary><h2 class="tsg-h2" id="{sid}-h">{e(heading)}</h2></summary>
+      <div class="tsg-eyebrow">{e(eyebrow)}</div>
+      {inner}
+      </details>
+    </div>
+  </section>"""
+
+
+def features_text() -> str:
+    """The four feature examples as words only: the page keeps three animations."""
+    return "".join(f'<h3 class="sf-sub">{e(SCENES[k][0])}</h3><p>{e(SCENES[k][1])}</p>' for k in ("f1", "f2", "f3", "f4"))
+
+
 def ld() -> str:
     app = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Site Finder",
            "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": URL,
@@ -227,10 +243,10 @@ def build() -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{URL}">
 <meta property="og:url" content="{URL}">
-<meta property="og:image" content="https://arithim.com/assets/og-image.png">
+<meta property="og:image" content="https://arithim.com/assets/og/site-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
+<meta name="twitter:image" content="https://arithim.com/assets/og/site-1.png">
 {ld()}
 <!-- partial:head -->
 <!-- /partial:head -->
@@ -273,54 +289,23 @@ def build() -> str:
     </div>
   </section>
 
-  <section class="tsg-sec" id="who" aria-labelledby="who-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">WHO IT IS FOR</div>
-      <h2 class="tsg-h2" id="who-h">Who uses Site Finder?</h2>
-      <p class="tsg-lead">Developers, funds and landowners who need to decide where to spend time and money.</p>
-      {cards_audience}
-      <p class="sf-note">Site Finder narrows where to look. Your team still visits the land, talks to the network operator and takes planning advice.</p>
-    </div>
-  </section>
+{fold("who", "WHO IT IS FOR", "Who uses Site Finder?", '<p class="tsg-lead">Developers, funds and landowners who need to decide where to spend time and money.</p>' + cards_audience + '<p class="sf-note">Site Finder narrows where to look. Your team still visits the land, talks to the network operator and takes planning advice.</p>')}
 
-  <section class="tsg-sec" id="shows" aria-labelledby="shows-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">FOR EVERY SITE</div>
-      <h2 class="tsg-h2" id="shows-h">What will I know about a site before I visit?</h2>
-      <p class="tsg-lead">Every site opens into four answers you can take to a land agent, a network operator or your committee.</p>
-      <div class="tsg-grid tsg-g2">{shows}</div>
-    </div>
-  </section>
+{fold("shows", "FOR EVERY SITE", "What will I know about a site before I visit?", f'<p class="tsg-lead">Every site opens into four answers you can take to a land agent, a network operator or your committee.</p><div class="tsg-grid tsg-g2">{shows}</div>')}
 
-  <section class="tsg-sec" id="more" aria-labelledby="more-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">BEYOND THE MAP</div>
-      <h2 class="tsg-h2" id="more-h">What can I do once I have a shortlist?</h2>
-      <p class="tsg-lead">Keep working the shortlist: track each site to energisation, watch what other developers are doing and check a seller's claims.</p>
-      <div class="tsg-grid tsg-g2">{more}</div>
-    </div>
-  </section>
+{fold("more", "BEYOND THE MAP", "What can I do once I have a shortlist?", f'<p class="tsg-lead">Keep working the shortlist: track each site to energisation, watch what other developers are doing and check a seller\'s claims.</p><div class="tsg-grid tsg-g2">{more}</div>')}
 
   <section class="tsg-sec" id="videos" aria-labelledby="videos-h">
     <div class="tsg-wrap">
       <div class="tsg-eyebrow">SEE IT IN USE</div>
-      <h2 class="tsg-h2" id="videos-h">What does Site Finder look like in use?</h2>
-      <p class="tsg-lead">Animated scenes of the interface. The names and figures are made up to show how the tool works. They are not results for any project.</p>
-      <h3 class="sf-sub">A working session</h3>
-      <div class="sf-vgrid sf-v3">{"".join(scene(k) for k in ("j1", "j2", "j3"))}</div>
-      <h3 class="sf-sub">Features up close</h3>
-      <div class="sf-vgrid sf-v4">{"".join(scene(k) for k in ("f1", "f2", "f3", "f4"))}</div>
+      <h2 class="tsg-h2" id="videos-h">How do I open the evidence and test an assumption?</h2>
+      <p class="tsg-lead">Two more animated scenes of the interface. The names and figures are made up to show how the tool works. They are not results for any project.</p>
+      <div class="sf-vgrid sf-v3 ev-v2">{"".join(scene(k) for k in ("j2", "j3"))}</div>
+      <details class="ev-fold"><summary><h3>What else can I look at for a site?</h3></summary><div class="ev-body">{features_text()}</div></details>
     </div>
   </section>
 
-  <section class="tsg-sec" id="evidence" aria-labelledby="evidence-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">PUSH BACK</div>
-      <h2 class="tsg-h2" id="evidence-h">What if my team disagrees with the ranking?</h2>
-      <p class="tsg-lead">Change what you believe about the market and the ranking follows, so the answer reflects your view.</p>
-      <div class="tsg-grid tsg-g3">{push}</div>
-    </div>
-  </section>
+{fold("evidence", "PUSH BACK", "What if my team disagrees with the ranking?", f'<p class="tsg-lead">Change what you believe about the market and the ranking follows, so the answer reflects your view.</p><div class="tsg-grid tsg-g3">{push}</div>')}
 
   <section class="tsg-sec" id="pricing" aria-labelledby="pricing-h">
     <div class="tsg-wrap">

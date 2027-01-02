@@ -468,8 +468,6 @@ Your reps ask for a product by application and condition, in animal nutrition, c
 
 Request a demo →See what it does
 
-A dotted greenhouse. A small cloud with a question mark drifts in and rains a few drops. Three plants rise and flower in rank order, each with a tiny flag tag for a country. One tag carries an amber dot for a registration that is expiring. A sample, not real data.
-
 Hundreds of products100+ suppliers8 industries10 interface languages, Arabic included
 
 Load your range
@@ -486,6 +484,8 @@ SEE IT WORK
 
 Three examples play in turn, with sample figures. You can pause the animation.
 
+Treat a ranking as a starting point for a technical person to confirm.
+
 Describe this animation
 
 Three examples play in turn. In animal nutrition, a rep asks for a heat-stress product for broilers in Saudi Arabia. In coatings, a dispersant for a water-based wall paint in the UAE. In construction chemicals, a superplasticiser for ready-mix concrete poured in a Riyadh summer. Each time, three products from three principals appear in ranked order with dose, cost in use and landed cost, the sources are listed, and Replace swaps in a competitor equivalent with the saving shown. All figures are samples.
@@ -494,11 +494,13 @@ WHAT IT DOES
 
 ## What can the Technical Sales Guide do for a distributor?
 
-Technical answers sit with a few managers and in folders of PDFs. These are the six jobs the Guide takes off their desks, each shown with sample figures. You can pause any of the animations.
+Technical answers sit with a few managers and in folders of PDFs. These are the six jobs the Guide takes off their desks. Two are shown as screens from the product and four as animations you can pause, all with sample data.
 
 ### How do I find the right product for an application and condition?
 
 Name the application and the condition, such as heat stress in broilers. Your rep sees which products fit best, from every supplier in your range, with the numbers needed to quote beside each one.
+
+What else it does
 
 Dose, cost in use and landed cost beside each product, so the rep can quote on the spot.
 
@@ -506,13 +508,13 @@ Competitor equivalents, and Replace for when a supply line fails or a customer a
 
 A rep at a Saudi broiler mill asks for a heat-stress solution and gets products from three principals, ranked.
 
-Describe this animation
-
-A rep types an application and condition. Three products from three principals appear in ranked order with dose, cost in use per tonne of feed and landed cost, and the sources are listed underneath. A competitor equivalent is found and Replace swaps Principal A for Principal C, saving $0.40 per tonne of feed. All figures are samples.
+Sample data. The companies, products, prices and registrations are invented.
 
 ### How do I answer a customer's technical question from our principals' documents?
 
 Add the data sheets, safety data sheets and certificates your principals send. Reps ask in plain words and get the answer with the document and page it came from, so a technical manager can confirm it quickly.
+
+What else it does
 
 The matching lines are highlighted on the page.
 
@@ -530,6 +532,8 @@ A PDF data sheet is added and opens at page 1. A question about layer inclusion 
 
 Each product and country has a registration record with the holder, the number, the expiry date and the document checklist. The owner is reminded before anything lapses.
 
+What else it does
+
 Rules and key dates per country, with the products and customers each one affects.
 
 A record per product and country: holder, number, expiry and documents.
@@ -538,13 +542,13 @@ An expiry reminder that becomes a renewal task.
 
 A registration in Saudi Arabia is 60 days from expiry. The regulatory team gets an alert and a renewal task, and sales sees which customers buy the product.
 
-Describe this animation
-
-A table of registrations by product and country. One row for Saudi Arabia turns amber at 60 days. An alert appears, a renewal task is created with a checklist in which one document is missing, and three customers who buy the product are listed. All figures are samples.
+Sample data. The companies, products, prices and registrations are invented.
 
 ### How do I show a principal where its products win and lose?
 
 Principals log in to a live view of their own products: what you proposed, won and lost, and why. The review packs you already produce for each principal by country become a screen the principal opens whenever it likes.
+
+What else it does
 
 Wins, losses and recorded loss reasons by country and product.
 
@@ -562,6 +566,8 @@ A principal portal limited to one principal's products. Counts of proposals, win
 
 A product advisor on your website answers visitors from your catalogue and your principals' documents. When a visitor wants to talk to a person, it takes their details and sends the lead to the right team.
 
+What else it does
+
 Visitors ask in their own language, including Arabic.
 
 Leads arrive with the product, application and place already filled in.
@@ -578,6 +584,8 @@ A chat on a website. The visitor writes in Arabic about heat stress in broilers,
 
 Choose a document type and the Guide drafts it from your catalogue and library, in your branding or with the principal's.
 
+What else it does
+
 Branded and co-branded data sheets, application guides and comparison sheets.
 
 Regulatory statements that use the registration details on file.
@@ -591,10 +599,6 @@ A marketing lead produces a data sheet with the principal's logo beside the dist
 Describe this animation
 
 A data sheet template is chosen with co-branding and an English option. A page builds up with two logos, a title, specification rows, a registration line and a sources footer. An export button and a draft-for-review status follow. All figures are samples.
-
-See it work on your own product range.
-
-Request a demo →
 
 ALSO IN THE PRODUCT
 
@@ -612,19 +616,11 @@ A lost deal needs a reason, and the reasons feed the principal review packs.
 
 A sales manager imports accounts from Dynamics 365, then records why a betaine deal at a feed mill was lost and which competitor won it.
 
-Describe this animation
-
-A Dynamics 365 export is imported with ready-made settings, and counts show 128 accounts, 46 opportunities and 4 territories. One opportunity turns amber as lost. A form asks for the reason, price against a competitor, and the competitor is named. A note says the reason goes into the principal review pack. All figures are samples.
-
 ### How do new reps learn our range and the rules that apply?
 
 Short learning paths take a new rep through the range, the applications and the rules, one module at a time, and each module ends with a quiz.
 
 A rep in their second week finishes the enzymes module and gets four of five quiz questions right.
-
-Describe this animation
-
-A learning path of five modules shows two done, one in progress and two to go. A quiz question asks what phytase releases from feed, and the correct answer, phosphorus bound in phytate, is ticked. A note shows four of five correct so far. All content is a sample.
 
 ### What happens when an answer is wrong?
 
@@ -634,19 +630,11 @@ Each answer shows where it came from: a supplier source, an expert draft or a co
 
 A rep spots a dose that looks high against the new data sheet, flags it, and sees it corrected after review.
 
-Describe this animation
-
-An answer gives a layer feed dose of 4,000 grams per tonne, citing an older data sheet. The rep presses Flag this answer and types that the new sheet says 2,000. A note says it went to today's review. The corrected answer then shows 2,000 grams per tonne citing the newer sheet. All figures are samples.
-
 ### Can reps use it at a plant with no signal?
 
 Yes. Save an account brief before a plant visit and it opens without a connection. Saved briefs are removed from the device when the person signs out.
 
 A rep saves the brief for a broiler integrator's plant in Dammam and opens it on site with no signal.
-
-Describe this animation
-
-A brief marked as saved for offline use shows the plant, the products the customer buys, an open opportunity, the last visit and registration status. A notice says there is no signal but the brief still opens, and a note says the brief is removed from the device at sign-out. All content is a sample.
 
 ### How do we keep product data complete and consistent?
 
@@ -654,19 +642,11 @@ Each product has one passport page with a completeness score. Gaps and possible 
 
 A product manager sees a xylanase blend at 78% complete, fills in the shelf life and merges a duplicate entry.
 
-Describe this animation
-
-A product passport shows a completeness bar rising to 78%. Two gaps are listed, shelf life and an Arabic product name, and one check passes. A possible duplicate is flagged for merging. Chips show the passport feeding the website, CRM and ERP. All figures are samples.
-
 ### Can the Guide help with feed formulation?
 
 Two tools help a rep or nutritionist talk numbers with a customer: feed savings worked out from enzyme matrix values, and a mycotoxin risk advisor. Both are a starting point for a nutritionist to confirm.
 
 A rep shows a broiler mill how much phosphate phytase can replace, and what that saves per tonne after the enzyme cost.
-
-Describe this animation
-
-A broiler grower feed with phytase at 500 FTU per kilogram. A table shows dicalcium phosphate falling from 12 to 6 kilograms per tonne and limestone from 9 to 7. The saving is $3.10 per tonne, or $1.95 net of enzyme cost. A risk panel then shows aflatoxin high and fumonisin low for maize from one origin. All figures are samples.
 
 GULF AND INTEGRATIONS
 
@@ -922,9 +902,9 @@ Describe this animation
 
 A question is typed: where should we build next? Chips show the project as 50 MWp, auto connection, CfD and a 6.5% hurdle. A verdict box says 8 of the top 20 sites are deliverable. A hex map fills in and a ranked list follows. Ellerstoke in Wendmoor needs £56.4 against a CfD price of £65.23, Kinlarrow in Glenmorvie needs £60.1, and Llanbedwyn in Dyffryn Cerwen needs £59.2. Numbered markers place the sites on the map. Names and figures are made up to show the interface.
 
-WHO IT IS FOR
-
 ## Who uses Site Finder?
+
+WHO IT IS FOR
 
 Developers, funds and landowners who need to decide where to spend time and money.
 
@@ -942,9 +922,9 @@ Site Finder platform, from £30,000 a year →
 
 Site Finder narrows where to look. Your team still visits the land, talks to the network operator and takes planning advice.
 
-FOR EVERY SITE
-
 ## What will I know about a site before I visit?
+
+FOR EVERY SITE
 
 Every site opens into four answers you can take to a land agent, a network operator or your committee.
 
@@ -964,9 +944,9 @@ An indicative connection cost, the price per MWh the site needs to reach your hu
 
 A constraint checklist and the source behind every number. Any site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model.
 
-BEYOND THE MAP
-
 ## What can I do once I have a shortlist?
+
+BEYOND THE MAP
 
 Keep working the shortlist: track each site to energisation, watch what other developers are doing and check a seller's claims.
 
@@ -1004,19 +984,9 @@ Through the data API and MCP server, your tools and assistants can read projects
 
 SEE IT IN USE
 
-## What does Site Finder look like in use?
+## How do I open the evidence and test an assumption?
 
-Animated scenes of the interface. The names and figures are made up to show how the tool works. They are not results for any project.
-
-### A working session
-
-#### Ask the question and read the answer
-
-Load the app, read the verdict and scan the ranked list, then look across the map of scored sites.
-
-Describe this animation
-
-A question is typed: where should we build next? Chips show the project as 50 MWp, auto connection, CfD and a 6.5% hurdle. A verdict box says 8 of the top 20 sites are deliverable. A hex map fills in and a ranked list follows. Ellerstoke in Wendmoor needs £56.4 against a CfD price of £65.23, Kinlarrow in Glenmorvie needs £60.1, and Llanbedwyn in Dyffryn Cerwen needs £59.2. Numbered markers place the sites on the map. Names and figures are made up to show the interface.
+Two more animated scenes of the interface. The names and figures are made up to show how the tool works. They are not results for any project.
 
 #### Open the evidence for a site
 
@@ -1034,43 +1004,27 @@ Describe this animation
 
 Four ranked sites sit above a card for the substation Carrowby East Grid 33kV. Challenge is pressed, the substation is marked full, and a note says the operator has no spare capacity. After Rescore the rows move. Ellerstoke falls from first to fourth and the other three each rise one place. A What changed card lists each move and names the override as the cause. Names and figures are made up to show the interface.
 
-### Features up close
+### What else can I look at for a site?
 
-#### Gate 2 and grid headroom
+### Gate 2 and grid headroom
 
 See which sites can connect in the current window, then assume a Gate 2 offer and watch the ranking move.
 
-Describe this animation
-
-A bar shows 127.3 MW of Gate 2 solar capacity left in a zone. Three ranked sites of 38 MWac each take their share in rank order, and the figure falls to 89.3, 51.3 and then 13.3 MW. The fourth site, Daverby Magna, needs 36 MWac. It does not fit, so it moves to a box marked needs next window, with a later energisation year. Names and figures are made up to show the interface.
-
-#### Planning record by local authority
+### Planning record by local authority
 
 Search the planning record by local authority for decisions, approval rates and recent schemes.
 
-Describe this animation
-
-A table lists local authorities, with a bar for the share of solar schemes approved. Saltmere is selected. Its panel says it approved 10 of 11 solar schemes since 2019, with a median decision time of 8 months, and a small chart shows decisions per year. A note says the rate is the authority's record and does not predict the outcome for a specific scheme. Names and figures are made up to show the interface.
-
-#### Refused schemes nearby
+### Refused schemes nearby
 
 A refused solar scheme near a site lowers its score, and the site's evidence names the scheme.
 
-Describe this animation
-
-A score waterfall for a site at Fennick Green in Callowfield starts at 0.84 before flags. Three multipliers follow: 0.91 for a refused scheme 1.7 km away, 0.94 for a National Park or AONB setting, and 0.92 for a listed building. The score ends at 0.66. A small map then shows the site, a dashed 1.7 km line and the refused scheme, Fallowmere Solar Farm, 34.5 MW. Names and figures are made up to show the interface.
-
-#### Economics and project size
+### Economics and project size
 
 Take the project size past 100 MWac and watch the consent route, transmission charges and NPV change.
 
-Describe this animation
-
-A slider for project size moves from 90 to 110 MWac. As it passes 100 MWac the consent route changes from the local planning authority to the NSIP Development Consent Order route, and the NPV falls from +£7.6m to −£0.4m. A note names the size threshold and both values. Names and figures are made up to show the interface.
+## What if my team disagrees with the ranking?
 
 PUSH BACK
-
-## What if my team disagrees with the ranking?
 
 Change what you believe about the market and the ranking follows, so the answer reflects your view.
 
