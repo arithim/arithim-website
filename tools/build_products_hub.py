@@ -28,7 +28,7 @@ LEAD = "Enterprise software for distributors and regulated firms, data products 
 
 FAQ = [
     ("Which Arithim products can I try or buy now?",
-     "Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet."),
+     "Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered on their pages. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet."),
     ("What is the difference between enterprise software, data products and SaaS?",
      "Enterprise software is set up for each customer on their own data, starting with a demo or a pilot. Data products give you sourced answers on a site, a grid connection, a planning risk or a company, as a report or through an API. SaaS products are the same for everyone, and you sign up on their website."),
     ("Does Arithim build software for clients too?",
