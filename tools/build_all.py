@@ -31,7 +31,7 @@ def build():
     steps = [
         ("tools/centralise_styles.py", "--write"), ("tools/build_product_pages.py",), ("tools/build_legal_pages.py",), ("tools/build_site_finder.py",),
         ("tools/build_products_hub.py",), ("tools/build_keynotes.py",), ("tools/build_insights.py",), ("tools/build_themes.py",), ("tools/centralise_styles.py", "--write"),
-        ("tools/build_product_pages.py",), ("tools/build_insights.py",), ("tools/build_discovery.py",), ("tools/call-agent/build_pack.py", "--allow-missing-denylist"),
+        ("tools/build_product_pages.py",), ("tools/build_insights.py",), ("tools/build_discovery.py",), ("tools/signals/build_lists.py",), ("tools/call-agent/build_pack.py", "--allow-missing-denylist"),
     ]
     for s in steps:
         run(*s)
@@ -42,7 +42,7 @@ def check():
     checks = [
         ("tools/build_insights.py", "--check"), ("tools/build_keynotes.py", "--check"), ("tools/build_discovery.py", "--check"), ("tools/build_product_pages.py", "--check"),
         ("tools/build_products_hub.py", "--check"), ("tools/build_legal_pages.py", "--check"), ("tools/build_themes.py", "--check"),
-        ("tools/centralise_styles.py", "--lint"), ("-m", "unittest", "tools/test_build_insights.py"), ("-m", "unittest", "tools/test_build_keynotes.py"),
+        ("tools/centralise_styles.py", "--lint"), ("tools/signals/build_lists.py", "--check"), ("-m", "unittest", "tools/test_build_insights.py"), ("-m", "unittest", "tools/test_build_keynotes.py"),
     ]
     for c in checks:
         run(*c)

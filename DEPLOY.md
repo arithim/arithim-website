@@ -60,6 +60,10 @@ A page is its text. Structure, styling, the header and footer, menus, the sitema
 
 Colours, fonts and the pill radius are CSS variables (`--ah-*`) in the managed block at the top of `site.css`. Change a value there to restyle the site. Styles that repeat across pages are classes in the block at the end of `site.css`, named `ah-...`. A page that carries an inline `style=""` attribute fails CI, apart from runtime bindings such as `style="{{ ... }}"`, which the page script fills in. Fix it with `python3 tools/centralise_styles.py --write`, then `python3 tools/build_insights.py`. `node tools/style_diff.mjs --a <clean checkout> --b <your branch>` compares the computed style of every element at two widths.
 
+## Visit counts
+
+`/signal.js` (loaded by the head partial) sends page views, sample opens, form starts and sent forms to `functions/api/signal.js`, which adds to daily totals in a D1 database bound as `SIGNALS_DB`. Only the preview environment has the binding. Production replies 204 and counts nothing until it has a database of its own. The schema is in `migrations-signals/`. After adding or removing a page run `python3 tools/signals/build_lists.py` (`build_all.py` does this), and read the counts with `python3 tools/signals/report.py --env preview --days 7`. Tests: `node --test tools/signals/test/*.test.mjs`.
+
 ## Live energy data
 
 `/live/data/<name>.json` is served by `functions/live/data/[name].js` from the R2 bucket `arithim-live-data` (binding `LIVE_DATA` in `wrangler.toml`). Only files under the bucket's `public/` prefix whose names are lower-case letters, digits and underscores ending in `.json` are reachable; anything else is a 404. Responses are cached for five minutes in the browser, and the edge serves a stale copy for up to an hour while it refetches.
