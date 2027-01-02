@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestPost, PRODUCTS, TOPICS, PATHS } from "../../../functions/api/contact.js";
+import { onRequestPost, PRODUCTS, NO_PRICE, TOPICS, PATHS } from "../../../functions/api/contact.js";
 
 const ENV = { RESEND_API_KEY: "k", TO_EMAIL: "to@example.com", FROM_EMAIL: "from@example.com", TURNSTILE_SECRET: "s" };
 const OK = { success: true, action: "contact-form", hostname: "arithim.com" };
@@ -58,6 +58,7 @@ test("each product form asks for its own fields and labels the product", async (
   const forms = [
     ["landowner-check", { location: "SW1A 1AA", developer: "TEST Ltd" }, "[Energy] Landowner check,"],
     ["site-feasibility-report", { location: "Field", technology: "Solar", size_mw: "20" }, "[Energy] Site feasibility report,"],
+    ["battery-siting-report", { location: "Field", size_mw: "50" }, "[Energy] Battery storage siting report,"],
     ["portfolio-screen", { want: "check", sites: "A\nB\nC" }, "[Energy] Portfolio screen: Check three sites free,"],
     ["portfolio-screen", { want: "full", number_of_sites: "40" }, "[Energy] Portfolio screen: Order a full screen,"],
     ["market-watch", { users: "3" }, "[Energy] Market Watch,"],
@@ -111,6 +112,15 @@ test("every product in content/products.json is on the allowlist", () => {
   for (const p of products) {
     if (p.slug !== "portfolio-screen-sample") assert.ok(PRODUCTS[p.slug], `add ${p.slug} to PRODUCTS`);
   }
+});
+
+test("only products without a published price may leave out the price answer", async () => {
+  const products = JSON.parse(readFileSync(new URL("../../../content/products.json", import.meta.url), "utf8"));
+  const without = products.filter((p) => p.status === "Not built yet" && !p.price).map((p) => p.slug).sort();
+  assert.deepEqual([...NO_PRICE].sort(), without);
+  const ask = (product) => post(base("concept", { product, use: "Checking suppliers", question: "Which?" }));
+  assert.equal((await ask("uk-company-check")).status, 200);
+  assert.equal((await ask("front-desk")).status, 400);
 });
 
 test("every topic and path on contact.html is one the function accepts", () => {

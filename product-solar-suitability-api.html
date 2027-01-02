@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How do I check whether solar will work on a building? | Arithim</title>
-<meta name="description" content="Planned: a solar suitability check that says whether solar is likely to work at an address, why, which constraints apply and the estimated yield.">
+<meta name="description" content="Not built yet. A first answer for one address or a list of buildings: whether solar is likely to work, what could stop it and a yield estimate for a stated size.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Arithim">
 <meta property="og:title" content="How do I check whether solar will work on a building? | Arithim">
-<meta property="og:description" content="Planned: a solar suitability check that says whether solar is likely to work at an address, why, which constraints apply and the estimated yield.">
+<meta property="og:description" content="Not built yet. A first answer for one address or a list of buildings: whether solar is likely to work, what could stop it and a yield estimate for a stated size.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://arithim.com/product-solar-suitability-api.html">
 <meta property="og:url" content="https://arithim.com/product-solar-suitability-api.html">
@@ -16,8 +16,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Solar suitability check", "serviceType": "Solar suitability screening API", "url": "https://arithim.com/product-solar-suitability-api.html", "description": "Planned: a solar suitability check that says whether solar is likely to work at an address, why, which constraints apply and the estimated yield.", "provider": {"@type": "Organization", "name": "Arithim Ltd", "url": "https://arithim.com/"}, "areaServed": {"@type": "Country", "name": "United Kingdom"}, "audience": {"@type": "Audience", "audienceType": "Solar installers, lenders, landlords and developers"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it design the system for me?", "acceptedAnswer": {"@type": "Answer", "text": "No. It tells you whether solar is likely to work and what could get in the way. It does not lay out panels or produce drawings."}}, {"@type": "Question", "name": "Does it replace a site survey?", "acceptedAnswer": {"@type": "Answer", "text": "No. It helps you decide whether a survey is worth booking."}}, {"@type": "Question", "name": "Can it tell me if I will get planning permission?", "acceptedAnswer": {"@type": "Answer", "text": "No. It flags known constraints such as a conservation area or listed status. The council decides permission."}}, {"@type": "Question", "name": "Is it available now?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is planned. Early access will start with a small group of named users."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Solar suitability check", "serviceType": "Solar suitability check for buildings", "url": "https://arithim.com/product-solar-suitability-api.html", "description": "Not built yet. A first answer for one address or a list of buildings: whether solar is likely to work, what could stop it and a yield estimate for a stated size.", "provider": {"@type": "Organization", "name": "Arithim Ltd", "url": "https://arithim.com/"}, "audience": {"@type": "Audience", "audienceType": "Solar installers, lenders and landlords"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I check this myself for free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for one building. PVGIS estimates output for any location, and your council can tell you whether the building is listed or in a conservation area. This check would be for people with many addresses."}}, {"@type": "Question", "name": "Does it replace a site survey?", "acceptedAnswer": {"@type": "Answer", "text": "No. It would help you decide which surveys to pay for."}}, {"@type": "Question", "name": "Can it tell me whether I will get planning permission?", "acceptedAnswer": {"@type": "Answer", "text": "No. It would list the constraints it found. The council decides."}}, {"@type": "Question", "name": "Would there be an API?", "acceptedAnswer": {"@type": "Answer", "text": "It could be offered as one if the first customers ask for it. Tell us in the form how you would want to use it."}}, {"@type": "Question", "name": "What would it cost?", "acceptedAnswer": {"@type": "Answer", "text": "We have not set a price. Tell us how many addresses you check in a month."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Arithim", "item": "https://arithim.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://arithim.com/products.html"}, {"@type": "ListItem", "position": 3, "name": "Solar suitability check", "item": "https://arithim.com/product-solar-suitability-api.html"}]}</script>
 <!-- partial:head -->
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -33,7 +33,7 @@
 <body>
 <x-dc>
 
-<div class="tsg ah-page">
+<div class="tsg ah-page ah-concept">
 <a class="tsg-skip" href="#main">Skip to content</a>
 
 <!-- partial:header {"label": "/solar-suitability", "active": "products.html"} -->
@@ -45,26 +45,20 @@
         <span class="ah-nav-item">
         <a href="products.html" class="ah-nav-link-on" aria-current="page">Products</a>
         <div class="ah-menu" role="group" aria-label="Products">
-          <div class="ah-menu-group"><div class="ah-menu-title">Enterprise software</div>
-            <a class="ah-menu-link" href="technical-sales-guide.html">Technical Sales Guide</a>
-            <a class="ah-menu-link" href="product-site-finder.html">Site Finder</a>
-            <a class="ah-menu-link" href="product-ai-model-inventory.html">AI model inventory</a>
-          </div>
-          <div class="ah-menu-group"><div class="ah-menu-title">Data products</div>
-            <a class="ah-menu-link" href="product-landowner-check.html">Landowner check</a>
-            <a class="ah-menu-link" href="product-site-feasibility-report.html">Site feasibility report</a>
+          <div class="ah-menu-group"><div class="ah-menu-title">Energy sites</div>
             <a class="ah-menu-link" href="product-portfolio-screen.html">Portfolio screen</a>
+            <a class="ah-menu-link" href="product-site-feasibility-report.html">Site feasibility report</a>
             <a class="ah-menu-link" href="product-battery-siting-report.html">Battery storage siting report</a>
-            <a class="ah-menu-link" href="product-grid-pre-screen.html">Grid pre-screen</a>
-            <a class="ah-menu-link" href="product-planning-risk-screen.html">Planning risk screen</a>
-            <a class="ah-menu-link" href="product-solar-suitability-api.html">Solar suitability check</a>
+            <a class="ah-menu-link" href="product-landowner-check.html">Landowner check</a>
+            <a class="ah-menu-link" href="product-site-finder.html">Site Finder</a>
             <a class="ah-menu-link" href="product-market-watch.html">Market Watch</a>
             <a class="ah-menu-link" href="product-data-api.html">Data API and MCP</a>
-            <a class="ah-menu-link" href="product-uk-company-check.html">UK company check</a>
           </div>
-          <div class="ah-menu-group"><div class="ah-menu-title">SaaS</div>
-            <a class="ah-menu-link" href="https://findmeajob.uk/">Find Me A Job</a>
-            <a class="ah-menu-link" href="https://www.unrejectable.uk/">Unrejectable</a>
+          <div class="ah-menu-group"><div class="ah-menu-title">Chemical distribution</div>
+            <a class="ah-menu-link" href="technical-sales-guide.html">Technical Sales Guide</a>
+          </div>
+          <div class="ah-menu-group">
+            <a class="ah-menu-link" href="products.html#development">In development</a>
           </div>
         </div>
         </span>
@@ -152,72 +146,101 @@
   <section data-hero class="ah-clip" aria-labelledby="pp-h1">
     <canvas class="ah-rb" data-ribbons="soft" aria-hidden="true"></canvas><div class="ah-rb-scrim ah-rb-l"></div>
     <div class="tsg-wrap ah-hero-in">
-      <div class="ah-eyebrow-amber">SOLAR SUITABILITY API · PLANNED</div>
-      <h1 id="pp-h1" class="tsg-hero-h ah-h1">Find out if solar will work at an address before you pay for a survey.</h1>
-      <p class="as-def">A planned check that gives a plain verdict on whether solar is likely to work at an address or site, the reasons, the constraints in the way and an estimated annual yield, with a source for each item.</p>
-      <div class="ah-actions"><a href="contact.html?product=solar-suitability-api" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Register your interest →</span></a><span class="pp-st">Planned</span></div>
-      <div class="ah-hero-foot"><p class="as-note">Not yet available. Register your interest and we will tell you when early access opens. We will state where it covers before anyone relies on it.</p></div>
-    </div>
-  </section><section class="ah-contours" aria-label="A sample address on a solar irradiance map"><div class="tsg-wrap"><figure class="ah-contours-fig"><div class="ah-contours-frame"><canvas class="ah-contours-cv" data-solar-contours role="img" aria-label="A sample address on a solar irradiance map. Contour lines drift across a map. A pin drops on a sample address, the lines tighten around it, and a Good fit verdict appears. Reasons follow: the roof faces south with light shading, the building is not listed or in a conservation area, and flood risk is low. A sample yield of about 3,900 kWh a year for a 3.5 kWp system counts up. All figures are samples.">Contour lines drift across a map. A pin drops on a sample address, the lines tighten around it, and a Good fit verdict appears. Reasons follow: the roof faces south with light shading, the building is not listed or in a conservation area, and flood risk is low. A sample yield of about 3,900 kWh a year for a 3.5 kWp system counts up. All figures are samples.</canvas></div></figure></div></section><script src="/assets/solar-contours.js?v=2" defer></script>
-
-  <section class="tsg-sec" id="benefits" aria-labelledby="benefits-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">WHY TEAMS CHOOSE IT</div>
-      <h2 class="tsg-h2" id="benefits-h">Why teams will choose it</h2>
-      <div class="tsg-grid tsg-g3"><div class="tsg-card"><h3>Qualify leads faster</h3><p>Know which addresses are worth a survey before you send anyone.</p></div><div class="tsg-card"><h3>Screen a whole portfolio</h3><p>Run a list of buildings in one pass.</p></div><div class="tsg-card"><h3>Reasons, not a black box</h3><p>Every verdict comes with the reasons and the sources behind them.</p></div></div>
+      <div class="ah-eyebrow-amber">SOLAR SUITABILITY CHECK · FOR INSTALLERS, LENDERS AND LANDLORDS</div>
+      <h1 id="pp-h1" class="tsg-hero-h ah-h1">How do I check whether solar will work on a building?</h1>
+      <p class="as-def">Look at which way the roof faces, what shades it and whether the building is listed or in a conservation area. A free European Commission tool, PVGIS, estimates how much electricity panels would make at a location. This check would put those answers together for an address, or for a list of buildings, before anyone pays for a survey.</p>
+      <p class="ah-status"><strong>Not built yet.</strong> Arithim builds this for the first customers who ask for it, and nobody can buy it today.</p>
+      <div class="ah-actions"><a href="#enquire" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Ask for this check →</span></a></div>
     </div>
   </section>
-  <section class="tsg-sec" id="gets" aria-labelledby="gets-h">
+
+  <section class="tsg-sec" id="sample" aria-labelledby="sample-h">
     <div class="tsg-wrap">
-      <div class="tsg-eyebrow">WHAT YOU GET</div>
-      <h2 class="tsg-h2" id="gets-h">What the check will return</h2>
-      <div class="tsg-grid tsg-g3"><div class="tsg-card"><h3>A plain verdict</h3><p>Suitable, likely suitable, constrained or unlikely.</p></div><div class="tsg-card"><h3>The reasons</h3><p>In plain words.</p></div><div class="tsg-card"><h3>Constraints found</h3><p>Listed buildings, conservation areas, flood zones and planning designations.</p></div><div class="tsg-card"><h3>Grid headroom</h3><p>Where the network operator publishes it.</p></div><div class="tsg-card"><h3>Estimated annual yield</h3><p>In kWh, for a stated system size.</p></div><div class="tsg-card"><h3>An evidence list</h3><p>The source and date for each item.</p></div></div>
+      <div class="tsg-eyebrow">A SAMPLE OF THE OUTPUT</div>
+      <h2 class="tsg-h2" id="sample-h">What would the result look like?</h2>
+      <div class="as-panel ah-report"><table><caption><span class="ah-report-mark">Sample data</span>Four buildings owned by Oakhollow Estates</caption><thead><tr><th scope="col">Building</th><th scope="col">Answer</th><th scope="col">Main reason</th><th scope="col">Yield estimate</th></tr></thead><tbody><tr><td data-label="Building">Unit 4, Fennick Park</td><td data-label="Answer">Likely to suit</td><td data-label="Main reason">Large roof facing south, no designation found</td><td data-label="Yield estimate">46,000 kWh a year at 50 kWp</td></tr><tr><td data-label="Building">Mill House</td><td data-label="Answer">Constrained</td><td data-label="Main reason">Grade II listed</td><td data-label="Yield estimate">Not estimated</td></tr><tr><td data-label="Building">12 Carrow Street</td><td data-label="Answer">Constrained</td><td data-label="Main reason">In a conservation area</td><td data-label="Yield estimate">3,100 kWh a year at 3.5 kWp</td></tr><tr><td data-label="Building">Depot, Wendle Lane</td><td data-label="Answer">Unlikely</td><td data-label="Main reason">Shaded by the building to the south</td><td data-label="Yield estimate">Not estimated</td></tr></tbody></table><p class="as-note">Sample data. The owner, buildings and figures are invented.</p></div>
     </div>
   </section>
   <section class="tsg-sec" id="who" aria-labelledby="who-h">
     <div class="tsg-wrap">
       <div class="tsg-eyebrow">WHO IT IS FOR</div>
       <h2 class="tsg-h2" id="who-h">Who is it for?</h2>
-      <div class="tsg-grid tsg-g3"><div class="tsg-card"><h3>Solar installers</h3><p>Qualify leads before paying for a survey.</p></div><div class="tsg-card"><h3>Lenders and landlords</h3><p>Screen a portfolio of buildings.</p></div><div class="tsg-card"><h3>Developers</h3><p>Run an early check on a larger site.</p></div></div>
+      <div class="tsg-grid tsg-g2"><div class="tsg-card"><h3>Solar installers</h3><p>You want to know which enquiries are worth a site visit.</p></div><div class="tsg-card"><h3>Landlords and lenders</h3><p>You have a list of buildings and need to know where to start.</p></div></div>
+    </div>
+  </section>
+  <section class="tsg-sec" id="send" aria-labelledby="send-h">
+    <div class="tsg-wrap">
+      <div class="tsg-eyebrow">WHAT YOU SEND</div>
+      <h2 class="tsg-h2" id="send-h">What do you send?</h2>
+      <div class="tsg-grid tsg-g2"><div class="tsg-card"><h3>The address</h3><p>Or a list of addresses in a spreadsheet.</p></div><div class="tsg-card"><h3>The system size</h3><p>If you have one in mind. Without it we would state the size we assumed.</p></div></div>
+    </div>
+  </section>
+  <section class="tsg-sec" id="gets" aria-labelledby="gets-h">
+    <div class="tsg-wrap">
+      <div class="tsg-eyebrow">WHAT YOU GET</div>
+      <h2 class="tsg-h2" id="gets-h">What do you get?</h2>
+      <div class="tsg-grid tsg-g2"><div class="tsg-card"><h3>A plain answer</h3><p>Likely to suit, constrained or unlikely, with the reasons.</p></div><div class="tsg-card"><h3>What could stop it</h3><p>Listed status, conservation areas and flood zones, where the data covers the address.</p></div><div class="tsg-card"><h3>A yield estimate</h3><p>In kWh a year, for a stated system size.</p></div><div class="tsg-card"><h3>Sources</h3><p>Where each answer came from and the date we read it.</p></div></div>
     </div>
   </section>
   <section class="tsg-sec" id="steps" aria-labelledby="steps-h">
     <div class="tsg-wrap">
       <div class="tsg-eyebrow">HOW IT WORKS</div>
-      <h2 class="tsg-h2" id="steps-h">How it will work</h2>
-      <div class="tsg-grid tsg-g3"><div class="tsg-card"><span class="ah-step-n">01</span><h3>Send an address or site</h3><p>An address, a UPRN, coordinates or a boundary.</p></div><div class="tsg-card"><span class="ah-step-n">02</span><h3>We check it</h3><p>Constraints and expected yield.</p></div><div class="tsg-card"><span class="ah-step-n">03</span><h3>You decide</h3><p>Book the survey, or move on.</p></div></div>
+      <h2 class="tsg-h2" id="steps-h">How would it work?</h2>
+      <div class="tsg-grid tsg-g3"><div class="tsg-card"><span class="ah-step-n">01</span><h3>You send addresses</h3><p>One, or a list.</p></div><div class="tsg-card"><span class="ah-step-n">02</span><h3>We look each one up</h3><p>Roof and location first, then planning constraints.</p></div><div class="tsg-card"><span class="ah-step-n">03</span><h3>You pick the surveys</h3><p>The report would put the buildings in order.</p></div></div>
     </div>
   </section>
-  <section class="tsg-sec" id="know" aria-labelledby="know-h">
+  <section class="tsg-sec" id="limits" aria-labelledby="limits-h">
     <div class="tsg-wrap">
-      <div class="tsg-eyebrow">GOOD TO KNOW</div>
-      <h2 class="tsg-h2" id="know-h">Good to know</h2>
-      <ul class="as-list"><li>It is not a design tool. There is no panel layout and there are no engineering drawings.</li><li>It is not a quote and gives no payback or savings figures.</li><li>It does not replace a site survey.</li><li>Grid headroom appears only where an operator publishes it.</li><li>Planning history differs between councils and will be incomplete.</li></ul>
+      <div class="tsg-eyebrow">LIMITS</div>
+      <h2 class="tsg-h2" id="limits-h">What will it not do?</h2>
+      <ul class="as-list"><li>It would not design a system or lay out panels.</li><li>It would not give a price, a payback time or a savings figure.</li><li>National planning data is incomplete, so some constraints could be missed. The report would say where the data stops.</li><li>A roof survey and, where needed, the council&#x27;s decision still come first.</li></ul>
     </div>
   </section>
-
+  <section class="tsg-sec" id="enquire" aria-labelledby="enquire-h">
+    <div class="tsg-wrap">
+      <div class="tsg-eyebrow">ASK FOR IT</div>
+      <h2 class="tsg-h2" id="enquire-h">Would you use a solar suitability check?</h2>
+      <p class="tsg-lead">Tell us what you screen today and what takes the time.</p><div class="ah-25da09 ah-enquiry">
+        <form class="contact-form enq" method="post" action="/api/contact" data-enquiry data-path="concept" data-product="solar-suitability-api" data-done="Solar suitability check is not built yet. We build it for the first customers who ask.">
+          <div class="ah-445bbb" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"/></label></div>
+          <input type="hidden" name="question" value="How many addresses do you check, and what makes you rule one out?"/>
+          <div class="ah-7dde5e"><label for="eq-name" class="ah-3a5403">Name</label><input id="eq-name" type="text" name="name" required="required" maxlength="200" autocomplete="name" class="ah-0da9d5"/></div><div class="ah-7dde5e"><label for="eq-email" class="ah-3a5403">Work email</label><input id="eq-email" type="email" name="email" required="required" maxlength="200" autocomplete="email" class="ah-0da9d5"/></div><div class="ah-7dde5e"><label for="eq-company" class="ah-3a5403">Organisation</label><input id="eq-company" type="text" name="company" required="required" maxlength="200" autocomplete="organization" class="ah-0da9d5"/></div>
+          <div class="ah-7dde5e"><label for="eq-use" class="ah-3a5403">How many addresses do you check, and what makes you rule one out?</label><textarea id="eq-use" name="use" required="required" rows="4" maxlength="5000" class="ah-759582"></textarea></div>
+          
+          <p class="ah-status"><strong>Not built yet.</strong> Arithim builds this for the first customers who ask for it, and nobody can buy it today.</p>
+          <div class="enq-ts ah-7dde5e" data-turnstile></div>
+          <p class="ah-form-error" role="alert" data-enquiry-err></p>
+          
+          <button type="submit" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Ask for this check →</span></button>
+        </form>
+      </div><p class="tsg-note">Prefer email? Write to <a class="tsg-link" href="mailto:hello@arithim.com">hello@arithim.com</a>. What you send is used to reply to you. See the <a class="tsg-link" href="privacy.html">privacy policy</a>.</p>
+    </div>
+  </section>
   <section class="tsg-sec" id="faq" aria-labelledby="faq-h">
     <div class="tsg-wrap">
-      <div class="tsg-eyebrow">FREQUENTLY ASKED</div>
+      <div class="tsg-eyebrow">QUESTIONS AND ANSWERS</div>
       <h2 class="tsg-h2" id="faq-h">Questions about Solar suitability check</h2>
-      <div class="tsg-faq"><details><summary>Does it design the system for me?</summary><div class="ans"><p>No. It tells you whether solar is likely to work and what could get in the way. It does not lay out panels or produce drawings.</p></div></details><details><summary>Does it replace a site survey?</summary><div class="ans"><p>No. It helps you decide whether a survey is worth booking.</p></div></details><details><summary>Can it tell me if I will get planning permission?</summary><div class="ans"><p>No. It flags known constraints such as a conservation area or listed status. The council decides permission.</p></div></details><details><summary>Is it available now?</summary><div class="ans"><p>No. It is planned. Early access will start with a small group of named users.</p></div></details></div>
-      <p class="as-note">Related: <a class="tsg-link" href="product-planning-risk-screen.html">Planning risk screen</a></p>
+      <div class="tsg-faq"><details><summary>Can I check this myself for free?</summary><div class="ans"><p>Yes, for one building. PVGIS estimates output for any location, and your council can tell you whether the building is listed or in a conservation area. This check would be for people with many addresses.</p></div></details><details><summary>Does it replace a site survey?</summary><div class="ans"><p>No. It would help you decide which surveys to pay for.</p></div></details><details><summary>Can it tell me whether I will get planning permission?</summary><div class="ans"><p>No. It would list the constraints it found. The council decides.</p></div></details><details><summary>Would there be an API?</summary><div class="ans"><p>It could be offered as one if the first customers ask for it. Tell us in the form how you would want to use it.</p></div></details><details><summary>What would it cost?</summary><div class="ans"><p>We have not set a price. Tell us how many addresses you check in a month.</p></div></details></div>
     </div>
   </section>
-
-  <section class="as-cta" id="contact" data-hero aria-labelledby="contact-h">
-    <canvas class="ah-rb" data-ribbons="soft" aria-hidden="true"></canvas><div class="ah-rb-scrim ah-rb-c"></div>
-    <div class="tsg-wrap ah-rel">
-      <h2 id="contact-h">Want to hear when early access opens?</h2>
-      <p>Tell us what you screen, how many addresses and what you need in the answer. It shapes what we build first.</p>
-      <a href="contact.html?product=solar-suitability-api" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Register your interest →</span></a>
-      <p class="tsg-note ah-note-c">Prefer email? Write to <a class="tsg-link" href="mailto:hello@arithim.com">hello@arithim.com</a>.</p>
+  <section class="tsg-sec" id="sources" aria-labelledby="sources-h">
+    <div class="tsg-wrap">
+      <div class="tsg-eyebrow">SOURCES</div>
+      <h2 class="tsg-h2" id="sources-h">What did we check, and when?</h2>
+      <ul class="as-list ah-sources"><li>PVGIS gives free estimates of solar radiation and the electricity panels would make at any location. <a class="tsg-link" href="https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en" rel="noopener">joint-research-centre.ec.europa.eu</a>, read 2 January 2027.</li><li>The Planning Data Platform publishes planning data for England. It says the data does not yet cover all of England. <a class="tsg-link" href="https://www.planning.data.gov.uk/about" rel="noopener">planning.data.gov.uk</a>, read 2 January 2027.</li></ul>
+    </div>
+  </section>
+  <section class="tsg-sec" id="related" aria-labelledby="related-h">
+    <div class="tsg-wrap">
+      <div class="tsg-eyebrow">RELATED</div>
+      <h2 class="tsg-h2" id="related-h">What else should you look at?</h2>
+      <p class="tsg-lead"><a class="tsg-link" href="product-home-energy-check.html">Home energy check, not built yet</a> · <a class="tsg-link" href="product-planning-risk-screen.html">Planning risk screen</a></p>
     </div>
   </section>
 </main>
 
-<!-- partial:footer {"back_href": "products.html", "back_text": "← ALL PRODUCTS"} -->
-  <footer class="ah-footer"><div class="ah-foot-mark"><a href="index.html" aria-label="arithim.com home"><img src="/assets/arithim-capsule.svg" alt="arithim.com" width="146" height="44" loading="lazy" decoding="async"></a></div><div class="r-pad r-foot ah-2b8fb5"><span>© 2026 ARITHIM LTD · <a class="ah-h-d4e703" href="privacy.html">PRIVACY</a> · <a class="ah-h-d4e703" href="legal.html">LEGAL</a> · <a class="ah-h-d4e703" href="terms.html">TERMS</a></span><a class="ah-h-d4e703" href="products.html">← ALL PRODUCTS</a><span>UNITED KINGDOM · HELLO@ARITHIM.COM</span></div></footer>
+<!-- partial:footer {"back_href": "products.html#development", "back_text": "← ALL PRODUCTS"} -->
+  <footer class="ah-footer"><div class="ah-foot-mark"><a href="index.html" aria-label="arithim.com home"><img src="/assets/arithim-capsule.svg" alt="arithim.com" width="146" height="44" loading="lazy" decoding="async"></a></div><div class="r-pad r-foot ah-2b8fb5"><span>© 2027 ARITHIM LTD · <a class="ah-h-d4e703" href="privacy.html">PRIVACY</a> · <a class="ah-h-d4e703" href="legal.html">LEGAL</a> · <a class="ah-h-d4e703" href="terms.html">TERMS</a></span><a class="ah-h-d4e703" href="products.html#development">← ALL PRODUCTS</a><span>UNITED KINGDOM · HELLO@ARITHIM.COM</span></div></footer>
 <!-- /partial:footer -->
 
 </div>
@@ -231,8 +254,8 @@ class Component extends DCLogic {
   renderVals() { return {}; }
 }
 </script>
+<script src="/enquiry.js?v=1" defer></script>
 <a class="callus-link" href="/contact.html"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call us</a>
-
 <script src="/assets/callus.js?v=4" defer></script>
 </body>
 </html>
