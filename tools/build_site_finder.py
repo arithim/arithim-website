@@ -54,7 +54,7 @@ SHOWS = [
     ("Can it connect?", "The nearest substations, the headroom the network operator publishes, whether the site is likely to fit the current Gate 2 window, and who else already holds capacity there."),
     ("Will it get consent?", "Schemes built, consented and refused nearby, how the local authority has decided similar applications, and the likely consent route for the size of your project."),
     ("Does it make money?", "An indicative connection cost, the price per MWh the site needs to reach your hurdle rate, and how that moves when your assumptions change. For batteries, the break-even capex with and without the export credit."),
-    ("Can we defend it?", "A constraint checklist and the source behind every number. Any site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model."),
+    ("Can we defend it?", "A constraint checklist and the source behind every number. A solar or battery site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model."),
 ]
 
 MORE = [
@@ -77,7 +77,7 @@ PUSHBACK = [
 # (name, price, what you get, delivery or None)
 SUBS = [
     ("Site Finder platform", "From £30,000 a year for 5 seats",
-     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks and feasibility reports."),
+     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks, and feasibility reports on solar and battery sites."),
 ]
 
 ENTERPRISE = ("Enterprise terms", "On quote",
@@ -86,7 +86,7 @@ ENTERPRISE = ("Enterprise terms", "On quote",
 # (who, what they get, product to order, price as shown on its card)
 AUDIENCE = [
     ("Developer land and origination teams",
-     "Find the sites most likely to connect and get consent, and take the shortlist to your investment committee with the evidence attached. Your team makes unlimited landowner checks and feasibility reports.",
+     "Find the sites most likely to connect and get consent, and take the shortlist to your investment committee with the evidence attached. Your team makes unlimited landowner checks, and feasibility reports on solar and battery sites.",
      "Site Finder platform", "from £30,000 a year"),
     ("Funds and acquisition teams with their own analysts",
      "Screen a seller's pipeline, track who holds the grid and follow changes, with the evidence behind every number and a seat for each analyst.",
@@ -95,8 +95,8 @@ AUDIENCE = [
 
 # Products that sell on their own, one page each: (name, page, what for, price)
 ALSO = [
-    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? One page on your land, the grid and the developer.", "£195 a report"),
-    ("Site feasibility report", "product-site-feasibility-report.html", "A verdict on one solar, battery or wind site, with the reasons and sources.", "£1,950 a site"),
+    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? Two pages on your land, the grid and the developer.", "£195 a report"),
+    ("Site feasibility report", "product-site-feasibility-report.html", "A verdict on one solar or battery site, with the reasons and sources.", "£1,950 a site"),
     ("Portfolio screen", "product-portfolio-screen.html", "Check every claim in a seller's site list against the public record.", "From £7,500"),
     ("Market Watch", "product-market-watch.html", "Who holds the grid and what changed, with a weekly digest.", "From £15,000 a year"),
     ("Data API and MCP", "product-data-api.html", "A read-only API and MCP server for your tools and AI assistants.", "From £18,000 a year"),
@@ -131,7 +131,7 @@ FAQ = [
     ("Can I test my own assumptions?",
      "Yes. Change the technology, project size, revenue route, capex or hurdle rate, or mark a substation as full. The ranking updates and a card lists which sites moved and why."),
     ("How much does Site Finder cost?",
-     "The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and your team makes unlimited landowner checks and feasibility reports. Enterprise terms for more seats, internal redistribution and named support are on quote. If you only need a single report, the landowner check (£195), the site feasibility report (£1,950 a site) and the portfolio screen (£7,500 for up to 50 sites) are sold on their own pages."),
+     "The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and your team makes unlimited landowner checks, and feasibility reports on solar and battery sites. Enterprise terms for more seats, internal redistribution and named support are on quote. If you only need a single report, the landowner check (£195), the site feasibility report (solar or battery, £1,950 a site) and the portfolio screen (£7,500 for up to 50 sites) are sold on their own pages."),
     ("How do I order?",
      "Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice."),
     ("Who is Site Finder for, and can I see a demo first?",
