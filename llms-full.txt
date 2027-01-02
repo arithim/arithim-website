@@ -2310,6 +2310,62 @@ Read case study →
 
 WRITING
 
+## What Will ERP Look Like in 2026 and Beyond?
+
+Five Gartner predictions for ERP to 2030: autonomous tasks, marketplace-led selection, cheaper modernisation, AI shelfware and sovereign cloud, with what each means for buyers.
+
+ERP · RESEARCH
+
+24 NOV 2026
+
+## How Do We Secure MCP Servers?
+
+What Gartner's 2026 Hype Cycle for Secure Software Engineering and its first Magic Quadrant for Software Supply Chain Security say about MCP server risk, the controls to put in place and the vendors adding MCP governance.
+
+APPSEC · RESEARCH
+
+23 NOV 2026
+
+## Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+What Gartner's 2026 Hype Cycle for Secure Software Engineering and its Magic Quadrant for Application Security Testing say about AI autofix tools, the risks they carry, and the controls to put in place first.
+
+APPSEC · RESEARCH
+
+22 NOV 2026
+
+## How Should We Report Application Security Risk to the Board?
+
+What Gartner's 2025 research on application security testing says about risk becoming the primary KPI, why counts of findings mislead non-security readers, a short board report built on Gartner's examples, and what it needs in place first.
+
+APPSEC · RESEARCH
+
+21 NOV 2026
+
+## How Do We Choose a DevSecOps Platform?
+
+What Gartner's June 2026 Magic Quadrant for DevSecOps Platforms says about the four Leaders and nine other vendors, the checks that narrow a shortlist, and how AI coding agents are changing what buyers need.
+
+APPSEC · RESEARCH
+
+20 NOV 2026
+
+## Which AI Agent Framework Should We Use?
+
+What Gartner's Innovation Insight on AI agent development frameworks recommends, how LangGraph, CrewAI, Microsoft Agent Framework, Google ADK, the OpenAI Agents SDK and others stand in November 2026, and how to pick one for a first agent.
+
+AGENTIC AI · RESEARCH
+
+19 NOV 2026
+
+## What Is ASPM, and Do We Need It?
+
+Gartner's definition of ASPM, why it sits in the Trough of Disillusionment in 2026, the standalone products and the testing suites that include it, and the questions that decide whether you need one.
+
+APPSEC · RESEARCH
+
+18 NOV 2026
+
 ## Which AI Coding Agent Should Our Engineering Team Use?
 
 What Gartner's May 2026 Magic Quadrant for Enterprise AI Coding Agents says about the four Leaders and eight other vendors, how pricing is changing, and the questions to settle before you pick a tool.
@@ -2317,6 +2373,14 @@ What Gartner's May 2026 Magic Quadrant for Enterprise AI Coding Agents says abou
 AI ENGINEERING · RESEARCH
 
 17 NOV 2026
+
+## Do We Need an iPaaS If We're Building AI Agents?
+
+Why AI agents rarely replace an integration platform, what Gartner's 2026 iPaaS Magic Quadrant says about agent features, how the Leaders compare, and how to decide.
+
+INTEGRATION · RESEARCH
+
+16 NOV 2026
 
 ## Why Do AI Pilots Stall Before Production in Regulated Industries?
 
@@ -2334,6 +2398,14 @@ PROCESS · RESEARCH
 
 15 NOV 2026
 
+## Is GitHub Advanced Security Enough on Its Own?
+
+What GitHub Advanced Security includes in 2026, where Gartner places GitHub, what it leaves out, when it is enough and what to add first.
+
+APPSEC · RESEARCH
+
+14 NOV 2026
+
 ## How Do You Onboard AI Agents the Way You Onboard Staff?
 
 An HR-style lifecycle for AI agents, from requisition to retirement, with a one-page checklist per agent and four things to do on Monday.
@@ -2342,6 +2414,14 @@ AI GOVERNANCE
 
 14 NOV 2026
 
+## What Is a Context Layer for AI Agents?
+
+What a context layer is, the three components Gartner says it needs, why a context graph is only part of it, whether you can buy one, and how to start and measure it.
+
+AGENTIC AI · RESEARCH
+
+13 NOV 2026
+
 ## How Should You Review AI-Written Code Before You Merge It?
 
 Three questions to ask of every AI-written pull request, from a product where code that passed its tests copied a whole job advert into every user's row.
@@ -2349,6 +2429,30 @@ Three questions to ask of every AI-written pull request, from a product where co
 AI ENGINEERING
 
 13 NOV 2026
+
+## Which Enterprise AI Assistant Should We Choose?
+
+How the ten vendors in Gartner's first Magic Quadrant for Enterprise AI Assistants differ on hosting, integration, governance and pricing, and how to narrow the choice.
+
+AGENTIC AI · RESEARCH
+
+12 NOV 2026
+
+## SAST vs DAST vs IAST vs SCA: Which Do We Actually Need?
+
+What SAST, DAST, IAST and SCA each test, which ones Gartner treats as mandatory, which vendors offer each, and how to decide what your organisation needs.
+
+APPSEC · RESEARCH
+
+11 NOV 2026
+
+## Can AI Agents Keep Our Architecture Repository Up to Date?
+
+What Gartner says about stale EA repositories, what agents can reconcile today, why data quality and trust limit them, and what to check in your EA tool before you try.
+
+EA · RESEARCH
+
+10 NOV 2026
 
 ## What Is Agentic AI, and Where Is It Actually Working in 2026?
 
@@ -2421,6 +2525,130 @@ A practical view of where AI creates durable operational value.
 AI IMPLEMENTATION
 
 08 JAN 2026
+
+Call us
+
+---
+
+## Can AI Agents Keep Our Architecture Repository Up to Date?
+
+URL: https://arithim.com/insight-can-ai-agents-keep-our-architecture-repository-up-to-date.html
+
+Insights / Enterprise architecture
+
+# Can AI Agents Keep Our Architecture Repository Up to Date?
+
+EA · RESEARCH·10 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+Partly, yes. AI agents can compare an enterprise architecture repository with the CMDB, cloud accounts, contracts and change tickets, spot what has drifted and propose updates for an architect to approve. Gartner's 2026 research says practitioners still struggle with data quality and with AI output they cannot trust for critical decisions, so let the agent do the checking and have a person approve what goes in.
+
+An architecture repository falls behind as soon as the estate it describes changes. AI agents can close part of that gap. The evidence here comes from two Gartner reports, the Magic Quadrant for Enterprise Architecture Tools from October 2026 and The 3 Core Components of the Context Layer for AI Agents from March 2026.
+
+## Why the repository goes out of date
+
+Gartner says the main problem in this market is constant manual maintenance, and that the best opportunity for EA teams is to end it and get a live view of the organisation's current state. The repository is meant to capture the relationships between applications, capabilities, processes, roles, information and technology. It also has to connect to the CMDB, planning, financial and business process tools. Gartner points out that its value therefore depends on data access, data quality and data governance across all of those systems.
+
+Each connected system has its own owners and its own errors, and the architecture team sits at the end of the chain. When a team buys a new application, retires an old one or changes an owner, the repository only learns about it if somebody remembers to say so.
+
+## What an agent can do about it
+
+The task suits an agent because the work is repetitive, the sources are known, and a wrong proposal is easy to spot when a person reviews it with its evidence. An agent can read the repository and the systems that change around it, then work out where they disagree. One example is an application that appears in the single sign-on list but not in the repository. Another is an owner who has left the company.
+
+For this job the agent needs read access to the sources, a clear rule for what counts as a match, and a queue where its proposals wait for review. We described the same pattern for security findings in how to reduce your application security backlog, where an agent would follow an item through to a verified result and a person would approve the change.
+
+## What the EA tool vendors are doing
+
+Gartner's October 2026 report says AI is the main driver of change in the market, and the vendors are splitting into two groups. Some are building agents into the product. Gartner credits ServiceNow with cross-product AI agent orchestration and a native CMDB, and it says ServiceNow and SAP LeanIX lead on AI agents and AI usage. Others rely on your own agents connecting from outside.
+
+For that second route the connection point is the Model Context Protocol. Gartner says buyers increasingly see MCP access as essential, and it names a few examples. Bee360 provides a vendor-managed MCP server, SAP LeanIX has shipped interactive MCP apps, and Orbus Software trails most peers on customer-accessible MCP. The Model Context Protocol is an open standard, so an agent you build or buy for another purpose can often read an EA tool that supports it.
+
+Some of the AI features are still thin. Gartner notes that Avolution's ABACUS has no native artifact generation, component discovery or content enrichment, and that fewer than a quarter of the AI capabilities UNICOM proposed were generally available. Product pages and roadmaps describe intent, so test the specific feature you need before you rely on it. Vendor pages for reference include Ardoq, SAP LeanIX, ServiceNow, Orbus Software, Bee360 and Avolution.
+
+## Why you cannot hand it over completely
+
+Gartner names two problems that practitioners face with AI inside EA tools: data quality, and AI output that is hard to trust when the decision matters. A wrong owner or dependency is hard to spot once it is in the repository, and other people then build roadmaps on top of it.
+
+The context layer report explains why. Gartner says agents behave unreliably and cost more when a large language model works on poorly prioritised or noisy data without effective filtering. It describes the context layer as three components that have to work together. Semantics is the explicit meaning and relationships in business data, operational state is right-time access to what is happening in the business, and provenance is a record of the agent's decisions, actions and outcomes, with feedback collected on them.
+
+An EA repository already supplies much of the semantics, because it holds entities, relationships and ownership. An agent still needs live access to the CMDB, cloud and contract data, and a log that shows why it proposed each change. Gartner also says that the context layer is not an off-the-shelf product. It has to be assembled from services and custom modelling, and Gartner advises starting with one or two high-value use cases over building everything at once. In our view, keeping an EA repository current is a sensible first one.
+
+## Cost and ownership
+
+Gartner reports that vendors are moving from per-seat licensing towards consumption- and outcome-based pricing, because customers increasingly ask company-wide AI assistants for architecture answers rather than opening the EA tool. An agent that checks the repository every night will use more of whatever is metered than a human does.
+
+Gartner also notes that Ardoq, GBTEC and ins-pi absorb or avoid third-party model costs, and warns that this may put pressure on their margins as agentic workflows grow. It tells buyers to check contract language on future AI features. Gartner also flags EA teams that are building their own AI tools on coding platforms to copy EA tool features, which it treats as an unmanaged AI risk. If you build a maintenance agent, give it an owner, access limits and a log like any other system.
+
+## How to try it
+
+Pick one source of truth to compare against, such as the CMDB or the single sign-on application list, and one slice of the repository, such as applications and owners.
+
+Check that your EA tool exposes what the agent needs through an API or an MCP server, and ask the vendor how usage is charged.
+
+Have the agent propose changes only. Keep a person approving each one at first.
+
+Log every proposal with the evidence that triggered it, and record whether the architect accepted it.
+
+Measure how often proposals are accepted before widening the agent's scope. Gartner proposes a similar measure for agent reliability, the share of actions with positive business outcomes.
+
+Gartner's context layer paper suggests two further measures that suit this kind of pilot. Retrieval precision is the share of retrieved items that turn out to be relevant, and recall is the share of all relevant items that the agent found. For a repository agent, that translates into how many of its flagged differences were real, and how many real differences it missed. Gartner also proposes tracking the share of agent actions that comply with rules and policies, using audit logs or automated validation, which gives the architecture team evidence for widening the agent's remit.
+
+## Where agents help
+
+Keeping the repository current is the job we think agents should take on first. The agent we have in mind would read the sources that change, including the CMDB, cloud accounts, the single sign-on application list, software contracts and change tickets. It would compare them with the repository in whichever EA tool you already own and post proposed updates, with their evidence, for an architect to approve. It would have its own identity and limited access, log each decision with its reasoning, and never write to the repository without a person's approval.
+
+We have not built this yet. Estate describes what we would build for the first customers who ask for it.
+
+If you have yet to pick an EA tool, start with how to choose an enterprise architecture tool.
+
+## Common questions
+
+### Can AI agents update an enterprise architecture repository automatically?
+
+They can propose updates automatically, and some tools let an agent write to the repository, but Gartner's 2026 research says practitioners find AI output hard to trust for critical decisions. Most teams should let an agent compare the repository with source systems and queue changes for an architect to approve, then widen what it may change without approval as its record builds up.
+
+### Why does an architecture repository go out of date?
+
+Gartner describes EA teams caught in nonstop manual maintenance. The repository depends on feeds from the CMDB, planning, finance and process tools, and each feed has its own data quality and owners. Applications are bought, retired and renamed faster than anyone updates the model.
+
+### Do EA tools support MCP so that AI agents can connect to them?
+
+Some do. Gartner says buyers increasingly see MCP access as essential. In its 2026 Magic Quadrant it notes that Bee360 provides a vendor-managed MCP server, that SAP LeanIX has shipped interactive MCP apps, and that Orbus Software trails most peers on customer-accessible MCP. Check the current state of each product with the vendor before you rely on it.
+
+### What data does an AI agent need to maintain an architecture repository?
+
+Gartner's research on the context layer for AI agents names three components. Semantics defines what your entities and rules mean, operational state gives the agent right-time access to systems, and provenance records what the agent decided and why. An EA repository already holds much of the first, which is why the second and third decide how far an agent can be trusted.
+
+### Will AI pricing change what an EA tool costs?
+
+Probably. Gartner reports that vendors are moving from per-seat licensing towards consumption- and outcome-based pricing, because people increasingly query company-wide AI assistants instead of opening the EA tool. Ask each vendor how AI usage is metered and what happens when an agent runs every night.
+
+## Sources
+
+Gartner, Magic Quadrant for Enterprise Architecture Tools, Austin Steinmetz, Rowan Wakeford et al., 13 October 2026, ID G00842974. Complimentary reprint; the link may expire.
+
+Gartner, The 3 Core Components of the Context Layer for AI Agents, Andrés García-Rodeja, Michael Gonzales et al., 11 March 2026, ID G00848874. Complimentary reprint; the link may expire.
+
+Vendor product pages and the Model Context Protocol site, as linked. Accessed 7 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### How Do We Choose an Enterprise Architecture Tool in 2026?
+
+EA · RESEARCH · 23 OCT 2026
+
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+
+ENERGY · 02 JAN 2027
+
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
+## Want to see how much of your architecture repository has drifted from reality?
+
+Start a conversation →
 
 Call us
 
@@ -2596,6 +2824,534 @@ Call us
 
 ---
 
+## Do We Need an iPaaS If We're Building AI Agents?
+
+URL: https://arithim.com/insight-do-we-need-an-ipaas-if-were-building-ai-agents.html
+
+Insights / Integration
+
+# Do We Need an iPaaS If We're Building AI Agents?
+
+INTEGRATION · RESEARCH·16 NOV 2026·9 MIN READ·BY TARUN BULCHANDANI
+
+Yes, in most cases. AI agents act on the same applications and data that your integrations already connect, and an iPaaS supplies the connectors, access control, monitoring and audit trail that agents would otherwise need rebuilt. Gartner's 2026 Magic Quadrant for iPaaS treats AI features as standard in the market but finds agent capabilities uneven, so choose the platform for integration and judge its agent features separately.
+
+Teams that start building AI agents soon ask whether they still need an integration platform, or whether agents can call applications directly and make the iPaaS redundant. The evidence here comes from two Gartner reports: the Magic Quadrant for Integration Platform as a Service, published in March 2026, which evaluates 18 vendors, and Predicts 2026: The New Era of Agentic Automation Begins.
+
+## What an iPaaS does
+
+Gartner defines an iPaaS as a vendor-managed cloud service for building integrations between applications, services and data sources, whether they sit inside the organisation or outside it. A qualifying platform supports at least one of three patterns. It keeps data consistent by passing changes between systems, it runs multistep processes across applications, agents and services, and it exposes combined services as APIs or events.
+
+The mandatory features are also things an agent needs. Gartner requires a cloud control plane, a runtime that the vendor manages (in its cloud or on the customer's infrastructure), low-code design tools, tooling for the software lifecycle, role-based access control, and monitoring, alerting and auditing.
+
+The market is large and still growing quickly. Gartner's figures put iPaaS revenue at $8.5 billion in 2024, up 23.4% from $6.9 billion in 2023, and it forecasts more than $18 billion by 2029.
+
+## Why agents still need integration
+
+An agent has to read from and act on real systems, such as the ERP, the CRM, the service desk or a supplier portal. Each of those connections needs credentials, error handling, retries, logging and someone who notices when it breaks. An iPaaS already does that work for the integrations you run today. If agents bypass it, each agent team ends up rebuilding connectors and access rules on its own, and the audit trail splits across several places.
+
+A good share of integration work also suits an agent badly. Keeping customer records in step between two systems, moving high volumes of B2B orders or running EDI with trading partners all need the same result every time. A deterministic flow is cheaper and easier to check for that kind of work.
+
+The Predicts report, from December 2025, puts a figure on this. Agents that work through an application's screens, which Gartner calls computer use agents, had an average success rate of 45% on a 50-step process, well below RPA on comparable tasks. They were also slower and had high variable costs. An API integration that runs the same steps correctly every time is a better foundation, with the agent handling the judgement calls on top.
+
+Gartner's iPaaS report says buyers now need an "AI control layer" in their integration platform, which enforces policy, confidence thresholds, human decision points and audit trails for actions that AI drives.
+
+## What Gartner says about AI in the iPaaS market
+
+AI-ready integration is now a main reason people buy, according to the Magic Quadrant. Gartner treats AI features for generating flows, mapping fields, testing, documentation and spotting runtime anomalies as mandatory, so they no longer separate one vendor from another. It tells buyers to judge how deep those features go, how they are governed and whether they are ready for enterprise use.
+
+Agent capabilities are less mature. Gartner found that most vendors still describe agent builders, agent orchestration, retrieval pipelines and AI governance as roadmap items, experiments or near-term differentiators. It expects agent capabilities among iPaaS vendors to mature over the 12 to 24 months from March 2026, with more emphasis on AI governance.
+
+Gartner says buyers need support for the Model Context Protocol (MCP), which connects AI models to tools and data, and for Agent2Agent (A2A), which lets agents talk to each other. Many of the vendor profiles in the report mention MCP servers or gateways.
+
+## How the Leaders compare on agents
+
+Gartner placed six vendors in the Leaders quadrant. The details below are as of its March 2026 report, so check hosting, connectors and agent features with each vendor.
+
+Gartner credits Boomi with strong AI-native features, including MCP servers and its Agentstudio product for building and managing agents. Gartner cautions that its portfolio is fragmented, that its control plane was hosted only in the US at that time, and that its Peer Insights satisfaction scores are lower.
+
+Microsoft Azure Integration Services has more than 1,400 connectors and data centres in 70 regions, and it serves both professional developers and low-code users. Gartner notes that it is a set of separate services, and that buyers working across several clouds will need a third-party layer for unified governance.
+
+Salesforce owns two Leaders. Informatica's Intelligent Data Management Cloud is data-centric, with its CLAIRE AI for workflows, but entry costs are high. MuleSoft's Anypoint Platform is API-first, with agent integration and MCP and A2A support, though Gartner flags complex pricing with overage charges. For both, Gartner raises roadmap uncertainty now that one company owns two iPaaS products.
+
+SAP Integration Suite has more than 4,000 prebuilt flows and 250 third-party adapters. Gartner says some advanced users see its agent features as lagging, because its recent roadmap has focused on moving customers off older SAP integration tools.
+
+Workato offers Enterprise MCP and an AI layer called AIRO, and scores highly on Peer Insights satisfaction. It runs only on AWS, in six data centre regions.
+
+Outside the Leaders, two profiles matter for agent builders. Oracle Integration supports AI agents, MCP and human approval steps, which matches the control layer Gartner describes. Tray.ai puts process automation, integration, API management, an MCP gateway and agent development in one platform, but is limited on EDI, message brokering and event management.
+
+At the low-cost end, Zapier offers a free tier, public pricing, MCP and Zapier Agents, but has no API management, event streaming or EDI and no announced plans to add them.
+
+## Should agent orchestration live in your suite or somewhere independent?
+
+The Predicts report expects that by 2030, 60% of organisations will adopt AI agent orchestration platforms from vendors outside their existing enterprise application suite. Gartner's reasoning is that agents will come from several vendors, and organisations piloting agents built on different platforms already struggle to coordinate them. Buyers have preferred independent tools for integration over the past 30 years, and Gartner expects the same pattern for agents.
+
+In our view that makes the integration platform a sensible place for orchestration, provided it supports open protocols. Gartner advises setting governance principles early, covering which work runs inside a single platform and which is coordinated across vendors, along with roles, risk management and integration standards. It also recommends granular role-based access, data masking, credentials kept in secure vaults, agent interactions that follow API, MCP or A2A standards, and full traceability of every agent action.
+
+Gartner also warns against assuming one iPaaS will cover everything. It recommends a strategic iPaaS plus targeted specialist platforms where they are justified, for example for lightweight SaaS automation, high-volume B2B or advanced event processing.
+
+## How to decide
+
+If you already run an iPaaS, keep it and connect your agents through it. Ask about its agent features and governance:
+
+Does it support MCP and A2A in production today, or only on its roadmap?
+
+Can it enforce policy, confidence thresholds and human approval on actions an agent takes, and record each one for audit?
+
+Where do its control plane and runtimes run? Gartner says data sovereignty is now driving purchases, and some vendors host their control planes in only one or two regions.
+
+How is agent usage priced? Gartner flags cost predictability and overage risk as a concern across vendors.
+
+If you don't run one yet, Gartner's advice is to set out your integration priorities and architecture before you choose. Look at the connectivity you need, the skills of the people who will build integrations, reliability targets, security and compliance, hosting locations and total cost of ownership. Then judge agent features on top of that, knowing they will change quickly over the next two years.
+
+For a wider view of where agents are working today, see what agentic AI is and where it is working in 2026. If a pilot already works but cannot get through risk review, why AI pilots stall before production covers the evidence an auditor will ask for.
+
+## Where agents help
+
+We would build agents to work through the integration platform you already run. One we have in mind, and have not built, would handle exceptions in order-to-cash. It would read failed or held transactions from the iPaaS monitoring, look up the order, customer and contract through the platform's existing connectors, work out the likely cause and draft the fix, such as a corrected mapping, a re-submission or a note to the account owner. A person would approve the change before the agent applied it, and the integration platform would record the action alongside every other flow.
+
+The agent would have its own identity and only the access that job needs. It would call the platform through MCP or its APIs, so you kept one place to see what touched each system. If you moved to a different iPaaS or added a specialist one, the agent's prompts, tests and approval rules should move with it.
+
+## Common questions
+
+### Do AI agents replace an integration platform?
+
+Rarely. Agents still need governed connections to the systems they act on, and much integration work, such as keeping records in step between systems, high-volume B2B exchange and EDI, needs predictable behaviour that an agent does not offer. Most organisations will run agents on top of an integration platform, calling it through APIs or the Model Context Protocol.
+
+### What is an iPaaS?
+
+Integration platform as a service is a vendor-managed cloud service for building integrations between applications, services and data sources, inside or outside the organisation. Gartner's definition requires a cloud control plane, a vendor-managed runtime, low-code design tools, software lifecycle tooling, role-based access control and operational monitoring.
+
+### Which iPaaS vendors are Leaders in Gartner's 2026 Magic Quadrant?
+
+Gartner's March 2026 Magic Quadrant for Integration Platform as a Service names six Leaders out of 18 vendors evaluated: Boomi, Microsoft, Salesforce (Informatica), Salesforce (MuleSoft), SAP and Workato. Gartner assessed Informatica and MuleSoft separately because Salesforce's acquisition of Informatica closed after the research cutoff.
+
+### Should AI agent orchestration run in our ERP or CRM suite or in a separate platform?
+
+Gartner's Predicts 2026 report expects that by 2030, 60% of organisations will adopt AI agent orchestration platforms from vendors outside their existing enterprise application suite, because agents will come from several vendors. Set governance rules early on which work stays inside one platform and which is orchestrated across vendors.
+
+### What should we ask an iPaaS vendor about AI agents?
+
+Ask whether it supports MCP and Agent2Agent today or only on its roadmap, how it enforces policy, confidence thresholds and human approval on AI-driven actions, what it records for audit, where its control plane and runtimes are hosted, and how agent usage is priced.
+
+## Sources
+
+Gartner, Magic Quadrant for Integration Platform as a Service, Andrew Humphreys, Keith Guttridge et al., 16 March 2026, ID G00836353. Complimentary reprint; the link may expire.
+
+Gartner, Predicts 2026: The New Era of Agentic Automation Begins, Arthur Villa, Saikat Ray et al., 1 December 2025, ID G00840857. Complimentary reprint; the link may expire.
+
+Vendor product pages for Boomi, Microsoft Azure Integration Services, Informatica, MuleSoft, SAP Integration Suite, Workato, Oracle Integration, Tray.ai and Zapier; Model Context Protocol; Agent2Agent Protocol. Accessed 17 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+
+ENERGY · 02 JAN 2027
+
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
+### What Should a Seller's Site List Include for Energy Due Diligence?
+
+ENERGY · 02 JAN 2027
+
+## Want to know where agents fit alongside the integration platform you already run?
+
+Start a conversation →
+
+Call us
+
+---
+
+## How Do We Choose a DevSecOps Platform?
+
+URL: https://arithim.com/insight-how-do-we-choose-a-devsecops-platform.html
+
+Insights / Application security
+
+# How Do We Choose a DevSecOps Platform?
+
+APPSEC · RESEARCH·20 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+Start with the constraints that rule vendors out, then compare the rest on how much of your delivery toolchain they replace. Gartner's June 2026 Magic Quadrant for DevSecOps Platforms rates 13 vendors and names Atlassian, GitLab, Harness and Microsoft as Leaders. Data residency, self-hosted versus SaaS, the pricing model and whether security tools must be native will usually cut that list to two or three before any feature comparison.
+
+Many engineering teams assembled their delivery toolchain one tool at a time and are now weighing whether a single platform should replace it. The guidance here comes from Gartner's Magic Quadrant for DevSecOps Platforms, published in June 2026, and from the vendors' own product pages.
+
+## What Gartner counts as a DevSecOps platform
+
+Gartner describes DevSecOps platforms as integrated products for continuous, secure delivery. They are built around the CI/CD pipeline and run from planning through to monitoring, with security checks at every stage. Most are sold as cloud services, and some can still be installed on premises. Development, security and operations teams share workflows, policies and data, which makes delivery easier to see, audit and trace from idea to production.
+
+To be included, a vendor had to offer native CI and CD, including gated and ungated release orchestration, by 1 January 2026. Security functions had to be orchestrated by the platform but did not have to be native. Threat modelling, supply chain security, SAST, DAST, SCA, web and API protection and runtime security can all come from third parties. Gartner left out vendors whose main use case is mobile, low-code or customising packaged business applications, and platforms sold only through custom development or professional services.
+
+So you are choosing the system that runs your delivery process, and the scanners you already own can usually stay.
+
+## Why buyers are looking now
+
+Gartner's case for these platforms is cost and friction. A fragmented toolchain brings redundant tools, wasted spend and a clumsy developer experience, and Gartner says teams are working to pay down this toolchain technical debt. A platform replaces many specialised tools, cuts the time spent integrating and maintaining them, and reduces manual hand-offs between stages.
+
+Gartner also says AI coding agents now write code faster than it can be reviewed and deployed, which pushes platform vendors to add AI to review, testing and release as well. It expects demand to rise as organisations adopt MLOps practices to ship AI-enabled applications. If your team is weighing which AI coding agent to use, the delivery platform is where its output has to be checked.
+
+Gartner estimates the application development and IT operations software market at $25.6 billion in 2024, with DevSecOps platforms a significant share.
+
+## The four Leaders
+
+Gartner defines its Leaders by breadth. They offer strong capabilities across the whole delivery life cycle, serve development, operations and SRE teams, and sell widely. The strengths and cautions below, for all 13 vendors, are as of June 2026.
+
+Atlassian has a clear AI plan covering the whole delivery life cycle and a unified platform for many roles, with strong SaaS service levels and growing data residency options. Gartner's cautions are that it is sold as a single SKU only to enterprises, that it has fewer native security capabilities than the other Leaders, and that most of its Data Center products are being retired by 2029. Atlassian's own notice gives 28 March 2029 as the end date and lists Bitbucket, Bamboo and Jira Align as the exceptions.
+
+GitLab covers most DevSecOps capabilities natively and keeps feature parity between SaaS and on premises, AI included. It is the only vendor in the report offering multitenant SaaS, single-tenant SaaS (GitLab Dedicated) and on-premises deployment. Gartner flags limited success with sales partners in Asia/Pacific, little support for parts of the enterprise outside software engineering, and issues with employee sentiment and retention.
+
+Harness is credited with strong agentic AI, security and MLOps features, and buyers can take the whole platform or single components. It has 13 system agents and an AI Agent Marketplace for deploying custom agents. Gartner notes that its partner network is not yet producing partner-led sales, its marketing does not reach senior executives, and its SLAs sit below competitors'.
+
+Microsoft brings global research, sales and cloud capacity, a large ecosystem through GitHub Marketplace and deep expertise in AI agents, including the Copilot Code Review Agent. Buyers must choose between GitHub and Azure DevOps. Gartner also says Microsoft's focus on AI has slowed GitHub's response to core DevSecOps needs, and that its move from per-seat to consumption pricing is complex to manage.
+
+## The other nine vendors
+
+Gartner names two Visionaries, HCLSoftware DevOps Loop and IBM DevOps Loop. Both are broad, composable platforms that run self-hosted only on Kubernetes. Both have among the most expensive per-user licences in the report and need the top licence tier for every feature. Gartner adds that much of each is built on established DevSecOps practices that modern teams may find hard to adopt. It makes an exception for IBM's AI component.
+
+The seven Niche Players each suit a narrower need. Buildkite has a scalable build-agent design suited to large AI model work, but its control plane is hosted only in the US and the EU, and Gartner raises viability concerns because it is not profitable and has new management. CircleCI is fast and well documented, with cloud data centres in the US only and a shift towards smaller deals. CloudBees has many regulated enterprise customers, but Gartner reports a shrinking customer list and sales revenue, higher prices, and the need to buy other tools to complete a platform.
+
+Google has a global cloud footprint for data residency and a strong AI plan. Gartner calls its offering a collection of tools not built specifically for DevSecOps, with much of the promised functionality depending on products that are not yet generally available. JetBrains, maker of TeamCity, has been profitable for ten years and has strong developer tools, but its offering is narrower and developer-centred, with SaaS in three regions and data residency only in the EU. Octopus is strong on continuous delivery and customer satisfaction, though narrow in scope, and Codefresh, which it bought in 2024, is not yet part of its overall strategy. OpenText offers an end-to-end suite with governance, AI-assisted testing and application security, but runs SaaS in three regions and Gartner sees little innovation from it outside testing.
+
+Google, HCLSoftware, IBM and OpenText are new to the report this year, and Huawei was dropped. Gartner says a vendor's arrival or departure may reflect changed criteria or the vendor's changed focus, so it should not be read as a change of opinion.
+
+## Questions that narrow the shortlist
+
+Settle these before anyone books a demo. Each comes from Gartner's findings and can take vendors off the list.
+
+Where must your data live? Gartner tells buyers to check data residency early. Buildkite, CircleCI, JetBrains and OpenText all have restricted SaaS regions.
+
+Do you need to run it yourself? HCLSoftware and IBM are self-hosted only, and Atlassian no longer sells most of its Data Center products to new customers.
+
+How do you want to pay? Vendors charge per seat or by consumption, and Harness also sells single components. Ask each one to model your own usage under its scheme.
+
+Will the platform run your existing scanners, or do you want native security? Atlassian has fewer native security features than the other Leaders, and Gartner's criteria accept third-party scanners. Our guide to whether you need more than one application security testing tool covers that side.
+
+How much of the toolchain should one vendor own? CloudBees, Octopus and JetBrains cover part of the life cycle and expect you to buy elsewhere for the rest.
+
+Who will look after the pipeline itself? Whichever platform you choose, the hardening steps in how to secure CI/CD pipelines and GitHub Actions still apply.
+
+Gartner also recommends pairing a platform decision with value stream management, so you can see from idea to production whether manual hand-offs fall after the move.
+
+## Where agents help
+
+A platform migration starts with an inventory most teams do not have. We have not built an agent for this yet. The one we would build reads the tools you already run, from CI servers and pipeline definitions to scanners, artefact stores and deployment tools, and maps which jobs, secrets and integrations each one holds. It would list what a candidate platform would replace natively, what it would orchestrate from a third party and what would need rebuilding, with the licence cost attached to each line.
+
+During the move, the same agent would compare each migrated pipeline with the original, check that every security scan, approval step and deployment target survived, and raise any gap as a pull request. A named platform engineer would approve each change before it merged. The agent would record what moved and when, so the security team had an audit trail for the migration.
+
+## Common questions
+
+### What is a DevSecOps platform?
+
+Gartner defines a DevSecOps platform as an integrated product for continuous, secure software delivery, built around the CI/CD pipeline and covering everything from planning to monitoring, with security checks at each stage. Most are sold as cloud services and some can be run on premises. The aim is shared workflows, policies and data across teams, so delivery is easier to see, audit and trace.
+
+### Which vendors are Leaders in Gartner's 2026 Magic Quadrant for DevSecOps Platforms?
+
+Gartner's June 2026 report names Atlassian, GitLab, Harness and Microsoft as the four Leaders out of 13 vendors. HCLSoftware and IBM are Visionaries. Buildkite, CircleCI, CloudBees, Google, JetBrains, Octopus and OpenText are Niche Players, and there are no Challengers.
+
+### Does a DevSecOps platform need its own built-in security scanners?
+
+No. Gartner's inclusion criteria require native CI and CD, but security functions such as SAST, DAST, SCA, supply chain security and runtime protection only have to be orchestrated by the platform, and they can come from third parties. Many organisations keep the scanners they already own and let the platform run them.
+
+### Which DevSecOps platforms can be self-hosted?
+
+Gartner lists HCLSoftware DevOps Loop and IBM DevOps Loop as self-hosted only, both running on Kubernetes. Google offers multitenant SaaS or self-hosted. GitLab offers multitenant SaaS, single-tenant SaaS through GitLab Dedicated, and on premises. Atlassian stopped selling most Data Center products to new customers on 30 March 2026 and ends them on 28 March 2029. Bitbucket, Bamboo and Jira Align are the exceptions, so new buyers should not plan on running the rest of Atlassian on premises.
+
+### Is GitHub or Azure DevOps the better choice from Microsoft?
+
+Gartner rates Microsoft as a Leader but notes that buyers have to choose between two products, GitHub and Azure DevOps. It also says Microsoft's focus on AI has slowed GitHub's response to core DevSecOps needs, and that the move from per-seat to consumption pricing is complex to manage. Model the consumption costs before you commit to either.
+
+## Sources
+
+Gartner, Magic Quadrant for DevSecOps Platforms, Keith Mann, Thomas Murphy et al., 15 June 2026, ID G00841436. Complimentary reprint; the link may expire.
+
+Vendor product pages for Atlassian, GitLab, Harness, GitHub, Azure DevOps, HCLSoftware DevOps Loop, IBM DevOps Loop, Buildkite, CircleCI, CloudBees, Google Cloud, JetBrains TeamCity, Octopus Deploy and OpenText DevOps Cloud. Accessed 21 November 2026.
+
+Atlassian, Data Center End of Life. Accessed 2 January 2027.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### How Do We Secure MCP Servers?
+
+APPSEC · RESEARCH · 23 NOV 2026
+
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+APPSEC · RESEARCH · 22 NOV 2026
+
+### How Should We Report Application Security Risk to the Board?
+
+APPSEC · RESEARCH · 21 NOV 2026
+
+## Want to know how much of your current toolchain a DevSecOps platform would actually replace?
+
+Start a conversation →
+
+Call us
+
+---
+
+## How Do We Secure MCP Servers?
+
+URL: https://arithim.com/insight-how-do-we-secure-mcp-servers.html
+
+Insights / Application security
+
+# How Do We Secure MCP Servers?
+
+APPSEC · RESEARCH·23 NOV 2026·9 MIN READ·BY TARUN BULCHANDANI
+
+Treat every MCP server as a privileged asset. Find the ones already running, route agent traffic through an AI or MCP gateway, give each server narrowly scoped OAuth tokens, and ask vendors for evidence of input validation, sandboxing and data loss prevention before you connect to their hosted servers. This is Gartner's advice in its 2026 Hype Cycle for Secure Software Engineering, which places MCP cybersecurity at the peak of inflated expectations and warns that shadow MCP adoption is outpacing security teams.
+
+MCP servers connect AI agents to the rest of the business, and Gartner says unapproved use of them is outpacing the security teams meant to control them. The advice below draws on two Gartner reports: the Hype Cycle for Secure Software Engineering 2026, published in June 2026, and the first Magic Quadrant for Software Supply Chain Security, published the same month.
+
+## Why MCP servers need their own security
+
+The Model Context Protocol is a standard way for an AI agent to call tools and read data outside itself. An MCP server wraps a system, such as a code repository, a ticket queue or a database, and exposes actions an agent can take on it. An agent connected to the server inherits all of those actions.
+
+Gartner tracks two related entries in the Hype Cycle. AI agent communication protocols, which cover MCP and UTCP for links between agents and their environment and A2A for links between agents, sit on the rise with a high benefit rating and 1% to 5% market penetration. Gartner recommends MCP as the short-term choice for connecting agents to tools and data, and says A2A should be used with caution. Its sample vendors for the category include Anthropic, Google, Microsoft, OpenAI and The Linux Foundation.
+
+MCP cybersecurity is the second entry. Gartner defines it as applying architecture controls to secure how AI agents connect to tools, data and MCP servers. It sits at the peak of inflated expectations, with a high benefit rating and 5% to 20% penetration, and Gartner lists no sample vendors for it. Its headline recommendation is to treat every MCP deployment as a privileged asset.
+
+MCP widens the attack surface quickly. In its profile of AI-native software engineering, Gartner lists MCP servers alongside agent skills, plug-ins and IDE extensions as the ways AI tools expand what an attacker can reach. Its profile of agentic coding security adds that coding agents can pull in vulnerable or malicious open-source packages and that MCP servers may have access nobody approved.
+
+## The risks to plan for
+
+Gartner's first concern is that nobody can see the servers. It says shadow MCP adoption is outpacing security teams, so many organisations cannot list the servers their agents already call.
+
+Its second concern is vendor-hosted servers. According to Gartner, many of them have weak controls, and buyers should ask for evidence of input validation, sandboxing and data loss prevention before connecting.
+
+Credentials are the third. The Hype Cycle's agentic AI governance profile notes that agents often hold their own credentials and API keys, and that tracking which agent decided what is usually manual or missing.
+
+The OWASP MCP Top 10, which Gartner names among the relevant standards, gives a fuller checklist. It was still in beta when we checked on 2 January 2027. Its ten entries include token mismanagement and secret exposure, privilege escalation through scope creep, tool poisoning, software supply chain attacks and dependency tampering, command injection, prompt injection through contextual payloads, insufficient authentication and authorisation, a lack of audit and telemetry, and shadow MCP servers.
+
+## The controls Gartner recommends
+
+Gartner splits the work into discovery and protection. For discovery, it says no single source is enough. You need controls on endpoints and servers to see local MCP servers that developers run on their machines, network detection to spot traffic to remote ones, and monitoring of your SaaS estate for servers that vendors host. The agentic coding security profile adds an inventory of coding agents and the MCP servers they use, and the guardian agent profile recommends discovering and inventorying every agent, sanctioned or not.
+
+For protection, Gartner recommends AI and MCP gateways and proxies for runtime control, OAuth-scoped tokens and TLS 1.3. A gateway gives the security team one place to apply policy and watch what agents do. Scoped tokens limit what each server can do on behalf of an agent. The MCP authorisation specification is built on OAuth 2.1, with the MCP server acting as a resource server that accepts access tokens and the client requesting them on a user's behalf, so the standard already supports this.
+
+Gartner's guidance for coding agents also fits MCP. It recommends "least agency" permissions, so an agent gets only what a given task needs, a human in the loop for high-risk work, and continuous monitoring of agent activity and tool access. For observability, it says agent systems should use OpenTelemetry at a minimum.
+
+Some of the work stays manual for now. Gartner notes that incident playbooks for MCP-specific failures have to be written by hand. It also says the protocols themselves lack management features such as registration, discovery and access policies, and that buyers will need AI gateways and registries for agents, APIs, MCP servers and models to fill that gap until the vendor community does.
+
+From that advice and the OWASP list, we would start with these steps.
+
+Build an inventory of MCP servers from endpoint, network and SaaS data, and record an owner and a purpose for each.
+
+Route agent traffic to MCP servers through a gateway or proxy, and block servers that are not on the inventory.
+
+Issue each server short-lived, narrowly scoped OAuth tokens, and remove long-lived API keys held by agents.
+
+Before connecting a vendor-hosted server, ask the vendor for evidence of input validation, sandboxing and data loss prevention.
+
+Log every tool call with the agent, the user it acted for and the result, and send it to the same monitoring as your other production systems.
+
+Write incident playbooks for the MCP failures you are most worried about, such as a poisoned tool or a leaked token.
+
+Onboarding agents raises many of the same questions about access and ownership, which we cover in how to onboard AI agents.
+
+## Who sells MCP governance
+
+We found no product that covers all of it yet. The Hype Cycle lists no sample vendors for MCP cybersecurity, and much of the market is arriving through two neighbouring categories. The vendor details here are as of June 2026.
+
+The first is software supply chain security. In its first Magic Quadrant for the market, Gartner lists MCP servers among the third-party risks these tools should reduce, and counts protection of AI components, including LLMs and MCP servers, as an optional feature. Gartner says vendors are adding AI supply chain security, AI bills of materials, MCP server and AI coding tool governance, and agentic remediation. It credits Cycode, a Leader, with governance of AI coding tools and MCP servers and a native AI bill of materials. JFrog, also a Leader, offers an MCP server, though Gartner says its governance of IDE plug-ins covers only VS Code-based tools and its AI agent skill controls only recently left proof of concept. Lineaje, a Visionary, has its UnifAI policy control layer for AI. Gartner estimates this market exceeded $2.8 billion in 2025 and forecasts it will pass $5 billion by 2030.
+
+The second is guardian agents, which supervise other agents, monitor and block risky actions, and enforce policy across platforms. Gartner rates them high benefit with less than 1% penetration, and names Amazon, Google, Lumia Security, Microsoft, Noma Security, Virtue AI, Wayfound and Zenity as sample vendors. It advises trialling them now and choosing products that are independent of any single AI agent platform. It also notes that SaaS guardian agents cannot yet block actions in line and in real time, so they do not replace a gateway.
+
+Expect to combine products. Gartner also says in the Hype Cycle that buying more tools alone will not fix secure development, and that security has to be built into the workflows developers and agents already use. The same applies to the pipelines those agents commit to, which we cover in how to secure CI/CD pipelines and GitHub Actions.
+
+## Where agents help
+
+Most of the controls above depend on an inventory that stays current. If shadow adoption is outpacing security teams, as Gartner says, a list kept by hand will fall behind, and the endpoint, network and SaaS data it needs often sit with different teams. We would give the job to an agent, and have not built it yet.
+
+It would work alongside the endpoint management, network monitoring, identity provider and gateway you already own. Each day it would read their data to find MCP servers and the agents calling them, match each to an owner, and flag any that were missing from the inventory, held long-lived credentials or reached systems marked sensitive. For each new vendor-hosted server it would draft the evidence request Gartner recommends and track the reply. It would propose gateway rules and token scopes for a named security engineer to approve, and never change access on its own. Every finding and decision would go into a log the team could audit, so an incident review could start with a list of what was connected and who allowed it. Teams choosing which coding agents to allow can pair this with our comparison of AI coding agents for engineering teams.
+
+## Common questions
+
+### What are the main security risks of MCP servers?
+
+Gartner's Hype Cycle for Secure Software Engineering 2026 names shadow MCP adoption that security teams cannot see, MCP servers with unapproved or uncontrolled access, and vendor-hosted servers with weak controls. The OWASP MCP Top 10 lists ten risks, including token mismanagement and secret exposure, privilege escalation through scope creep, tool poisoning, command injection, prompt injection, shadow MCP servers and a lack of audit and telemetry.
+
+### What is an MCP gateway?
+
+An MCP gateway, or AI gateway, is a proxy that sits between AI agents and the MCP servers they call, so security teams can apply policy and see traffic at runtime. Gartner recommends AI and MCP gateways and proxies as the main runtime control for MCP, alongside OAuth-scoped tokens and TLS 1.3, and has published a separate Innovation Insight on MCP gateways.
+
+### How do we find shadow MCP servers in our organisation?
+
+Gartner says discovery needs several sources together: controls on endpoints and servers, network detection, and monitoring of your SaaS estate. Its agentic coding security guidance adds an inventory of coding agents and the MCP servers they use, and its guardian agent guidance recommends inventorying every agent, sanctioned or not.
+
+### Is it safe to use vendor-hosted MCP servers?
+
+Gartner warns that many vendor-hosted MCP servers have weak controls. It advises buyers to ask for evidence of input validation, sandboxing and data loss prevention before connecting agents to them, and to treat each deployment as a privileged asset.
+
+### Which security vendors govern MCP servers?
+
+In its first Magic Quadrant for Software Supply Chain Security, Gartner credits Cycode with governance of AI coding tools and MCP servers, notes that JFrog offers an MCP server while its AI agent skill controls are early, and names Lineaje's UnifAI policy layer. The Hype Cycle lists no sample vendors for MCP cybersecurity itself, but names Lumia Security, Noma Security, Zenity and others for guardian agents that supervise agent actions.
+
+## Sources
+
+Gartner, Hype Cycle for Secure Software Engineering 2026, Aaron Harrison, 2 June 2026, ID G00847347. Complimentary reprint; the link may expire.
+
+Gartner, Magic Quadrant for Software Supply Chain Security, Aaron Lord, Johnny Walters et al., 17 June 2026, ID G00843814. Complimentary reprint; the link may expire.
+
+Model Context Protocol authorization specification and OWASP MCP Top 10, plus vendor pages for Cycode, JFrog, Lineaje, Zenity, Noma Security and Lumia Security. Accessed 26 November 2026; OWASP and MCP pages rechecked 2 January 2027.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER, HYPE CYCLE and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates. Arithim builds with Claude, made by Anthropic, which Gartner lists as a sample vendor in the AI agent communication protocols profile cited here.
+
+MORE INSIGHTS
+
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+APPSEC · RESEARCH · 22 NOV 2026
+
+### How Should We Report Application Security Risk to the Board?
+
+APPSEC · RESEARCH · 21 NOV 2026
+
+### How Do We Choose a DevSecOps Platform?
+
+APPSEC · RESEARCH · 20 NOV 2026
+
+## Want to know which MCP servers your agents already reach, and what they can do there?
+
+Start a conversation →
+
+Call us
+
+---
+
+## How Should We Report Application Security Risk to the Board?
+
+URL: https://arithim.com/insight-how-should-we-report-application-security-risk-to-the-board.html
+
+Insights / Application security
+
+# How Should We Report Application Security Risk to the Board?
+
+APPSEC · RESEARCH·21 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+Give the board a few risk measures by application and business service, show whether each one is falling, and keep counts of findings by severity in the appendix. Gartner's 2025 Critical Capabilities for Application Security Testing reports that more security and development teams now use overall application risk, risk reduction per development cycle and software supply chain risk as primary KPIs, because those figures make sense to people outside security. The numbers will not stand up to questions until findings from different tools have been correlated and every application has an owner.
+
+Board reports on application security often show charts of open vulnerabilities by severity. Gartner's research suggests better measures, and says what has to be in place before anyone can trust them. The sources are Gartner's Critical Capabilities for Application Security Testing and Magic Quadrant for Application Security Testing, both from October 2025, and the Hype Cycle for Secure Software Engineering, 2026.
+
+## What Gartner says has changed
+
+The Critical Capabilities report has a section on risk becoming the primary KPI. In it Gartner says that with application security posture management (ASPM) added to testing suites, correlating results from several testing tools has started to work. It sees more security and development teams reporting risk metrics instead of only the traditional security indicators. Its examples are overall application risk, risk reductions per development cycle and software supply chain security risk, reported as primary KPIs alongside the usual severity and criticality measures.
+
+Gartner gives two reasons. Risk measures are easier for people outside security to understand, and they fit alongside the metrics the rest of the business already uses. They also let security leaders trade off security against performance, features and business risk in a way others can follow. A board can set a risk figure beside revenue, delivery dates and its other operational risks.
+
+The same report recommends that decisions about application security capabilities and vendors be made jointly by security, development and engineering, and operations. Reporting needs the same people, because those who own the code will be asked why a number moved.
+
+## Why counts of findings mislead
+
+The Magic Quadrant describes what it calls a signal-to-noise problem. Running security tests inside source control and pipelines is now standard, and the result is a large volume of alerts. When several tools report overlapping findings, security teams struggle to measure and prioritise risk, and developers lose time on findings that cannot be exploited or are already fixed.
+
+The Hype Cycle's ASPM profile adds that duplicate or overlapping findings from separate tools inflate perceived risk and undermine the credibility of the security programme. Inconsistent and inaccurate reporting, Gartner says, erodes trust with senior leadership and makes it harder to keep support for security work. Individual testing tools also lack the business context and threat intelligence needed to judge how likely and how damaging a flaw is.
+
+The Hype Cycle also notes that AI coding assistants increase the amount of new and changed code, which increases the number of findings the tools produce. A team that ships more code will usually see more findings, even if each release is safer than the last. A severity chart cannot show that, and a board reading it may draw the wrong conclusion.
+
+## What to put in front of the board
+
+This one-page structure is our suggestion, built on the three KPIs Gartner names, with the detail left to an appendix.
+
+Overall application risk by business service. Group applications under the services the board recognises, such as online payments or the customer portal, and show the current risk level for each with the change since the last report. A risk score that combines severity, exploitability, internet exposure and business criticality works better here than a raw count.
+
+Risk reduction per development cycle. Show how much risk each release or sprint removed against how much new code it added. It shows whether the teams are getting ahead of the extra findings that come with extra code.
+
+Software supply chain risk. The Critical Capabilities report recommends making software supply chain security a first-tier control and describes it as "a key data source" for security KPIs. Report the risk carried in open-source and third-party components, separately from flaws in your own code, because the fixes and owners differ.
+
+Exceptions and accepted risk. List each risk the business has accepted, who accepted it and when it expires. Gartner's definition of policy evaluation includes criteria for how long a risk may remain, so this is a standard posture management capability in its terms.
+
+Keep severity counts, mean time to remediate and scanner coverage in the appendix, where the audit committee or a non-executive with a technical background can check them.
+
+## The groundwork the numbers need
+
+Start with correlation. Gartner's definition of posture and performance reporting includes unified visibility, meaning findings from third-party tools are ingested, deduplicated and correlated, plus measurement at the application and portfolio level. The Critical Capabilities report recommends deploying ASPM to establish control and visibility over testing tools. If your findings live in three consoles, the risk figure will be built by hand each quarter and will not reconcile from one report to the next. Our comparison of whether you need more than one application security testing tool explains why most estates end up with several.
+
+A risk figure per business service also needs every application mapped to a service and a named team. The Hype Cycle lists the lack of a clear operating model and shared accountability as one of the main reasons ASPM projects struggle, and the same gap breaks board reporting. Our guide to reducing an application security backlog covers the ownership work.
+
+Gartner also advises defining goals and success metrics for risk reduction, process improvement and reporting before choosing an ASPM tool, so its value can be measured and executive support holds. Agree with the risk committee what "acceptable" means for each service before the first report, so the board is judging progress against a target it set.
+
+Applications built outside the normal development process need a place in the report too. Code written by non-developers with AI tools often never reaches the scanners. Our article on securing vibe-coded apps covers how to bring it in.
+
+## Which tools produce the numbers
+
+Gartner's Magic Quadrant describes posture and reporting features in most of the larger testing suites. These descriptions, and the limits below, are as of October 2025, so check them with each vendor. Black Duck Software Risk Manager takes in results from Black Duck and third-party tools. Checkmarx ASPM deduplicates findings from its own and third-party tools. Veracode Risk Manager came from Veracode's 2024 acquisition of Longbow Security. The Critical Capabilities report says HCLSoftware AppScan has improved its posture dashboards, correlation, compliance policies and reporting. The Magic Quadrant says Cycode offers compliance dashboards, and Apiiro ranks risk with what it calls a Risk Graph. GitLab offers custom compliance frameworks inside its DevSecOps platform.
+
+It also records limits that affect board reporting. It says Snyk offers limited customisation of reports, with tenant-level analytics in early access from July 2025. It says Contrast Security does not take in findings from other vendors, which leaves risk visibility fragmented. If your estate mixes vendors, ask each one to load your own scanners' output during a trial and produce a portfolio report from it.
+
+## Regulation the board will ask about
+
+The Hype Cycle names the regulation and guidance shaping secure software work, including the EU Cyber Resilience Act, the NIS2 Directive and the CISA, NSA and FBI Secure by Design initiative, whose deadline for memory-safety roadmaps was January 2026. Gartner's 2026 Software Engineering Survey, cited in the same report, found that 68% of software engineering leaders call application security highly important. In our view, a board in a regulated sector will want to see which applications fall under which rules. A posture tool that tags applications by regulation, or a service catalogue that does, makes that a filter on the same data.
+
+## Where agents help
+
+The data for a board report usually exists already in the scanners and the posture tool. The time goes on pulling it from several consoles, matching findings to services and owners, chasing the teams whose numbers moved and writing an explanation a non-specialist can follow. We would give that work to an agent, and have not built it yet.
+
+It would sit alongside the scanners, the posture platform and the service catalogue you already run. Each month it would gather findings, map them to business services and owners, and calculate the trend for each of the measures above. Where a number had moved sharply, it would ask the owning team for the reason and draft a short explanation from their answer. It would then produce the one-page board summary and the appendix, with every figure linked back to the findings behind it. The head of application security would edit the draft and sign it off before anything reached the board, and nothing the agent wrote would change a risk acceptance or a finding's status.
+
+## Common questions
+
+### What application security metrics should we report to the board?
+
+Gartner's 2025 Critical Capabilities for Application Security Testing gives three examples that teams now treat as primary KPIs: overall application risk, risk reduction per development cycle and software supply chain risk. Report those by application or business service, with the trend since the last meeting. Keep counts of findings by severity as supporting detail.
+
+### Why are vulnerability counts a poor board metric?
+
+Several testing tools often report the same flaw, and Gartner's 2026 Hype Cycle for Secure Software Engineering says duplicate or overlapping findings inflate perceived risk and that inconsistent reporting erodes trust with senior leadership. Counts also rise when the amount of code rises, so a growing number can hide a falling risk, or the reverse.
+
+### Do we need ASPM to report application security risk?
+
+You need the work ASPM does, which is pulling findings from every tool, removing duplicates and adding business context. Gartner recommends deploying ASPM to establish control and visibility over application security testing tools. A small estate with one vendor's suite may get enough from that suite's own reporting.
+
+### How often should application security risk go to the board?
+
+Gartner does not set a frequency. One of its example KPIs is risk reduction per development cycle, which suggests tracking it per release or sprint and summarising the trend for each board meeting. Agree the cadence with the audit or risk committee.
+
+### Which tools produce portfolio-level application security reports?
+
+Gartner's 2025 Magic Quadrant for Application Security Testing describes posture reporting in Black Duck Software Risk Manager, Checkmarx ASPM, Veracode Risk Manager, HCLSoftware AppScan, Cycode and Apiiro, among others. It also notes limits, such as Snyk's reporting customisation and Contrast Security's posture features, which do not take in other vendors' findings.
+
+## Sources
+
+Gartner, Critical Capabilities for Application Security Testing, Mark Horvath, Jason Gross et al., 13 October 2025, ID G00795985.
+
+Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930.
+
+Gartner, Hype Cycle for Secure Software Engineering, 2026, Aaron Harrison, 2 June 2026, ID G00847347. Complimentary reprint; the link may expire.
+
+Vendor product pages for the tools named in this article. Accessed 24 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER, HYPE CYCLE and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### How Do We Secure MCP Servers?
+
+APPSEC · RESEARCH · 23 NOV 2026
+
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+APPSEC · RESEARCH · 22 NOV 2026
+
+### How Do We Choose a DevSecOps Platform?
+
+APPSEC · RESEARCH · 20 NOV 2026
+
+## Building the board pack from several AppSec consoles every quarter?
+
+Start a conversation →
+
+Call us
+
+---
+
 ## How Do We Choose an Enterprise Architecture Tool in 2026?
 
 URL: https://arithim.com/insight-how-to-choose-an-enterprise-architecture-tool.html
@@ -2724,6 +3480,10 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
+### Can AI Agents Keep Our Architecture Repository Up to Date?
+
+EA · RESEARCH · 10 NOV 2026
+
 ### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
 ENERGY · 02 JAN 2027
@@ -2731,10 +3491,6 @@ ENERGY · 02 JAN 2027
 ### What Does an AI Governance Gap Assessment Cover?
 
 AI GOVERNANCE · 02 JAN 2027
-
-### What Should a Seller's Site List Include for Energy Due Diligence?
-
-ENERGY · 02 JAN 2027
 
 ## Is your architecture repository out of date the week after it's updated?
 
@@ -3186,17 +3942,17 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### How Do I Secure Our CI/CD Pipelines and GitHub Actions?
+### How Do We Secure MCP Servers?
 
-APPSEC · RESEARCH · 24 OCT 2026
+APPSEC · RESEARCH · 23 NOV 2026
 
-### How Do I Secure Vibe-Coded Apps Built by People Who Aren't Developers?
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
 
-APPSEC · RESEARCH · 21 OCT 2026
+APPSEC · RESEARCH · 22 NOV 2026
 
-### Do You Need More Than One Application Security Testing Tool?
+### How Should We Report Application Security Risk to the Board?
 
-APPSEC · RESEARCH · 20 OCT 2026
+APPSEC · RESEARCH · 21 NOV 2026
 
 ## Want to see how much of your backlog is noise?
 
@@ -3614,17 +4370,17 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### How Do We Reduce Our Application Security Backlog?
+### How Do We Secure MCP Servers?
 
-APPSEC · RESEARCH · 22 OCT 2026
+APPSEC · RESEARCH · 23 NOV 2026
 
-### How Do I Secure Vibe-Coded Apps Built by People Who Aren't Developers?
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
 
-APPSEC · RESEARCH · 21 OCT 2026
+APPSEC · RESEARCH · 22 NOV 2026
 
-### Do You Need More Than One Application Security Testing Tool?
+### How Should We Report Application Security Risk to the Board?
 
-APPSEC · RESEARCH · 20 OCT 2026
+APPSEC · RESEARCH · 21 NOV 2026
 
 ## Do you know every secret your pipelines can reach?
 
@@ -3742,19 +4498,283 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### How Do I Secure Our CI/CD Pipelines and GitHub Actions?
+### How Do We Secure MCP Servers?
 
-APPSEC · RESEARCH · 24 OCT 2026
+APPSEC · RESEARCH · 23 NOV 2026
 
-### How Do We Reduce Our Application Security Backlog?
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
 
-APPSEC · RESEARCH · 22 OCT 2026
+APPSEC · RESEARCH · 22 NOV 2026
 
-### Do You Need More Than One Application Security Testing Tool?
+### How Should We Report Application Security Risk to the Board?
 
-APPSEC · RESEARCH · 20 OCT 2026
+APPSEC · RESEARCH · 21 NOV 2026
 
 ## Not sure how many AI-built apps are running in your company?
+
+Start a conversation →
+
+Call us
+
+---
+
+## Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+URL: https://arithim.com/insight-is-ai-autofix-for-security-vulnerabilities-safe-to-use.html
+
+Insights / Application security
+
+# Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+APPSEC · RESEARCH·22 NOV 2026·9 MIN READ·BY TARUN BULCHANDANI
+
+Yes, if you treat every AI-generated fix as a draft that a developer reviews and your existing scanners re-check before it merges. Gartner's 2026 Hype Cycle for Secure Software Engineering rates AI code security assistants as transformational and already used by 20% to 50% of their target audience. It also warns that these tools sometimes hallucinate, can leak code or bring in someone else's IP, and can fix a vulnerability while making the code worse in other ways.
+
+Most application security scanners can now write the fix as well as find the flaw, and engineering leaders want to know whether those fixes can be trusted. The evidence here comes mainly from two Gartner reports: the Hype Cycle for Secure Software Engineering 2026, published in June 2026, and the Magic Quadrant for Application Security Testing, published in October 2025.
+
+## What Gartner means by AI autofix
+
+Gartner calls these tools AI code security assistants, or ACSAs. They help developers find and remediate vulnerabilities, either by suggesting a fix automatically or through direct code help and chat, using generative AI. Gartner notes that they are mostly sold as features of application security testing products, and that they use cloud services to analyse code and produce recommendations.
+
+The Hype Cycle places them among the technologies on the rise with a transformational benefit rating, the highest Gartner gives. It estimates market penetration at 20% to 50% of the target audience and rates maturity as early mainstream. Only three other technologies in the report share the transformational rating: platform engineering, AI-native software engineering and software supply chain security.
+
+Gartner gives the case for them. Developers tend not to find and fix security issues in their own code, and the routes for getting expert security advice to them are limited and depend on a few people. Application security vendors have offered code security guidance for more than a decade and hold years of data from their own scans, and that data can be used to train models. An ACSA answers the specific problem a scanner just found, at the moment the developer is looking at it, which a general coding assistant does not do.
+
+## Who sells it
+
+In the October 2025 Magic Quadrant, Gartner names Black Duck Assist and Code Sight, Checkmarx's assistant, GitHub Copilot Autofix, Snyk's fix automation and Veracode Fix among the AI remediation offerings, and says the leading products build remediation into developer workflows. The Hype Cycle's sample vendor list for ACSAs adds GitLab, HCLTech, OpenText (Fortify), Qwiet AI and Symbiotic Security.
+
+The products differ in how much they do on their own. Veracode Fix produces suggestions that a developer reviews and chooses whether to apply, and Veracode's product page states that nothing merges without approval and that its architecture does not retain customer code. Gartner credits Veracode Fix with being trained on proprietary reference patches. Snyk offers AI remediation with rollback, according to Gartner.
+
+GitHub's tool does more without a developer. Its agentic autofix for code scanning alerts, part of GitHub Advanced Security, became generally available on 15 October 2026. When a developer assigns an alert to Copilot, it explores the relevant files, proposes a fix, reruns CodeQL to confirm the alert is closed and then opens a draft pull request for review. Up to 25 alerts can go into one pull request. An enterprise administrator has to switch it on through a policy, and it consumes AI Credits and GitHub Actions minutes. Checkmarx, Black Duck, OpenText and GitLab all now market AI triage and remediation features of their own.
+
+## The risks Gartner lists
+
+The ACSA profile lists five obstacles, starting with privacy and intellectual property. Most organisations worry about private data or IP leaving through AI assistants. Gartner says there are ways to protect against this but that trust is low.
+
+The second is hallucination. Generative AI occasionally flags problems that do not exist, or gives explanations that sound plausible but are insecure or unwise to follow. Gartner points out that this is hard to detect, particularly for junior developers, who are the people most likely to accept a suggested fix without questioning it.
+
+The third is ownership. Where an assistant has written a large share of the code, there are questions about who owns it. Because the assistants draw on code they were trained on, Gartner warns that an organisation could take on another organisation's IP by accident.
+
+The fourth concerns code quality. Gartner describes ACSAs as optimisers, and says optimisers have failed before by overcompensating for security while neglecting performance, reliability and code quality. A fix can close the alert and still slow the service down or make the code harder to maintain.
+
+The fifth is cost. Gartner notes that AI token use is heavily discounted today, and that a move to full-cost pricing could hit development budgets hard. GitHub's metering of agentic autofix in AI Credits is one example of usage-based charging already in place.
+
+The Magic Quadrant adds limits, as of October 2025, that buyers should test for. Gartner says Cycode's AI fixes cannot detect breaking changes when they update open-source components, and that OpenText's automated SAST fixes are mainly delivered through IDE plug-ins and depend on the language. Data Theorem has no automated remediation at all, so its users apply recommended fixes by hand.
+
+## Do developers trust it?
+
+Developers are more confident in these tools than the risks might suggest. Gartner's 2025 Software Engineering Survey, with 300 respondents, found that 69% of developers had high or medium confidence in AI code security assistants, a figure Gartner itself calls surprising.
+
+The Magic Quadrant cites Gartner's 2025 AI in Software Engineering Survey, in which 66% of organisations using AI tools in the software lifecycle reported little or no improvement in code security. It also cites a Georgetown University Center for Security and Emerging Technology study as finding vulnerabilities in 48% of AI-generated code. The study's own summary says almost half of the code snippets from five models contained bugs, many of them serious enough that they might be exploited. The study covers AI-written code in general and did not test security fixes, but it is a reason to scan an AI-written fix as carefully as any other new code.
+
+## How to make AI autofix safe
+
+Gartner recommends four things for ACSAs. Keep traditional SAST or SCA tools to measure security and code quality when you add an assistant, and watch the other code-quality indicators, because security metrics often improve straight away while something else gets worse. Avoid vendors whose handling of your code does not match your own policies and regulatory requirements. Keep and adapt the methods you already use to improve code security. Keep security coaches and code reviews running as a check that the advice developers receive is correct.
+
+The Hype Cycle's profile of agentic coding security applies to agentic autofix too. It recommends a human in the loop for high-risk development work, with teams acting as orchestrators and reviewers, and "least agency", which means coding agents get only the permissions a specific task needs.
+
+We would check these controls before switching autofix on.
+
+Every AI-generated fix arrives as a pull request, and branch protection requires the same human review as any other change. The guide on how to review AI-written code covers what that review should look for.
+
+The scanner that raised the finding runs again on the fix, and the ticket closes only when the rescan is clean. GitHub's agentic autofix does this for CodeQL alerts, and you can apply the same rule to any tool.
+
+Your normal test suite, performance checks and code-quality gates run on the fix, which covers the optimiser problem Gartner describes.
+
+Legal or procurement has read each vendor's terms on code retention, model training and data location.
+
+Fixes in high-risk code, such as authentication, payments or cryptography, go to a named senior reviewer.
+
+You track how often AI fixes are rejected or reverted, by vulnerability type, so you can see which kinds of fix to rely on.
+
+With those controls in place, autofix can speed up the code-level part of a security backlog. The article on reducing an application security backlog shows where it fits alongside triage, ownership and bulk dependency upgrades.
+
+## Where agents help
+
+Vendor autofix works inside each vendor's own product, and most organisations run more than one scanner. The checks above still have to happen for every fix from every tool, and someone on the security team has to chase them. We would give that to an agent, and have not built it yet.
+
+It would sit alongside the scanners and the source control system you already own. When an autofix pull request opened, from any vendor, it would check that the originating scanner had rerun and the finding was closed, that tests and quality gates had passed, and whether the change touched code the team had marked high risk. It would then write a short note for the reviewer saying what the fix changes, what else it touches and which checks it passed. A named developer would approve or reject the merge. The agent would log each decision and build up the rejection and revert figures by vulnerability type, so the security lead could decide from evidence which kinds of fixes need a lighter review. We describe other agents we would build for application security in our application security testing research.
+
+## Common questions
+
+### Is AI autofix safe to use for security vulnerabilities?
+
+It is safe enough to adopt when each fix is reviewed by a developer and re-checked by your existing SAST or SCA scanner before it merges. Gartner rates AI code security assistants as transformational, but lists hallucinated or insecure suggestions, code privacy, IP ownership and side effects on performance and reliability as obstacles.
+
+### Can AI-generated security fixes introduce new vulnerabilities?
+
+Yes. Gartner says generative AI occasionally gives explanations or fixes that sound plausible but are insecure, and that this is hard for junior developers to spot. Its Magic Quadrant for Application Security Testing also cites a Georgetown University study that found 48% of AI-generated code contained vulnerabilities. Re-scanning every fix catches the most obvious cases.
+
+### Does Copilot Autofix send our code to the cloud?
+
+Gartner says AI code security assistants generally use cloud services to analyse code and make recommendations, and GitHub offers its agentic autofix to customers on GitHub Enterprise Cloud. Gartner advises avoiding any vendor whose handling of code privacy and confidentiality does not match your policies and regulatory requirements, so check each vendor's data terms before turning it on.
+
+### Which application security vendors offer AI autofix?
+
+Gartner's Magic Quadrant for Application Security Testing names Black Duck Assist and Code Sight, Checkmarx, GitHub Copilot Autofix, Snyk's fix automation and Veracode Fix among the AI remediation offerings. Its Hype Cycle also lists GitLab, HCLTech, OpenText (Fortify), Qwiet AI and Symbiotic Security as sample vendors of AI code security assistants.
+
+### Should AI autofix replace our SAST and SCA tools?
+
+No. Gartner recommends keeping traditional SAST and SCA tools in place to measure security and code quality when you add an AI code security assistant, and keeping security coaches and code reviews as a check that the advice developers receive is correct.
+
+## Sources
+
+Gartner, Hype Cycle for Secure Software Engineering 2026, Aaron Harrison, 2 June 2026, ID G00847347. Complimentary reprint; the link may expire.
+
+Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930.
+
+Vendor pages for GitHub (agentic autofix changelog, 15 October 2026), Veracode Fix, Snyk, Checkmarx, Black Duck, OpenText and GitLab. Accessed 25 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER, HYPE CYCLE and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates. Arithim builds with Claude, made by Anthropic, which Gartner names among popular AI assistants in the AI code security assistants profile cited here.
+
+MORE INSIGHTS
+
+### How Do We Secure MCP Servers?
+
+APPSEC · RESEARCH · 23 NOV 2026
+
+### How Should We Report Application Security Risk to the Board?
+
+APPSEC · RESEARCH · 21 NOV 2026
+
+### How Do We Choose a DevSecOps Platform?
+
+APPSEC · RESEARCH · 20 NOV 2026
+
+## Want to know how AI fixes would fit the review and scanning controls you already run?
+
+Start a conversation →
+
+Call us
+
+---
+
+## Is GitHub Advanced Security Enough on Its Own?
+
+URL: https://arithim.com/insight-is-github-advanced-security-enough-on-its-own.html
+
+Insights / Application security
+
+# Is GitHub Advanced Security Enough on Its Own?
+
+APPSEC · RESEARCH·14 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+For a team that keeps its code on GitHub.com and ships mostly internal or low-exposure software, GitHub Advanced Security is a sound first layer. It covers static analysis, dependency checks and secret scanning inside the pull request. It does not test a running application, and Gartner's 2025 research notes that GitHub has no proprietary DAST or IAST and no comprehensive API or container testing. Organisations with internet-facing, mobile or regulated applications usually add at least one more tool.
+
+Related reading: whether you need more than one AST tool, how to secure your CI/CD pipelines and how to reduce your security backlog.
+
+## What GitHub Advanced Security includes in 2026
+
+GitHub sells Advanced Security as two products. GitHub Secret Protection covers secret scanning, push protection that blocks a commit containing a credential, and custom patterns for an organisation's own secret formats. GitHub Code Security covers code scanning with the CodeQL engine, Copilot Autofix, dependency review, and security campaigns for working through old alerts in bulk.
+
+On 14 November 2026, GitHub listed Secret Protection at $19 and Code Security at $30 per active committer per month. GitHub's documentation says both need a GitHub Team or GitHub Enterprise plan.
+
+Some of the protection is free. The dependency graph and Dependabot alerts are included in every plan, and code scanning and secret scanning are switched on by default for public repositories. The same documentation lists an AI-based scanning engine that runs during pull request review for languages and frameworks CodeQL does not cover, and says Copilot Autofix suggests fixes for CodeQL alerts on pull requests and on the default branch.
+
+In testing terms, GitHub provides static analysis (SAST), software composition analysis (SCA) and secret detection, all inside the pull request.
+
+## Where Gartner places GitHub
+
+In the October 2025 Magic Quadrant for Application Security Testing, GitHub is a Challenger among 16 vendors. Gartner credits it with native integration of SAST, SCA and secret scanning in pull requests, and describes Copilot Autofix as a widely adopted AI remediation tool. By Gartner's definitions, Challengers execute well and are often strongest in one technology or one delivery model. Leaders typically offer SAST, DAST, IAST and SCA together with API, container and mobile testing. The six Leaders in that edition include Snyk, Checkmarx and Veracode.
+
+In the June 2026 Magic Quadrant for Software Supply Chain Security, the first Gartner has published for that market, GitHub is a Niche Player among 18 vendors. Gartner credits its attestations and branch protections in GitHub Actions and its Advisory Database. The cautions are that its analysis of third-party reputation is weak, that its security business has moved to meter-based billing, and that as of June 2026 it had not shipped fully autonomous agentic security workflows for backlogs and pull requests, which Gartner says leading competitors already offer.
+
+The companion Critical Capabilities report, which scores the same 16 application security testing vendors, rated GitHub well for the supply chain use case in 2025. Measured against supply chain specialists in June 2026, it placed lower. Our reading of the two results is that GitHub does the supply chain basics well for code that lives on GitHub, and specialists go further on package reputation and automated remediation.
+
+## What it leaves out
+
+Gartner's cautions in the October 2025 Magic Quadrant are specific, and GitHub may have closed some of these gaps since, so check its current documentation. GitHub has no proprietary dynamic testing (DAST) and no interactive testing (IAST). Its API and container testing are not comprehensive, its mobile support is limited, and so is its detection of risks from AI components. Gartner describes those AI risks as a new class of vulnerability that includes prompt injection and sensitive information disclosure, and says most vendors do not yet test for them.
+
+The Critical Capabilities report agrees. GitHub handles the checks that run on code and dependencies. The checks that need a running application or its infrastructure, which the report lists as DAST, IAST, fuzzing, infrastructure-as-code scanning, API testing and container scanning, come through third-party tools.
+
+Deployment matters too. Gartner notes that GitHub's AI features need GitHub.com, and that some AI remediation features, with Copilot Autofix as its example, depend on a cloud connection. An organisation that runs its source control on its own servers or in an air-gapped network cannot assume the AI features will be available to it.
+
+The missing IAST is normal for this market. By our count of Gartner's scores, IAST is weak or absent at 12 of the 16 vendors rated.
+
+## When it is enough
+
+Our view, based on those cautions, is that GitHub Advanced Security can be the whole toolset when all of the following are true. The code lives on GitHub.com. The applications are internal, or exposed to the internet in limited ways. There are no mobile apps. Nobody outside the engineering team, such as a regulator, an auditor or a large customer, asks for evidence of dynamic testing. The product does not embed AI models or agents that take untrusted input.
+
+In that position, spend the effort on using what you have. Turn both products on for every repository, enable push protection, and work through the alerts that already exist. Gartner's 2025 research says buyers now face a signal-to-noise problem, where overlapping findings from several tools slow security teams and cost developers time on issues that are not exploitable or are already resolved. A second scanner would add to that load.
+
+## What to add first
+
+If one of those conditions fails, buy for the gap it leaves.
+
+For internet-facing web applications and APIs, add dynamic testing. Gartner notes that GitHub supports third-party DAST, API, infrastructure-as-code and container integrations, and GitHub's code scanning can display results that other tools upload in the SARIF format. Developers can keep one place to read findings even when a second engine produces them.
+
+For container-heavy or infrastructure-as-code estates, add a scanner for those artefacts on the same basis.
+
+For deeper supply chain control, look at the Leaders in the 2026 supply chain Magic Quadrant. JFrog and Sonatype curate and block packages before they reach a build. OX Security and Cycode focus on the security posture of the pipelines themselves.
+
+Once there are three or more tools, Gartner recommends application security posture management (ASPM), which ingests and correlates findings across applications, supply chains and runtime.
+
+For self-hosted or air-gapped estates, plan remediation without the cloud AI features and confirm what your GitHub deployment supports before you commit to a process that depends on them.
+
+## What a second tool costs
+
+Gartner's Critical Capabilities report says the core scanners now produce broadly similar results, so price per developer has become a main buying factor. It adds that switching vendors is easy on paper and harder in practice, because pipelines have to be re-instrumented. The Magic Quadrant notes that strong demand has let vendors keep prices high, with discounts available to buyers who consolidate.
+
+Each added tool therefore brings a licence, pipeline work and another stream of findings to reconcile. Gartner's wider conclusion is that no vendor yet offers a complete application security platform, and that many large buyers have assembled early versions of one from several vendors' tools. We expect most larger GitHub customers to end up with a mix of this kind. Keep it small, and decide who owns the joins between the tools.
+
+## Where agents help
+
+GitHub Advanced Security finds issues and proposes fixes for its own alerts. People still do the work around it. Someone has to decide which finding matters when two tools disagree, find the team that owns the code, get the fix reviewed and confirm the rescan is clean.
+
+We would build an agent for that work, and have not built it yet. It would read alerts from GitHub and from whichever dynamic, container or supply chain tools you already own, remove duplicates, check whether the vulnerable code is reachable, and record why it set a finding aside. For the findings that remain, it would identify the owning team from the repository's code owners, use Copilot Autofix where GitHub offers a fix, open the pull request and follow it until the rescan closed the alert. A person would approve every change before it merged.
+
+Gartner's June 2026 caution was that GitHub had not yet shipped fully autonomous workflows for backlogs and pull requests. GitHub has since released agentic autofix, on 15 October 2026, which proposes fixes for CodeQL alerts that a developer assigns to it. An agent that you run could cover the other tools as well. We set out the wider case in how to reduce your security backlog.
+
+## Common questions
+
+### What is GitHub Advanced Security?
+
+It is GitHub's name for two paid security products. GitHub Secret Protection covers secret scanning and push protection. GitHub Code Security covers code scanning with CodeQL, Copilot Autofix, dependency review and security campaigns. Both run inside GitHub, so findings appear in the pull request.
+
+### Does GitHub Advanced Security include DAST?
+
+No. Gartner's 2025 Magic Quadrant for Application Security Testing notes that GitHub has no proprietary DAST or IAST and no comprehensive API or container testing. GitHub supports integrations with third-party tools for these, and its code scanning can display results that other tools upload in the SARIF format.
+
+### How much does GitHub Advanced Security cost?
+
+On 14 November 2026, GitHub's product page listed GitHub Secret Protection at 19 US dollars and GitHub Code Security at 30 US dollars per active committer per month. Both need a GitHub Team or GitHub Enterprise plan. The dependency graph and Dependabot alerts are included in every plan.
+
+### Is GitHub a Leader in Gartner's Magic Quadrant for Application Security Testing?
+
+No. In the October 2025 edition GitHub is a Challenger, one of 16 vendors evaluated. The six Leaders are Black Duck, Checkmarx, HCLSoftware, OpenText, Snyk and Veracode. In Gartner's June 2026 Magic Quadrant for Software Supply Chain Security, GitHub is a Niche Player.
+
+### Does Copilot Autofix work in an air-gapped environment?
+
+Gartner's 2025 Critical Capabilities for Application Security Testing notes that some AI remediation features, with Copilot Autofix as its example, depend on a cloud connection, so air-gapped and on-premises estates cannot use them. Check GitHub's current documentation for your deployment before you plan around it.
+
+## Sources
+
+Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930.
+
+Gartner, Magic Quadrant for Software Supply Chain Security, Aaron Lord, Johnny Walters et al., 17 June 2026, ID G00843814. Complimentary reprint; the link may expire.
+
+Gartner, Critical Capabilities for Application Security Testing, Mark Horvath, Jason Gross et al., 13 October 2025, ID G00795985. Ratings as of 9 September 2025.
+
+GitHub, GitHub Advanced Security product page; GitHub Docs, About GitHub Advanced Security, SARIF support for code scanning and Responsible use of Copilot Autofix for code scanning. Accessed 14 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### How Do We Secure MCP Servers?
+
+APPSEC · RESEARCH · 23 NOV 2026
+
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+APPSEC · RESEARCH · 22 NOV 2026
+
+### How Should We Report Application Security Risk to the Board?
+
+APPSEC · RESEARCH · 21 NOV 2026
+
+## Do you know which of your applications GitHub's scanners can't see?
 
 Start a conversation →
 
@@ -3920,17 +4940,17 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### How Do I Secure Our CI/CD Pipelines and GitHub Actions?
+### How Do We Secure MCP Servers?
 
-APPSEC · RESEARCH · 24 OCT 2026
+APPSEC · RESEARCH · 23 NOV 2026
 
-### How Do We Reduce Our Application Security Backlog?
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
 
-APPSEC · RESEARCH · 22 OCT 2026
+APPSEC · RESEARCH · 22 NOV 2026
 
-### How Do I Secure Vibe-Coded Apps Built by People Who Aren't Developers?
+### How Should We Report Application Security Risk to the Board?
 
-APPSEC · RESEARCH · 21 OCT 2026
+APPSEC · RESEARCH · 21 NOV 2026
 
 ## Running three AppSec consoles and still chasing fixes by hand?
 
@@ -4077,6 +5097,166 @@ AI GOVERNANCE · 02 JAN 2027
 ENERGY · 02 JAN 2027
 
 ## Want help telling them apart for your operation?
+
+Start a conversation →
+
+Call us
+
+---
+
+## SAST vs DAST vs IAST vs SCA: Which Do We Actually Need?
+
+URL: https://arithim.com/insight-sast-vs-dast-vs-iast-vs-sca-which-do-we-actually-need.html
+
+Insights / Application security
+
+# SAST vs DAST vs IAST vs SCA: Which Do We Actually Need?
+
+APPSEC · RESEARCH·11 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+Almost every organisation needs SAST and SCA, because between them they cover the code you write and the open-source code you import, and Gartner treats both as mandatory in an application security testing product. Add DAST once you run web applications or APIs that other people can reach. Most teams can leave IAST until later, since only a few vendors offer it and it depends on good automated test coverage.
+
+The four acronyms describe different ways of looking for security flaws, and most vendors now sell several of them in one product. The comparison below draws on Gartner's Magic Quadrant for Application Security Testing and its companion Critical Capabilities report, both from October 2025, and on OWASP's descriptions of each technique. It follows our earlier piece on whether you need more than one application security testing tool.
+
+## What each test looks at
+
+### SAST (static application security testing)
+
+SAST tools analyse source code, or a compiled version of it, without running the application. OWASP lists their strengths as scale and precision. They can run on every build, they catch well-known flaws such as SQL injection and buffer overflows, and they tell a developer the file, line and snippet at fault. SAST struggles with authentication, access control and misuse of cryptography, produces many false positives, misses configuration problems that never appear in the code, and finds it hard to prove that a finding is exploitable.
+
+### SCA (software composition analysis)
+
+SCA looks at the components you did not write. OWASP describes it as the software part of component analysis, which identifies risk from third-party and open-source components, starting with an accurate inventory of what you use. Gartner's inclusion criteria expect SCA to cover known vulnerabilities, undesirable licences, malicious packages and out-of-date libraries, and to produce and ingest software bills of materials. Gartner estimates that more than 95% of organisations use open source, so very few can skip SCA.
+
+### DAST (dynamic application security testing)
+
+DAST tools test a running web application, normally from the outside, and look for flaws such as cross-site scripting, SQL injection, command injection, path traversal and insecure server configuration. They need no access to source code, so they also work on applications you bought or inherited. Because they only see what the application exposes, they cannot point to the line of code responsible.
+
+### IAST (interactive application security testing)
+
+IAST tests from inside the running application. According to OWASP's DevSecOps Guideline, the tool adds sensor libraries to the application, and those sensors watch data flow, control flow, configuration and back-end connections while automated tests, human testers or other activity exercise the application. Findings arrive in real time, with runtime evidence behind them. IAST only sees the code paths your tests actually run, and the sensors have to support your language and framework.
+
+## How the four compare
+
+TestWhat it examinesWhen it runsGood atWeak at
+
+SASTYour source or compiled codeEvery commit or build, in the IDE or CIPinpointing flawed lines earlyAccess control, configuration, false positives
+
+SCAOpen-source and third-party componentsEvery build, plus alerts on new advisoriesKnown vulnerabilities, licences, malicious packagesFlaws in your own code
+
+DASTA running application, from outsideTest or staging environments, sometimes productionRuntime and configuration problemsLocating the cause in code
+
+IASTA running application, from insideWhile tests exercise the applicationConfirmed findings with code locationUntested paths, language support
+
+Summarised from OWASP's tool descriptions and Gartner's market definition.
+
+## What Gartner treats as essential
+
+Gartner's inclusion criteria for the 2025 Magic Quadrant split features into mandatory and common. SAST and SCA are both mandatory, together with SBOM management, policy evaluation, prioritisation and triage, posture reporting and developer education. DAST and IAST are listed as common features, alongside secrets detection, API security testing, container security, infrastructure-as-code scanning and pipeline security.
+
+The split matches what buyers can get. Counting through the Critical Capabilities ratings, we found IAST weak or missing at 12 of the 16 vendors and DAST weak or missing at 7. SCA and SAST were the most uniform capabilities across the field, with no vendor rated weak. Gartner also says the core scanners now produce broadly similar results, and that price per developer has become one of the main ways buyers choose between them.
+
+## Which vendors offer which
+
+The positions below are as of Gartner's September 2025 cut-off. Several vendors have shipped new features since, so check current coverage with each of them.
+
+The Magic Quadrant names OpenText Fortify and HCLSoftware AppScan as covering SAST, DAST, SCA and IAST. Black Duck includes Seeker IAST in a broad line that also covers static and composition analysis. Contrast Security is the runtime specialist; Gartner calls its Contrast Assess a widely adopted IAST, but Contrast has no DAST of its own.
+
+Most other vendors left out at least one of the four.
+
+Checkmarx offers SAST, DAST and SCA but no IAST.
+
+Snyk and Veracode cover SAST, SCA and DAST, and Gartner rates IAST absent at both.
+
+GitHub scans code, dependencies and secrets inside pull requests, with no proprietary DAST or IAST.
+
+GitLab has limited DAST and no IAST, and its scanning is only in the Ultimate tier.
+
+Semgrep has no DAST or IAST.
+
+Mend.io and Cycode get dynamic testing through partners.
+
+Sonatype and JFrog focus on composition analysis and the supply chain, without native DAST or IAST.
+
+Apiiro concentrates on posture management and has no native DAST or IAST.
+
+## Which do we actually need?
+
+For most organisations we would buy in this order.
+
+SCA first. It is cheap to run on every build, nearly every codebase depends on open source, and it gives you the component inventory that, according to OWASP, all other risk checks depend on.
+
+SAST next, wired into pull requests so developers see findings while the code is still fresh. Tune the rules early, because OWASP lists high false-positive rates among SAST's known weaknesses.
+
+DAST once you run web applications or APIs that customers, partners or the public can reach, and for any application whose source you do not hold. Run it against test or staging environments as part of release.
+
+IAST for a small number of critical applications that already have good automated test coverage, and only if your main vendor supports it or the application justifies a second contract.
+
+A team building internal tools on a single platform may be fine with SCA, SAST and secrets scanning from its repository host. A company with customer-facing web applications and a regulator to answer to will usually want all of SAST, SCA and DAST, often from one suite to keep the consoles down.
+
+## What the four tests leave out
+
+Gartner's Hype Cycle for Secure Software Engineering, 2026 says traditional AST tools, all four kinds included, do not cover API-specific flaws, so buyers often need a dedicated API testing tool plus penetration testing. Pipeline security was the weakest capability in the Critical Capabilities ratings, which we covered in how to secure CI/CD pipelines. Reachability analysis, which checks whether vulnerable code can actually be called, is meant to be used alongside SAST and SCA.
+
+Gartner recommends keeping traditional SAST and SCA tools alongside AI code security assistants. Its 2025 AI in Software Engineering Survey found that 66% of organisations using AI tools in the software life cycle saw little to no improvement in code security, and the Magic Quadrant cites a Georgetown University study as finding vulnerabilities in 48% of AI-generated code. The study's own summary says almost half of the code snippets from five models contained bugs, many of them serious enough that they might be exploited.
+
+Each extra test also adds findings. The Magic Quadrant says shift left has been achieved and vendors now compete on alert volume and remediation, because overlapping findings from several tools slow security teams and frustrate developers who lose time on issues that are not exploitable or are already fixed.
+
+## Where agents help
+
+Once the scanners are chosen, most of the effort goes on deciding which findings matter and getting those fixed. That work crosses several consoles, the repository and the ticketing system. We have not built an agent for it yet. The one we would build is a triage agent that reads findings from whichever SAST, DAST, IAST and SCA tools you already run, merges duplicates that appear under different identifiers and checks whether the vulnerable code is reachable. It would write down its reason for setting anything aside, so the security team could audit what it filtered out.
+
+It would work through each tool's API with read-only access by default, and propose priorities and tickets for a named person on the security team to approve before anything reached developers. Once triage was reliable, it could hand confirmed findings to a remediation loop like the one in how to reduce your application security backlog, again with a person approving every change before it merges.
+
+## Common questions
+
+### What is the difference between SAST and DAST?
+
+SAST reads source code or compiled code without running it, so it can point to the file and line that holds a flaw. DAST tests a running web application from the outside, the way an attacker would, so it finds problems that only show up at runtime, such as insecure server configuration. Most organisations with internet-facing applications use both.
+
+### Do we need IAST if we already have SAST and DAST?
+
+Usually not at first. IAST places sensors inside the running application and reports flaws while automated or manual tests exercise it, which gives precise results but depends on good test coverage. In Gartner's 2025 ratings, IAST was weak or missing at 12 of the 16 vendors assessed, so check whether your current vendor offers it before planning around it.
+
+### Is SCA the same as SAST?
+
+No. SAST examines the code your developers write. SCA inventories the open-source and third-party components you depend on and flags known vulnerabilities, unwanted licences, malicious packages and out-of-date libraries. Gartner estimates that more than 95% of organisations use open source, so SCA matters even for teams that write little code.
+
+### Do AI coding assistants replace SAST and SCA?
+
+No. Gartner recommends keeping traditional SAST and SCA tools alongside AI code security assistants. In its 2025 AI in Software Engineering Survey, 66% of organisations using AI tools in the software life cycle reported little to no improvement in code security.
+
+### Can one vendor cover SAST, DAST, IAST and SCA?
+
+A few can. Gartner's 2025 Magic Quadrant names OpenText Fortify and HCLSoftware AppScan as covering all four, and Black Duck offers IAST alongside its static and composition analysis. Most other vendors rely on partners for at least one of them, and even a full suite leaves API, pipeline and AI-specific risks partly uncovered.
+
+## Sources
+
+Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930.
+
+Gartner, Critical Capabilities for Application Security Testing, Mark Horvath, Jason Gross et al., 13 October 2025, ID G00795985. Ratings as of 9 September 2025.
+
+Gartner, Hype Cycle for Secure Software Engineering, 2026, Aaron Harrison, 2 June 2026, ID G00847347. Complimentary reprint; the link may expire.
+
+OWASP, Source Code Analysis Tools, Vulnerability Scanning Tools, Component Analysis and the DevSecOps Guideline on IAST. Vendor product pages as linked above. Accessed 10 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER, MAGIC QUADRANT and HYPE CYCLE are registered trademarks of Gartner, Inc. and/or its affiliates. Vendor counts for weak or missing capabilities are Arithim's own arithmetic on Gartner's published ratings.
+
+MORE INSIGHTS
+
+### How Do We Secure MCP Servers?
+
+APPSEC · RESEARCH · 23 NOV 2026
+
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+APPSEC · RESEARCH · 22 NOV 2026
+
+### How Should We Report Application Security Risk to the Board?
+
+APPSEC · RESEARCH · 21 NOV 2026
+
+## Paying for four kinds of scanner and still unsure which findings matter?
 
 Start a conversation →
 
@@ -4630,6 +5810,142 @@ Call us
 
 ---
 
+## What Is a Context Layer for AI Agents?
+
+URL: https://arithim.com/insight-what-is-a-context-layer-for-ai-agents.html
+
+Insights / Agentic AI
+
+# What Is a Context Layer for AI Agents?
+
+AGENTIC AI · RESEARCH·13 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+A context layer is the part of your architecture that finds, organises and hands an AI agent the information it needs for the task in front of it. Gartner's March 2026 research describes three components that work together: semantics, operational state and provenance. Gartner says no vendor sells it as a finished product, so you assemble it from services you already own and custom modelling, starting with one or two high-value use cases.
+
+Gartner published The 3 Core Components of the Context Layer for AI Agents in March 2026 for data and analytics leaders. It argues that reliable custom-built agents need a dedicated context layer, and that organisations should start building one now.
+
+## Why agents need a context layer
+
+Organisations are committing to agents faster than they are seeing value from them. In Gartner's 2026 CIO and Technology Executive Survey, 42% of respondents said their enterprise would deploy AI agents by the end of 2026. A separate 2025 Gartner survey found that agents were expected to take 31% of annual AI spending in 2026, up from an average of 22% in 2025. In a third Gartner survey, only about one in five respondents said generative AI tools provide significant value, and one in eight said the tools are unlikely to live up to their promises.
+
+The reasons respondents give most often are limited or sporadic impact and hallucinations. Gartner traces both to weak data and governance foundations, and names the missing context layer as a major contributor. It says agents behave unreliably and cost more when a large language model has to work through noisy or poorly prioritised data with nothing filtering it first. We covered the wider picture in what agentic AI is and where it is working in 2026.
+
+## How context reaches the agent
+
+Gartner places the context layer inside a discipline it calls context engineering. It defines that as designing, managing and optimising the information given to generative AI models to improve accuracy, relevance, reliability and cost. The inputs include short-term memory, governing policies, instructions and tools, curated examples, relevant right-time data and long-term memory.
+
+The paper describes a three-step pipeline that draws on the components below. The agent first retrieves only what is directly relevant to the current action or decision. It then organises what it retrieved into a coherent context. Finally it selects and prioritises the most pertinent information for the model's context window, and in a multistep process it writes new outputs back to the context layer so that later steps can use them.
+
+## Semantics
+
+Semantics is the explicit representation of meaning and relationships in business data. Gartner builds it from ontologies and knowledge graphs that link data, metrics, rules, security, ownership and policies. In practice it holds your business entities and how they relate, a business glossary tied into the ontology, one agreed set of metrics with explicit definitions, and your rules and compliance requirements in a form a machine can read.
+
+Gartner's advice is to federate the modelling across domains and business units, because large monolithic semantic projects stall. It suggests expressing rules as machine-readable constraints, using SHACL to define them and SPARQL to detect and resolve violations.
+
+Gartner says organisations that implement semantic modelling, meaning taxonomies and ontologies, are 2.2 times more likely to achieve high effectiveness in the data engineering practices that support AI, and that only 44% have done so. Its planning assumption is that by 2027, organisations that prioritise semantics in AI-ready data will increase agentic AI accuracy by up to 80% and reduce costs by up to 60%.
+
+## Operational state
+
+Operational state gives the agent right-time information about business entities such as customers, products and suppliers, along with the current status of business processes and conditions in the environment around them. Gartner describes this as situational awareness.
+
+The sources are mixed. Structured data comes from data products, data lakes and data APIs. Unstructured content and organisational knowledge are reached through retrieval-augmented generation (RAG) or GraphRAG, and right-time streams come from event-driven analytics platforms. Gartner recommends the Model Context Protocol (MCP) for giving agents secure access to the data each task needs, and says it reduces friction and latency.
+
+Gartner reports that only 30% of data and analytics solutions currently use real-time streaming and event-driven analytics, although real-time analytics can drive up to 35% higher business value. We read that as a sign that many organisations will have to build the live feed. Unfiltered operational data also adds noise, so retrieval relies on the semantics to stay with the relevant records.
+
+## Provenance
+
+Provenance tracks data lineage, decisions, actions, outcomes and feedback across the life of an agent's operations. The agent can refer back to earlier decisions and their results, and a person can audit them. Gartner asks for tools that capture, audit and analyse agent decisions and outcomes, to support traceability and regulatory compliance. It also asks for a formal, recurring process to collect feedback and use it to update the data, rules and knowledge the agents receive.
+
+Governance tooling may already cover part of this. In a small Gartner survey, 74% of organisations said their data governance tools help them operationalise AI governance.
+
+## Is a context graph the same thing?
+
+No. Gartner warns readers to be sceptical of market hype and ambiguous terms, and it singles out "context graph". In its reading the term usually refers to the provenance component alone. A product sold under that name may give you a record of agent decisions without the semantics or the live operational data, so ask a vendor which of the three components the product covers.
+
+## Can we buy a context layer?
+
+Gartner says no vendor currently offers a fully out-of-the-box context layer. It is assembled from services, capabilities and custom modelling, and much of the effort goes into turning tacit organisational knowledge into explicit, machine-readable knowledge. Glossaries, metric definitions and business rules have to be curated and mapped by the organisation that owns them. Because commercial and custom-built parts will sit side by side, Gartner advises planning for interoperability from the outset.
+
+Gartner says the layer is most useful for self-built or highly customisable agents. Off-the-shelf vendor agents are not designed to use an external context layer unless they allow integration or behavioural customisation, although Gartner expects that to change as vendors adopt context engineering. If most of your agents arrive inside packaged software, check what each one lets you connect before you invest in a shared layer.
+
+In our view an enterprise architecture repository already holds many of the entities, relationships and owners that component needs, which is one reason to keep it accurate. Our guide to choosing an enterprise architecture tool covers the options.
+
+## Where to start and what to measure
+
+Gartner advises against building a comprehensive layer in one go. Start with one or two high-value use cases, build all three components for them together, and extend the layer as outcomes are demonstrated. Data modelling and governance are prerequisites, since the layer depends on AI-ready data existing first.
+
+From the paper we would take this order of work.
+
+Choose one agent use case with a clear business outcome and an owner.
+
+Model the entities, metrics and rules that use case touches, and agree their definitions with the business.
+
+Connect the agent to the live sources it needs, through MCP where the systems support it.
+
+Log every decision, action and outcome from the first day, and set a regular review of the feedback.
+
+Measure the results, then widen the scope.
+
+For measurement Gartner proposes three kinds of figure. Return on the layer is the value captured divided by the total cost of creating and sustaining it, and savings on model costs from smaller contexts count towards the value. Agent reliability is the share of actions with positive business outcomes and the share that comply with rules and policies, checked through audit logs or automated validation. Retrieval quality is precision, the share of retrieved knowledge objects that are relevant, and recall, the share of all relevant objects that were retrieved.
+
+## Where agents help
+
+Most of the work Gartner describes is curation, and much of it is done by hand. We have not built an agent for it yet. The one we would build keeps the context layer itself in order. It would read the data catalogue, business glossary, metric definitions and governance tools you already own, and look for gaps that make other agents unreliable, such as a term defined two ways in different domains or a policy that exists only as a document with no machine-readable rule behind it. It would draft the definition, mapping or constraint with its evidence, and a data steward would approve or reject each one before anything changed. Every proposal and decision would be logged, which adds to the provenance record.
+
+Agents that sit on top of the layer should follow the same rules: their own identity, limited access and a person approving changes. We say more in what most businesses need from AI.
+
+## Common questions
+
+### What is a context layer for AI agents?
+
+It is the part of an architecture that curates, integrates and delivers the information an agent needs for a task. Gartner's March 2026 research describes three components. Semantics holds the meaning of business data, operational state gives right-time access to what is happening in the business, and provenance records the agent's decisions, actions and outcomes.
+
+### What is the difference between a context layer and a context graph?
+
+Gartner says the term context graph usually refers to the provenance component alone, which is the record of decisions, actions and outcomes. A context layer also needs semantics and operational state. Ask a vendor which of the three components its product covers.
+
+### Can we buy a context layer from a vendor?
+
+Gartner says no vendor currently offers a fully out-of-the-box context layer. It is assembled from services, capabilities and custom modelling, and your organisation has to curate its own glossary, metric definitions and business rules. Plan for commercial and custom-built components to work together from the start.
+
+### Is a context layer the same as RAG?
+
+No. Retrieval-augmented generation is one technique inside one component. Gartner lists RAG and GraphRAG as the way agents reach unstructured content and organisational knowledge within operational state. The layer also covers structured data, right-time streams, the semantic model and the provenance record.
+
+### Do off-the-shelf AI agents use a context layer?
+
+Mostly they do not yet. Gartner says the layer is most useful for self-built or highly customisable agents, and that off-the-shelf vendor agents are not designed to use an external context layer unless they allow integration or behavioural customisation. Gartner expects this to change as vendors adopt context engineering.
+
+## Sources
+
+Gartner, The 3 Core Components of the Context Layer for AI Agents, Andrés García-Rodeja, Michael Gonzales et al., 11 March 2026, ID G00848874. Complimentary reprint; the link may expire.
+
+The Model Context Protocol site and the W3C recommendations for SHACL and SPARQL 1.1, as linked. Accessed 13 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER is a registered trademark of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### Which AI Agent Framework Should We Use?
+
+AGENTIC AI · RESEARCH · 19 NOV 2026
+
+### Which Enterprise AI Assistant Should We Choose?
+
+AGENTIC AI · RESEARCH · 12 NOV 2026
+
+### What Is Agentic AI, and Where Is It Actually Working in 2026?
+
+AGENTIC AI · RESEARCH · 09 NOV 2026
+
+## Want to know what your agents would need from a context layer?
+
+Start a conversation →
+
+Call us
+
+---
+
 ## What Is Agentic AI, and Where Is It Actually Working in 2026?
 
 URL: https://arithim.com/insight-what-is-agentic-ai-where-is-it-working.html
@@ -4976,19 +6292,147 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+### Which AI Agent Framework Should We Use?
 
-ENERGY · 02 JAN 2027
+AGENTIC AI · RESEARCH · 19 NOV 2026
 
-### What Does an AI Governance Gap Assessment Cover?
+### What Is a Context Layer for AI Agents?
 
-AI GOVERNANCE · 02 JAN 2027
+AGENTIC AI · RESEARCH · 13 NOV 2026
 
-### What Should a Seller's Site List Include for Energy Due Diligence?
+### Which Enterprise AI Assistant Should We Choose?
 
-ENERGY · 02 JAN 2027
+AGENTIC AI · RESEARCH · 12 NOV 2026
 
 ## Want to know which of your processes an agent could take on first?
+
+Start a conversation →
+
+Call us
+
+---
+
+## What Is ASPM, and Do We Need It?
+
+URL: https://arithim.com/insight-what-is-aspm-and-do-we-need-it.html
+
+Insights / Application security
+
+# What Is ASPM, and Do We Need It?
+
+APPSEC · RESEARCH·18 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+ASPM, or application security posture management, is a layer that collects the findings from all your application security tools, removes duplicates, adds business context and ranks what to fix first. You probably need it if you run several security testing tools across several development teams and nobody can say how much risk you carry without a spreadsheet. If most of your findings come from one vendor's suite and one team, check what that suite already does before buying another product.
+
+Buyers weighing application security posture management usually want to know whether they need a separate product or already own the feature. The answer here draws on Gartner's Hype Cycle for Secure Software Engineering, 2026, whose ASPM profile was written by Jason Gross, and on Gartner's Magic Quadrant for Application Security Testing from October 2025.
+
+## What ASPM does
+
+Gartner defines ASPM platforms as tools that centralise the visibility and governance of application security risk. They ingest signals from the security tools across your development pipelines and runtime environments, deduplicate and normalise them, and enrich them with business and operational context so that risk can be measured and fixes can be ranked. Gartner describes the result as a control plane for the application security programme, with policy enforcement and workflow orchestration on top.
+
+In practice, one place knows that a SAST finding, a dependency alert and a container scan result all point at the same service, which team owns it, whether it faces the internet and whether a fix is already in progress. Some ASPM vendors also run their own scanners. Apiiro, for example, offers SAST, SCA, secrets detection and infrastructure-as-code scanning, according to the Magic Quadrant. The category is defined by its work on findings from many tools, including tools from other vendors.
+
+## Why the category exists
+
+The Magic Quadrant opens its buyer advice with what Gartner calls a signal-to-noise problem. Integrating security testing into source control and CI/CD pipelines is now expected of every product. Gartner repeats its earlier finding that shifting security left has already been achieved, and says the side effect is an overwhelming volume of alerts. Security teams struggle to measure and prioritise risk when several tools report overlapping findings, and developers lose time on findings that are not exploitable or have already been fixed. Gartner's recommendation is to look for posture management features that ingest and correlate signals across applications, supply chains and runtime, calculate risk scores and monitor continuously for new risk.
+
+The Hype Cycle profile lists the drivers in more detail. Organisations run many tools across first-party code, dependencies and containers, which forces what Gartner calls "swivel chair" work on both security and engineering teams. AI coding assistants add to the volume of new and changed code, and with it the volume of findings. Duplicate findings inflate perceived risk, and Gartner says inconsistent reporting erodes trust with senior leadership. Individual testing tools also lack the business context and threat intelligence needed to judge how likely and how damaging a flaw is, so engineering time goes to the wrong issues.
+
+## Where ASPM sits on Gartner's 2026 Hype Cycle
+
+Gartner places ASPM in the Trough of Disillusionment, with a high benefit rating, market penetration of 20% to 50% of the target audience and a maturity of early mainstream. Most of the obstacles Gartner lists are about adoption more than the products themselves.
+
+Connecting an ASPM platform to a varied set of security tools, pipelines and cloud environments can need significant customisation and continuing maintenance, especially in large organisations or ones with legacy tools. Findings from different tools may also be incomplete or inconsistent, which makes deduplication and correlation harder. Gartner also warns that organisations without a clear operating model for application security, with shared accountability and working cross-functional processes, often struggle to get value from ASPM. Cost is an obstacle too, particularly when nobody has said what return on risk reduction to expect.
+
+## Do we need it?
+
+Gartner's advice is to prioritise ASPM if you have multiple development teams, varied development processes or a broad mix of security tools. These questions help place your own organisation.
+
+How many tools produce security findings today? If one vendor's suite produces most of them, check the posture features that suite already includes before you add another product.
+
+Does the same flaw appear in more than one console? Overlap is the problem deduplication solves, and it grows with each tool you add.
+
+Can you report how much application risk you carry, and whether it is falling, without building a spreadsheet each month?
+
+Does every application have a named owner, and is there an agreed process for who fixes what? If not, Gartner's obstacle list suggests fixing that first, because ASPM depends on it.
+
+Is the volume of code growing quickly because of AI coding assistants? Gartner names this as a driver of finding volume.
+
+Several yes answers to questions 1 to 3 make a good case for ASPM. A no to question 4 usually means the money is better spent on ownership and process first. Our guide to reducing an application security backlog covers that groundwork.
+
+Gartner also allows for building your own. It suggests developing in-house ASPM only when your scale, integration complexity and requirements exceed what commercial products offer, and only if your engineers can sustain it as a long-term product.
+
+## Standalone products and suites that include ASPM
+
+The Hype Cycle's sample vendors for ASPM include Apiiro, ArmorCode, BoostSecurity, Cycode, Invicti, Legit Security, OX Security, Phoenix Security and Seemplicity.
+
+Most large testing vendors have added posture management to their suites, and the Magic Quadrant describes them as of October 2025. Black Duck's Software Risk Manager ingests results from Black Duck and third-party tools and adds policy enforcement and compliance management. Checkmarx correlates and deduplicates findings from its own tools and third-party sources. Veracode added ASPM through its April 2024 acquisition of Longbow Security, and the product is now Veracode Risk Manager. OpenText offers ASPM through its Application Security platform, which Gartner credits with detecting AI risks such as prompt injection. HCLSoftware's AppScan has improved its ASPM dashboards, correlation and reporting, and connects to software supply chain security through a partnership with OX Security. Cycode combines testing, supply chain security and ASPM in one platform, with dashboards that report against frameworks such as SOC 2 Type II, ISO 27001 and NIST SSDF.
+
+The Magic Quadrant also recorded gaps at that date. Contrast Security correlates its own findings but does not ingest third-party ones, which Gartner says leaves visibility fragmented. Semgrep offers no ASPM. Sonatype has no dedicated ASPM tool and uses its supply chain and SBOM data to inform risk decisions instead. JFrog has no comprehensive ASPM.
+
+If you run tools from more than one vendor, the posture layer has to ingest findings from all of them, so ask each vendor to show your own scanners' output in a trial. Our comparison of whether you need more than one application security testing tool sets out which vendor covers which kind of testing.
+
+## What to check before you buy
+
+Gartner's advice to buyers is to test how well each product integrates with your existing toolchain and whether it can ingest, normalise and correlate data at your scale. Bring in people from security, development, product management and operations early, so requirements and workflows are agreed before the tool arrives. Define goals and success metrics for risk reduction, process improvement and reporting before you choose, so the value can be measured later and executive support holds.
+
+On price, the Magic Quadrant notes that strong demand has let vendors keep prices high, and that buyers can get discounts by negotiating, especially when they consolidate vendors. If you are replacing several consoles with one suite and its posture layer, raise that in the negotiation.
+
+If people outside engineering are building apps with AI tools, those apps may never reach the scanners that feed your ASPM. Our article on securing vibe-coded apps covers how to bring them in.
+
+## Where agents help
+
+An ASPM platform ranks the findings. Someone still has to take each one to the team that owns the code, propose a fix, chase it through review and confirm it worked, and Gartner's integration obstacle means someone also has to notice when a scanner stops sending data. We would give that coordination to an agent, and have not built it yet.
+
+It would work alongside the scanners and the posture platform you already have, or straight from the scanner consoles where there is no ASPM. It would read the ranked queue, find the owner from repository ownership files and the service catalogue, and open a pull request or ticket with a suggested fix and a plain explanation of the risk. It would follow up when the fix stalled, rescan to confirm the finding had closed, and check each integration daily for tools whose findings had stopped arriving. A named person on the application security team would approve every risk acceptance and every merge. The agent would record what it did against each finding, so the monthly report would need no spreadsheet.
+
+## Common questions
+
+### What does ASPM stand for in security?
+
+ASPM stands for application security posture management. Gartner describes ASPM platforms as tools that centralise the visibility and governance of application security risk. They take in findings from the security tools in your pipelines and runtime environments, remove duplicates, normalise them, add business and operational context and then set remediation priorities.
+
+### What is the difference between ASPM and application security testing?
+
+Application security testing tools such as SAST, DAST, IAST and SCA scanners look for flaws in code, running applications and open-source components. ASPM sits above them and works on what they find. Gartner calls it a control plane for the application security programme, handling correlation, prioritisation, policy enforcement and workflow. Several testing suites now include ASPM features, and some ASPM vendors also scan.
+
+### Is ASPM worth it for a small team?
+
+Often it is not the first purchase. Gartner tells organisations to prioritise ASPM when they have multiple development teams, varied development processes or a broad mix of security tools. A single team using one vendor's suite may get enough from that suite's own reporting, and Gartner lists cost and an unclear return as one of the obstacles to adoption.
+
+### Should we build our own ASPM instead of buying one?
+
+Gartner's advice is to build in-house only when your scale, integration complexity and requirements go beyond what commercial products offer, and only if your engineers can keep running it as a long-term product. Integration upkeep and normalising data from different tools are hard whether you build or buy.
+
+### Which vendors sell ASPM?
+
+Gartner's 2026 Hype Cycle lists Apiiro, ArmorCode, BoostSecurity, Cycode, Invicti, Jit, Legit Security, OX Security, Phoenix Security and Seemplicity as sample vendors. Its 2025 Magic Quadrant for Application Security Testing also describes ASPM capabilities in testing suites from Black Duck, Checkmarx, Veracode, OpenText and HCLSoftware.
+
+## Sources
+
+Gartner, Hype Cycle for Secure Software Engineering, 2026, Aaron Harrison, 2 June 2026, ID G00847347. Complimentary reprint; the link may expire.
+
+Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930.
+
+Vendor product pages for the ASPM products named in this article. Accessed 20 November 2026.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER, HYPE CYCLE and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### How Do We Secure MCP Servers?
+
+APPSEC · RESEARCH · 23 NOV 2026
+
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+APPSEC · RESEARCH · 22 NOV 2026
+
+### How Should We Report Application Security Risk to the Board?
+
+APPSEC · RESEARCH · 21 NOV 2026
+
+## Running several AppSec tools and still ranking findings by hand?
 
 Start a conversation →
 
@@ -5115,6 +6559,272 @@ AI GOVERNANCE · 02 JAN 2027
 ENERGY · 02 JAN 2027
 
 ## Do you know how your order-to-cash process really runs today?
+
+Start a conversation →
+
+Call us
+
+---
+
+## What Will ERP Look Like in 2026 and Beyond?
+
+URL: https://arithim.com/insight-what-will-erp-look-like-in-2026-and-beyond.html
+
+Insights / Future of ERP
+
+# What Will ERP Look Like in 2026 and Beyond?
+
+ERP · RESEARCH·24 NOV 2026·8 MIN READ·BY TARUN BULCHANDANI
+
+ERP is moving from a system that records transactions to one where AI does much of the routine work and people supervise it. Gartner's Predicts 2026 report expects AI to execute more than half of routine ERP tasks by 2030, AI tools to cut modernisation costs by 40%, and a third of ERP selections to turn on the vendor's marketplace. It also expects more than 70% of the ERP AI capabilities companies buy to end up as shelfware, so plan for adoption after go-live as well as for the migration.
+
+Related reading: where agentic AI is working in 2026, why AI pilots stall before production and process intelligence and process mining.
+
+## What Gartner predicts for 2030
+
+Gartner's Predicts 2026: The Future of ERP, published in December 2025, makes five predictions, covered in turn below. They are forecasts, and nobody can check them until 2030. The report describes ERP becoming a platform that does routine work and surfaces insight, with people overseeing it. It also says most organisations are not yet ready to use what vendors are building, because of weak data, little planning after go-live and change fatigue.
+
+## AI will run more of the routine work
+
+The first prediction, analysed by Johan Jartelius, is that AI will execute more than 50% of routine ERP tasks by 2030, with less human involvement in finance, supply chain and HR. Gartner ties this to AI agents, which it defines as autonomous or semiautonomous software that perceives its environment, makes decisions, takes actions and pursues goals on its own. It expects agents to move ERP away from manual, planning-heavy work and to draw more insight from company data.
+
+Gartner names two obstacles. It expects that by 2027 only 30% of organisations will have data of good enough quality to use advanced AI capabilities. Heavily customised ERP estates will also take up new AI functions more slowly, so Gartner advises a more standard core with extensions around it.
+
+Gartner also expects vendors to move AI towards usage-based pricing, which means a company needs to know which use cases it is paying for to avoid overruns. And as routine processing is automated, staff spend more time supervising agent output, which needs investment in AI literacy across the organisation. Gartner's recommendation is to start building an AI-ready data foundation now, covering quality, governance and integration.
+
+## Marketplaces will shape ERP selection
+
+Tomas Kienast's prediction is that by 2030 a third of ERP selections will be decided by the business capabilities in the vendor's application marketplace, as well as by the core product.
+
+Multitenant cloud ERP pushes customers towards standard processes, which exposes gaps for companies that used to customise for industry depth. Vendors are responding by handing deep industry functions and localisations to partners and asking customers to source them through certified marketplaces. Gartner sees these marketplaces becoming a workable way to deliver last-mile functionality, and names AI agent marketplaces as an emerging point of difference between vendors.
+
+Capabilities that used to sit in the core product now come from third parties, so buyers have to judge how far the ERP vendor stands behind a partner's product on support, security and long-term viability. Gartner recommends deciding which capabilities must stay the ERP vendor's responsibility and which you will source from its ecosystem, then adding a formal partner assessment to your selection method that covers integration depth, accountability, support and pricing.
+
+## Modernisation will get cheaper
+
+Gartner predicts AI tools will reduce ERP modernisation costs by 40% by 2030. The savings it lists come from several kinds of work. AI helps migrate custom code, shortens regression testing, assists with data cleansing, discovers and maps integrations and keeps them current, and sets up configuration through agents.
+
+Gartner expects vendors, service providers and internal IT teams to invest heavily in these tools, and IT roles to shift towards continuous improvement and risk management. Organisations that stay with labour-intensive integration will keep paying the old costs. Its recommended starting point is to pilot AI tools in low-risk areas such as automated testing, data cleansing or document generation, building internal skill and checking vendor claims before committing.
+
+## Most purchased ERP AI may go unused
+
+Gartner expects more than 70% of acquired ERP AI capabilities to become shelfware by 2030. That matters for contracts companies are signing now.
+
+The report gives three causes. After a resource-heavy migration, teams put stability first and keep postponing the AI tools they committed to at the start, because those tools need time and skills nobody allocated. Fear of missing out leads companies to buy AI add-ons or premium AI tiers without a specific business case, and those features stay switched off. Where adoption does begin, unexpected consumption costs and unplanned data preparation lead teams to stop using the features to protect the budget.
+
+Gartner calls the gap between committed spend and actual use "AI value debt". It expects finance leaders to push back, asking vendors for pricing that covers the core product only, and expects a market for AI adoption services to grow as integrators help customers apply what they have bought. Vendor competition should shift from shipping features quickly to proving customer adoption.
+
+Gartner's advice is to put governance ahead of procurement when buying AI. Require a clear business case and predictable return before acquiring a capability. Negotiate the right to test in non-production environments without consumption fees. Then treat adoption after go-live as a formal phase with owners and resources, so it does not slip. Our article on why AI pilots stall before production covers the same pattern outside ERP.
+
+## Sovereignty will change where ERP runs
+
+The fifth prediction, analysed by Neha Ralhan, is that geopolitical factors will lead 75% of net-new ERP deployments for large enterprises in Europe and Asia/Pacific to choose sovereign cloud by 2030.
+
+Gartner reports that rising geopolitical tension and regulation are moving organisations towards local and regional cloud providers, particularly in Europe, Asia/Pacific and Canada. Sovereignty requirements differ by country, industry and workload, and they come from business needs as well as law. ERP vendors are building their own sovereign offerings, hyperscalers are launching in-region clouds kept apart from their global regions, and some domestic companies are building national clouds on hyperscale technology. Interest in staying on premises has also risen, because it keeps data under direct control.
+
+Sovereign cloud versions generally receive new features more slowly, so a company may have to accept slower access to AI functions in exchange for compliance. Gartner recommends working with legal, compliance and risk teams to define your requirements by country, industry and workload, and then testing how each vendor meets them, bearing in mind that many vendors define sovereignty in their own terms.
+
+## What this means for an ERP plan in 2026
+
+Our reading of the predictions gives four steps for anyone selecting, upgrading or running ERP over the next few years.
+
+Work on data before features. Gartner expects only 30% of organisations to have data good enough for advanced AI by 2027. Autonomous tasks, AI-assisted modernisation and adoption after go-live all depend on clean, governed and integrated data.
+
+Buy AI capabilities against named use cases. Each AI add-on should have an owner, a measure of success and a plan for when it will be switched on.
+
+Widen the selection scorecard. Marketplace partners, sovereignty options and AI pricing models now belong in an ERP evaluation alongside core functionality.
+
+Keep the core standard. Customisation slows the adoption of new AI functions, and Gartner's view is that marketplace partners and extensions are the better route to industry depth.
+
+The report also looks back at earlier predictions, which helps when deciding how far to trust these. Gartner says its earlier prediction that the top four ERP vendors would reposition as business platforms by 2025 was effectively met. Its prediction that citizen developers would make more than 65% of post-implementation ERP changes by 2025 was not, because low-code applications are still mostly built by IT professionals.
+
+## Where agents help
+
+If Gartner is right about shelfware, companies will have paid for AI features that nobody has the time to put to use. We think an agent could take on part of that work, and have not built one yet.
+
+It would sit beside the ERP you already run. It would read the licence and contract records to list which AI features you have bought, check usage logs to see which are switched on and used, and draft a short case for each idle feature, naming the process it would help, the data it needs and what that data looks like today. The process owner would decide which ones to pursue. For those, the agent would prepare the data quality fixes and the configuration changes, and a person would approve each one before it was applied. Once a feature was live, the agent would track usage and consumption costs against the agreed measure and report back when either drifted.
+
+An agent could also do the repetitive part of modernisation work Gartner calls low risk, such as testing and data cleansing, and leave the decisions with the team. Our article on where agentic AI is working in 2026 sets out the wider picture.
+
+## Common questions
+
+### What are the biggest ERP trends for 2026?
+
+Gartner's Predicts 2026 report names five: AI agents taking over routine ERP tasks, vendor marketplaces becoming a deciding factor in selection, AI tools lowering the cost of ERP modernisation, purchased AI features going unused, and geopolitics pushing large enterprises towards sovereign cloud.
+
+### Will AI replace people in ERP?
+
+Gartner expects AI to execute more than 50% of routine ERP tasks by 2030, which reduces human involvement in finance, supply chain and HR. It describes people moving from processing transactions to supervising what AI agents produce, and says organisations need to invest in AI literacy so staff can check and trust that output.
+
+### Why do ERP AI features go unused?
+
+Gartner predicts that more than 70% of acquired ERP AI capabilities will become shelfware by 2030. The causes it gives are teams postponing AI work after a draining migration, AI add-ons bought without a business case, unpredictable consumption costs and data preparation that nobody planned for. Its advice is to require a business case before buying and to run adoption as a formal, resourced phase after go-live.
+
+### What is sovereign cloud ERP?
+
+It is ERP run on cloud infrastructure that meets a country's or region's rules on data location, control and access. Gartner expects geopolitical factors to drive 75% of net-new ERP deployments for large enterprises in Europe and Asia/Pacific to sovereign cloud by 2030, and warns that sovereign offerings usually receive new features more slowly.
+
+### How much can AI reduce the cost of an ERP upgrade?
+
+Gartner predicts AI tools will cut ERP modernisation costs by 40% by 2030, through help with code migration, testing, data cleansing, integration mapping and configuration. It recommends starting with low-risk work such as automated testing, data cleansing or document generation to build skills and check vendor claims.
+
+## Sources
+
+Gartner, Predicts 2026: The Future of ERP, Johan Jartelius, Tomas Kienast et al., 8 December 2025, ID G00842098. Complimentary reprint; the link may expire.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER is a registered trademark of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+
+ENERGY · 02 JAN 2027
+
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
+### What Should a Seller's Site List Include for Energy Due Diligence?
+
+ENERGY · 02 JAN 2027
+
+## Which AI features in your ERP contract are you actually using?
+
+Start a conversation →
+
+Call us
+
+---
+
+## Which AI Agent Framework Should We Use?
+
+URL: https://arithim.com/insight-which-ai-agent-framework-should-we-use.html
+
+Insights / Agentic AI
+
+# Which AI Agent Framework Should We Use?
+
+AGENTIC AI · RESEARCH·19 NOV 2026·9 MIN READ·BY TARUN BULCHANDANI
+
+Pick the framework that fits your first, small, single-agent use case, your team's language and the models you need, and plan to use more than one. Gartner's Innovation Insight on AI agent development frameworks recommends choosing on explicit criteria such as ecosystem, tool coverage, memory and multiagent support, and building in evaluation and security from the start. The market has moved since the report, so check each framework's current status before you commit.
+
+A team that decides to build its own AI agents soon has to choose what to build them with. The advice here draws on Gartner's Innovation Insight: AI Agent Development Frameworks, published on 27 August 2025, and on each framework's own project pages as they stood on 19 November 2026. A good deal changed in the fifteen months between the two.
+
+## What an agent framework does
+
+Gartner describes AI agent development frameworks as libraries that speed up building agents by handling the parts every agent needs: calls to the language model, memory, the orchestration of multistep work and the use of tools. Gartner says they help with the top priority of software engineering leaders, which is building AI capabilities into their applications.
+
+In its 2025 AI in Software Engineering Survey, Gartner found that agent frameworks ranked among the top three kinds of platform and tool used to build AI agents. The same survey found that teams in top-performing organisations were significantly more likely to take full ownership of building their agents than teams elsewhere. Gartner's planning assumption is that by 2028, 80% of organisations will report that AI agents, more than developers, consume the majority of their APIs.
+
+The report names several forces pushing adoption along. Language models keep improving, context windows keep growing, and the Model Context Protocol (MCP) and the Agent2Agent protocol (A2A) have spread quickly. Against that, Gartner lists the nondeterminism of language models, the lack of established guardrails and rising security and compliance risk.
+
+## Gartner's selection criteria
+
+Gartner advises choosing against explicit criteria that fit the job, and combining frameworks where one does not cover everything. Its criteria are ecosystem access, tool coverage, memory, ease of use, multiagent support and code execution. The report's wider discussion adds language runtime, the range of model connectors, observability and evaluation, and the licensing trajectory.
+
+Tool coverage means built-in tools, retrieval pipelines, connections to external APIs and support for MCP clients. Memory covers both the short-term context passed between steps and long-term storage in a vector database or a dedicated memory tool. Ease of use includes low-code options; Gartner notes that LangGraph and AutoGen both shipped visual studios for fast experiments.
+
+Gartner says the Google ADK and the OpenAI Agents SDK were optimised for certain model families, while other frameworks supported a broader range. If you expect to switch models, or need to run models offline through tools such as Ollama or LM Studio, test that before you commit.
+
+Most frameworks are written in Python, so Gartner tells teams to invest in Python skills and to connect agents to enterprise systems written in other languages through APIs. It recommends a composable, API-first architecture over embedding agents inside monolithic applications.
+
+## Where each framework stands in November 2026
+
+Gartner's report described a market where most frameworks were below version 1.0 and changing fast, with breaking changes and a real risk of rework. Several of those projects have since passed 1.0, according to their release pages on 19 November 2026.
+
+LangGraph from LangChain released version 1.2.23 on 19 November 2026. Gartner describes it as managing communication between agents through an underlying graph. For simpler work Gartner points to LangChain itself, calling it the most efficient choice for single agents of simple to medium complexity that follow a linear, multistep flow. LangChain's LangSmith is one of the external evaluation tools Gartner says frameworks integrate with.
+
+CrewAI was at version 1.15.44, released the same day. Gartner lists it as a representative framework without product-specific comment.
+
+Gartner's report credits AutoGen with both event-driven and synchronous communication between agents. The AutoGen repository now says the project is archived, that Microsoft provides no bug fixes, security fixes, new features or support, and that Microsoft continues to advise against production use. New users are pointed to Microsoft Agent Framework, which supports .NET and Python, with Go in public preview. Its documentation lists model providers including Microsoft Foundry, Azure OpenAI, OpenAI, Anthropic and Ollama, and describes graph-based workflows that connect agents and functions. If you built a pilot on AutoGen, Microsoft publishes a migration guide.
+
+The Google Agent Development Kit has moved well past the model-family caution in Gartner's report. Its Python release reached version 2.14.1 on 12 November 2026, its site offers Python, TypeScript, Go, Java and Kotlin, and its documentation covers Gemini, Gemma, Claude, OpenAI models, Ollama, vLLM and LiteLLM.
+
+The OpenAI Agents SDK is still below 1.0, at version 0.25.0 from 18 November 2026. Its documentation now has a section on non-OpenAI models, with third-party adapters including LiteLLM and Any-LLM.
+
+Hugging Face's smolagents was at version 1.26.0, released in May 2026. kagent reached version 1.0.1 on 12 November 2026, and Solace Agent Mesh is on a 2.x release line. MetaGPT is the exception among Gartner's examples, with its latest tagged release, version 0.8.2, dating from March 2025 and its last code change from January 2026. Gartner warns that immature open-source communities can lose interest and move elsewhere, so check a framework with no recent release before you adopt it.
+
+On licensing, Gartner expects competition to push leading open-source frameworks towards commercial licences and paid enterprise extensions. When we checked, the core libraries of LangGraph, CrewAI, Google ADK, the OpenAI Agents SDK, smolagents and kagent all still carried MIT or Apache 2.0 licences. That can change, so record the licence you adopted under.
+
+## The risks Gartner flags
+
+These risks apply whichever framework you pick. Agents are unpredictable by nature, which makes them a risky replacement for traditional applications and core systems. The two failures it names are deploying an agent that is too unpredictable for its purpose and investing in one that can never meet reliability or compliance needs.
+
+Many frameworks have weak debugging and observability, so teams end up building monitoring themselves, and that complicates compliance. Many also lack built-in guardrails, which leaves developers to build evaluation, fallback and safety mechanisms by hand. Agents that call external tools or read external data are exposed to prompt injection and data leakage, and they can be fed malicious input by the users or upstream systems that trigger them. Gartner's answer is evaluation, security, governance and monitoring at both the model level and the agent level, alongside AI-ready data, ModelOps and sound data governance.
+
+Frameworks also leave out the user interface, so you will add something like Flask, Django, React or Angular. Gartner adds that a single standard framework cuts boilerplate but may limit experimentation, and that distributed multiagent systems bring extra cost and complexity.
+
+Gartner also says an agent is sometimes the wrong tool. Robotic process automation and workflow automation are often more reliable where a process is routine, the goal is clear and exceptions are few. Our article on why AI pilots stall before production covers what tends to go wrong after the framework choice.
+
+## How to choose for your first agent
+
+Gartner's advice is to start with a well-scoped, low-risk internal use case, usually a single agent, and to treat distributed coordination and autonomous code execution as optional until a use case needs them. It also warns against tying yourself to a framework that only supports distributed multiagent systems. These questions follow from the report and from the November 2026 status above.
+
+What is the first agent for? A linear, single-agent task points towards something light, while work that branches or hands off between agents suits a graph or workflow model such as LangGraph or Microsoft Agent Framework.
+
+Which language does the team write? Python covers most frameworks; .NET shops have Microsoft Agent Framework, and Google ADK reaches Java, Go and TypeScript.
+
+Which models must it run? Test your intended models, including any offline ones, on the framework itself.
+
+Is the project alive? Check the date of the latest release and whether the maintainer still supports it, since AutoGen is archived and MetaGPT has not tagged a release since March 2025.
+
+How will you evaluate and watch it? Decide on tracing and evaluation before the first demo.
+
+What does it connect to? MCP support for tools and A2A for agent-to-agent communication keep your options open if you later add a second framework.
+
+Our guide to onboarding AI agents covers the access and accountability side once you have chosen, and what agentic AI is and where it is working in 2026 gives the wider picture.
+
+## Where agents help
+
+In our view, most of the effort in an agent project goes into connecting it to the systems a company already runs and keeping it inside the rules. If we built an agent with you, we would pick the framework to suit that one job and your team, connect it to your existing tools through MCP and your own APIs, and put a person in the approval path for anything that changes a record or sends something outside the company.
+
+A good first agent is often a narrow internal one, in line with Gartner's advice. For example, an agent could read incoming supplier documents, check them against the contract and purchase order you already hold, and draft a note on any mismatch for a named person to approve. Build in tracing and evaluation from the first version, so you can see what the agent did and why before you trust it with more.
+
+## Common questions
+
+### What is an AI agent development framework?
+
+It is a software library that handles the common parts of building an AI agent, such as calls to the language model, memory, tool use and the orchestration of multistep work. Gartner describes these frameworks as a way to speed up building agents and agentic applications, and notes that most are written in Python.
+
+### Is Microsoft AutoGen still maintained?
+
+No. The AutoGen repository on GitHub now says the project is archived and that Microsoft provides no bug fixes, security fixes, new features or support. Microsoft points new users to Microsoft Agent Framework, which supports .NET and Python, with Go in public preview, and publishes a migration guide for existing AutoGen users.
+
+### Should we start with a single agent or a multiagent system?
+
+Gartner recommends starting with single agents on well-defined, low-risk tasks, such as document summarisation or back-office support. It treats distributed multiagent coordination and autonomous code execution as optional extras that add complexity and security risk, while advising against frameworks that only support distributed multiagent systems.
+
+### Can we use more than one agent framework?
+
+Yes. Gartner recommends combining frameworks where one does not cover every need. Protocols such as the Model Context Protocol for tools and Agent2Agent for agent-to-agent communication make it easier to connect agents built on different frameworks.
+
+### Are AI agent frameworks free?
+
+The core libraries of LangGraph, CrewAI, Google ADK, the OpenAI Agents SDK, smolagents and kagent were all under MIT or Apache 2.0 open-source licences when we checked in November 2026. Gartner warns that competition is pushing leading frameworks towards commercial licensing and paid extensions, so check the licence and roadmap before you build on one.
+
+## Sources
+
+Gartner, Innovation Insight: AI Agent Development Frameworks, Tigran Egiazarov, Arun Batchu et al., 27 August 2025, ID G00833674. Complimentary reprint; the link may expire.
+
+Project pages, documentation and GitHub release records for LangGraph, LangChain, CrewAI, Microsoft Agent Framework, AutoGen, Google ADK, the OpenAI Agents SDK, smolagents, MetaGPT, kagent and Solace Agent Mesh; Model Context Protocol; Agent2Agent protocol. Accessed 19 November 2026. MetaGPT, CrewAI, AutoGen and Microsoft Agent Framework rechecked 2 January 2027.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER is a registered trademark of Gartner, Inc. and/or its affiliates.
+
+MORE INSIGHTS
+
+### What Is a Context Layer for AI Agents?
+
+AGENTIC AI · RESEARCH · 13 NOV 2026
+
+### Which Enterprise AI Assistant Should We Choose?
+
+AGENTIC AI · RESEARCH · 12 NOV 2026
+
+### What Is Agentic AI, and Where Is It Actually Working in 2026?
+
+AGENTIC AI · RESEARCH · 09 NOV 2026
+
+## Want to know which framework would suit the first agent you have in mind, and the systems it would need to reach?
 
 Start a conversation →
 
@@ -5249,6 +6959,158 @@ AI GOVERNANCE · 02 JAN 2027
 ENERGY · 02 JAN 2027
 
 ## Want to know how a coding agent would fit the review and release controls you already run?
+
+Start a conversation →
+
+Call us
+
+---
+
+## Which Enterprise AI Assistant Should We Choose?
+
+URL: https://arithim.com/insight-which-enterprise-ai-assistant-should-we-choose.html
+
+Insights / Agentic AI
+
+# Which Enterprise AI Assistant Should We Choose?
+
+AGENTIC AI · RESEARCH·12 NOV 2026·9 MIN READ·BY TARUN BULCHANDANI
+
+Start from where your people already work, where your data must be hosted and how much agent governance you need, and expect to end up with more than one assistant. Gartner's first Magic Quadrant for Enterprise AI Assistants, published in September 2026, places Anthropic, Google, Microsoft and OpenAI as Leaders, and says most organisations already deploy two or more. It advises piloting at least two tools with different user groups before you default to an existing supplier.
+
+An enterprise AI assistant is the general-purpose tool employees open to write, research, analyse and hand work to agents, as opposed to an assistant built into one application such as an HR or contact centre system. Gartner's Magic Quadrant for Enterprise AI Assistants is the first it has published for this market. It assessed ten vendors and estimates the market at $17 billion in 2025, rising to $71 billion by 2030. For the background, see what agentic AI is and where it is working.
+
+## What Gartner expects an assistant to do
+
+To count as an enterprise AI assistant, a product needs an orchestrator that picks models, tools and data sources for each request, ready-made connectors to common business applications, and search over company data that respects existing permissions. It also needs an agent ecosystem with built-in, custom and third-party agents, and enterprise security covering identity integration, data loss prevention (DLP), monitoring of agent activity and standards such as GDPR and SOC 2. It also has to offer central administration, an adoption dashboard and support for local languages, formats and data residency.
+
+Gartner says the market is moving from chat and retrieval towards long-running, multistep work carried out across systems, and that this is now the main way vendors set themselves apart. It also notes that most organisations already run two or more assistants.
+
+## The ten vendors
+
+Vendor and productQuadrantGartner's main strengthGartner's main caution
+
+Anthropic, Claude EnterpriseLeaderMultistep agentic capability, Claude Cowork and MCPU.S.-only hosting; consumption billing on all use
+
+Google, Gemini EnterpriseLeaderNo-code agent designer; agent governance at no extra costBest experience only inside Google Workspace
+
+Microsoft, Microsoft CopilotLeaderAround 30 million paid seats; widest global and sovereign reachComplex licensing; needs a well-governed Microsoft 365 estate
+
+OpenAI, ChatGPT EnterpriseLeaderReasoning, deep research and agentic featuresLimited DLP and agent governance; enterprise support still maturing
+
+Amazon Web Services, Amazon QuickChallengerBroad product, with Anthropic and OpenAI models through BedrockLow brand awareness; weaker co-authoring
+
+GleanChallengerKnowledge graph across company content; cloud, private cloud or on-premisesMany SAP, Workday and ServiceNow connectors are read-only
+
+ClickUp, ClickUp BrainNiche PlayerKnowledge graph over ClickUp work; keen pricingValue depends on an existing ClickUp footprint; no sovereign hosting
+
+ServiceNow, EmployeeWorksNiche PlayerBuilt into IT and HR workflowsLimited productivity features; roadmap uncertain after the Moveworks acquisition
+
+Superhuman, Superhuman GoNiche PlayerIn-browser assistant that cuts context switchingNo DLP; weak cost controls; North America hosting only
+
+Zoom, ZoomMateNiche PlayerContext from meetings and conversationsU.S. data centres and English only
+
+Summarised from the vendor profiles in the Magic Quadrant, as of September 2026. Gartner placed no vendor in the Visionaries quadrant.
+
+Gartner also lists honourable mentions it did not evaluate, including Mistral, which offers European data sovereignty, Perplexity, Alibaba's QwenWork and Tencent's WorkBuddy.
+
+## Four questions that narrow the field
+
+### Where does your work already happen?
+
+Suite vendors bundle the assistant with their productivity platform, and Gartner says this shapes the experience. Microsoft Copilot draws on Microsoft 365 through Work IQ, but Gartner warns it needs a well-governed estate, including work on overshared SharePoint data, which can slow a rollout. Google's experience is strongest inside Workspace, and organisations on Microsoft 365 may find gaps such as missing native meeting summaries and office co-editing.
+
+The independents, Anthropic, OpenAI and Glean, avoid that lock-in, but their reach into business systems varies. Gartner says OpenAI focuses on productivity tools and supports SAP, Workday and ServiceNow less well, that many of Glean's connectors to those systems are read-only, and that Anthropic has made broader connectors a roadmap priority. If your heaviest users live in an ERP or service management system, test the connectors they would actually use.
+
+### Where does your data have to live?
+
+Regional, sovereign and government hosting options vary widely, and Gartner says a non-U.S. or heavily regulated buyer cannot implement a vendor without the right regional footprint. Microsoft has the broadest global and sovereign reach, and Google also covers regulated industries widely. OpenAI hosts mainly in North America and Europe. Gartner says Anthropic hosts Claude Enterprise in the U.S. only. Anthropic's own page, dated 15 June 2026, says data is stored in the US while requests may be processed in the US, Europe, Asia and Australia by default, with a routing choice for Enterprise customers on usage-based billing. Outside the U.S. its models are also available through Amazon Bedrock, Microsoft Foundry and Google Cloud, without all of the assistant's features. Zoom is limited to U.S. data centres, Superhuman to North America, and ClickUp offers no government or sovereign cloud.
+
+A UK or EU organisation with residency obligations should settle this before comparing features.
+
+### How much agent governance do you need?
+
+Gartner says governance is often decisive. Most assistants include some agent management, but managing agents from other providers usually costs extra. Google includes strong agent governance at no extra charge. Microsoft sells it through Agent 365, a separate per-user licence. Anthropic and OpenAI both rely on a compliance API connected to third-party security tools for long-term auditing and DLP, which Gartner flags as extra work for regulated buyers. Superhuman has no DLP or agent life cycle management.
+
+Gartner's advice is to set up a cross-functional governance framework before a broad deployment, and to agree across workplace, security, compliance and identity teams who may create agents and on which platforms.
+
+### Can you forecast the bill?
+
+Pricing ranges from per-user licences to billing for every interaction, with metered agent usage on top of seats at several vendors. Anthropic is one of the few that bills all interactions, chat included, on consumption alongside a seat licence, which Gartner says makes budgeting harder. Microsoft combines per-user Copilot licences with usage-based Copilot Cowork, parts of Copilot Studio and the Agent 365 licence. Its E7 bundle simplifies some of that, but a Gartner survey in May 2026 found only 4% of IT leaders highly likely to adopt E7 within 12 months. Google adds each user licence to an organisation-wide consumption quota, with chat and search in the base price.
+
+Gartner recommends plans that include AI usage in the seat price with some allowance for advanced agent actions, spending caps by department, and avoiding multiyear lock-in where possible.
+
+## How we would run the choice
+
+This order follows Gartner's recommendations.
+
+Settle hosting and residency first, because that removes vendors outright.
+
+Map where your largest user groups spend their day, and which business systems they need the assistant to act in.
+
+Pick two candidates and pilot each with the group that should gain most, as Gartner advises, instead of defaulting to the vendor you already pay.
+
+Measure usage and outcomes through each product's adoption dashboard, and model the consumption bill from real pilot usage before signing.
+
+Write down who may build agents, where, and who approves them, before rollout goes wider.
+
+Gartner names low AI literacy, weak adoption, poor training and difficulty proving return as the most common problems when these programmes scale. Its answer is an adoption programme with an executive sponsor, AI champions and agreed success measures, with value shown early.
+
+If you end up with two assistants, which Gartner thinks likely, you pay for the overlap. Each brings its own agents, connectors, admin console and consumption meter, and the governance work grows with them. We covered the wider question of what organisations actually need from AI in what businesses need from AI.
+
+## Where agents help
+
+The work that follows the purchase is mostly administrative and spans tools that do not talk to each other. We have not built an agent for it yet. The one we would build is an oversight agent that reads the adoption dashboards, admin logs and billing data from whichever assistants you already run, through their admin and compliance APIs with read-only access. Each week it would report usage by team, consumption spend against the caps finance has set, agents created and who created them, and seats that have gone unused.
+
+When it found something to change, such as an unused licence or an agent built outside the agreed platforms, it would draft the change for a named person in IT or finance to approve. A department heading past its cap would be raised the same way. The governance group would then have a record of what the assistants are doing and what they cost.
+
+## Common questions
+
+### What is an enterprise AI assistant?
+
+Gartner defines it as an AI-first application, built on one or more generative AI models, that employees use for writing, research, analysis and collaboration, and as their way in to AI agents. It searches company data with permissions applied, connects to applications such as Microsoft 365, Google Workspace, SAP, Workday, Salesforce and ServiceNow, and comes with central administration, security controls and an adoption dashboard.
+
+### Is Microsoft Copilot or ChatGPT Enterprise better for a large company?
+
+Gartner rates both as Leaders but for different reasons. Microsoft Copilot is the most widely deployed, with around 30 million paid seats, and fits best where Microsoft 365 is well governed, although its licensing is complex. ChatGPT Enterprise is strong on reasoning, deep research and agentic features, but Gartner says its enterprise support is still maturing and its DLP and agent governance are limited.
+
+### Can UK and EU organisations use Claude Enterprise?
+
+They can, but the data is stored in the U.S. Gartner's September 2026 report says Anthropic hosts Claude Enterprise and its data in the U.S. only. Anthropic's own page, dated June 2026, says data is stored in the US and that requests may be processed in the US, Europe, Asia and Australia by default. Buyers outside the U.S. can also reach Claude models through Amazon Bedrock, Microsoft Foundry or Google Cloud, without all of the assistant's features. Check this against your residency rules before a pilot.
+
+### Should we run more than one AI assistant?
+
+Gartner expects most organisations to, and says it is unlikely that one vendor will meet every requirement. It recommends piloting at least two with the user groups that stand to gain most. The cost is overlapping features and a larger governance job, so decide early who may build agents and on which platforms.
+
+### How do enterprise AI assistants charge?
+
+Pricing ranges from per-user licences to billing on every interaction, and several vendors add metered agent usage on top of seats. Anthropic bills all interactions on consumption alongside its seat licence, Microsoft combines per-user licences with usage-based charges and a separate Agent 365 licence, and Google adds each licence to an organisation-wide consumption quota. Gartner advises preferring plans that include AI usage in the seat price and avoiding multiyear lock-in.
+
+## Sources
+
+Gartner, Magic Quadrant for Enterprise AI Assistants, Max Goss, Jason Wong et al., 2 September 2026 (revised 3 September 2026), ID G00847909. Complimentary reprint; the link may expire.
+
+Vendor product pages as linked above. Accessed 11 November 2026.
+
+Anthropic Privacy Center, Where are your servers located?, dated 15 June 2026. Accessed 2 January 2027.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications. Gartner research publications consist of the opinions of Gartner's research organisation and should not be construed as statements of fact. GARTNER and MAGIC QUADRANT are registered trademarks of Gartner, Inc. and/or its affiliates. Arithim builds with Claude, made by Anthropic, which Gartner rates as a Leader in this Magic Quadrant.
+
+MORE INSIGHTS
+
+### Which AI Agent Framework Should We Use?
+
+AGENTIC AI · RESEARCH · 19 NOV 2026
+
+### What Is a Context Layer for AI Agents?
+
+AGENTIC AI · RESEARCH · 13 NOV 2026
+
+### What Is Agentic AI, and Where Is It Actually Working in 2026?
+
+AGENTIC AI · RESEARCH · 09 NOV 2026
+
+## Running two AI assistants and unsure what either is costing you?
 
 Start a conversation →
 
@@ -5738,6 +7600,62 @@ Giving teams the visibility, context, and evidence they need to make good decisi
 
 LATEST RESEARCH
 
+ERP · RESEARCH · 24 NOV 2026
+
+### What Will ERP Look Like in 2026 and Beyond?
+
+Five Gartner predictions for ERP to 2030: autonomous tasks, marketplace-led selection, cheaper modernisation, AI shelfware and sovereign cloud, with what each means for buyers.
+
+Read the research →
+
+APPSEC · RESEARCH · 23 NOV 2026
+
+### How Do We Secure MCP Servers?
+
+What Gartner's 2026 Hype Cycle for Secure Software Engineering and its first Magic Quadrant for Software Supply Chain Security say about MCP server risk, the controls to put in place and the vendors adding MCP governance.
+
+Read the research →
+
+APPSEC · RESEARCH · 22 NOV 2026
+
+### Is AI Autofix for Security Vulnerabilities Safe to Use?
+
+What Gartner's 2026 Hype Cycle for Secure Software Engineering and its Magic Quadrant for Application Security Testing say about AI autofix tools, the risks they carry, and the controls to put in place first.
+
+Read the research →
+
+APPSEC · RESEARCH · 21 NOV 2026
+
+### How Should We Report Application Security Risk to the Board?
+
+What Gartner's 2025 research on application security testing says about risk becoming the primary KPI, why counts of findings mislead non-security readers, a short board report built on Gartner's examples, and what it needs in place first.
+
+Read the research →
+
+APPSEC · RESEARCH · 20 NOV 2026
+
+### How Do We Choose a DevSecOps Platform?
+
+What Gartner's June 2026 Magic Quadrant for DevSecOps Platforms says about the four Leaders and nine other vendors, the checks that narrow a shortlist, and how AI coding agents are changing what buyers need.
+
+Read the research →
+
+AGENTIC AI · RESEARCH · 19 NOV 2026
+
+### Which AI Agent Framework Should We Use?
+
+What Gartner's Innovation Insight on AI agent development frameworks recommends, how LangGraph, CrewAI, Microsoft Agent Framework, Google ADK, the OpenAI Agents SDK and others stand in November 2026, and how to pick one for a first agent.
+
+Read the research →
+
+APPSEC · RESEARCH · 18 NOV 2026
+
+### What Is ASPM, and Do We Need It?
+
+Gartner's definition of ASPM, why it sits in the Trough of Disillusionment in 2026, the standalone products and the testing suites that include it, and the questions that decide whether you need one.
+
+Read the research →
+
 AI ENGINEERING · RESEARCH · 17 NOV 2026
 
 ### Which AI Coding Agent Should Our Engineering Team Use?
@@ -5746,11 +7664,59 @@ What Gartner's May 2026 Magic Quadrant for Enterprise AI Coding Agents says abou
 
 Read the research →
 
+INTEGRATION · RESEARCH · 16 NOV 2026
+
+### Do We Need an iPaaS If We're Building AI Agents?
+
+Why AI agents rarely replace an integration platform, what Gartner's 2026 iPaaS Magic Quadrant says about agent features, how the Leaders compare, and how to decide.
+
+Read the research →
+
 PROCESS · RESEARCH · 15 NOV 2026
 
 ### What Is Process Intelligence, and How Is It Different From Process Mining?
 
 How Gartner defines process intelligence, how it differs from process mining, who the 13 rated vendors are, where the products fall short and how to choose.
+
+Read the research →
+
+APPSEC · RESEARCH · 14 NOV 2026
+
+### Is GitHub Advanced Security Enough on Its Own?
+
+What GitHub Advanced Security includes in 2026, where Gartner places GitHub, what it leaves out, when it is enough and what to add first.
+
+Read the research →
+
+AGENTIC AI · RESEARCH · 13 NOV 2026
+
+### What Is a Context Layer for AI Agents?
+
+What a context layer is, the three components Gartner says it needs, why a context graph is only part of it, whether you can buy one, and how to start and measure it.
+
+Read the research →
+
+AGENTIC AI · RESEARCH · 12 NOV 2026
+
+### Which Enterprise AI Assistant Should We Choose?
+
+How the ten vendors in Gartner's first Magic Quadrant for Enterprise AI Assistants differ on hosting, integration, governance and pricing, and how to narrow the choice.
+
+Read the research →
+
+APPSEC · RESEARCH · 11 NOV 2026
+
+### SAST vs DAST vs IAST vs SCA: Which Do We Actually Need?
+
+What SAST, DAST, IAST and SCA each test, which ones Gartner treats as mandatory, which vendors offer each, and how to decide what your organisation needs.
+
+Read the research →
+
+EA · RESEARCH · 10 NOV 2026
+
+### Can AI Agents Keep Our Architecture Repository Up to Date?
+
+What Gartner says about stale EA repositories, what agents can reconcile today, why data quality and trust limit them, and what to check in your EA tool before you try.
 
 Read the research →
 
