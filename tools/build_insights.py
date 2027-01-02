@@ -50,7 +50,8 @@ OPTIONAL_FIELDS = (
 
 # Pages that get priority 0.8 in the sitemap. index.html is 1.0, everything else 0.6.
 HUB_PAGES = {"about.html", "case-studies.html", "contact.html", "insights.html", "product-ai-model-inventory.html", "product-site-finder.html", "products.html", "research.html", "services.html", "technical-sales-guide.html"}
-SITEMAP_SKIP = {"404.html"}
+# the sample screen is sent by email and is not listed for search engines to find
+SITEMAP_SKIP = {"404.html", "product-portfolio-screen-sample.html"}
 
 # Header nav, in order. The header partial renders these; the page's "active" param highlights one.
 NAV_LINKS = (
