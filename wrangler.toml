@@ -38,3 +38,11 @@ migrations_dir = "migrations"
 [[env.preview.r2_buckets]]
 binding = "LIVE_DATA"
 bucket_name = "arithim-live-data"
+
+# Daily visit counts (functions/api/signal.js). Preview only for now: production gets its own database,
+# bound at the top level, after approval. Without the binding the endpoint replies 204 and counts nothing.
+[[env.preview.d1_databases]]
+binding = "SIGNALS_DB"
+database_name = "arithim-signals-preview"
+database_id = "0026ddba-11fa-4d7e-a059-eca28fa40e6b"
+migrations_dir = "migrations-signals"
