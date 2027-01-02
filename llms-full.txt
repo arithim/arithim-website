@@ -592,7 +592,7 @@ FREQUENTLY ASKED
 
 Which Arithim products can I try or buy now?
 
-Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet.
+Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered on their pages. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet.
 
 What is the difference between enterprise software, data products and SaaS?
 
@@ -956,13 +956,7 @@ NOTE (OPTIONAL)
 
 Request a demo →
 
-The button unlocks when the human check has loaded.
-
 We use your details only to reply to this request. The form uses Cloudflare Turnstile to block bots and Resend to deliver your message to our inbox. See the privacy notice.
-
-### Thank you.
-
-Your request is in. We usually reply within one working day.
 
 ---
 
@@ -1056,7 +1050,7 @@ Say what you want to build: solar, battery storage, solar with a battery, or ons
 
 Book a demo →See prices and orderSee it work
 
-Platform from £30,000 a year Prices ex VAT. Order by email and pay by invoice.
+Platform from £30,000 a year Prices ex VAT. Order on this page and pay by invoice.
 
 A dotted rolling landscape of map cells with a sun, a wind turbine and a battery shed. A breeze sweeps across the cells and three sites settle as ranked plots marked 1, 2 and 3, with dotted lines running to them. One cell is fenced off with an amber dot, ruled out. A sample, not a real map.
 
@@ -1246,7 +1240,7 @@ PRICES
 
 ## How much does Site Finder cost?
 
-Prices exclude VAT. The platform licence starts at the price shown. Press Order and your email app opens a message with the details we need.
+Prices exclude VAT. The platform licence starts at the price shown. Press Order and fill in the form below.
 
 ### What do I get for the price?
 
@@ -1279,6 +1273,34 @@ More seats, internal redistribution and named support.
 Ask for a quote
 
 We confirm every order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice.
+
+ORDER
+
+## How do I order Site Finder?
+
+Website
+
+What would you like?Order the Site Finder platformAsk for a quote on enterprise terms
+
+Name
+
+Work email
+
+Company
+
+Number of seats (the price includes 5)
+
+Seats, internal redistribution or named support
+
+Preferred start date (optional)
+
+Demo first? (optional)Choose oneYesNo
+
+Sending this is a request. An agreement is made only when we confirm it by email (see our terms of sale). We ask for your invoice address and order number when we confirm, and invoice after confirmation.
+
+Send request →
+
+Prefer email? Write to hello@arithim.com. What you send is used to reply to you. See the privacy policy.
 
 NOT AN ENTERPRISE TEAM?
 
@@ -1352,7 +1374,7 @@ The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and
 
 How do I order?
 
-Press Order on the platform in the pricing section. Your email app opens a message to tarun@arithim.com with the details we need. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice.
+Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice.
 
 Who is Site Finder for, and can I see a demo first?
 
@@ -5582,7 +5604,7 @@ COLLABORATION
 
 Collaboration is most valuable where research questions are connected to real constraints: legacy systems, imperfect data, regulated workflows, and measurable implementation outcomes. Open to academic and industry partners.
 
-research@arithim.com →
+Suggest a collaboration →
 
 Call us
 
@@ -5596,39 +5618,33 @@ CONTACT
 
 # Tell us what you're trying to run better.
 
-Share the operational problem. We will tell you honestly whether AI is the right tool, and what we would build.
-
-Call usCall us now, or write to us below. Prefer email? hello@arithim.com
+Choose a topic and say what you need. Tarun, who runs Arithim, will reply within one working day.
 
 Website
 
-NAME
+TopicCheck three energy sitesPortfolio screenSite, land or grid reportSite Finder demoTechnical Sales Guide demoIndependent review of a technology or AI programmeAI governanceConsulting or a buildFind Me A Job or UnrejectableResearch collaborationSomething else
 
-COMPANY
+Name
 
-EMAIL *
+Work email
 
-INDUSTRY
+Company (optional)
 
-TOPICConsulting or a buildTechnical Sales Guide demoSite Finder demoFind Me A Job or UnrejectableResearch collaboration
+What can we help with?
 
-TIMELINEExploring0 to 3 months3 to 6 monthsResearch collaboration
+By when? (optional)
 
-WHAT CAN WE HELP WITH? *
+Please do not paste confidential seller documents.
 
-WHAT WOULD SUCCESS LOOK LIKE?
+Send enquiry →
 
-### Thank you.
+Would you rather talk? Call us
 
-Your enquiry is in. We usually reply within one working day, from a real person in London.
+Prefer email? hello@arithim.com
 
-DEMOS, CONSULTING AND BUILD
+Research: research@arithim.com
 
-hello@arithim.com
-
-RESEARCH COLLABORATION
-
-research@arithim.com
+What you send is used to reply to you. See the privacy policy.
 
 BASED IN
 
