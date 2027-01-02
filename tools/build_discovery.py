@@ -32,6 +32,9 @@ ORG_ID = f"{SITE}/#organization"
 LD_START, LD_END = "<!-- discovery:ld:start -->", "<!-- discovery:ld:end -->"
 SKIP_LINK = '<a class="tsg-skip" href="#main">Skip to content</a>'
 
+# What the company does, in one sentence. The home page footer and the first line of about.html say the same words.
+COMPANY = "Arithim checks the grid and planning claims behind energy sites in Great Britain, and builds technical sales software for chemical distributors."
+
 PRODUCT_NAMES = {
     "technical-sales-guide.html": "Technical Sales Guide",
     "technical-sales-guide-security.html": "Technical Sales Guide: security and trust",
@@ -88,7 +91,7 @@ def graph_for(page: dict, pages: dict[str, dict]) -> dict | None:
     pub = {"@id": ORG_ID}
     group = lambda prefix: [p for n, p in sorted(pages.items()) if n.startswith(prefix)]
     if f == "index.html":
-        org["description"] = page["desc"]
+        org["description"] = COMPANY
         return {"@context": "https://schema.org", "@graph": [
             org, {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": "Arithim", "publisher": pub, "inLanguage": "en-GB"}]}
     if f in HUBS:
@@ -153,12 +156,11 @@ def products_list(pages: dict[str, dict]) -> list[tuple[str, str, str]]:
 
 
 def build_llms(pages: dict[str, dict]) -> tuple[str, str]:
-    home = pages["index.html"]
     def line(name, url, desc):
         d = re.sub(r"\s+", " ", desc).strip()
         return f"- [{name}]({url})" + (f": {d}" if d else "")
-    L = ["# Arithim", "", f"> {home['desc']}", "",
-         "Arithim Ltd is based in London. It builds enterprise software and SaaS products and takes on applied AI, automation and reporting work for operational, regulated businesses. "
+    L = ["# Arithim", "", f"> {COMPANY}", "",
+         "Arithim Ltd is based in London. It also sells other data products and software, and takes on advisory, AI and automation work. "
          "Contact: hello@arithim.com. Pages are plain HTML, and the sitemap lists every public page.", ""]
     L += ["## Products", ""]
     listed = products_list(pages)
