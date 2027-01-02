@@ -2783,3 +2783,10 @@ button.cs-chip.cs-chip { line-height: inherit; }
 .live-wrap .live-figure { margin: var(--ah-s-16) 0 var(--ah-s-8, 8px); max-width: 70ch; font-size: var(--ah-fs-18); line-height: 1.5; color: var(--ah-cream); }
 .live-wrap .live-method p { max-width: 70ch; }
 .live-wrap .live-method a { color: var(--ah-cream); text-decoration: underline; text-decoration-color: var(--ah-amber); text-underline-offset: 3px; }
+/* ---------- status: products page, and nothing floating over text on a phone ---------- */
+.ah-develop .ah-sub:not(:first-of-type) { margin-top: var(--ah-s-44); }
+.ah-develop .tsg-lead + .ah-sub { margin-top: var(--ah-s-28); }
+#faq .tsg-faq + .as-note { margin-top: var(--ah-s-28); }
+/* Shortcut: on a phone "Call us" is reached from the contact page ("Let's talk" in the header) and not from a floating button, which sat on
+   top of the cards. Worth replacing with a fixed "Call us" line in the footer if phone visitors ask to call from other pages. */
+@media (max-width: 600px) { .callus-link:not(.callus-cta), .ah-theme-picker { display: none; } }

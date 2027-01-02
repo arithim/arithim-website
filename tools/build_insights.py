@@ -49,7 +49,7 @@ OPTIONAL_FIELDS = (
 )
 
 # Pages that get priority 0.8 in the sitemap. index.html is 1.0, everything else 0.6.
-HUB_PAGES = {"about.html", "case-studies.html", "contact.html", "insights.html", "product-ai-model-inventory.html", "product-site-finder.html", "products.html", "research.html", "services.html", "technical-sales-guide.html"}
+HUB_PAGES = {"about.html", "case-studies.html", "contact.html", "insights.html", "product-site-finder.html", "products.html", "research.html", "services.html", "technical-sales-guide.html"}
 # the sample screen is sent by email and is not listed for search engines to find
 SITEMAP_SKIP = {"404.html", "product-portfolio-screen-sample.html"}
 
@@ -591,12 +591,13 @@ _NAV_LINK_ACTIVE = '        <a href="{href}" class="ah-nav-link-on" aria-current
 
 @functools.lru_cache(maxsize=None)
 def _menus() -> dict:
-    """Dropdown menus for the header: href -> [(group name or None, [items])]. Products come from content/catalogue.json,
+    """Dropdown menus for the header: href -> [(group name or None, [items])]. Products that can be ordered or piloted come from content/catalogue.json,
     the other fixed menus from content/navigation.json, and Insights and Research list the newest articles."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import catalogue
     menus: dict = {}
-    menus["products.html"] = [(g["name"], g.get("items") or [i for s in g["subgroups"] for i in s["items"]]) for g in catalogue.load()]
+    menus["products.html"] = [(g["name"], [i for i in g["items"] if i["status"] != "On request"]) for g in catalogue.load()] + [
+        (None, [{"name": "In development", "url": "products.html#development"}])]
     nav = json.loads((ROOT / "content" / "navigation.json").read_text(encoding="utf-8"))
     for href, spec in nav["menus"].items():
         menus[href] = [(grp["name"], grp["items"]) for grp in spec["groups"]]
