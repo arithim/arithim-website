@@ -37,6 +37,9 @@ export const TOPICS = {
   research: "Research collaboration",
   other: "Something else",
 };
+// The label of the free check's box on product-portfolio-screen.html and contact.html. A test compares all three.
+export const THREE_SITES_LABEL = "Three sites, with what the seller says about grid and planning";
+
 const ADVISORY_TOPICS = new Set(["programme-review", "ai-governance", "consulting"]);
 
 // Shortcut: a copy of the names in content/products.json plus the products without an entry there, because the
@@ -82,7 +85,7 @@ const ORDER_ITEMS = { platform: "Site Finder platform", enterprise: "Enterprise 
 
 // [form field, label in the email, keeps line breaks, length limit]. The order is the order in the email.
 const FIELDS = [
-  ["sites", "Three sites", true],
+  ["sites", THREE_SITES_LABEL, true],
   ["number_of_sites", "Number of sites", false],
   ["location", "Location", true],
   ["developer", "Developer", false],
@@ -198,7 +201,7 @@ export function buildMessage(form) {
     ["Email", email && clean(email)],
     ["Company", company],
     ["Price about right", priceView],
-    ...FIELDS.map(([key, label]) => [key === "message" && isAdvisory ? "Decision to be made" : label, values[key]]),
+    ...FIELDS.map(([key, label]) => [key !== "message" ? label : isAdvisory ? "Decision to be made" : topicKey === "three-sites" ? THREE_SITES_LABEL : label, values[key]]),
     [clean(form.question).slice(0, 300) || "What they would use it for", path === "concept" ? lines(form.use) : ""],
   ].filter(([, v]) => v);
 

@@ -21,8 +21,11 @@ def _label(ident: str, label: str, required: bool) -> str:
 
 
 def field(ident: str, name: str, label: str, kind: str = "text", required: bool = True, auto: str = "off",
-          rows: int = 0, options: list | None = None, max_len: int = 200) -> str:
+          rows: int = 0, options: list | None = None, max_len: int = 200, help_text: str = "") -> str:
+    """help_text is a plain note under the box, tied to it for screen readers."""
     req = ' required="required"' if required else ""
+    if help_text:
+        req += f' aria-describedby="{ident}-help"'
     if options:
         opts = "".join(f'<option value="{q(o)}">{e(o or "Choose one")}</option>' for o in [""] + list(options))
         control = f'<select id="{ident}" name="{name}"{req} class="ah-0da9d5">{opts}</select>'
@@ -30,7 +33,8 @@ def field(ident: str, name: str, label: str, kind: str = "text", required: bool 
         control = f'<textarea id="{ident}" name="{name}"{req} rows="{rows}" maxlength="5000" class="ah-759582"></textarea>'
     else:
         control = f'<input id="{ident}" type="{kind}" name="{name}"{req} maxlength="{max_len}" autocomplete="{auto}" class="ah-0da9d5"/>'
-    return f'<div class="ah-7dde5e">{_label(ident, label, required)}{control}</div>'
+    return f'<div class="ah-7dde5e">{_label(ident, label, required)}{control}</div>' + (
+        f'<p class="enq-note" id="{ident}-help">{e(help_text, quote=False)}</p>' if help_text else "")
 
 
 def who(prefix: str, company: bool = True, email_label: str = "Work email", company_label: str = "Company") -> str:

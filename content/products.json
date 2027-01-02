@@ -180,16 +180,16 @@
   "name": "Landowner check",
   "label": "landowner-check",
   "title": "What should I do if a developer wants to build solar or a battery on my land? | Arithim",
-  "description": "A two page check for landowners and land agents: what is recorded on the land, a nearby grid point, the developer's schemes on the planning register and what the letter asks of you.",
+  "description": "A two page check for farm businesses and land agents: what is recorded on the land around a postcode, a nearby grid point, the developer's schemes on the planning register and what the letter asks of you.",
   "eyebrow": "LANDOWNER CHECK · GREAT BRITAIN",
   "h1": "Had a letter from a developer? Know where you stand before you reply.",
-  "sub": "A two page report on your land for solar, battery or wind: what is recorded on it, a nearby grid point, the likely consent route, the schemes the planning register lists under the developer's name, and any pressure terms in the letter.",
-  "status_note": "Order on this page and receive your report in three working days.",
+  "sub": "A two page report on the area around your postcode or map pin for solar, battery or wind: what is recorded there, a nearby grid point, the likely consent route, the schemes the planning register lists under the developer's name, and any pressure terms in the letter.",
+  "status_note": "Order on this page and receive your report in three working days. For now we sell this check to businesses, including farm businesses and land agents, because our terms do not yet cover private buyers.",
   "benefits_h": "Why landowners use it",
   "benefits": [
    [
-    "Know what you have",
-    "A first view of what is recorded on your land for solar, battery storage or wind."
+    "Know what is recorded there",
+    "A first view of the land around your postcode or map pin for solar, battery storage or wind."
    ],
    [
     "Know who is asking",
@@ -208,7 +208,7 @@
   "gets": [
    [
     "The land",
-    "What is recorded at the place you give us, such as designations and farmland grade."
+    "What is recorded in the map cell around the point you give us, about 0.7 square km, such as designations and farmland grade."
    ],
    [
     "The grid",
@@ -234,8 +234,8 @@
   "who_h": "Who is it for?",
   "who": [
    [
-    "Landowners",
-    "Approached by a developer and unsure what to ask."
+    "Farm and estate businesses",
+    "Approached by a developer and unsure what to ask about the land you own."
    ],
    [
     "Land agents",
@@ -250,7 +250,7 @@
   "steps": [
    [
     "Send the details",
-    "A postcode or map pin, the developer's name and, if you have it, a copy of their letter."
+    "A postcode or map pin and the developer's name. If you have their letter, we ask for it when we reply."
    ],
    [
     "We check",
@@ -264,14 +264,15 @@
   "know_h": "Good to know",
   "know": [
    "It is a screening aid. It is not legal advice, a valuation or a connection offer.",
+   "The land and planning checks cover one map cell of about 0.7 square km around the point you give us. They do not follow the boundary of your field or farm.",
    "It covers Great Britain.",
    "Grid and planning information comes from published sources, and the report says where each point comes from.",
-   "If you have a letter from the developer, attaching it lets us flag the terms in it."
+   "If you have a letter from the developer, send it when we reply and we will flag the terms in it."
   ],
   "faq": [
    [
     "What is a landowner check?",
-    "A two page report on your land, a nearby grid point, the developer who approached you and any pressure terms in their letter, with questions for an adviser."
+    "A two page report on the land around your postcode or map pin, a nearby grid point, the developer who approached you and any pressure terms in their letter, with questions for an adviser."
    ],
    [
     "How much does it cost and how long does it take?",
@@ -283,7 +284,15 @@
    ],
    [
     "What do I need to send?",
-    "A postcode or a map pin, the developer's name and, if you have it, their letter."
+    "A postcode or a map pin and the developer's name. If you have their letter, send it when we reply."
+   ],
+   [
+    "Does it check my exact field or boundary?",
+    "The land and planning checks cover one map cell of about 0.7 square km around the point you give us. They do not follow the boundary of your field or farm."
+   ],
+   [
+    "Can a private landowner order it?",
+    "Not yet. For now we sell this check to businesses, including farm businesses and land agents, because our terms do not yet cover private buyers."
    ],
    [
     "Does it cover Scotland and Wales?",
@@ -303,11 +312,11 @@
    "site-finder"
   ],
   "service_type": "Landowner check report",
-  "audience_type": "Landowners and land agents in Great Britain",
-  "audience": "For landowners and land agents",
-  "card_summary": "Had a letter from a developer? Two pages on your land, the grid, the developer and the terms.",
+  "audience_type": "Farm and estate businesses and land agents in Great Britain",
+  "audience": "For farm businesses and land agents",
+  "card_summary": "Had a letter from a developer? Two pages on the land around your postcode, the grid, the developer and the terms.",
   "cta_h": "Had a letter you are unsure about?",
-  "cta_p": "Send us the postcode, and the letter if you have it. We will return the report in three working days.",
+  "cta_p": "Send us the postcode and the developer's name. We will return the report in three working days.",
   "price": {
    "line": "£195 a report, excluding VAT",
    "note": "Delivered in three working days.",
@@ -336,7 +345,7 @@
      "optional": true
     }
    ],
-   "note": "If you have the developer's letter, we will ask for a copy when we reply."
+   "note": "If you have the developer's letter, we will ask for a copy when we reply. For now we sell this check to businesses, including farm businesses and land agents, because our terms do not yet cover private buyers."
   }
  },
  {
@@ -350,13 +359,13 @@
   "description": "A feasibility report on one site in Great Britain: a verdict with reasons, constraints on a map, grid, planning, economics, contacts and sources.",
   "eyebrow": "SITE FEASIBILITY REPORT · GREAT BRITAIN",
   "h1": "A verdict on one site, with the reasons and the sources.",
-  "sub": "For a solar or battery site in Great Britain: a verdict with reasons, the constraints on a map, grid, planning and economics, contacts, and the sources and licences behind each number.",
+  "sub": "For a solar or battery site in Great Britain: a verdict with reasons, the constraints on a map, grid, planning and economics, contacts, and the sources and licences behind each published figure.",
   "status_note": "Order on this page and receive your report in three working days.",
   "benefits_h": "Why developers use it",
   "benefits": [
    [
     "A decision you can defend",
-    "The reasons and the source for each number, ready for a committee or lender."
+    "The reasons for the verdict, and the source of each published figure, for your committee or lender."
    ],
    [
     "Grid, planning and economics together",
@@ -395,7 +404,7 @@
    ],
    [
     "Contacts, sources and licences",
-    "Who to speak to, and where each number comes from."
+    "Who to speak to, and where each published figure comes from."
    ]
   ],
   "who_h": "Who is it for?",
@@ -432,7 +441,7 @@
   "know": [
    "It is a screening aid. It is not a grid connection offer, a planning decision or legal advice.",
    "It covers Great Britain.",
-   "Every number carries its source, date and licence.",
+   "Every published figure shows its source and the date we read it. Returns are modelled from stated assumptions.",
    "For a solar and battery site on one connection, the hybrid analysis is £500 on top."
   ],
   "faq": [
@@ -529,55 +538,28 @@
   "name": "Portfolio screen",
   "label": "portfolio-screen",
   "title": "How do I check a seller's list of solar or battery sites before buying? | Arithim",
-  "description": "A portfolio screen checks every claim in a seller's site list against the public record and marks it confirmed, contradicted, not verifiable or seller-supplied.",
+  "description": "A portfolio screen checks every claim in a seller's site list against the public record and marks it confirmed, contradicted, not verifiable, seller-supplied or outstanding.",
   "eyebrow": "PORTFOLIO SCREEN · GREAT BRITAIN",
   "h1": "Test a seller's pipeline before you pay for it.",
-  "sub": "Every claim in a seller's site list is checked against the public record and marked confirmed, contradicted, not verifiable or seller-supplied, with the source for each contradiction. Many lines can come back not verifiable, mostly where the names in the list do not match the registers.",
+  "sub": "Every claim in a seller's site list is checked against the public record and marked confirmed, contradicted, not verifiable, seller-supplied or outstanding, which means the list does not say. Each contradiction comes with its source. Many lines can come back not verifiable, mostly where the names in the list do not match the registers.",
   "status_note": "Order on this page and receive your screen in five working days.",
-  "benefits_h": "Why investors use it",
+  "benefits_h": "What do you receive?",
   "benefits": [
    [
     "A mark on every claim",
-    "Each claim is marked confirmed, contradicted, not verifiable or seller-supplied."
+    "Site by site, each claim is marked confirmed, contradicted, not verifiable, seller-supplied or outstanding."
    ],
    [
-    "Both values shown",
-    "Where the record disagrees, you see the seller's value and the record's, with the source."
+    "Both values where they differ",
+    "You see the seller's value and the record's, with the source, so you can ask the seller to explain."
    ],
    [
-    "A roll-up",
-    "A view of the whole portfolio, so you see where the risk sits."
+    "A view of the whole list",
+    "The results for every site in one place, so you can see where the risk sits."
    ],
    [
-    "Ready for the data room",
-    "A PDF and an Excel workbook, with a sources and licence appendix."
-   ]
-  ],
-  "gets_h": "What you receive",
-  "gets": [
-   [
-    "A check of every claim",
-    "Against the public record, site by site."
-   ],
-   [
-    "Contradictions with sources",
-    "Both values and where each comes from."
-   ],
-   [
-    "A portfolio roll-up",
-    "How the list stands as a whole."
-   ],
-   [
-    "A PDF",
-    "For your committee, lender or adviser."
-   ],
-   [
-    "An Excel workbook",
-    "To filter and sort the findings."
-   ],
-   [
-    "Sources and licences",
-    "An appendix listing what was used."
+    "A PDF and an Excel workbook",
+    "The PDF is for your committee, lender or adviser, and the workbook lets you filter and sort. An appendix lists the sources and licences."
    ]
   ],
   "who_h": "Who is it for?",
@@ -621,7 +603,7 @@
   "faq": [
    [
     "What is a portfolio screen?",
-    "A check of every claim in a seller's list of sites against the public record, with each claim marked confirmed, contradicted, not verifiable or seller-supplied."
+    "A check of every claim in a seller's list of sites against the public record, with each claim marked confirmed, contradicted, not verifiable, seller-supplied or outstanding, which means the list does not say."
    ],
    [
     "Is there a free check?",
@@ -633,7 +615,7 @@
    ],
    [
     "What do I need to send?",
-    "For the free check, three site names or coordinates. For a full screen, give the number of sites on the form and send the seller's site list as a spreadsheet, KML or GeoJSON when we reply. Ask the seller for each project's NESO name or number and its connection site."
+    "For the free check, three site names or coordinates and what the seller says about the grid connection and planning of each one. You can paste three rows from the seller's list. For a full screen, give the number of sites on the form and send the seller's site list as a spreadsheet, KML or GeoJSON when we reply. Ask the seller for each project's NESO name or number and its connection site."
    ],
    [
     "What does not verifiable mean?",
@@ -671,23 +653,25 @@
   "evidence": true,
   "order": {
    "product": "Portfolio screen",
+   "sites_label": "Three sites, with what the seller says about grid and planning",
+   "sites_help": "For each site, give its name or coordinates and what the seller claims, such as the MW, the connection point, the grid status and the planning reference. You can paste three rows from the seller's list. Add the NESO project name or number if you have it. Please leave out confidential documents.",
    "free_note": "We check three sites free, by hand, once per company. What comes back is the record dates, and each grid and planning claim marked confirmed, contradicted or not verifiable. Many lines can come back not verifiable, especially where the names in the list do not match the public registers. We take a limited number of open requests at a time and will tell you if the queue is full.",
    "full_note": "£120 for each extra site. Delivered in five working days as a PDF and an Excel workbook. You do not need to attach the list here. We will ask for the spreadsheet, KML or GeoJSON when we reply, and NESO project names or PRO numbers let more grid claims be checked."
   }
  },
  {
   "area": "Great Britain",
-  "status": "Available",
+  "status": "On request",
   "cta": "Ask for a quote",
   "slug": "market-watch",
   "name": "Market Watch",
   "label": "market-watch",
   "title": "How do I track who holds grid capacity and what competitors are doing? | Arithim",
-  "description": "Market Watch follows company holdings by group and substation, exposed Gate 2 positions, idle connections and changes, with a weekly email digest.",
+  "description": "Market Watch follows company holdings by group and substation, exposed Gate 2 positions, idle connections and changes. It is on request while the weekly updates are paused.",
   "eyebrow": "MARKET WATCH · GREAT BRITAIN",
   "h1": "See who holds the grid and hear when it changes.",
-  "sub": "Company holdings by group, substation and league table, exposed Gate 2 positions, idle connections and a change feed, with a weekly email digest and watchlists for the companies and areas you follow.",
-  "status_note": "Ask for a demo first if you like. We reply by email.",
+  "sub": "Company holdings by group, substation and league table, exposed Gate 2 positions, idle connections and watchlists for the companies and areas you follow. A change feed and a weekly email digest are part of it, and both wait on the weekly updates, which are paused at present.",
+  "status_note": "Ask us for a start date for the weekly updates before you order.",
   "benefits_h": "Why teams use it",
   "benefits": [
    [
@@ -761,11 +745,12 @@
    ],
    [
     "You get the changes",
-    "In the app and in a weekly email, as the public registers are updated."
+    "In the app and in a weekly email, once the weekly updates are running again."
    ]
   ],
   "know_h": "Good to know",
   "know": [
+   "The weekly updates from the public registers are paused at present, so there is no weekly email until they restart.",
    "It covers Great Britain.",
    "It reports published records and says where each one comes from.",
    "It is a market intelligence service, not advice on whether to buy, sell or build.",
@@ -785,6 +770,10 @@
     "New connection applications, Gate changes, status moves and holder changes for the companies, substations and areas you watch."
    ],
    [
+    "Are the weekly updates running?",
+    "No, they are paused at present. Ask us for a start date before you order."
+   ],
+   [
     "Is there a free trial?",
     "We offer a demo. Ask for a quote and say you would like one first."
    ],
@@ -794,7 +783,7 @@
    ],
    [
     "How do I order?",
-    "Fill in the quote form on this page. We reply by email."
+    "Fill in the quote form on this page. We reply by email with a start date and a quote, and you decide then."
    ]
   ],
   "related": [
@@ -804,9 +793,9 @@
   "service_type": "Grid market intelligence subscription",
   "audience_type": "Developers, funds and advisers in Great Britain",
   "audience": "For developers, funds and advisers",
-  "card_summary": "Who holds the grid, which positions are exposed and what changed, with a weekly digest.",
+  "card_summary": "Who holds the grid, which positions are exposed and what changed. On request while the weekly updates are paused.",
   "cta_h": "Want to follow the grid queue?",
-  "cta_p": "Tell us the companies and areas you follow. We will set up your watchlists.",
+  "cta_p": "Tell us the companies and areas you follow. We will reply with a start date for the weekly updates before you order.",
   "price": {
    "line": "From £15,000 a year, excluding VAT",
    "note": "Depending on the number of users.",
@@ -887,7 +876,7 @@
    ],
    [
     "Changes",
-    "A feed of what moved and when."
+    "A feed of what moved and when. Its weekly updates are paused at present, so ask us for the date of the latest one."
    ],
    [
     "Licences",
@@ -1263,7 +1252,7 @@
   "faq": [
    [
     "Is the headroom figure the same as the network operator's?",
-    "Yes. We show the figure the operator published, name the operator and give the date we read it. Where the operator publishes nothing we can use, we say unknown."
+    "Yes. We show the figure the operator published, name the operator and give the date we read it. Where the operator publishes nothing, or we are holding a figure back while we check it, we say so."
    ],
    [
     "Does it tell me who else is queuing at the substation?",
@@ -2093,7 +2082,7 @@
    ],
    [
     "Do you already sell something for landowners?",
-    "Yes. Our landowner check looks at your land, the nearest grid point, the developer and the letter. This would be a deeper look at the developer alone."
+    "Yes. Our landowner check looks at the land around your postcode, a nearby grid point, the developer and the letter. For now we sell it to businesses, including farm businesses and land agents. This would be a deeper look at the developer alone."
    ],
    [
     "Will the developer know I asked?",
@@ -2110,7 +2099,7 @@
   "audience_type": "Landowners, land agents and rural solicitors in Great Britain",
   "audience": "For landowners and their advisers",
   "card_summary": "Who is behind the letter, and what have they built?",
-  "data_note": "Would read Companies House, the Renewable Energy Planning Database and the grid capacity registers. Linking companies in a group is planned work on Site Finder.",
+  "data_note": "Would read Companies House, the Renewable Energy Planning Database and the grid capacity registers. Site Finder already links many companies to their groups, and some names are not matched. The report for one developer still has to be built.",
   "sources": [
    {
     "claim": "A person with significant control usually holds more than 25% of a company's shares or voting rights, or can appoint or remove a majority of its directors, and companies must tell Companies House who they are.",
@@ -2291,7 +2280,7 @@
    ],
    [
     "How does this differ from Market Watch?",
-    "Market Watch is on sale now, from £15,000 a year, and covers who holds grid capacity across Great Britain. This would follow only the sites on your own list."
+    "Market Watch is on request, from £15,000 a year, and covers who holds grid capacity across Great Britain. This would follow only the sites on your own list."
    ],
    [
     "Would my list stay private?",
@@ -5281,7 +5270,7 @@
     "heading": "What does the screen show?",
     "lead": "Each claim about a site gets one of five marks, and shows the record it was set beside, with the source and the date it was read. There is no overall score. The sample has {sites} sites: {confirmed} lines confirmed, {contradicted} contradicted, {not_verifiable} not verifiable, {seller_supplied} seller supplied and {outstanding} outstanding.",
     "list": [
-     "Confirmed: the record shows the same thing.",
+     "Confirmed: the record, or the consent rule for a project of that size, agrees with the list.",
      "Contradicted: the record differs from the list. Both values are shown.",
      "Not verifiable: a public source could answer it, but the record held cannot.",
      "Seller supplied: no public source exists, such as land terms.",
@@ -5292,7 +5281,7 @@
     "id": "lines",
     "eyebrow": "FROM THE SAMPLE",
     "heading": "Three lines",
-    "lead": "The sites are invented, so no register holds them. Every confirmed and contradicted line in this sample comes from the consent rules or the substation list.",
+    "lead": "The sites are invented, so no register holds them. Every confirmed line in this sample comes from our list of planning consent rules, and not from a record of the site. The contradicted lines come from the same rules or from the substation list.",
     "cards": [
      [
       "Confirmed",
@@ -5313,7 +5302,8 @@
     "eyebrow": "LIMITS",
     "heading": "What can a screen not do?",
     "list": [
-     "It does not verify every grid claim. In our tests on 30-site lists without register names, about one site in 30 got a register row.",
+     "It does not verify every grid claim. In our tests, very few sites on lists that used only planning names could be matched to a grid register entry.",
+     "Confirmed on a consent route means the route fits our summary of the law for that size and nation. It does not mean an application exists.",
      "Confirmed on a grid status does not mean a connection offer was accepted.",
      "Confirmed on a consent does not mean the consent is still in date.",
      "Confirmed on a project company does not mean ownership was checked.",
@@ -5325,7 +5315,7 @@
     "id": "send",
     "eyebrow": "WHAT TO SEND",
     "heading": "What do I need to send?",
-    "lead": "The seller's site list as a spreadsheet, KML or GeoJSON, and the number of sites. Add each site's NESO project name and connection site, or its PRO number from the TEC or embedded register. They let far more grid claims be checked: in the same tests, 22 or 23 sites in 30 then got a register row.",
+    "lead": "The seller's site list as a spreadsheet, KML or GeoJSON, and the number of sites. Add each site's NESO project name and connection site, or its PRO number from the TEC or embedded register. In our test on lists taken from the registers, with names and connection sites copied exactly, far more sites could be matched to a register entry. A match finds the entry, and some claims about that site can still come back not verifiable.",
     "list": [
      "The price is \u00a37,500 for up to 50 sites and \u00a3120 for each extra site, excluding VAT. The screen comes as a PDF and an Excel workbook in five working days.",
      "[Order a screen](product-portfolio-screen.html?want=full#check)."
@@ -5335,7 +5325,7 @@
   "faq": [
    [
     "Are the seller and the sites real?",
-    "No. The seller, Quillbarrow Land and Power, and the {sites} site names are invented. The positions, council areas, consent rules and substations are real."
+    "No. The seller, Quillbarrow Land and Power, and the {sites} site names are invented. The positions, council areas and substations are real. The consent rules are our summary of planning law."
    ],
    [
     "Why are so many lines in the sample not verifiable?",
@@ -5347,7 +5337,7 @@
    ],
    [
     "Does confirmed mean the project can connect?",
-    "No. It means one record shows the same thing as the list. It is not an accepted offer, and it says nothing about when a connection will be ready."
+    "No. It means one record, or our consent rule for a project of that size, agrees with the list. It is not an accepted offer, and it says nothing about when a connection will be ready."
    ],
    [
     "How current is the record?",

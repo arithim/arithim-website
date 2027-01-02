@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { onRequestPost, PRODUCTS, NO_PRICE, TOPICS, PATHS } from "../../../functions/api/contact.js";
+import { onRequestPost, PRODUCTS, NO_PRICE, TOPICS, PATHS, THREE_SITES_LABEL } from "../../../functions/api/contact.js";
 
 const ENV = { RESEND_API_KEY: "k", TO_EMAIL: "to@example.com", FROM_EMAIL: "from@example.com", TURNSTILE_SECRET: "s" };
 const OK = { success: true, action: "contact-form", hostname: "arithim.com" };
@@ -77,6 +77,19 @@ test("each product form asks for its own fields and labels the product", async (
       assert.equal(missing.status, 400, `${product} without ${key}`);
       assert.equal(missing.count, 0);
     }
+  }
+});
+
+test("the free check asks for the seller's claims in the same words on both pages and in the email", async () => {
+  const read = (f) => readFileSync(new URL(`../../../${f}`, import.meta.url), "utf8");
+  assert.ok(read("product-portfolio-screen.html").includes(`>${THREE_SITES_LABEL}</label>`));
+  assert.ok(read("contact.html").includes(`<option value="three-sites" data-path="energy" data-label="${THREE_SITES_LABEL}">`));
+  assert.ok(read("index.html").includes(THREE_SITES_LABEL.replace("Three", "three")));
+  const rows = "Site A, 40 MW, offer accepted\nSite B, 20 MW, consented\nSite C";
+  for (const fields of [base("energy", { topic: "three-sites", message: rows }), base("energy", { product: "portfolio-screen", want: "check", sites: rows })]) {
+    const r = await post(fields);
+    assert.equal(r.status, 200);
+    assert.ok(r.mail.text.includes(`${THREE_SITES_LABEL}:\n${rows}`), r.mail.text);
   }
 });
 
