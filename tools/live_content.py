@@ -53,6 +53,14 @@ TECHS = [
         },
         "regions": [
             {"id": "uk", "slug": "uk",
+             "figure": {
+                 "key": "gb-solar", "dataset": "uk_national",
+                 "name": "Great Britain solar output, half-hourly",
+                 "measures": "Estimated average solar output in Great Britain in each half hour, in MW",
+                 "source": "https://www.solar.sheffield.ac.uk/pvlive/",
+                 "credit": "PV_Live by Sheffield Solar, licensed under CC BY 4.0.",
+                 "method": "Sheffield Solar's PV_Live service estimates the output of all of Great Britain's solar panels every half hour, by scaling up readings from a sample of metered systems. The sentence at the top of this page gives its estimate for the latest half hour we have fetched, and the time in it is the end of that half hour. We fetch the data every hour.",
+             },
              "title": "How much solar power is Great Britain generating right now?",
              "description": "Live solar generation for Great Britain by region, with a two-week forecast, a sixty-day heat map and a check of real output against modelled yield.",
              "lede": "Half-hourly solar output for Great Britain and its 14 network regions, NESO's forecast for the next two weeks, and how real output compares with modelled yield.",
@@ -117,6 +125,14 @@ TECHS = [
         },
         "regions": [
             {"id": "gb", "slug": "gb",
+             "figure": {
+                 "key": "gb-wind", "dataset": "gb_mix",
+                 "name": "Great Britain transmission-metered wind output, half-hourly",
+                 "measures": "Average output of wind farms metered on Great Britain's transmission network in each half hour, in MW",
+                 "source": "https://bmrs.elexon.co.uk/",
+                 "credit": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+                 "method": "Elexon publishes generation by fuel for every half hour, from the meters on Great Britain's transmission network. The sentence at the top of this page gives the average wind output in the latest half hour we have fetched, and the time in it is the start of that half hour. Smaller wind farms connected to the local distribution networks are not in it, so all wind generation is higher than this. We fetch the data every hour.",
+             },
              "title": "How much wind power is Great Britain generating right now?",
              "description": "Live wind generation for Great Britain, onshore and offshore, with NESO's 14-day forecast.",
              "lede": "Wind output metered on Great Britain's transmission network, split into onshore and offshore, with NESO's forecast for the next two weeks.",
@@ -180,6 +196,14 @@ TECHS = [
         },
         "regions": [
             {"id": "gb", "slug": "gb",
+             "figure": {
+                 "key": "gb-batteries", "dataset": "gb_battery",
+                 "name": "Great Britain grid battery charging and discharging, half-hourly",
+                 "measures": "Planned discharging and charging of battery units in Great Britain's Balancing Mechanism each half hour, in MW",
+                 "source": "https://bmrs.elexon.co.uk/",
+                 "credit": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+                 "method": "Each battery unit in the Balancing Mechanism files a plan with the system operator about an hour ahead, called a physical notification. We read those plans from Elexon and, every half hour, add up the units planning to discharge and the units planning to charge. Elexon has no fuel type for batteries, so we pick the units out of its register by name and identifier. The figures are what the batteries planned to do, and later instructions from the system operator can change what happens. Batteries outside the Balancing Mechanism are not counted.",
+             },
              "title": "How much are grid batteries charging and discharging in Great Britain right now?",
              "description": "Live charging and discharging of grid batteries in Great Britain, with the highest discharge and the energy through them in the last 24 hours.",
              "lede": "What Great Britain's grid batteries are doing now and over the last two days, and what an average day looks like for them.",

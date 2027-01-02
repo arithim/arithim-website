@@ -2777,3 +2777,9 @@ a.ah-founder-card:focus-visible { outline: 2px solid var(--ah-amber); outline-of
   .ah-enquiry.ah-enquiry.ah-enquiry { padding: var(--ah-s-16); } /* leaves room for the 300px human check at 375px */
   body:has([data-enquiry]) .callus-link:not(.callus-cta), body:has([data-enquiry]) .ah-theme-picker { display: none; }
 }
+/* ---------- readable: service pages, case studies and the dated live sentence ---------- */
+button.cs-chip.cs-chip { line-height: inherit; }
+.ah-plan-cs[hidden] { display: none; }
+.live-wrap .live-figure { margin: var(--ah-s-16) 0 var(--ah-s-8, 8px); max-width: 70ch; font-size: var(--ah-fs-18); line-height: 1.5; color: var(--ah-cream); }
+.live-wrap .live-method p { max-width: 70ch; }
+.live-wrap .live-method a { color: var(--ah-cream); text-decoration: underline; text-decoration-color: var(--ah-amber); text-underline-offset: 3px; }
