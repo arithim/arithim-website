@@ -42,7 +42,7 @@ def check():
     checks = [
         ("tools/build_insights.py", "--check"), ("tools/build_keynotes.py", "--check"), ("tools/build_discovery.py", "--check"), ("tools/build_product_pages.py", "--check"),
         ("tools/build_products_hub.py", "--check"), ("tools/build_legal_pages.py", "--check"), ("tools/build_themes.py", "--check"),
-        ("tools/centralise_styles.py", "--lint"), ("-m", "unittest", "tools/test_build_insights.py"), ("-m", "unittest", "tools/test_build_keynotes.py"),
+        ("tools/centralise_styles.py", "--lint"), ("-m", "unittest", "tools/test_build_insights.py"), ("-m", "unittest", "tools/test_build_keynotes.py"), ("-m", "unittest", "tools/test_published_files.py"),
     ]
     for c in checks:
         run(*c)
