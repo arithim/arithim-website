@@ -2721,3 +2721,10 @@ a.ah-founder-card:hover .ah-1c2238, a.ah-founder-card:focus-visible .ah-1c2238 {
 a.ah-founder-card:hover .ah-founder-go, a.ah-founder-card:focus-visible .ah-founder-go { text-decoration: underline; text-underline-offset: 4px; }
 a.ah-founder-card:focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { a.ah-founder-card, a.ah-founder-card .ah-1c2238 { transition: none; } a.ah-founder-card:hover, a.ah-founder-card:focus-visible, a.ah-founder-card:hover .ah-1c2238, a.ah-founder-card:focus-visible .ah-1c2238 { transform: none; } }
+
+/* ---------- readable: service pages, case studies and the dated live sentence ---------- */
+button.cs-chip.cs-chip { line-height: inherit; }
+.ah-plan-cs[hidden] { display: none; }
+.live-wrap .live-figure { margin: var(--ah-s-16) 0 var(--ah-s-8, 8px); max-width: 70ch; font-size: var(--ah-fs-18); line-height: 1.5; color: var(--ah-cream); }
+.live-wrap .live-method p { max-width: 70ch; }
+.live-wrap .live-method a { color: var(--ah-cream); text-decoration: underline; text-decoration-color: var(--ah-amber); text-underline-offset: 3px; }

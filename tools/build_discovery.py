@@ -81,6 +81,11 @@ def item_list(pages: list[dict]) -> dict:
     return {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["name"], "url": p["url"]} for i, p in enumerate(pages)]}
 
 
+def faqs(text: str) -> list[tuple[str, str]]:
+    """The questions and answers written on a service page."""
+    return [(html.unescape(q), html.unescape(a)) for q, a in re.findall(r'<h3 class="ah-a40f9e">([^<]*)</h3>\s*<p class="ah-6c09ae">([^<]*)</p>', text)]
+
+
 def graph_for(page: dict, pages: dict[str, dict]) -> dict | None:
     f = page["file"]
     org = {"@type": "Organization", "@id": ORG_ID, "name": "Arithim Ltd", "url": f"{SITE}/", "logo": f"{SITE}/assets/icon-512.png",
@@ -102,7 +107,11 @@ def graph_for(page: dict, pages: dict[str, dict]) -> dict | None:
         return {"@context": "https://schema.org", "@graph": [page_node, crumbs([("Arithim", f"{SITE}/"), (crumb, page["url"])])]}
     if f.startswith("services-"):
         svc = {"@type": "Service", "@id": page["url"] + "#service", "name": page["h1"] or page["name"], "description": page["desc"], "url": page["url"], "provider": pub, "serviceType": page["name"]}
-        return {"@context": "https://schema.org", "@graph": [svc, crumbs([("Arithim", f"{SITE}/"), ("Services", f"{SITE}/services.html"), (page["name"], page["url"])])]}
+        graph = [svc, crumbs([("Arithim", f"{SITE}/"), ("Services", f"{SITE}/services.html"), (page["name"], page["url"])])]
+        qa = faqs(page["text"])
+        if qa:
+            graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]})
+        return {"@context": "https://schema.org", "@graph": graph}
     if f.startswith("case-"):
         node = {"@type": "WebPage", "@id": page["url"] + "#page", "url": page["url"], "name": page["h1"] or page["name"], "description": page["desc"], "isPartOf": {"@id": f"{SITE}/#website"}, "publisher": pub, "inLanguage": "en-GB"}
         return {"@context": "https://schema.org", "@graph": [node, crumbs([("Arithim", f"{SITE}/"), ("Case studies", f"{SITE}/case-studies.html"), (page["name"], page["url"])])]}

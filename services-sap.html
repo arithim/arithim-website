@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
 <!-- discovery:ld:start -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://arithim.com/services-sap.html#service", "name": "How can you get more from SAP ERP without replacing it?", "description": "Reporting on SAP ERP your team can trust. A read-only reporting layer on top of your existing SAP ERP, for less manual month-end reporting, with the core system left as it is.", "url": "https://arithim.com/services-sap.html", "provider": {"@id": "https://arithim.com/#organization"}, "serviceType": "How can you get more from SAP ERP without replacing it?"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Arithim", "item": "https://arithim.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://arithim.com/services.html"}, {"@type": "ListItem", "position": 3, "name": "How can you get more from SAP ERP without replacing it?", "item": "https://arithim.com/services-sap.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://arithim.com/services-sap.html#service", "name": "How can you get more from SAP ERP without replacing it?", "description": "Reporting on SAP ERP your team can trust. A read-only reporting layer on top of your existing SAP ERP, for less manual month-end reporting, with the core system left as it is.", "url": "https://arithim.com/services-sap.html", "provider": {"@id": "https://arithim.com/#organization"}, "serviceType": "How can you get more from SAP ERP without replacing it?"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Arithim", "item": "https://arithim.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://arithim.com/services.html"}, {"@type": "ListItem", "position": 3, "name": "How can you get more from SAP ERP without replacing it?", "item": "https://arithim.com/services-sap.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you replace our SAP system?", "acceptedAnswer": {"@type": "Answer", "text": "No. We add a reporting layer on top of your existing SAP ERP, and the core system stays as it is."}}, {"@type": "Question", "name": "Does it change anything in our SAP?", "acceptedAnswer": {"@type": "Answer", "text": "The reporting is read-only. If you also choose to automate a process step, any change made in SAP is controlled, auditable and reversible."}}, {"@type": "Question", "name": "Is it safe to run next to our live SAP ERP?", "acceptedAnswer": {"@type": "Answer", "text": "The layer reads data and coordinates work, and we talk through your setup with you before anything is built."}}, {"@type": "Question", "name": "What can it report on?", "acceptedAnswer": {"@type": "Answer", "text": "The transactional data in your SAP ERP, turned into reports your team can use for operational decisions. We agree the reports with you at the start."}}, {"@type": "Question", "name": "Can it help with month-end reporting?", "acceptedAnswer": {"@type": "Answer", "text": "Reports that rely on manual effort today are the best place to start, and month-end reporting is a natural candidate."}}, {"@type": "Question", "name": "What will it not do?", "acceptedAnswer": {"@type": "Answer", "text": "It will not replace, reconfigure or migrate your SAP ERP."}}, {"@type": "Question", "name": "Who needs to be involved from our side?", "acceptedAnswer": {"@type": "Answer", "text": "Someone who knows your SAP processes and the people who use the reports."}}, {"@type": "Question", "name": "How much does it cost and how long does it take?", "acceptedAnswer": {"@type": "Answer", "text": "Scope and price are agreed after a conversation about what you want to report on."}}]}]}</script>
 <!-- discovery:ld:end -->
 <!-- partial:head -->
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -157,9 +157,9 @@
       <div class="ah-58aff0"><a class="ah-h-d4e703" href="services.html">Services</a> / <span class="svc-accent-text">SAP ERP reporting and automation</span></div>
       <h1 class="r-f4 ah-4c8470">How can you get more from SAP ERP without replacing it?</h1>
       <div class="svc-eyebrow">SERVICE 03 · SAP ERP</div>
-      <h2 class="r-f3 ah-597b3a">{{ headline }}</h2>
-      <p class="ah-9e4a17">{{ intro }}</p>
-      <div class="ah-e85f22"><a href="contact.html" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Talk to us about SAP →</span></a></div>
+      <h2 class="r-f3 ah-597b3a">Reporting on SAP ERP your team can trust.</h2>
+      <p class="ah-9e4a17">Your SAP ERP already holds the figures your operations team needs. We add a reporting layer on top of it so those figures reach people as reports they can use, without waiting on manual extracts and spreadsheets. Month-end reporting takes less manual effort, repetitive SAP steps done by hand can be automated, and your core system is not replaced or changed.</p>
+      <div class="ah-e85f22"><a href="contact.html?topic=programme-review" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Talk to us about SAP →</span></a></div>
     </div>
   </div>
 
@@ -180,12 +180,22 @@
   <div class="r-gut ah-198d1f">
     <h2 class="r-f4 ah-a38433">How does it work?</h2>
     <div class="ah-fe3fb0">
-      <sc-for list="{{ steps }}" as="s" hint-placeholder-count="5">
-        <div class="ah-e3babc">
-          <span class="svc-num">{{ s.n }}</span>
-          <span class="ah-c7bf1a">{{ s.text }}</span>
-        </div>
-      </sc-for>
+      <div class="ah-e3babc">
+        <span class="svc-num">01</span>
+        <span class="ah-c7bf1a">We talk through which SAP reports and routines take the most manual effort today.</span>
+      </div>
+      <div class="ah-e3babc">
+        <span class="svc-num">02</span>
+        <span class="ah-c7bf1a">We agree the reports and decisions that matter most to your team.</span>
+      </div>
+      <div class="ah-e3babc">
+        <span class="svc-num">03</span>
+        <span class="ah-c7bf1a">We connect a read-only reporting layer to your existing SAP ERP and build those reports.</span>
+      </div>
+      <div class="ah-e3babc">
+        <span class="svc-num">04</span>
+        <span class="ah-c7bf1a">Your team starts using them, and we hand over so you can run them yourselves.</span>
+      </div>
     </div>
   </div>
 
@@ -193,23 +203,59 @@
   <div class="r-gut ah-198d1f">
     <h2 class="r-f4 ah-a38433">What do you get at the end?</h2>
     <div class="r-g2 ah-001013">
-      <sc-for list="{{ ways }}" as="w" hint-placeholder-count="3">
-        <div class="ah-d4a377">
-          <span class="svc-num">{{ w.n }}</span>
-          <span class="ah-666aa2">{{ w.text }}</span>
-        </div>
-      </sc-for>
+      <div class="ah-d4a377">
+        <span class="svc-num">01</span>
+        <span class="ah-666aa2">Reports on your SAP data that your operations team can use</span>
+      </div>
+      <div class="ah-d4a377">
+        <span class="svc-num">02</span>
+        <span class="ah-666aa2">Month-end reporting with less manual effort</span>
+      </div>
+      <div class="ah-d4a377">
+        <span class="svc-num">03</span>
+        <span class="ah-666aa2">Fewer repetitive SAP steps done by hand</span>
+      </div>
+      <div class="ah-d4a377">
+        <span class="svc-num">04</span>
+        <span class="ah-666aa2">Your SAP core left exactly as it is</span>
+      </div>
     </div>
   </div>
 
   <div class="r-gut ah-1910c4">
     <div class="ah-a82e7d">FREQUENTLY ASKED</div>
-    <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="3">
-      <div class="ah-238e38">
-        <h3 class="ah-a40f9e">{{ f.q }}</h3>
-        <p class="ah-6c09ae">{{ f.a }}</p>
-      </div>
-    </sc-for>
+    <div class="ah-238e38">
+      <h3 class="ah-a40f9e">Do you replace our SAP system?</h3>
+      <p class="ah-6c09ae">No. We add a reporting layer on top of your existing SAP ERP, and the core system stays as it is.</p>
+    </div>
+    <div class="ah-238e38">
+      <h3 class="ah-a40f9e">Does it change anything in our SAP?</h3>
+      <p class="ah-6c09ae">The reporting is read-only. If you also choose to automate a process step, any change made in SAP is controlled, auditable and reversible.</p>
+    </div>
+    <div class="ah-238e38">
+      <h3 class="ah-a40f9e">Is it safe to run next to our live SAP ERP?</h3>
+      <p class="ah-6c09ae">The layer reads data and coordinates work, and we talk through your setup with you before anything is built.</p>
+    </div>
+    <div class="ah-238e38">
+      <h3 class="ah-a40f9e">What can it report on?</h3>
+      <p class="ah-6c09ae">The transactional data in your SAP ERP, turned into reports your team can use for operational decisions. We agree the reports with you at the start.</p>
+    </div>
+    <div class="ah-238e38">
+      <h3 class="ah-a40f9e">Can it help with month-end reporting?</h3>
+      <p class="ah-6c09ae">Reports that rely on manual effort today are the best place to start, and month-end reporting is a natural candidate.</p>
+    </div>
+    <div class="ah-238e38">
+      <h3 class="ah-a40f9e">What will it not do?</h3>
+      <p class="ah-6c09ae">It will not replace, reconfigure or migrate your SAP ERP.</p>
+    </div>
+    <div class="ah-238e38">
+      <h3 class="ah-a40f9e">Who needs to be involved from our side?</h3>
+      <p class="ah-6c09ae">Someone who knows your SAP processes and the people who use the reports.</p>
+    </div>
+    <div class="ah-238e38">
+      <h3 class="ah-a40f9e">How much does it cost and how long does it take?</h3>
+      <p class="ah-6c09ae">Scope and price are agreed after a conversation about what you want to report on.</p>
+    </div>
   </div>
 
   <div data-hero class="r-gut ah-287075">
@@ -218,7 +264,7 @@
     <div class="ah-1cba2d">
       <h2 class="r-f3 ah-a87c57">Want more from the SAP system you already run?</h2>
       <p class="ah-c6160e">Tell us which SAP processes and reports take the most manual effort today.</p>
-      <a href="contact.html" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Start a conversation →</span></a>
+      <a href="contact.html?topic=programme-review" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Start a conversation →</span></a>
     </div>
   </div>
 </main>
@@ -229,24 +275,10 @@
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#3B6FD4&quot;,&quot;options&quot;:[&quot;#E8A13C&quot;,&quot;#7E9B87&quot;,&quot;#3B6FD4&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Brand&quot;},&quot;headlinesText&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Reporting on SAP ERP your team can trust.\nSAP reporting without replacing the core.&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Hero A/B (one per line, rotates)&quot;},&quot;intro&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Your SAP ERP already holds the figures your operations team needs. We add a reporting layer on top of it so those figures reach people as reports they can use, without waiting on manual extracts and spreadsheets. Month-end reporting takes less manual effort, repetitive SAP steps done by hand can be automated, and your core system is not replaced or changed.&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Hero A/B (one per line, rotates)&quot;},&quot;stepsText&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;We talk through which SAP reports and routines take the most manual effort today.\nWe agree the reports and decisions that matter most to your team.\nWe connect a read-only reporting layer to your existing SAP ERP and build those reports.\nYour team starts using them, and we hand over so you can run them yourselves.&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;How it works (one step per line)&quot;},&quot;waysText&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Reports on your SAP data that your operations team can use\nMonth-end reporting with less manual effort\nFewer repetitive SAP steps done by hand\nYour SAP core left exactly as it is&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Deliverables (one per line, count auto)&quot;},&quot;faqsText&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Do you replace our SAP system? :: No. We add a reporting layer on top of your existing SAP ERP, and the core system stays as it is.\nDoes it change anything in our SAP? :: The reporting is read-only. If you also choose to automate a process step, any change made in SAP is controlled, auditable and reversible.\nIs it safe to run next to our live SAP ERP? :: The layer reads data and coordinates work, and we talk through your setup with you before anything is built.\nWhat can it report on? :: The transactional data in your SAP ERP, turned into reports your team can use for operational decisions. We agree the reports with you at the start.\nCan it help with month-end reporting? :: Reports that rely on manual effort today are the best place to start, and month-end reporting is a natural candidate.\nWhat will it not do? :: It will not replace, reconfigure or migrate your SAP ERP.\nWho needs to be involved from our side? :: Someone who knows your SAP processes and the people who use the reports.\nHow much does it cost and how long does it take? :: Scope and price are agreed after a conversation about what you want to report on.&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;FAQ (Question :: Answer per line)&quot;}}">
+<script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
   componentDidMount() { import('./arithim-fx.js?v=5').then((m) => { this._stop = m.initFx(document); }).catch((e) => console.error('fx', e)); }
   componentWillUnmount() { if (this._stop) this._stop(); }
-  renderVals() {
-    const accent = this.props.accent || '#E8A13C';
-    const hl = (this.props.headlinesText || 'Applied intelligence for operational systems.').split('\n').map((s) => s.trim()).filter(Boolean);
-    const headline = hl[Math.floor(Math.random() * hl.length)];
-    const ways = (this.props.waysText || '').split('\n').map((s) => s.trim()).filter(Boolean).map((w, i) => ({ n: ('0' + (i + 1)).slice(-2), text: w }));
-    const steps = (this.props.stepsText || '').split('\n').map((s) => s.trim()).filter(Boolean).map((s, i) => ({ n: ('0' + (i + 1)).slice(-2), text: s }));
-    const faqs = (this.props.faqsText || '').split('\n').map((l) => { const i = l.indexOf('::'); return i < 0 ? null : { q: l.slice(0, i).trim(), a: l.slice(i + 2).trim() }; }).filter(Boolean);
-    return {
-      headline,
-      intro: this.props.intro || '',
-      ways, faqs, steps,
-      waysLabel: ways.length + (ways.length === 1 ? ' way' : ' ways'),
-    };
-  }
 }
 </script>
 <a class="callus-link" href="/contact.html"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call us</a>

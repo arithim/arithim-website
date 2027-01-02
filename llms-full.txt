@@ -1656,13 +1656,89 @@ Services / AI Readiness & Strategy
 
 SERVICE 01 · AI READINESS
 
+## Where is AI worth it in your business?
+
+An AI readiness assessment shows you which AI use cases are worth doing in your organisation, which one to start with and what has to be in place first. You finish with a ranked plan, backed by evidence from your own workflows, that your team can act on.
+
 Book a readiness call →
 
 ## How does the assessment work?
 
+01
+
+We talk through how work gets done today and where time is lost.
+
+02
+
+We check your data and tell you plainly what is usable now and what needs work first.
+
+03
+
+We rank the use cases so you know which to do first and which to leave.
+
+04
+
+We hand over the plan: design, governance and roadmap.
+
 ## What do you get at the end?
 
+01
+
+A clear picture of how work gets done today
+
+02
+
+A plain view of how ready your data is
+
+03
+
+A ranked list of AI use cases, best first
+
+04
+
+A design for the systems that would run the top ones
+
+05
+
+A risk and governance plan, so you can run them safely
+
+06
+
+A roadmap your team can build from
+
 FREQUENTLY ASKED
+
+### What is an AI readiness assessment?
+
+A short piece of work that tells you where AI will pay off in your organisation and what you need in place to use it. It ends in a ranked plan rather than a list of ideas.
+
+### How long does an AI readiness assessment take?
+
+Most take a few weeks.
+
+### Do we need clean data before we start?
+
+No. Checking your data is part of the assessment, and we tell you honestly what is usable now and what needs work.
+
+### What do we get at the end?
+
+A prioritised plan: the use cases worth doing, the design of the systems to support them, the governance to run them safely and a roadmap to build against.
+
+### What if AI is not the right answer for us?
+
+We will say so. The assessment is there to tell you honestly what is worth building, and that can include not building.
+
+### Who needs to be involved from our side?
+
+The people who know how the work really gets done. We keep it to conversations and the information you already have.
+
+### What does it cost?
+
+It is scoped first, after a conversation about what you need. We do not publish prices.
+
+### Do we have to build with you afterwards?
+
+No. The plan is yours and is written so your team or another supplier can build from it. Most of our engagements do begin with a readiness assessment.
 
 ## Want to know where AI will pay off for you?
 
@@ -1671,66 +1747,6 @@ Book a readiness call and tell us which workflows you want us to look at.
 Start a conversation →
 
 Call us
-
-## Page content
-
-Where is AI worth it in your business?
-
-A ranked AI plan your team can build from.
-
-An AI readiness assessment shows you which AI use cases are worth doing in your organisation, which one to start with and what has to be in place first. You finish with a ranked plan, backed by evidence from your own workflows, that your team can act on.
-
-We talk through how work gets done today and where time is lost.
-
-We check your data and tell you plainly what is usable now and what needs work first.
-
-We rank the use cases so you know which to do first and which to leave.
-
-We hand over the plan: design, governance and roadmap.
-
-A clear picture of how work gets done today
-
-A plain view of how ready your data is
-
-A ranked list of AI use cases, best first
-
-A design for the systems that would run the top ones
-
-A risk and governance plan, so you can run them safely
-
-A roadmap your team can build from
-
-Q: What is an AI readiness assessment?
-
-A: A short piece of work that tells you where AI will pay off in your organisation and what you need in place to use it. It ends in a ranked plan rather than a list of ideas.
-
-Q: How long does an AI readiness assessment take?
-
-A: Most take a few weeks.
-
-Q: Do we need clean data before we start?
-
-A: No. Checking your data is part of the assessment, and we tell you honestly what is usable now and what needs work.
-
-Q: What do we get at the end?
-
-A: A prioritised plan: the use cases worth doing, the design of the systems to support them, the governance to run them safely and a roadmap to build against.
-
-Q: What if AI is not the right answer for us?
-
-A: We will say so. The assessment is there to tell you honestly what is worth building, and that can include not building.
-
-Q: Who needs to be involved from our side?
-
-A: The people who know how the work really gets done. We keep it to conversations and the information you already have.
-
-Q: What does it cost?
-
-A: It is scoped first, after a conversation about what you need. We do not publish prices.
-
-Q: Do we have to build with you afterwards?
-
-A: No. The plan is yours and is written so your team or another supplier can build from it. Most of our engagements do begin with a readiness assessment.
 
 ---
 
@@ -1744,13 +1760,89 @@ Services / AI Systems & Automation
 
 SERVICE 02 · AI SYSTEMS AND AUTOMATION
 
+## Less manual work, inside the systems you already use.
+
+We take the manual, repetitive work out of your operations: reading documents and pulling out what you need, answering questions from your own information, and keeping reports current. It runs inside the systems you already have, and your team can audit and maintain it. Most builds go live on a 90-day model.
+
 Scope a build →
 
 ## How does a build work?
 
+01
+
+We agree the use case worth doing first and what good looks like.
+
+02
+
+We build it and connect it to the systems you already use.
+
+03
+
+Your team tries it on real work and we adjust.
+
+04
+
+It goes live, with a playbook for your team to keep it running.
+
 ## What do you get at the end?
 
+01
+
+Hours back from repetitive document and data work
+
+02
+
+Document automation that reads files and extracts what you need
+
+03
+
+Assistants that answer questions from your own information
+
+04
+
+Dashboards that stay current without manual effort
+
+05
+
+Connections to the systems you already use
+
+06
+
+A playbook so your team can keep it healthy after launch
+
 FREQUENTLY ASKED
+
+### How long does it take to build an AI automation?
+
+Most builds go into operation on a 90-day model, starting with the use case that offers the most value.
+
+### Will it work with our existing systems?
+
+Yes. We build into your current systems and connect to them, so you do not have to move everything.
+
+### What kinds of work can you automate?
+
+Reading documents and extracting information, answering questions from your own information, dashboards and the data behind them. We will tell you honestly if something is not worth automating.
+
+### Will it replace our people or our systems?
+
+No. It takes repetitive work off your team and sits alongside the systems you already run. People stay in charge of the decisions.
+
+### What happens after launch?
+
+You get a monitoring playbook that keeps the system healthy and helps it keep improving, so your team can run it.
+
+### Can we check what it has done?
+
+Yes. We design each build so your team can audit and maintain it.
+
+### What does it cost?
+
+It is scoped first, after a conversation about the work and the systems involved. We do not publish prices.
+
+### Who is involved from our side?
+
+Someone who owns the process today, and whoever looks after the systems it will connect to.
 
 ## Which part of your work should be automated first?
 
@@ -1759,66 +1851,6 @@ Tell us about the process you want to automate and the systems it runs on.
 Start a conversation →
 
 Call us
-
-## Page content
-
-Less manual work, inside the systems you already use.
-
-Workflow automation your team will actually use.
-
-We take the manual, repetitive work out of your operations: reading documents and pulling out what you need, answering questions from your own information, and keeping reports current. It runs inside the systems you already have, and your team can audit and maintain it. Most builds go live on a 90-day model.
-
-We agree the use case worth doing first and what good looks like.
-
-We build it and connect it to the systems you already use.
-
-Your team tries it on real work and we adjust.
-
-It goes live, with a playbook for your team to keep it running.
-
-Hours back from repetitive document and data work
-
-Document automation that reads files and extracts what you need
-
-Assistants that answer questions from your own information
-
-Dashboards that stay current without manual effort
-
-Connections to the systems you already use
-
-A playbook so your team can keep it healthy after launch
-
-Q: How long does it take to build an AI automation?
-
-A: Most builds go into operation on a 90-day model, starting with the use case that offers the most value.
-
-Q: Will it work with our existing systems?
-
-A: Yes. We build into your current systems and connect to them, so you do not have to move everything.
-
-Q: What kinds of work can you automate?
-
-A: Reading documents and extracting information, answering questions from your own information, dashboards and the data behind them. We will tell you honestly if something is not worth automating.
-
-Q: Will it replace our people or our systems?
-
-A: No. It takes repetitive work off your team and sits alongside the systems you already run. People stay in charge of the decisions.
-
-Q: What happens after launch?
-
-A: You get a monitoring playbook that keeps the system healthy and helps it keep improving, so your team can run it.
-
-Q: Can we check what it has done?
-
-A: Yes. We design each build so your team can audit and maintain it.
-
-Q: What does it cost?
-
-A: It is scoped first, after a conversation about the work and the systems involved. We do not publish prices.
-
-Q: Who is involved from our side?
-
-A: Someone who owns the process today, and whoever looks after the systems it will connect to.
 
 ---
 
@@ -1832,13 +1864,85 @@ Services / Regulatory & Technical Systems
 
 SERVICE 06 · REGULATORY SYSTEMS
 
+## Compliance workflows with the evidence already in place.
+
+We build compliance workflows for regulated, compliance-heavy operations, so approvals are clearer, evidence is ready when it is asked for and the work moves between teams without chasing. People still make the decisions that need judgment. We build around your legacy systems, your controls and the workflows your regulators expect.
+
 Discuss requirements →
 
 ## How does it work?
 
+01
+
+We start from your real constraints: legacy systems, existing controls and what your regulators expect.
+
+02
+
+We turn the process into clear steps, such as submit, review and approve.
+
+03
+
+We put human review where a person has to sign off.
+
+04
+
+Evidence and an audit trail are built in from the start.
+
 ## What do you get at the end?
 
+01
+
+Compliance workflows that match how your teams work
+
+02
+
+Work that moves between teams without chasing
+
+03
+
+Evidence gathered as the work happens
+
+04
+
+An audit trail you can show when asked
+
+05
+
+Human review at the points that need judgment
+
 FREQUENTLY ASKED
+
+### Is it ready for audit?
+
+Yes. Evidence capture and an audit trail are part of the design from the start.
+
+### Can it handle our regulatory constraints?
+
+Yes. We build around your real constraints, including legacy systems, existing controls and the workflows your regulators expect.
+
+### How do people stay in control of decisions?
+
+People make every decision that needs judgment. Decision points require a person to sign off, and the system handles the coordination and the evidence.
+
+### Will it replace our compliance team or our systems?
+
+No. It gives your team a clearer way to run the work and sits around the systems you already have.
+
+### Does it give legal or regulatory advice?
+
+No. It organises the work and the evidence. What your regulators require is for you and your advisers to decide.
+
+### How long does it take?
+
+It depends on the process and the systems involved, so we agree the timing once we have scoped it.
+
+### What does it cost?
+
+It is scoped first, after a conversation about your process. We do not publish prices.
+
+### Who is involved from our side?
+
+The people who own the process and the controls today, and whoever signs off in your organisation.
 
 ## Need a compliance process with a clearer audit trail?
 
@@ -1847,64 +1951,6 @@ Tell us about the process and the rules it has to meet.
 Start a conversation →
 
 Call us
-
-## Page content
-
-Compliance workflows with the evidence already in place.
-
-An audit trail that builds itself as the work gets done.
-
-We build compliance workflows for regulated, compliance-heavy operations, so approvals are clearer, evidence is ready when it is asked for and the work moves between teams without chasing. People still make the decisions that need judgment. We build around your legacy systems, your controls and the workflows your regulators expect.
-
-We start from your real constraints: legacy systems, existing controls and what your regulators expect.
-
-We turn the process into clear steps, such as submit, review and approve.
-
-We put human review where a person has to sign off.
-
-Evidence and an audit trail are built in from the start.
-
-Compliance workflows that match how your teams work
-
-Work that moves between teams without chasing
-
-Evidence gathered as the work happens
-
-An audit trail you can show when asked
-
-Human review at the points that need judgment
-
-Q: Is it ready for audit?
-
-A: Yes. Evidence capture and an audit trail are part of the design from the start.
-
-Q: Can it handle our regulatory constraints?
-
-A: Yes. We build around your real constraints, including legacy systems, existing controls and the workflows your regulators expect.
-
-Q: How do people stay in control of decisions?
-
-A: People make every decision that needs judgment. Decision points require a person to sign off, and the system handles the coordination and the evidence.
-
-Q: Will it replace our compliance team or our systems?
-
-A: No. It gives your team a clearer way to run the work and sits around the systems you already have.
-
-Q: Does it give legal or regulatory advice?
-
-A: No. It organises the work and the evidence. What your regulators require is for you and your advisers to decide.
-
-Q: How long does it take?
-
-A: It depends on the process and the systems involved, so we agree the timing once we have scoped it.
-
-Q: What does it cost?
-
-A: It is scoped first, after a conversation about your process. We do not publish prices.
-
-Q: Who is involved from our side?
-
-A: The people who own the process and the controls today, and whoever signs off in your organisation.
 
 ---
 
@@ -1918,13 +1964,81 @@ Services / SAP ERP reporting and automation
 
 SERVICE 03 · SAP ERP
 
+## Reporting on SAP ERP your team can trust.
+
+Your SAP ERP already holds the figures your operations team needs. We add a reporting layer on top of it so those figures reach people as reports they can use, without waiting on manual extracts and spreadsheets. Month-end reporting takes less manual effort, repetitive SAP steps done by hand can be automated, and your core system is not replaced or changed.
+
 Talk to us about SAP →
 
 ## How does it work?
 
+01
+
+We talk through which SAP reports and routines take the most manual effort today.
+
+02
+
+We agree the reports and decisions that matter most to your team.
+
+03
+
+We connect a read-only reporting layer to your existing SAP ERP and build those reports.
+
+04
+
+Your team starts using them, and we hand over so you can run them yourselves.
+
 ## What do you get at the end?
 
+01
+
+Reports on your SAP data that your operations team can use
+
+02
+
+Month-end reporting with less manual effort
+
+03
+
+Fewer repetitive SAP steps done by hand
+
+04
+
+Your SAP core left exactly as it is
+
 FREQUENTLY ASKED
+
+### Do you replace our SAP system?
+
+No. We add a reporting layer on top of your existing SAP ERP, and the core system stays as it is.
+
+### Does it change anything in our SAP?
+
+The reporting is read-only. If you also choose to automate a process step, any change made in SAP is controlled, auditable and reversible.
+
+### Is it safe to run next to our live SAP ERP?
+
+The layer reads data and coordinates work, and we talk through your setup with you before anything is built.
+
+### What can it report on?
+
+The transactional data in your SAP ERP, turned into reports your team can use for operational decisions. We agree the reports with you at the start.
+
+### Can it help with month-end reporting?
+
+Reports that rely on manual effort today are the best place to start, and month-end reporting is a natural candidate.
+
+### What will it not do?
+
+It will not replace, reconfigure or migrate your SAP ERP.
+
+### Who needs to be involved from our side?
+
+Someone who knows your SAP processes and the people who use the reports.
+
+### How much does it cost and how long does it take?
+
+Scope and price are agreed after a conversation about what you want to report on.
 
 ## Want more from the SAP system you already run?
 
@@ -1933,62 +2047,6 @@ Tell us which SAP processes and reports take the most manual effort today.
 Start a conversation →
 
 Call us
-
-## Page content
-
-Reporting on SAP ERP your team can trust.
-
-SAP reporting without replacing the core.
-
-Your SAP ERP already holds the figures your operations team needs. We add a reporting layer on top of it so those figures reach people as reports they can use, without waiting on manual extracts and spreadsheets. Month-end reporting takes less manual effort, repetitive SAP steps done by hand can be automated, and your core system is not replaced or changed.
-
-We talk through which SAP reports and routines take the most manual effort today.
-
-We agree the reports and decisions that matter most to your team.
-
-We connect a read-only reporting layer to your existing SAP ERP and build those reports.
-
-Your team starts using them, and we hand over so you can run them yourselves.
-
-Reports on your SAP data that your operations team can use
-
-Month-end reporting with less manual effort
-
-Fewer repetitive SAP steps done by hand
-
-Your SAP core left exactly as it is
-
-Q: Do you replace our SAP system?
-
-A: No. We add a reporting layer on top of your existing SAP ERP, and the core system stays as it is.
-
-Q: Does it change anything in our SAP?
-
-A: The reporting is read-only. If you also choose to automate a process step, any change made in SAP is controlled, auditable and reversible.
-
-Q: Is it safe to run next to our live SAP ERP?
-
-A: The layer reads data and coordinates work, and we talk through your setup with you before anything is built.
-
-Q: What can it report on?
-
-A: The transactional data in your SAP ERP, turned into reports your team can use for operational decisions. We agree the reports with you at the start.
-
-Q: Can it help with month-end reporting?
-
-A: Reports that rely on manual effort today are the best place to start, and month-end reporting is a natural candidate.
-
-Q: What will it not do?
-
-A: It will not replace, reconfigure or migrate your SAP ERP.
-
-Q: Who needs to be involved from our side?
-
-A: Someone who knows your SAP processes and the people who use the reports.
-
-Q: How much does it cost and how long does it take?
-
-A: Scope and price are agreed after a conversation about what you want to report on.
 
 ---
 
@@ -2002,13 +2060,73 @@ Services / Training & Enablement
 
 SERVICE 05 · TRAINING
 
+## A team that runs its AI systems without calling us.
+
+AI training for the teams and leaders who will own and run AI systems day to day. Sessions use your own workflows and the systems you actually use, so your people finish able to operate, govern and improve those systems without relying on us.
+
 Plan a workshop →
 
 ## How does the training work?
 
+01
+
+We agree who will run which systems and what each person needs to be able to do.
+
+02
+
+Practical workshops based on your own workflows.
+
+03
+
+Hands-on practice with the systems you use, including any we build for you.
+
+04
+
+A plan for who owns each AI system and how it is run day to day, with guidance on governance.
+
 ## What does your team get?
 
+01
+
+A team that can operate, govern and improve your AI systems
+
+02
+
+Clear ownership of each AI system
+
+03
+
+Governance guidance so your team stays in control of how AI is used
+
 FREQUENTLY ASKED
+
+### Who is the training for?
+
+Operational teams and leaders who will own and run AI systems day to day.
+
+### Is this generic AI training?
+
+No. It is based on your workflows and the systems you actually use.
+
+### What will our team be able to do afterwards?
+
+Operate, govern and improve your AI systems on its own.
+
+### What does the governance guidance cover?
+
+How your team stays in control of how AI is used, including who owns each system.
+
+### Will we depend on you afterwards?
+
+We build to hand over. You are left with an operating model and a trained team.
+
+### Who from our side needs to be involved?
+
+The people who will run the systems, and someone who can tell us which workflows matter most.
+
+### How much does it cost and how long does it take?
+
+Scope and price are agreed after a conversation about who needs training and on which systems.
 
 ## Want your team to run its AI systems without outside help?
 
@@ -2017,56 +2135,6 @@ Tell us which systems your team will own and who will be using them.
 Start a conversation →
 
 Call us
-
-## Page content
-
-A team that runs its AI systems without calling us.
-
-AI training for teams, built on your own work.
-
-AI training for the teams and leaders who will own and run AI systems day to day. Sessions use your own workflows and the systems you actually use, so your people finish able to operate, govern and improve those systems without relying on us.
-
-We agree who will run which systems and what each person needs to be able to do.
-
-Practical workshops based on your own workflows.
-
-Hands-on practice with the systems you use, including any we build for you.
-
-A plan for who owns each AI system and how it is run day to day, with guidance on governance.
-
-A team that can operate, govern and improve your AI systems
-
-Clear ownership of each AI system
-
-Governance guidance so your team stays in control of how AI is used
-
-Q: Who is the training for?
-
-A: Operational teams and leaders who will own and run AI systems day to day.
-
-Q: Is this generic AI training?
-
-A: No. It is based on your workflows and the systems you actually use.
-
-Q: What will our team be able to do afterwards?
-
-A: Operate, govern and improve your AI systems on its own.
-
-Q: What does the governance guidance cover?
-
-A: How your team stays in control of how AI is used, including who owns each system.
-
-Q: Will we depend on you afterwards?
-
-A: We build to hand over. You are left with an operating model and a trained team.
-
-Q: Who from our side needs to be involved?
-
-A: The people who will run the systems, and someone who can tell us which workflows matter most.
-
-Q: How much does it cost and how long does it take?
-
-A: Scope and price are agreed after a conversation about who needs training and on which systems.
 
 ---
 
@@ -2080,13 +2148,85 @@ Services / AI-Optimised Websites
 
 SERVICE 04 · AI-OPTIMISED WEBSITES
 
+## Be found and quoted by AI search.
+
+When someone asks ChatGPT, Perplexity or Gemini who does what you do, your site needs to be easy for them to understand. We improve how your site is structured and described so people, search engines and AI answer tools can all read it. That is AI search readiness: answer engine optimisation built on clear structure, consistent descriptions and structured data, alongside technical SEO, accessibility and performance.
+
 Audit my site →
 
 ## What do we change on your site?
 
+01
+
+We review how your site reads today to people, search engines and AI tools.
+
+02
+
+We tidy the page and heading structure and describe your organisation and services clearly and the same way everywhere.
+
+03
+
+We add structured data (schema) that search engines and AI tools can read.
+
+04
+
+We cover technical SEO, accessibility and performance.
+
 ## What do you get at the end?
 
+01
+
+A site that AI answer tools are more likely to understand and reference
+
+02
+
+Clear, consistent descriptions of your organisation and services
+
+03
+
+Structured data in place
+
+04
+
+Technical SEO, accessibility and performance improvements
+
+05
+
+Usually improvements to the site you have, without a rebuild
+
 FREQUENTLY ASKED
+
+### Is this just SEO?
+
+Partly. It uses the same foundations as SEO, and the aim is to make your organisation easy to understand for people and for machines.
+
+### Will ChatGPT and other AI tools cite us?
+
+It becomes more likely. We cannot promise citations, but clear structure, consistent descriptions and schema help AI answer tools understand and reference you.
+
+### What is answer engine optimisation?
+
+Making your site easy for AI answer tools to understand, so they can reference it when someone asks a question you can answer.
+
+### What is structured data?
+
+Machine-readable labels, known as schema, that tell search engines and AI tools what your organisation, services and FAQs are.
+
+### Do you rebuild the whole site?
+
+Not necessarily. We often improve the structure and metadata of your existing site.
+
+### Does it cover accessibility and speed?
+
+Yes. Accessibility and performance are part of the work alongside technical SEO.
+
+### Who needs to be involved from our side?
+
+Someone who can approve how the organisation is described and give us access to the site.
+
+### How much does it cost and how long does it take?
+
+Scope and price are agreed after a conversation about your site.
 
 ## Can AI tools read your website today?
 
@@ -2095,64 +2235,6 @@ Get in touch and tell us about your current site.
 Start a conversation →
 
 Call us
-
-## Page content
-
-Be found and quoted by AI search.
-
-A website ChatGPT, Perplexity and Gemini can read.
-
-When someone asks ChatGPT, Perplexity or Gemini who does what you do, your site needs to be easy for them to understand. We improve how your site is structured and described so people, search engines and AI answer tools can all read it. That is AI search readiness: answer engine optimisation built on clear structure, consistent descriptions and structured data, alongside technical SEO, accessibility and performance.
-
-We review how your site reads today to people, search engines and AI tools.
-
-We tidy the page and heading structure and describe your organisation and services clearly and the same way everywhere.
-
-We add structured data (schema) that search engines and AI tools can read.
-
-We cover technical SEO, accessibility and performance.
-
-A site that AI answer tools are more likely to understand and reference
-
-Clear, consistent descriptions of your organisation and services
-
-Structured data in place
-
-Technical SEO, accessibility and performance improvements
-
-Usually improvements to the site you have, without a rebuild
-
-Q: Is this just SEO?
-
-A: Partly. It uses the same foundations as SEO, and the aim is to make your organisation easy to understand for people and for machines.
-
-Q: Will ChatGPT and other AI tools cite us?
-
-A: It becomes more likely. We cannot promise citations, but clear structure, consistent descriptions and schema help AI answer tools understand and reference you.
-
-Q: What is answer engine optimisation?
-
-A: Making your site easy for AI answer tools to understand, so they can reference it when someone asks a question you can answer.
-
-Q: What is structured data?
-
-A: Machine-readable labels, known as schema, that tell search engines and AI tools what your organisation, services and FAQs are.
-
-Q: Do you rebuild the whole site?
-
-A: Not necessarily. We often improve the structure and metadata of your existing site.
-
-Q: Does it cover accessibility and speed?
-
-A: Yes. Accessibility and performance are part of the work alongside technical SEO.
-
-Q: Who needs to be involved from our side?
-
-A: Someone who can approve how the organisation is described and give us access to the site.
-
-Q: How much does it cost and how long does it take?
-
-A: Scope and price are agreed after a conversation about your site.
 
 ---
 
@@ -2261,6 +2343,38 @@ Unrejectable
 Find the fixable reasons your CV could be turned down, before anyone sees it.
 
 CLIENT WORK
+
+All work
+
+Operational
+
+Workflow
+
+Technical
+
+3 projects
+
+OPERATIONALJAN 2026
+
+### Operational Intelligence Platform
+
+A connected reporting and decision-support layer for fragmented operational data.
+
+Read case study →
+
+WORKFLOWJAN 2026
+
+### Compliance & Vendor Approval System
+
+Structured workflows for approval, evidence collection, and stakeholder coordination.
+
+Read case study →
+
+TECHNICALJAN 2026
+
+### Telecommunications Billing Infrastructure
+
+Process modernisation and systems integration for reliable billing coordination.
 
 Read case study →
 
