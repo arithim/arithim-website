@@ -22,6 +22,14 @@ class RawHtml(unittest.TestCase):
         self.assertEqual(sorted(bad), [], "write the words into the HTML: {{ }} is unreadable without JavaScript")
 
 
+class Stylesheet(unittest.TestCase):
+    def test_braces_balance(self):
+        """A lost brace in a merge once hid every form style on wide screens, and no other check noticed."""
+        css = re.sub(r"/\*.*?\*/", "", (ROOT / "site.css").read_text(encoding="utf-8"), flags=re.S)
+        css = re.sub(r"\"[^\"\n]*\"|'[^'\n]*'", "", css)
+        self.assertEqual(css.count("{"), css.count("}"))
+
+
 def groups(text):
     """robots.txt as {user agent in lower case: [(allow, path)]}, read as RFC 9309 describes."""
     out, agents, in_rules = {}, [], False

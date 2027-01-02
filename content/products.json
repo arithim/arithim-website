@@ -668,11 +668,7 @@
    "amount": "7500"
   },
   "card_price": "From £7,500",
-  "nature": {
-   "scene": "orchard",
-   "title": "An orchard checked row by row",
-   "desc": "Rows of small dotted trees stand for a seller's sites. A breeze moves along the rows and each tree settles: steady for confirmed, an amber dot for contradicted, faint for not verifiable, leaning for seller supplied. A sample, not real sites."
-  },
+  "evidence": true,
   "order": {
    "product": "Portfolio screen",
    "free_note": "We check three sites free, by hand, once per company. What comes back is the record dates, and each grid and planning claim marked confirmed, contradicted or not verifiable. Many lines can come back not verifiable, especially where the names in the list do not match the public registers. We take a limited number of open requests at a time and will tell you if the queue is full.",
@@ -5261,6 +5257,7 @@
   "name": "Portfolio screen sample",
   "label": "sample",
   "faq_h": "Questions about the sample",
+  "evidence": true,
   "figures": "content/sample-portfolio-screen.json",
   "area": "Great Britain",
   "status": "Sample",

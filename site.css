@@ -2754,6 +2754,7 @@ a.ah-founder-card:focus-visible { outline: 2px solid var(--ah-amber); outline-of
   /* On a phone the floating buttons would sit on the text. "Call us" has a fixed place at the end of the page; the theme bar is for previews only. */
   body:has(.hm) > .callus-link, body:has(.hm) .ah-theme-picker { display: none; }
   .hm .hm-call { display: inline-flex; justify-content: center; min-height: 52px; padding: 0 var(--ah-s-24); background: transparent; border: 1px solid var(--ah-cream-25); color: var(--ah-cream); font-size: var(--ah-fs-16); box-shadow: none; }
+}
 /* ---------- Enquiry forms (enquiry.js) ---------- */
 .enq [hidden], form.enq[hidden], .tsg-form[hidden] { display: none !important; }
 .enq label.ah-3a5403, .enq legend.ah-3a5403 { text-transform: uppercase; }
@@ -2770,12 +2771,8 @@ a.ah-founder-card:focus-visible { outline: 2px solid var(--ah-amber); outline-of
 .enq-other { font-size: var(--ah-fs-15-5); line-height: 1.6; color: var(--ah-text-2); }
 .enq-other p { margin: 0 0 var(--ah-s-14); overflow-wrap: anywhere; }
 #check, #enquire { scroll-margin-top: var(--ah-s-80); }
-/* Nothing floats over a field on a phone.
-   Shortcut: Call us is hidden on pages with a form at phone width. Worth replacing with a button that moves out of the way
-   if visitors on phones ask to call from these pages. */
 @media (max-width: 600px) {
   .ah-enquiry.ah-enquiry.ah-enquiry { padding: var(--ah-s-16); } /* leaves room for the 300px human check at 375px */
-  body:has([data-enquiry]) .callus-link:not(.callus-cta), body:has([data-enquiry]) .ah-theme-picker { display: none; }
 }
 /* ---------- readable: service pages, case studies and the dated live sentence ---------- */
 button.cs-chip.cs-chip { line-height: inherit; }
@@ -2800,3 +2797,37 @@ button.cs-chip.cs-chip { line-height: inherit; }
 /* Shortcut: on a phone "Call us" is reached from the contact page ("Let's talk" in the header) and not from a floating button, which sat on
    top of the cards. Worth replacing with a fixed "Call us" line in the footer if phone visitors ask to call from other pages. */
 @media (max-width: 600px) { .callus-link:not(.callus-cta), .ah-theme-picker { display: none; } }
+
+/* ================ Task: evidence. Report crops, product screenshots and folded text ================ */
+.ev-main { min-height:52px; }
+.ev-fig { margin:var(--ah-s-36) auto 0; max-width:900px; }
+.ev-fig h3 { margin-bottom:var(--ah-s-12); font-size:var(--ah-fs-21); color:var(--ah-cream); }
+.ev-fig img { display:block; width:100%; height:auto; border:1px solid var(--ah-cream-12); border-radius:var(--ah-r-12); background:#fff; }
+.ev-fig figcaption { margin-top:var(--ah-s-10); font-family:var(--ah-font-mono); font-size:var(--ah-fs-12); color:var(--ah-text-3); }
+.tsg-panel.ev-wide { grid-template-columns:minmax(0, 1fr); gap:0; }
+.ev-hero { max-width:760px; }
+.tsg-lead + .ev-confirm, .ev-confirm { margin-top:var(--ah-s-16); padding-left:var(--ah-s-14); border-left:2px solid var(--ah-amber); color:var(--ah-cream); font-size:var(--ah-fs-16); line-height:1.6; }
+.ev-fold { border-bottom:1px solid var(--ah-cream-10); }
+.ev-fold > summary { display:flex; justify-content:space-between; align-items:center; gap:var(--ah-s-16); padding:var(--ah-s-20) 0; cursor:pointer; list-style:none; }
+.ev-fold > summary::-webkit-details-marker { display:none; }
+.ev-fold > summary::after { content:'+'; flex:none; font:400 24px var(--ah-font-mono); color:var(--ah-amber); }
+.ev-fold[open] > summary::after { content:'−'; }
+.ev-fold > summary h2, .ev-fold > summary h3 { margin:0; }
+.ev-fold > summary h3 { font-family:var(--ah-font-display); font-weight:600; font-size:var(--ah-fs-19, 19px); color:var(--ah-cream); }
+.ev-body { max-width:760px; padding-bottom:var(--ah-s-24); line-height:1.65; color:var(--ah-text-2); }
+.ev-body ul { padding-left:var(--ah-s-20); }
+.ev-body p { margin-top:var(--ah-s-10); }
+.tsg-panel .ev-fold > summary { padding:var(--ah-s-14) 0; color:var(--ah-amber); font-size:var(--ah-fs-16); }
+.sp-rail picture { display:contents; }
+.ev-sec .ev-fold > summary h2 { font-size:var(--ah-fs-26); }
+.ev-fold[open] { padding-bottom:var(--ah-s-24); }
+@media (max-width: 700px) {
+  .ev-fig { max-width:420px; margin-top:var(--ah-s-24); }
+  .ev-fig picture { display:block; margin:0 calc(-1 * var(--ah-s-8)); }
+  .ev-sec .ev-fold > summary h2 { font-size:var(--ah-fs-21); }
+  .ev-sec.ev-sec { padding-top:var(--ah-s-16); }
+  .ev-tsg .pp-prod, .ev-tsg .pp-group, .ev-tsg .tsg-sec:not(.ev-sec) { padding-top:var(--ah-s-36); }
+}
+
+.ev-v2 { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+@media (max-width: 900px) { .ev-v2 { grid-template-columns:minmax(0, 1fr); } }

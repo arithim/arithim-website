@@ -417,7 +417,7 @@ def build_jsonld(a: dict) -> dict:
         "dateModified": a["modified"].isoformat(),
         "inLanguage": "en",
         "mainEntityOfPage": a["url"],
-        "image": f"{SITE}/assets/og-image.png",
+        "image": f"{SITE}/assets/og/site-1.png",
         "articleSection": a["breadcrumb"],
     }
     if a.get("keywords"):
