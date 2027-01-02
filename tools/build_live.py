@@ -343,6 +343,8 @@ def region(t: dict, src: dict, r: dict) -> tuple:
     ov = f"live-{t['slug']}.html"
     crumbs = [("Live", "live.html"), (t["nav"], ov), (label, file)]
     inner = plain(src["sections"][r["id"]])
+    if r.get("read"):  # one link to an article, for a page whose reader may be buying what it shows
+        inner += '<p class="live-note">{} <a href="/{}">{}</a></p>\n'.format(*map(html.escape, r["read"]))
     items = [(ov, "Overview", "")] + [(region_file(t, o), src["labels"][o["id"]], sources(src["sections"][o["id"]])) for o in t["regions"]]
     nav = "".join(
         f'<a href="{url_of(f)}"{" aria-current=\"page\"" if f == file else ""}' + (f' data-live-needs="{n}"' if n else "") + f'>{html.escape(name)}</a>'

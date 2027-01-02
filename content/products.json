@@ -586,7 +586,8 @@
    "It checks claims against published records. It does not replace legal, technical or commercial diligence.",
    "Where something cannot be checked, it is marked not verifiable. We do not guess.",
    "It covers Great Britain.",
-   "Pricing is £7,500 for up to 50 sites and £120 for each extra site, excluding VAT."
+   "Pricing is £7,500 for up to 50 sites and £120 for each extra site, excluding VAT.",
+   "Our guides explain [how to check a grid connection claim](insight-check-seller-grid-connection-claim-solar-battery.html), [what Gate 2 means for a buyer](insight-what-gate-2-means-buying-solar-battery-project.html) and [what a seller's site list should include](insight-seller-site-list-energy-due-diligence.html)."
   ],
   "faq": [
    [
@@ -1797,7 +1798,8 @@
    "Where two projects share a name or a substation and the record cannot separate them, the answer would be \"not verifiable\".",
    "It covers Great Britain and does not cover Northern Ireland.",
    "It is not an engineering study, a valuation or investment advice.",
-   "Lists of more than five sites go to the [portfolio screen](product-portfolio-screen.html)."
+   "Lists of more than five sites go to the [portfolio screen](product-portfolio-screen.html).",
+   "You can do the check yourself today. [Our guide](insight-check-seller-grid-connection-claim-solar-battery.html) gives the steps."
   ],
   "status": "Not built yet",
   "status_note": "Not built yet. Arithim builds this for the first customers who ask for it, and nobody can buy it today.",
