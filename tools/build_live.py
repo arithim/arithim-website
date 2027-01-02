@@ -16,13 +16,15 @@ where <tech> is solar, wind, batteries or renewables. The script:
   - writes the dashboards' own style rules to the live section of site.css (never a new stylesheet) and
     their scripts to assets/live/<bundle>.js; assets/live/live-dash.js stands in for the artifact's data
     layer and reads /live/data/<id>.json (served from R2 by functions/live/data/[name].js);
+  - writes one dated sentence, a method and Dataset data into the three Great Britain pages (the server refreshes the
+    sentence: functions/_lib/live-figure.js);
   - gives every page its own question-style title, description, canonical URL, JSON-LD, short Q&A and a
     credits block filled from /live/data/credits.json (the words are in tools/live_content.py).
 Then run tools/build_insights.py to stamp the partials and refresh the sitemap.
 
   python3 tools/build_live.py [--src ~/code/global-solar-live/solar-dashboard/page]
 """
-import hashlib, html, json, re, sys
+import hashlib, html, json, re, subprocess, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -311,6 +313,38 @@ def switcher(current: str) -> str:
     return f'<nav class="live-switch" aria-label="Live pages">{links}</nav>\n'
 
 
+# ---------------------------------------------------------------- the dated sentence on the three Great Britain pages
+def figure_sentence(file: str, f: dict) -> str:
+    """The sentence baked into the page, written by the same code as the server's (functions/_lib/live-figure.js).
+    Without a data file, the sentence already in the page is kept: it carries its own date."""
+    data = SRC.parent / "data" / "public" / f"{f['dataset']}.json"
+    if data.exists():
+        p = subprocess.run(["node", str(ROOT / "tools" / "live" / "bake_figure.mjs"), f["key"], str(data)], capture_output=True, text=True)
+        if p.returncode == 0:
+            return p.stdout
+    old = ROOT / file
+    m = re.search(r'data-live-figure="%s">([^<]+)</p>' % f["key"], old.read_text(encoding="utf-8")) if old.exists() else None
+    if not m:
+        raise SystemExit(f"{file}: no data in {data} and no earlier sentence to keep")
+    return html.unescape(m.group(1))
+
+
+def figure_notes(f: dict) -> str:
+    return f"""<section class="live-section live-method" id="method">
+<h2>How is this worked out?</h2>
+<p>{html.escape(f["method"])}</p>
+<p>{html.escape(f["credit"])}</p>
+<p>Buying energy sites? The <a href="/product-portfolio-screen.html">portfolio screen</a> checks each claim in a seller&#x27;s site list against the public record.</p>
+</section>
+"""
+
+
+def dataset_ld(p: dict, f: dict) -> dict:
+    return {"@type": "Dataset", "name": f["name"], "description": p["description"], "url": f"{SITE}/{p['file']}",
+            "creator": {"@type": "Organization", "name": "Arithim Ltd", "url": f"{SITE}/"}, "isBasedOn": f["source"], "creditText": f["credit"],
+            "spatialCoverage": "Great Britain", "variableMeasured": f["measures"], "isAccessibleForFree": True}
+
+
 # ---------------------------------------------------------------- pages
 def region_file(t: dict, r: dict) -> str:
     return f"live-{t['slug']}-{r['slug']}.html"
@@ -348,11 +382,16 @@ def region(t: dict, src: dict, r: dict) -> tuple:
         f'<a href="{url_of(f)}"{" aria-current=\"page\"" if f == file else ""}' + (f' data-live-needs="{n}"' if n else "") + f'>{html.escape(name)}</a>'
         for f, name, n in items)
     regionnav = f'<nav class="live-regionnav" aria-label="{html.escape(t["nav"])} regions">{nav}</nav>\n'
-    body = (crumbs_nav(crumbs) + hero(p, r["blurb"]) + switcher(ov) + regionnav
+    f = r.get("figure")
+    figure = f'<p class="live-figure" data-live-figure="{f["key"]}">{html.escape(figure_sentence(file, f), quote=False)}</p>\n' if f else ""
+    ld = ld_graph(p, crumbs)
+    if f:
+        ld["@graph"].append(dataset_ld(p, f))
+    body = (crumbs_nav(crumbs) + hero(p, r["blurb"]) + figure + switcher(ov) + regionnav
             + f'<div class="gsl">\n<section class="gsl-page" id="{r["id"]}" data-page="{r["id"]}">{inner}</section>\n'
             + '<p class="live-note live-none" data-live-none hidden>No live data for this region is published here yet. Some grids are held back until their operators allow display on a commercial website.</p>\n</div>\n'
-            + foot())
-    page = head(p, ld_graph(p, crumbs), [t["bundle"]]) + body + tail("live.html", "← BACK TO LIVE", [t["bundle"]])
+            + (figure_notes(f) if f else "") + foot())
+    page = head(p, ld, [t["bundle"]]) + body + tail("live.html", "← BACK TO LIVE", [t["bundle"]])
     return file, page
 
 

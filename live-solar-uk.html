@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Live", "item": "https://arithim.com/live.html"}, {"@type": "ListItem", "position": 2, "name": "Solar", "item": "https://arithim.com/live-solar.html"}, {"@type": "ListItem", "position": 3, "name": "Great Britain", "item": "https://arithim.com/live-solar-uk.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Live", "item": "https://arithim.com/live.html"}, {"@type": "ListItem", "position": 2, "name": "Solar", "item": "https://arithim.com/live-solar.html"}, {"@type": "ListItem", "position": 3, "name": "Great Britain", "item": "https://arithim.com/live-solar-uk.html"}]}, {"@type": "Dataset", "name": "Great Britain solar output, half-hourly", "description": "Live solar generation for Great Britain by region, with a two-week forecast, a sixty-day heat map and a check of real output against modelled yield.", "url": "https://arithim.com/live-solar-uk.html", "creator": {"@type": "Organization", "name": "Arithim Ltd", "url": "https://arithim.com/"}, "isBasedOn": "https://www.solar.sheffield.ac.uk/pvlive/", "creditText": "PV_Live by Sheffield Solar, licensed under CC BY 4.0.", "spatialCoverage": "Great Britain", "variableMeasured": "Estimated average solar output in Great Britain in each half hour, in MW", "isAccessibleForFree": true}]}</script>
 <!-- partial:head -->
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon-512.png">
@@ -163,6 +163,7 @@
 <h1>How much solar power is Great Britain generating right now?</h1>
 <p>Great Britain by region, with a two-week forecast and a check of real output against modelled yield.</p>
 </header>
+<p class="live-figure" data-live-figure="gb-solar">In the half hour to 01:00 on 2 January 2027 (UK time), solar panels across Great Britain generated an estimated 0 MW on average (Sheffield Solar PV_Live).</p>
 <nav class="live-switch" aria-label="Live pages"><a href="/live">Live</a><a href="/live-solar" aria-current="page">Solar</a><a href="/live-wind">Wind</a><a href="/live-batteries">Batteries</a><a href="/live-renewables">All renewables</a><a href="/live-credits">Credits</a></nav>
 <nav class="live-regionnav" aria-label="Solar regions"><a href="/live-solar">Overview</a><a href="/live-solar-uk" aria-current="page" data-live-needs="gb_fc_days gb_fc_summary gb_forecast gb_regions_geo gb_yield_check uk_national uk_pipeline uk_pipeline_region uk_region_stats uk_summary">Great Britain</a><a href="/live-solar-europe" data-live-needs="eu_cf eu_stats europe_live">Europe</a><a href="/live-solar-americas" data-live-needs="brazil_live brazil_summary caiso_live caiso_summary canada_live canada_summary eia_stats eia_total isone_summary us_eia930 us_isone world_latest">Americas</a><a href="/live-solar-asia" data-live-needs="aus_series aus_stats aus_total japan_live japan_total korea_live korea_summary">Asia-Pacific</a><a href="/live-solar-world" data-live-needs="coverage world_geo world_latest world_total">World</a></nav>
 <div class="gsl">
@@ -259,6 +260,12 @@
   </section>
 <p class="live-note live-none" data-live-none hidden>No live data for this region is published here yet. Some grids are held back until their operators allow display on a commercial website.</p>
 </div>
+<section class="live-section live-method" id="method">
+<h2>How is this worked out?</h2>
+<p>Sheffield Solar&#x27;s PV_Live service estimates the output of all of Great Britain&#x27;s solar panels every half hour, by scaling up readings from a sample of metered systems. The sentence at the top of this page gives its estimate for the latest half hour we have fetched, and the time in it is the end of that half hour. We fetch the data every hour.</p>
+<p>PV_Live by Sheffield Solar, licensed under CC BY 4.0.</p>
+<p>Buying energy sites? The <a href="/product-portfolio-screen.html">portfolio screen</a> checks each claim in a seller&#x27;s site list against the public record.</p>
+</section>
 <p class="live-foot"><a href="/live-credits">Sources and credits</a></p>
 </div>
 </div>

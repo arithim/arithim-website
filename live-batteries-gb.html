@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Live", "item": "https://arithim.com/live.html"}, {"@type": "ListItem", "position": 2, "name": "Batteries", "item": "https://arithim.com/live-batteries.html"}, {"@type": "ListItem", "position": 3, "name": "Great Britain", "item": "https://arithim.com/live-batteries-gb.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Live", "item": "https://arithim.com/live.html"}, {"@type": "ListItem", "position": 2, "name": "Batteries", "item": "https://arithim.com/live-batteries.html"}, {"@type": "ListItem", "position": 3, "name": "Great Britain", "item": "https://arithim.com/live-batteries-gb.html"}]}, {"@type": "Dataset", "name": "Great Britain grid battery charging and discharging, half-hourly", "description": "Live charging and discharging of grid batteries in Great Britain, with the highest discharge and the energy through them in the last 24 hours.", "url": "https://arithim.com/live-batteries-gb.html", "creator": {"@type": "Organization", "name": "Arithim Ltd", "url": "https://arithim.com/"}, "isBasedOn": "https://bmrs.elexon.co.uk/", "creditText": "Contains BMRS data © Elexon Limited copyright and database right 2026.", "spatialCoverage": "Great Britain", "variableMeasured": "Planned discharging and charging of battery units in Great Britain's Balancing Mechanism each half hour, in MW", "isAccessibleForFree": true}]}</script>
 <!-- partial:head -->
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon-512.png">
@@ -163,6 +163,7 @@
 <h1>How much are grid batteries charging and discharging in Great Britain right now?</h1>
 <p>Great Britain over the last two days, and an average day on a clock.</p>
 </header>
+<p class="live-figure" data-live-figure="gb-batteries">At 01:00 on 2 January 2027 (UK time), grid batteries in Great Britain's Balancing Mechanism planned to discharge 143 MW and charge 116 MW, going by the plans they filed with the system operator (Elexon data).</p>
 <nav class="live-switch" aria-label="Live pages"><a href="/live">Live</a><a href="/live-solar">Solar</a><a href="/live-wind">Wind</a><a href="/live-batteries" aria-current="page">Batteries</a><a href="/live-renewables">All renewables</a><a href="/live-credits">Credits</a></nav>
 <nav class="live-regionnav" aria-label="Batteries regions"><a href="/live-batteries">Overview</a><a href="/live-batteries-gb" aria-current="page" data-live-needs="gb_bat_summary gb_battery">Great Britain</a><a href="/live-batteries-europe" data-live-needs="bat_stats battery_live">Europe</a><a href="/live-batteries-americas" data-live-needs="battery_live">Americas</a><a href="/live-batteries-asia" data-live-needs="battery_live">Asia-Pacific</a></nav>
 <div class="gsl">
@@ -182,6 +183,12 @@
   </section>
 <p class="live-note live-none" data-live-none hidden>No live data for this region is published here yet. Some grids are held back until their operators allow display on a commercial website.</p>
 </div>
+<section class="live-section live-method" id="method">
+<h2>How is this worked out?</h2>
+<p>Each battery unit in the Balancing Mechanism files a plan with the system operator about an hour ahead, called a physical notification. We read those plans from Elexon and, every half hour, add up the units planning to discharge and the units planning to charge. Elexon has no fuel type for batteries, so we pick the units out of its register by name and identifier. The figures are what the batteries planned to do, and later instructions from the system operator can change what happens. Batteries outside the Balancing Mechanism are not counted.</p>
+<p>Contains BMRS data © Elexon Limited copyright and database right 2026.</p>
+<p>Buying energy sites? The <a href="/product-portfolio-screen.html">portfolio screen</a> checks each claim in a seller&#x27;s site list against the public record.</p>
+</section>
 <p class="live-foot"><a href="/live-credits">Sources and credits</a></p>
 </div>
 </div>
