@@ -19,6 +19,10 @@ the same for every product and live here and in site.css. Each entry in content/
   service_type, audience_type  schema.org Service data
   audience, card_summary       the card on the products page and in the menu
   cta_h, cta_p                 the closing call to action
+  order                        a product we sell: the page ends in a form at #enquire instead. fields is a list of
+                               {name, label, optional?, rows?, options?} asked after name, work email and company (the names
+                               must be ones functions/api/contact.js knows), note a line under them, quote true where the price
+                               is on quote. The portfolio screen gives free_note and full_note for its two choices instead
   contours                     {title, desc}: the editorial contour map band under the hero (assets/solar-contours.js).
   nature                       {scene, title, desc}: the dotted nature scene drawn beside the hero text (assets/dotscene.js).
                                scene names one of the scenes in that file; title and desc are its text alternative
@@ -57,7 +61,7 @@ A larger product (a "full" page) adds any of these, and the page then reads in t
   trust_h, trust_lead, trust   [title, text] cards for security, data and control
 A sample page (what one of our reports shows) gives its own sections instead of the usual five, and may leave out the closing call to action:
   sections                     [{id, eyebrow, heading, lead?, cards?: [title, text], list?: [text]}]
-  cta_href                     where the hero button goes, when it is not the order email
+  cta_href                     where the hero button goes, when it is not the order form
   figures                      a JSON file of numbers, relative to the repository root; {name} in any text of the entry is replaced by that number.
                                The sample page's file is written by the generator of the sample, so its counts cannot drift from the PDF
   faq_h                        heading of the questions, when "Questions about <name>" does not read well
@@ -69,20 +73,18 @@ head, header and footer. `--check` fails if a page is stale.
 from __future__ import annotations
 
 import html
-from urllib.parse import quote
 import json
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import enquiry_form as ef
 import globe
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "content" / "products.json"
 SITE = "https://arithim.com"
-ORDER_EMAIL = "tarun@arithim.com"
-YOUR_DETAILS = ["Name:", "Company:", "Invoice address:", "Purchase order number (if any):"]
 e = html.escape
 LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
@@ -92,6 +94,8 @@ def r(text: str) -> str:
     def a(m):
         href = m.group(2)
         rel = ' rel="noopener"' if href.startswith("http") else ""
+        if href.startswith("assets/samples/"):
+            rel = ' data-signal="sample_open" data-product="portfolio-screen"'
         return f'<a class="tsg-link" href="{href}"{rel}>{m.group(1)}</a>'
     return LINK.sub(a, e(text))
 
@@ -161,15 +165,57 @@ def section(sid: str, eyebrow: str, heading: str, inner: str) -> str:
 BTN = '<a href="{href}" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">{label}</span></a>'
 
 
-def order_mailto(o: dict) -> str:
-    """An order or quote email with the product in the subject and the details we need listed in the body."""
+REQUEST = (f"Sending this is a request. An agreement is made only when we confirm it by email (see our {ef.TERMS}). "
+           "We ask for your invoice address and order number when we confirm. We invoice on or after delivery.")
+REQUEST_QUOTE = (f"Sending this is a request. An agreement is made only when we confirm it by email (see our {ef.TERMS}). "
+                 "We invoice on or after delivery.")
+SAMPLE_PAGE = "product-portfolio-screen-sample.html"
+SAMPLE_PDF = "assets/samples/portfolio-screen-sample.pdf?v=2"
+
+
+def order_fields(fields: list[dict]) -> str:
+    return "".join(ef.field(f"eq-{f['name']}", f["name"], f["label"], required=not f.get("optional"),
+                            rows=f.get("rows", 0), options=f.get("options")) for f in fields)
+
+
+def order_form(p: dict) -> str:
+    """The order or quote form of a product we sell, from the product's "order" block in content/products.json."""
+    o = p["order"]
+    body = ef.who("eq") + order_fields(o["fields"]) + (ef.note(r(o["note"])) if o.get("note") else "")
     quote_only = bool(o.get("quote"))
-    first = f"I would like a quote for {o['product']}" if quote_only else f"I would like to order: {o['product']}"
-    details = YOUR_DETAILS[:2] if quote_only else YOUR_DETAILS
-    lines = [first, "", "What we need:" if quote_only else "Order details:"] + [f"- {n}" for n in o["needs"]] + ["", "My details:"] + [f"- {d}" for d in details]
-    subject = f"{o['product']} {'quote' if quote_only else 'order'}"
-    body = "\r\n".join(lines) + "\r\n"
-    return f"mailto:{ORDER_EMAIL}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
+    return ef.form("energy", p["slug"], body, "Ask for a quote" if quote_only else "Send order request",
+                   terms=ef.note(REQUEST_QUOTE if quote_only else REQUEST))
+
+
+def check_form(p: dict) -> str:
+    """The portfolio screen's one form: three sites free (the default) or a full screen."""
+    o = p["order"]
+    body = f"""<fieldset class="ah-choices"><legend class="ah-3a5403">What do you want?</legend>
+            <label class="ah-choice"><input type="radio" name="want" value="check" data-default/> Check three sites free</label>
+            <label class="ah-choice"><input type="radio" name="want" value="full"/> Order a full screen</label></fieldset>
+          {ef.note(r(o["free_note"]), "want=check")}
+          {ef.note(f'<strong>{e(p["price"]["line"])}</strong>. ' + r(o["full_note"]), "want=full")}
+          {ef.who("eq")}
+          <div data-when="want=check">{ef.field("eq-sites", "sites", "Three site names or coordinates", rows=4)}</div>
+          <div data-when="want=full">{ef.field("eq-number", "number_of_sites", "Number of sites", auto="off")}</div>
+          {ef.field("eq-deadline", "deadline", "Deadline", required=False)}
+          {ef.note("Please do not paste confidential seller documents. Site names or coordinates are enough to start.")}"""
+    terms = ef.note("The check is free and there is nothing to pay.", "want=check") + ef.note(REQUEST, "want=full")
+    return ef.form("energy", p["slug"], body, "Send", terms=terms)
+
+
+def enquire_section(p: dict) -> str:
+    """The section that replaces the closing call to action on a page that takes orders or quotes."""
+    two = p["slug"] == "portfolio-screen"
+    samples = ""
+    if two:
+        open_ = f'data-signal="sample_open" data-product="{p["slug"]}"'
+        samples = (f'<p class="tsg-lead">See what comes back first: <a class="tsg-link" href="{SAMPLE_PAGE}" {open_}>the sample report page</a> '
+                   f'or <a class="tsg-link" href="{SAMPLE_PDF}" {open_}>the sample PDF</a>. The seller and sites in it are invented.</p>')
+    inner = (f'<p class="tsg-lead">{r(p["cta_p"])}</p>' + samples
+             + (f'<div id="check">{check_form(p)}</div>' if two else order_form(p)) + ef.below())
+    eyebrow = "CHECK OR ORDER" if two else "ASK FOR A QUOTE" if p["order"].get("quote") else "ORDER"
+    return section("enquire", eyebrow, p["cta_h"], inner)
 
 
 NOT_BUILT = "Not built yet"
@@ -205,95 +251,17 @@ def sample_table(sample: dict) -> str:
             f'<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>{note}</div>')
 
 
-def enquiry_form(p: dict, status: str) -> str:
-    choices = "".join(f'<label class="ah-choice"><input type="radio" name="price_view" value="{v}" required/> {v.capitalize()}</label>' for v in ("yes", "too high", "would pay more"))
-    field = lambda i, label, name, kind, auto: (f'<div class="ah-7dde5e"><label for="{i}" class="ah-3a5403">{label}</label>'
-                                                f'<input id="{i}" type="{kind}" name="{name}" required maxlength="200" autocomplete="{auto}" class="ah-0da9d5"/></div>')
+def concept_form(p: dict, status: str) -> str:
+    choices = "".join(f'<label class="ah-choice"><input type="radio" name="price_view" value="{v}" required="required"/> {v.capitalize()}</label>'
+                      for v in ("yes", "too high", "would pay more"))
     personal = p.get("personal")  # sold to a household: ask for a name and an email address only
-    return f"""<div class="ah-25da09 ah-enquiry">
-        <sc-if value="{{{{ notSubmitted }}}}" hint-placeholder-val="{{{{ trueVal }}}}">
-          <form class="contact-form" method="post" action="/api/contact" onSubmit="{{{{ onSubmit }}}}">
-            <div class="ah-445bbb" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"/></label></div>
-            <input type="hidden" name="product" value="{e(p['slug'], quote=True)}"/>
-            <input type="hidden" name="question" value="{e(p['form_question'], quote=True)}"/>
-            {field("eq-name", "NAME", "name", "text", "name")}
-            {field("eq-email", "EMAIL" if personal else "WORK EMAIL", "email", "email", "email")}
-            {"" if personal else field("eq-org", "ORGANISATION", "company", "text", "organization")}
-            <div class="ah-7dde5e"><label for="eq-use" class="ah-3a5403">{e(p['form_question'].upper())}</label><textarea id="eq-use" name="use" required rows="4" maxlength="5000" class="ah-759582"></textarea></div>
-            <fieldset class="ah-choices"><legend class="ah-3a5403">IS THE PRICE ABOUT RIGHT?</legend><p class="ah-price"><strong>{e(price_text(p))}</strong></p>{choices}</fieldset>
-            <div class="cf-turnstile ah-7dde5e" data-sitekey="{TURNSTILE_KEY}" data-action="contact-form"></div>
-            <sc-if value="{{{{ errored }}}}" hint-placeholder-val="{{{{ falseVal }}}}"><p class="ah-form-error" role="alert">{{{{ errorMsg }}}}</p></sc-if>
-            {status}
-            <button type="submit" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">{{{{ buttonLabel }}}}</span></button>
-          </form>
-        </sc-if>
-        <sc-if value="{{{{ submitted }}}}" hint-placeholder-val="{{{{ falseVal }}}}">
-          <div role="status">
-            <h3 class="ah-subhead">Thank you. Your enquiry is in.</h3>
-            <p class="as-prose">Tarun, who runs Arithim, will reply by email, usually within one working day. {e(p['name'])} is not built yet. We build it for the first customers who ask.</p>
-          </div>
-        </sc-if>
-      </div>"""
-
-
-TURNSTILE_KEY = "0x4AAAAAAFddwijZvXOLiEH1"  # the public site key contact.html uses
-
-# Shortcut: the Turnstile and submit logic below is a copy of the script in contact.html, which is written by hand and not
-# generated. Worth sharing in one script once a third form needs it, or when either copy has to change.
-ENQUIRY_JS = """class Component extends DCLogic {
-  state = { submitted: false, sending: false, errored: false, errorMsg: '' };
-  componentDidMount() {
-    import('./arithim-fx.js?v=5').then((m) => { this._stop = m.initFx(document); }).catch((e) => console.error('fx load failed', e));
-    const renderTs = () => {
-      if (this._gone) return;
-      const el = document.querySelector('.cf-turnstile');
-      if (window.turnstile && el && !el.getAttribute('data-rendered')) {
-        try {
-          this._ts = window.turnstile.render(el, { sitekey: el.getAttribute('data-sitekey'), action: 'contact-form', theme: document.documentElement.getAttribute('data-mode') || 'auto' });
-          el.setAttribute('data-rendered', '1');
-          return;
-        } catch (e) { console.error('turnstile render failed', e); }
-      }
-      this._timer = setTimeout(renderTs, 150);
-    };
-    renderTs();
-  }
-  componentWillUnmount() {
-    if (this._stop) this._stop();
-    this._gone = true;
-    if (this._timer) clearTimeout(this._timer);
-  }
-  renderVals() {
-    const fail = (msg) => {
-      if (window.turnstile && this._ts != null) { try { window.turnstile.reset(this._ts); } catch (_) {} }
-      this.setState({ sending: false, errored: true, errorMsg: msg });
-    };
-    return {
-      notSubmitted: !this.state.submitted,
-      submitted: this.state.submitted,
-      errored: this.state.errored,
-      errorMsg: this.state.errorMsg,
-      buttonLabel: this.state.sending ? 'Sending…' : @@CTA@@,
-      trueVal: true, falseVal: false,
-      onSubmit: async (e) => {
-        e.preventDefault();
-        if (this.state.sending) return;
-        this.setState({ sending: true, errored: false, errorMsg: '' });
-        try {
-          const res = await fetch('/api/contact', { method: 'POST', body: new FormData(e.target) });
-          if (!res.ok) {
-            let msg = 'Something went wrong. Please email hello@arithim.com.';
-            try { const j = await res.json(); if (j && j.error) msg = j.error; } catch (_) {}
-            return fail(msg);
-          }
-          this.setState({ submitted: true, sending: false });
-        } catch (err) {
-          fail('Network error. Please email hello@arithim.com.');
-        }
-      }
-    };
-  }
-}"""
+    body = f"""<input type="hidden" name="question" value="{e(p['form_question'], quote=True)}"/>
+          {ef.who("eq", company=not personal, email_label="Email" if personal else "Work email", company_label="Organisation")}
+          {ef.field("eq-use", "use", p['form_question'], rows=4)}
+          <fieldset class="ah-choices"><legend class="ah-3a5403">Is the price about right?</legend><p class="ah-price"><strong>{e(price_text(p))}</strong></p>{choices}</fieldset>
+          {status}"""
+    return ef.form("concept", p["slug"], body, p.get("cta") or "Ask for this product",
+                   done=f"{p['name']} is not built yet. We build it for the first customers who ask.")
 
 
 def render_concept(p: dict, products: list[dict]) -> str:
@@ -323,9 +291,8 @@ def render_concept(p: dict, products: list[dict]) -> str:
     if p.get("know"):
         sections.append(section("limits", "LIMITS", p.get("know_h", "What will it not do?"), '<ul class="as-list">' + "".join(f"<li>{r(x)}</li>" for x in p["know"]) + "</ul>"))
     sections.append(section("enquire", "ASK FOR IT", p.get("cta_h") or f"Would you use {p['name']}?",
-                            (f'<p class="tsg-lead">{r(p["cta_p"])}</p>' if p.get("cta_p") else "") + enquiry_form(p, status)
-                            + '<p class="tsg-note">Prefer email? Write to <a class="tsg-link" href="mailto:hello@arithim.com">hello@arithim.com</a>. '
-                              'What you send is used to reply to you. See the <a class="tsg-link" href="privacy.html">privacy policy</a>.</p>'))
+                            (f'<p class="tsg-lead">{r(p["cta_p"])}</p>' if p.get("cta_p") else "") + concept_form(p, status)
+                            + ef.below()))
     faq_html = "".join(f'<details><summary>{e(q)}</summary><div class="ans"><p>{r(a)}</p></div></details>' for q, a in p["faq"])
     sections.append(section("faq", "QUESTIONS AND ANSWERS", f"Questions about {p['name']}", f'<div class="tsg-faq">{faq_html}</div>'))
     sources = "".join(f'<li>{r(x["claim"])} <a class="tsg-link" href="{e(x["url"], quote=True)}" rel="noopener">{e(re.sub(r"^https?://(www[.])?", "", x["url"]).split("/")[0])}</a>, read {e(long_date(x["read_on"]))}.</li>' for x in p.get("sources", []))
@@ -356,7 +323,6 @@ def render_concept(p: dict, products: list[dict]) -> str:
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="{SITE}/assets/og-image.png">
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 {ld(service)}
 {ld(faq_ld)}
 {ld(crumbs)}
@@ -393,8 +359,15 @@ def render_concept(p: dict, products: list[dict]) -> str:
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
-{ENQUIRY_JS.replace("@@CTA@@", json.dumps(cta + " →", ensure_ascii=False))}
+class Component extends DCLogic {{
+  componentDidMount() {{
+    import('./arithim-fx.js?v=5').then((m) => {{ this._stop = m.initFx(document); }}).catch((e) => console.error('fx load failed', e));
+  }}
+  componentWillUnmount() {{ if (this._stop) this._stop(); }}
+  renderVals() {{ return {{}}; }}
+}}
 </script>
+{ef.SCRIPT}
 <a class="callus-link" href="/contact.html"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call us</a>
 <script src="/assets/callus.js?v=4" defer></script>
 </body>
@@ -406,9 +379,16 @@ def render(p: dict, products: list[dict]) -> str:
     if p["status"] == NOT_BUILT:
         return render_concept(p, products)
     url = f"{SITE}/product-{p['slug']}.html"
-    contact = order_mailto(p["order"]) if p.get("order") else f"contact.html?product={p['slug']}"
+    order = p.get("order")
+    contact = "#enquire" if order else f"contact.html?product={p['slug']}"
     cta = p["cta"]
     hero_href = p.get("cta_href") or contact
+    two = p["slug"] == "portfolio-screen"
+    hero_btn = BTN.format(href="#check" if two else hero_href, label=e(cta) + " →")
+    if two:
+        hero_btn += '<a class="tsg-link" href="product-portfolio-screen.html?want=full#check" data-pick="want=full">Order a full screen</a>'
+    if hero_href.startswith("assets/samples/"):
+        hero_btn = hero_btn.replace("<a ", '<a data-signal="sample_open" data-product="portfolio-screen" ', 1)
     service = {"@context": "https://schema.org", "@type": "Service", "name": p["name"], "serviceType": p["service_type"], "url": url, "description": p["description"],
                "provider": {"@type": "Organization", "name": "Arithim Ltd", "url": f"{SITE}/"}, "areaServed": {"@type": "Place" if p.get("area") == "Worldwide" else "Country", "name": p.get("area", "United Kingdom")},
                "audience": {"@type": "Audience", "audienceType": p["audience_type"]}}
@@ -496,6 +476,8 @@ def render(p: dict, products: list[dict]) -> str:
     </div>
   </section>
 """ if p.get("cta_h") else ""
+    if order:
+        closing = enquire_section(p) + "\n"
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -536,7 +518,7 @@ def render(p: dict, products: list[dict]) -> str:
       {'<div class="ah-hero-copy">' if n else ''}<div class="ah-eyebrow-amber">{e(p['eyebrow'])}</div>
       <h1 id="pp-h1" class="tsg-hero-h ah-h1">{e(p['h1'])}</h1>
       <p class="as-def">{e(p['sub'])}</p>
-      <div class="ah-actions">{BTN.format(href=hero_href, label=e(cta) + " →")}<span class="pp-st">{e(p['status'])}</span></div>
+      <div class="ah-actions">{hero_btn}<span class="pp-st">{e(p['status'])}</span></div>
       <div class="ah-hero-foot">{price_html}<p class="as-note">{r(p['status_note'])}</p></div>{nature_html}
     </div>
   </section>{nature_js}{contours_html}{page_js}
@@ -569,6 +551,7 @@ class Component extends DCLogic {{
 }}
 </script>
 <a class="callus-link" href="/contact.html"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call us</a>
+{ef.SCRIPT if order else ''}
 <script src="/assets/callus.js?v=4" defer></script>
 </body>
 </html>

@@ -39,6 +39,8 @@ jobs:
         run: |
           python3 tools/call-agent/build_pack.py --allow-missing-denylist
           git diff --exit-code functions/_lib/call-knowledge.generated.js
+      - name: Contact form function tests (Node)
+        run: node --test tools/contact/test/*.test.mjs
       - name: Live data function tests (Node)
         run: node --test tools/live/test/*.test.mjs
       - name: Visit-count tests (Node)

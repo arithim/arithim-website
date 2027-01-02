@@ -2754,4 +2754,26 @@ a.ah-founder-card:focus-visible { outline: 2px solid var(--ah-amber); outline-of
   /* On a phone the floating buttons would sit on the text. "Call us" has a fixed place at the end of the page; the theme bar is for previews only. */
   body:has(.hm) > .callus-link, body:has(.hm) .ah-theme-picker { display: none; }
   .hm .hm-call { display: inline-flex; justify-content: center; min-height: 52px; padding: 0 var(--ah-s-24); background: transparent; border: 1px solid var(--ah-cream-25); color: var(--ah-cream); font-size: var(--ah-fs-16); box-shadow: none; }
+/* ---------- Enquiry forms (enquiry.js) ---------- */
+.enq [hidden], form.enq[hidden], .tsg-form[hidden] { display: none !important; }
+.enq label.ah-3a5403, .enq legend.ah-3a5403 { text-transform: uppercase; }
+.enq select, .enq textarea, .enq input { max-width: 100%; }
+.enq select:focus-visible, .enq textarea:focus-visible, .enq .ah-choice input:focus-visible, .tsg-form[data-enquiry] :focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 3px; }
+.enq .ah-form-error:empty { display: none; }
+.enq p.enq-note, .enq-note { font-size: var(--ah-fs-14-5); line-height: 1.6; color: var(--ah-text-2); margin: 0 0 var(--ah-s-18); max-width: 60ch; }
+.enq .ah-btn-ring { margin-top: var(--ah-s-4); }
+.enq-note strong { color: var(--ah-cream); }
+.enq-done:focus { outline: none; }
+.enq-done:focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 6px; }
+.enq-done h3 { margin-top: 0; }
+.enq-wide.ah-enquiry { max-width: none; margin-top: 0; }
+.enq-other { font-size: var(--ah-fs-15-5); line-height: 1.6; color: var(--ah-text-2); }
+.enq-other p { margin: 0 0 var(--ah-s-14); overflow-wrap: anywhere; }
+#check, #enquire { scroll-margin-top: var(--ah-s-80); }
+/* Nothing floats over a field on a phone.
+   Shortcut: Call us is hidden on pages with a form at phone width. Worth replacing with a button that moves out of the way
+   if visitors on phones ask to call from these pages. */
+@media (max-width: 600px) {
+  .ah-enquiry.ah-enquiry.ah-enquiry { padding: var(--ah-s-16); } /* leaves room for the 300px human check at 375px */
+  body:has([data-enquiry]) .callus-link:not(.callus-cta), body:has([data-enquiry]) .ah-theme-picker { display: none; }
 }
