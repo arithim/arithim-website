@@ -115,12 +115,12 @@
         <div class="ah-menu" role="group" aria-label="Insights">
           <div class="ah-menu-group">
             <a class="ah-menu-link" href="insights.html">All insights</a>
+            <a class="ah-menu-link" href="insight-what-gate-2-means-buying-solar-battery-project.html">What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?</a>
+            <a class="ah-menu-link" href="insight-what-an-ai-governance-gap-assessment-covers.html">What Does an AI Governance Gap Assessment Cover?</a>
+            <a class="ah-menu-link" href="insight-seller-site-list-energy-due-diligence.html">What Should a Seller's Site List Include for Energy Due Diligence?</a>
+            <a class="ah-menu-link" href="insight-check-seller-grid-connection-claim-solar-battery.html">How Do I Check a Seller's Grid Connection Claim for a Solar or Battery Site?</a>
             <a class="ah-menu-link" href="insight-which-ai-coding-agent-should-our-engineering-team-use.html">Which AI Coding Agent Should Our Engineering Team Use?</a>
             <a class="ah-menu-link" href="insight-why-ai-pilots-stall-before-production.html">Why Do AI Pilots Stall Before Production in Regulated Industries?</a>
-            <a class="ah-menu-link" href="insight-what-is-process-intelligence-vs-process-mining.html">What Is Process Intelligence, and How Is It Different From Process Mining?</a>
-            <a class="ah-menu-link" href="insight-how-to-onboard-ai-agents.html">How Do You Onboard AI Agents the Way You Onboard Staff?</a>
-            <a class="ah-menu-link" href="insight-how-to-review-ai-written-code.html">How Should You Review AI-Written Code Before You Merge It?</a>
-            <a class="ah-menu-link" href="insight-what-is-agentic-ai-where-is-it-working.html">What Is Agentic AI, and Where Is It Actually Working in 2026?</a>
           </div>
         </div>
         </span>
@@ -176,22 +176,37 @@
   <div class="r-gut ah-e4e155">
     <div class="ah-017744">CLIENT WORK</div>
     <div class="ah-074dd7">
-      <sc-for list="{{ filters }}" as="f" hint-placeholder-count="4">
-        <div onClick="{{ onFilter }}" data-filter="{{ f.key }}" class="cs-chip" data-on="{{ f.on }}">{{ f.label }}</div>
-      </sc-for>
-      <span class="ah-6d83b0">{{ count }}</span>
+      <button type="button" data-filter="all" class="cs-chip" data-on="1" aria-pressed="true">All work</button>
+      <button type="button" data-filter="Operational modernisation" class="cs-chip" data-on="0" aria-pressed="false">Operational</button>
+      <button type="button" data-filter="Workflow coordination" class="cs-chip" data-on="0" aria-pressed="false">Workflow</button>
+      <button type="button" data-filter="Technical systems" class="cs-chip" data-on="0" aria-pressed="false">Technical</button>
+      <span class="ah-6d83b0" data-filter-count aria-live="polite">3 projects</span>
     </div>
     <div class="r-g3 ah-c3ad51">
-      <sc-for list="{{ studies }}" as="s" hint-placeholder-count="3">
-        <a href="{{ s.slug }}" class="ah-plan ah-plan-cs">
-          <div class="ah-plan-in">
-            <div class="ah-5933cb"><span class="ah-fcbedc">{{ s.tag }}</span><span class="ah-9d605b">{{ s.date }}</span></div>
-            <h3 class="ah-3513ce">{{ s.title }}</h3>
-            <p class="ah-ec0cad">{{ s.desc }}</p>
-            <span class="ah-5e5090">Read case study →</span>
-          </div>
-        </a>
-      </sc-for>
+      <a data-sector="Operational modernisation" href="case-operational-intelligence-platform.html" class="ah-plan ah-plan-cs">
+        <div class="ah-plan-in">
+          <div class="ah-5933cb"><span class="ah-fcbedc">OPERATIONAL</span><span class="ah-9d605b">JAN 2026</span></div>
+          <h3 class="ah-3513ce">Operational Intelligence Platform</h3>
+          <p class="ah-ec0cad">A connected reporting and decision-support layer for fragmented operational data.</p>
+          <span class="ah-5e5090">Read case study →</span>
+        </div>
+      </a>
+      <a data-sector="Workflow coordination" href="case-compliance-vendor-approval.html" class="ah-plan ah-plan-cs">
+        <div class="ah-plan-in">
+          <div class="ah-5933cb"><span class="ah-fcbedc">WORKFLOW</span><span class="ah-9d605b">JAN 2026</span></div>
+          <h3 class="ah-3513ce">Compliance &amp; Vendor Approval System</h3>
+          <p class="ah-ec0cad">Structured workflows for approval, evidence collection, and stakeholder coordination.</p>
+          <span class="ah-5e5090">Read case study →</span>
+        </div>
+      </a>
+      <a data-sector="Technical systems" href="case-telecommunications-billing.html" class="ah-plan ah-plan-cs">
+        <div class="ah-plan-in">
+          <div class="ah-5933cb"><span class="ah-fcbedc">TECHNICAL</span><span class="ah-9d605b">JAN 2026</span></div>
+          <h3 class="ah-3513ce">Telecommunications Billing Infrastructure</h3>
+          <p class="ah-ec0cad">Process modernisation and systems integration for reliable billing coordination.</p>
+          <span class="ah-5e5090">Read case study →</span>
+        </div>
+      </a>
     </div>
   </div>
 
@@ -201,7 +216,7 @@
     <div class="ah-4ea577"></div>
     <div class="ah-1cba2d">
       <h2 class="r-f3 ah-a87c57">Your problem could be next.</h2>
-      <a href="contact.html" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Start a conversation →</span></a>
+      <a href="contact.html?topic=consulting" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Start a conversation →</span></a>
     </div>
   </div>
 </main>
@@ -214,35 +229,20 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { filter: 'all' };
   componentDidMount() {
     import('./arithim-fx.js?v=5').then((m) => { this._stop = m.initFx(document); }).catch((e) => console.error('fx load failed', e));
-  }
-  componentWillUnmount() { if (this._stop) this._stop(); }
-  renderVals() {
-    const all = [
-      { slug: 'case-operational-intelligence-platform.html', title: 'Operational Intelligence Platform', sector: 'Operational modernisation', tag: 'OPERATIONAL', date: 'JAN 2026', desc: 'A connected reporting and decision-support layer for fragmented operational data.' },
-      { slug: 'case-compliance-vendor-approval.html', title: 'Compliance & Vendor Approval System', sector: 'Workflow coordination', tag: 'WORKFLOW', date: 'JAN 2026', desc: 'Structured workflows for approval, evidence collection, and stakeholder coordination.' },
-      { slug: 'case-telecommunications-billing.html', title: 'Telecommunications Billing Infrastructure', sector: 'Technical systems', tag: 'TECHNICAL', date: 'JAN 2026', desc: 'Process modernisation and systems integration for reliable billing coordination.' }
-    ];
-    const cats = [
-      { key: 'all', label: 'All work' },
-      { key: 'Operational modernisation', label: 'Operational' },
-      { key: 'Workflow coordination', label: 'Workflow' },
-      { key: 'Technical systems', label: 'Technical' }
-    ];
-    const active = this.state.filter;
-    const filters = cats.map((c) => ({
-      key: c.key, label: c.label,
-      on: c.key === active ? '1' : '0'
-    }));
-    const studies = active === 'all' ? all : all.filter((s) => s.sector === active);
-    return {
-      filters, studies,
-      count: studies.length + (studies.length === 1 ? ' project' : ' projects'),
-      onFilter: (e) => { const k = e.currentTarget.dataset.filter; if (k) this.setState({ filter: k }); }
+    // Filter the cards already in the page. Delegated, because support.js re-renders what is inside <x-dc>.
+    this._filter = (e) => {
+      const chip = e.target.closest('[data-filter]');
+      if (!chip) return;
+      let n = 0;
+      document.querySelectorAll('[data-filter]').forEach((c) => { c.dataset.on = c === chip ? '1' : '0'; c.setAttribute('aria-pressed', String(c === chip)); });
+      document.querySelectorAll('[data-sector]').forEach((s) => { s.hidden = chip.dataset.filter !== 'all' && s.dataset.sector !== chip.dataset.filter; if (!s.hidden) n++; });
+      document.querySelector('[data-filter-count]').textContent = n + (n === 1 ? ' project' : ' projects');
     };
+    document.addEventListener('click', this._filter);
   }
+  componentWillUnmount() { if (this._stop) this._stop(); document.removeEventListener('click', this._filter); }
 }
 </script>
 <a class="callus-link" href="/contact.html"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call us</a>

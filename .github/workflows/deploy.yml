@@ -50,7 +50,7 @@ jobs:
       - name: Visit-count page and product lists are up to date
         run: python3 tools/signals/build_lists.py --check
       - name: Unit tests
-        run: python3 -m unittest tools/test_build_insights.py tools/test_build_keynotes.py
+        run: python3 -m unittest tools/test_build_insights.py tools/test_build_keynotes.py tools/test_published_files.py
       - name: Generated files are up to date
         run: python3 tools/build_insights.py --check
       - name: Keynote pages are up to date

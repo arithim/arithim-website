@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Live", "item": "https://arithim.com/live.html"}, {"@type": "ListItem", "position": 2, "name": "Wind", "item": "https://arithim.com/live-wind.html"}, {"@type": "ListItem", "position": 3, "name": "Great Britain", "item": "https://arithim.com/live-wind-gb.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Live", "item": "https://arithim.com/live.html"}, {"@type": "ListItem", "position": 2, "name": "Wind", "item": "https://arithim.com/live-wind.html"}, {"@type": "ListItem", "position": 3, "name": "Great Britain", "item": "https://arithim.com/live-wind-gb.html"}]}, {"@type": "Dataset", "name": "Great Britain transmission-metered wind output, half-hourly", "description": "Live wind generation for Great Britain, onshore and offshore, with NESO's 14-day forecast.", "url": "https://arithim.com/live-wind-gb.html", "creator": {"@type": "Organization", "name": "Arithim Ltd", "url": "https://arithim.com/"}, "isBasedOn": "https://bmrs.elexon.co.uk/", "creditText": "Contains BMRS data © Elexon Limited copyright and database right 2026.", "spatialCoverage": "Great Britain", "variableMeasured": "Average output of wind farms metered on Great Britain's transmission network in each half hour, in MW", "isAccessibleForFree": true}]}</script>
 <!-- partial:head -->
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon-512.png">
@@ -115,12 +115,12 @@
         <div class="ah-menu" role="group" aria-label="Insights">
           <div class="ah-menu-group">
             <a class="ah-menu-link" href="insights.html">All insights</a>
+            <a class="ah-menu-link" href="insight-what-gate-2-means-buying-solar-battery-project.html">What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?</a>
+            <a class="ah-menu-link" href="insight-what-an-ai-governance-gap-assessment-covers.html">What Does an AI Governance Gap Assessment Cover?</a>
+            <a class="ah-menu-link" href="insight-seller-site-list-energy-due-diligence.html">What Should a Seller's Site List Include for Energy Due Diligence?</a>
+            <a class="ah-menu-link" href="insight-check-seller-grid-connection-claim-solar-battery.html">How Do I Check a Seller's Grid Connection Claim for a Solar or Battery Site?</a>
             <a class="ah-menu-link" href="insight-which-ai-coding-agent-should-our-engineering-team-use.html">Which AI Coding Agent Should Our Engineering Team Use?</a>
             <a class="ah-menu-link" href="insight-why-ai-pilots-stall-before-production.html">Why Do AI Pilots Stall Before Production in Regulated Industries?</a>
-            <a class="ah-menu-link" href="insight-what-is-process-intelligence-vs-process-mining.html">What Is Process Intelligence, and How Is It Different From Process Mining?</a>
-            <a class="ah-menu-link" href="insight-how-to-onboard-ai-agents.html">How Do You Onboard AI Agents the Way You Onboard Staff?</a>
-            <a class="ah-menu-link" href="insight-how-to-review-ai-written-code.html">How Should You Review AI-Written Code Before You Merge It?</a>
-            <a class="ah-menu-link" href="insight-what-is-agentic-ai-where-is-it-working.html">What Is Agentic AI, and Where Is It Actually Working in 2026?</a>
           </div>
         </div>
         </span>
@@ -164,6 +164,7 @@
 <h1>How much wind power is Great Britain generating right now?</h1>
 <p>Onshore and offshore, with NESO&#x27;s 14-day forecast.</p>
 </header>
+<p class="live-figure" data-live-figure="gb-wind">In the half hour from 01:00 on 2 January 2027 (UK time), wind farms metered on Great Britain's transmission network generated an average of 9,054 MW (Elexon data).</p>
 <nav class="live-switch" aria-label="Live pages"><a href="/live">Live</a><a href="/live-solar">Solar</a><a href="/live-wind" aria-current="page">Wind</a><a href="/live-batteries">Batteries</a><a href="/live-renewables">All renewables</a><a href="/live-credits">Credits</a></nav>
 <nav class="live-regionnav" aria-label="Wind regions"><a href="/live-wind">Overview</a><a href="/live-wind-gb" aria-current="page" data-live-needs="gb_mix gb_split_summary gb_wind_fc_days gb_wind_forecast gb_wind_split gb_wind_summary">Great Britain</a><a href="/live-wind-europe" data-live-needs="wind_live wind_stats">Europe</a><a href="/live-wind-americas" data-live-needs="eia_wind_stats us_eia930_wind wind_live">Americas</a><a href="/live-wind-asia" data-live-needs="wind_live">Asia-Pacific</a><a href="/live-wind-world" data-live-needs="world_wind_latest world_wind_trend">World</a></nav>
 <div class="gsl">
@@ -191,6 +192,12 @@
   </section>
 <p class="live-note live-none" data-live-none hidden>No live data for this region is published here yet. Some grids are held back until their operators allow display on a commercial website.</p>
 </div>
+<section class="live-section live-method" id="method">
+<h2>How is this worked out?</h2>
+<p>Elexon publishes generation by fuel for every half hour, from the meters on Great Britain&#x27;s transmission network. The sentence at the top of this page gives the average wind output in the latest half hour we have fetched, and the time in it is the start of that half hour. Smaller wind farms connected to the local distribution networks are not in it, so all wind generation is higher than this. We fetch the data every hour.</p>
+<p>Contains BMRS data © Elexon Limited copyright and database right 2026.</p>
+<p>Buying energy sites? The <a href="/product-portfolio-screen.html">portfolio screen</a> checks each claim in a seller&#x27;s site list against the public record.</p>
+</section>
 <p class="live-foot"><a href="/live-credits">Sources and credits</a></p>
 </div>
 </div>

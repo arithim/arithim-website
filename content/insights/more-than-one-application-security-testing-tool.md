@@ -31,7 +31,6 @@ name = "Critical Capabilities for Application Security Testing"
 publisher = "Gartner, Inc."
 date = 2025-10-13
 identifier = "G00795985"
-url = "https://www.gartner.com/doc/reprints?id=1-2M5Q4EI5&ct=251024&st=sb"
 
 [[mentions]]
 name = "Apiiro"
@@ -122,7 +121,7 @@ q = "How do you keep AI agents safe inside a security workflow?"
 a = "Give each agent least-privilege credentials for each tool, require human approval for every change, log every decision with its reasoning, and treat model output as untrusted input."
 
 [[sources]]
-text = "Gartner, [Critical Capabilities for Application Security Testing](https://www.gartner.com/doc/reprints?id=1-2M5Q4EI5&ct=251024&st=sb), Mark Horvath, Jason Gross et al., 13 October 2025, ID G00795985. Ratings as of 9 September 2025. Complimentary reprint; the link may expire."
+text = "Gartner, Critical Capabilities for Application Security Testing, Mark Horvath, Jason Gross et al., 13 October 2025, ID G00795985. Ratings as of 9 September 2025. Read as a complimentary reprint that expires in January 2027, so it is not linked here."
 
 [[sources]]
 text = "Vendor product pages and documentation as linked above, accessed 20 October 2026."
@@ -130,7 +129,7 @@ text = "Vendor product pages and documentation as linked above, accessed 20 Octo
 [[sources]]
 text = "[SLSA (Supply-chain Levels for Software Artifacts)](https://slsa.dev/); [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/); [Model Context Protocol](https://modelcontextprotocol.io/)."
 +++
-We're writing a series on where agents fit alongside software that companies have already bought. This one starts from Gartner's [Critical Capabilities for Application Security Testing](https://www.gartner.com/doc/reprints?id=1-2M5Q4EI5&ct=251024&st=sb), adds what each vendor says about its own product today, and ends with the agents we would build.
+We're writing a series on where agents fit alongside software that companies have already bought. This one starts from Gartner's Critical Capabilities for Application Security Testing, adds what each vendor says about its own product today, and ends with the agents we would build.
 
 ## What Gartner's 2025 comparison found
 
