@@ -75,7 +75,7 @@ Phase 1 offers largely have connection dates up to 2030. Phase 2 was for later c
 | A Phase 1 offer not yet signed | Transmission customers have 90 days to accept, or the project drops to Gate 1 | The offer, its date and the signing deadline |
 | A Gate 2 notification for Phase 2, no offer | No offer will be issued for now, and NESO cannot say what happens to its place | The notification and all letters since 18 December 2026 |
 | Parts in both phases | The Phase 2 part is caught by the stop | The capacity in each part |
-| Gate 1 | No capacity or queue place reserved | Why it fell short, and what would change that |
+| Gate 1 | No capacity or queue place reserved. A project described as Gate 1 with Reservation is different, so ask for the letter | Why it fell short, and what would change that |
 
 ## Where do the official sources differ?
 
@@ -96,7 +96,7 @@ The two December 2026 documents also differ slightly on Phase 1. The government'
 
 Yes, because far more batteries reached Gate 2 than the plan calls for. Ofgem put it at about 83 GW with Gate 2 status, against a requirement of 24 to 29 GW by 2035. On 1 December 2026 it approved a minimum financial commitment for oversubscribed technologies. It starts at £3,000 per MW and can rise to £25,000 per MW.
 
-The fee is not in force yet. It can start only after the current exercise and the first new application window are finished, and NESO has to decide to activate it with Ofgem's agreement. A buyer of a battery project should still ask how the seller's budget treats it.
+The fee is not being charged yet. It can start only after the current exercise and the first new application window are finished, and NESO has to decide to activate it with Ofgem's agreement. Some batteries that share a site with another technology are exempt if they add no transmission capacity and meet other conditions. Ask how the seller's budget treats the fee and whether the project expects to be exempt.
 
 ## What can the public record not show?
 

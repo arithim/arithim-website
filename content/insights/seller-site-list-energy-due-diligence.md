@@ -57,7 +57,7 @@ text = "[Information for customers on Phase 2 connection offers](https://www.nes
 text = "[Get information about a company](https://www.gov.uk/get-information-about-a-company), GOV.UK. Read 2 January 2027."
 
 [[sources]]
-text = "[Portfolio screen sample](product-portfolio-screen-sample.html), Arithim, 1 January 2027, for our own test results."
+text = "[Portfolio screen sample](product-portfolio-screen-sample.html), Arithim, 1 January 2027, for what a checked list looks like."
 +++
 ## Which fields should be on the list?
 
@@ -79,13 +79,13 @@ Each row below is a claim that someone can test, or a document that someone can 
 
 ## Why does the register name matter so much?
 
-It makes the biggest difference we have found to what can be checked. A project may be sold under one name and registered under another. In our tests on lists of 30 sites without register names, about one site in 30 could be matched to a grid register entry. When the register names and connection sites were added, 22 or 23 in 30 could be matched.
+It makes the biggest difference we have found to what can be checked. A project may be sold under one name and registered under another. In our tests, very few sites on lists that used planning names could be matched to a grid register entry. In a separate test on lists taken from the registers, with names and connection sites copied exactly, most of the sites could be matched. A match finds the right entry. Whether each claim then agrees with it, or can be checked at all, is a separate question.
 
 It costs the seller almost nothing to supply, because the name and number should be on its own connection paperwork. Ask for it first if you ask for only one thing.
 
 ## What should the land columns say?
 
-Ask for the type of agreement, because the words matter. NESO's criteria for Gate 2 accept an option, a lease or ownership that meets set terms. They do not accept heads of terms or an exclusivity agreement as evidence of land rights. An option normally needs a period of at least three years from signing.
+Ask for the type of agreement, because the words matter. NESO's criteria for Gate 2 accept an option, a lease or ownership that meets set terms. They do not accept heads of terms or an exclusivity agreement as evidence of land rights. An option normally needs a period of at least three years from signing, and NESO allows exceptions, for example where the connection is less than three years away.
 
 A list that says "land secured" could mean any of these. Ask for one column with the document type, one with the date it was signed, and one with the date it ends. A solicitor should then read the documents themselves.
 
@@ -107,4 +107,4 @@ Use the public record to see which of the seller's statements have support and w
 
 ## Where can we help?
 
-Our [portfolio screen](product-portfolio-screen.html) takes a list like this and marks each claim confirmed, contradicted, not verifiable or seller-supplied, with sources. The [sample screen](product-portfolio-screen-sample.html) shows what comes back for 12 invented sites. You can also send us three sites to check free. Please leave out confidential seller documents.
+Our [portfolio screen](product-portfolio-screen.html) takes a list like this and marks each claim confirmed, contradicted, not verifiable, seller-supplied or outstanding, with sources. The [sample screen](product-portfolio-screen-sample.html) shows what comes back for 12 invented sites. You can also send us three sites to check free. Please leave out confidential seller documents.

@@ -92,6 +92,8 @@ The dates changed in July 2026, so an older assessment may be wrong. As amended,
 | 2 December 2027 | High-risk rules for the uses listed in Annex III, such as recruitment |
 | 2 August 2028 | High-risk rules for AI in products covered by Annex I |
 
+Generators of synthetic content that were on the market before 2 August 2026 had until 2 December 2026 to meet the marking rule. A high-risk system already in use before its date is mostly caught only if its design changes significantly.
+
 The literacy duty was reworded too. Providers and deployers must take measures to support the AI literacy of their staff, and the text now says they need not guarantee any specific level.
 
 ## Is the NIST framework changing?
