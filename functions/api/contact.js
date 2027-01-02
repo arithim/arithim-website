@@ -107,10 +107,14 @@ const FIELDS = [
   ["success", "Success looks like", true, 5000],
 ];
 
+// Products not built yet that have no published price, so their form does not ask about one. A test compares this with content/products.json.
+export const NO_PRICE = new Set(["ai-model-inventory", "solar-suitability-api", "uk-company-check"]);
+
 // What each product's own form must have filled in, beyond name and email.
 const PRODUCT_NEEDS = {
   "landowner-check": ["location", "developer"],
   "site-feasibility-report": ["location", "technology", "size_mw"],
+  "battery-siting-report": ["location", "size_mw"],
   "market-watch": ["users"],
   "data-api": ["tools"],
   "technical-sales-guide": ["country", "role"],
@@ -157,7 +161,7 @@ export function buildMessage(form) {
       return { error: "name, work email, company, country and role are required" };
     }
   } else if (path === "concept") {
-    if (!product || !PRICE_VIEWS.has(priceView)) return { error: "please answer the question about the price" };
+    if (!product || !(PRICE_VIEWS.has(priceView) || (!priceView && NO_PRICE.has(product)))) return { error: "please answer the question about the price" };
     // Shortcut: the page's form also requires an organisation, except on household products, so it is not checked here.
     // Worth checking here, from a list of products and their fields, if enquiries start arriving without one.
     if (!name || !lines(form.use) || !emailOk) return { error: "name, email and your answer are required" };

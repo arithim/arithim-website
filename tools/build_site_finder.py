@@ -17,7 +17,6 @@ import enquiry_form as ef
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "product-site-finder.html"
 URL = "https://arithim.com/product-site-finder.html"
-A = "/assets/site-finder/"
 
 TITLE = "Where to build solar, battery or wind in Great Britain | Arithim"
 DESC = ("Screen land in Great Britain for solar, battery and onshore wind, and see the grid, planning and "
@@ -55,7 +54,7 @@ SHOWS = [
     ("Can it connect?", "The nearest substations, the headroom the network operator publishes, whether the site is likely to fit the current Gate 2 window, and who else already holds capacity there."),
     ("Will it get consent?", "Schemes built, consented and refused nearby, how the local authority has decided similar applications, and the likely consent route for the size of your project."),
     ("Does it make money?", "An indicative connection cost, the price per MWh the site needs to reach your hurdle rate, and how that moves when your assumptions change. For batteries, the break-even capex with and without the export credit."),
-    ("Can we defend it?", "A constraint checklist and the source behind every number. Any site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model."),
+    ("Can we defend it?", "A constraint checklist and the source behind every number. A solar or battery site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model."),
 ]
 
 MORE = [
@@ -78,7 +77,7 @@ PUSHBACK = [
 # (name, price, what you get, delivery or None)
 SUBS = [
     ("Site Finder platform", "From £30,000 a year for 5 seats",
-     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks and feasibility reports."),
+     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks, and feasibility reports on solar and battery sites."),
 ]
 
 ENTERPRISE = ("Enterprise terms", "On quote",
@@ -87,7 +86,7 @@ ENTERPRISE = ("Enterprise terms", "On quote",
 # (who, what they get, product to order, price as shown on its card)
 AUDIENCE = [
     ("Developer land and origination teams",
-     "Find the sites most likely to connect and get consent, and take the shortlist to your investment committee with the evidence attached. Your team makes unlimited landowner checks and feasibility reports.",
+     "Find the sites most likely to connect and get consent, and take the shortlist to your investment committee with the evidence attached. Your team makes unlimited landowner checks, and feasibility reports on solar and battery sites.",
      "Site Finder platform", "from £30,000 a year"),
     ("Funds and acquisition teams with their own analysts",
      "Screen a seller's pipeline, track who holds the grid and follow changes, with the evidence behind every number and a seat for each analyst.",
@@ -96,8 +95,8 @@ AUDIENCE = [
 
 # Products that sell on their own, one page each: (name, page, what for, price)
 ALSO = [
-    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? One page on your land, the grid and the developer.", "£195 a report"),
-    ("Site feasibility report", "product-site-feasibility-report.html", "A verdict on one solar, battery or wind site, with the reasons and sources.", "£1,950 a site"),
+    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? Two pages on your land, the grid and the developer.", "£195 a report"),
+    ("Site feasibility report", "product-site-feasibility-report.html", "A verdict on one solar or battery site, with the reasons and sources.", "£1,950 a site"),
     ("Portfolio screen", "product-portfolio-screen.html", "Check every claim in a seller's site list against the public record.", "From £7,500"),
     ("Market Watch", "product-market-watch.html", "Who holds the grid and what changed, with a weekly digest.", "From £15,000 a year"),
     ("Data API and MCP", "product-data-api.html", "A read-only API and MCP server for your tools and AI assistants.", "From £18,000 a year"),
@@ -132,7 +131,7 @@ FAQ = [
     ("Can I test my own assumptions?",
      "Yes. Change the technology, project size, revenue route, capex or hurdle rate, or mark a substation as full. The ranking updates and a card lists which sites moved and why."),
     ("How much does Site Finder cost?",
-     "The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and your team makes unlimited landowner checks and feasibility reports. Enterprise terms for more seats, internal redistribution and named support are on quote. If you only need a single report, the landowner check (£195), the site feasibility report (£1,950 a site) and the portfolio screen (£7,500 for up to 50 sites) are sold on their own pages."),
+     "The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and your team makes unlimited landowner checks, and feasibility reports on solar and battery sites. Enterprise terms for more seats, internal redistribution and named support are on quote. If you only need a single report, the landowner check (£195), the site feasibility report (solar or battery, £1,950 a site) and the portfolio screen (£7,500 for up to 50 sites) are sold on their own pages."),
     ("How do I order?",
      "Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice."),
     ("Who is Site Finder for, and can I see a demo first?",
@@ -176,6 +175,23 @@ def scene(key: str, *, hero: bool = False) -> str:
         return f'<figure class="sf-fig">{mount}{desc_html}</figure>'
     return (f'<figure class="sf-fig"><div class="sf-sc-v">{mount}</div>'
             f'<div class="sf-sc-t"><h4>{e(title)}</h4><p class="sf-cap">{e(cap)}</p>{desc_html}</div></figure>')
+
+
+def fold(sid: str, eyebrow: str, heading: str, inner: str) -> str:
+    """A section closed under its question. The words stay in the page; a press opens them."""
+    return f"""  <section class="tsg-sec ev-sec" id="{sid}" aria-labelledby="{sid}-h">
+    <div class="tsg-wrap">
+      <details class="ev-fold"><summary><h2 class="tsg-h2" id="{sid}-h">{e(heading)}</h2></summary>
+      <div class="tsg-eyebrow">{e(eyebrow)}</div>
+      {inner}
+      </details>
+    </div>
+  </section>"""
+
+
+def features_text() -> str:
+    """The four feature examples as words only: the page keeps three animations."""
+    return "".join(f'<h3 class="sf-sub">{e(SCENES[k][0])}</h3><p>{e(SCENES[k][1])}</p>' for k in ("f1", "f2", "f3", "f4"))
 
 
 def ld() -> str:
@@ -227,10 +243,10 @@ def build() -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{URL}">
 <meta property="og:url" content="{URL}">
-<meta property="og:image" content="https://arithim.com/assets/og-image.png">
+<meta property="og:image" content="https://arithim.com/assets/og/site-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
+<meta name="twitter:image" content="https://arithim.com/assets/og/site-1.png">
 {ld()}
 <!-- partial:head -->
 <!-- /partial:head -->
@@ -273,54 +289,23 @@ def build() -> str:
     </div>
   </section>
 
-  <section class="tsg-sec" id="who" aria-labelledby="who-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">WHO IT IS FOR</div>
-      <h2 class="tsg-h2" id="who-h">Who uses Site Finder?</h2>
-      <p class="tsg-lead">Developers, funds and landowners who need to decide where to spend time and money.</p>
-      {cards_audience}
-      <p class="sf-note">Site Finder narrows where to look. Your team still visits the land, talks to the network operator and takes planning advice.</p>
-    </div>
-  </section>
+{fold("who", "WHO IT IS FOR", "Who uses Site Finder?", '<p class="tsg-lead">Developers, funds and landowners who need to decide where to spend time and money.</p>' + cards_audience + '<p class="sf-note">Site Finder narrows where to look. Your team still visits the land, talks to the network operator and takes planning advice.</p>')}
 
-  <section class="tsg-sec" id="shows" aria-labelledby="shows-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">FOR EVERY SITE</div>
-      <h2 class="tsg-h2" id="shows-h">What will I know about a site before I visit?</h2>
-      <p class="tsg-lead">Every site opens into four answers you can take to a land agent, a network operator or your committee.</p>
-      <div class="tsg-grid tsg-g2">{shows}</div>
-    </div>
-  </section>
+{fold("shows", "FOR EVERY SITE", "What will I know about a site before I visit?", f'<p class="tsg-lead">Every site opens into four answers you can take to a land agent, a network operator or your committee.</p><div class="tsg-grid tsg-g2">{shows}</div>')}
 
-  <section class="tsg-sec" id="more" aria-labelledby="more-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">BEYOND THE MAP</div>
-      <h2 class="tsg-h2" id="more-h">What can I do once I have a shortlist?</h2>
-      <p class="tsg-lead">Keep working the shortlist: track each site to energisation, watch what other developers are doing and check a seller's claims.</p>
-      <div class="tsg-grid tsg-g2">{more}</div>
-    </div>
-  </section>
+{fold("more", "BEYOND THE MAP", "What can I do once I have a shortlist?", f'<p class="tsg-lead">Keep working the shortlist: track each site to energisation, watch what other developers are doing and check a seller\'s claims.</p><div class="tsg-grid tsg-g2">{more}</div>')}
 
   <section class="tsg-sec" id="videos" aria-labelledby="videos-h">
     <div class="tsg-wrap">
       <div class="tsg-eyebrow">SEE IT IN USE</div>
-      <h2 class="tsg-h2" id="videos-h">What does Site Finder look like in use?</h2>
-      <p class="tsg-lead">Animated scenes of the interface. The names and figures are made up to show how the tool works. They are not results for any project.</p>
-      <h3 class="sf-sub">A working session</h3>
-      <div class="sf-vgrid sf-v3">{"".join(scene(k) for k in ("j1", "j2", "j3"))}</div>
-      <h3 class="sf-sub">Features up close</h3>
-      <div class="sf-vgrid sf-v4">{"".join(scene(k) for k in ("f1", "f2", "f3", "f4"))}</div>
+      <h2 class="tsg-h2" id="videos-h">How do I open the evidence and test an assumption?</h2>
+      <p class="tsg-lead">Two more animated scenes of the interface. The names and figures are made up to show how the tool works. They are not results for any project.</p>
+      <div class="sf-vgrid sf-v3 ev-v2">{"".join(scene(k) for k in ("j2", "j3"))}</div>
+      <details class="ev-fold"><summary><h3>What else can I look at for a site?</h3></summary><div class="ev-body">{features_text()}</div></details>
     </div>
   </section>
 
-  <section class="tsg-sec" id="evidence" aria-labelledby="evidence-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">PUSH BACK</div>
-      <h2 class="tsg-h2" id="evidence-h">What if my team disagrees with the ranking?</h2>
-      <p class="tsg-lead">Change what you believe about the market and the ranking follows, so the answer reflects your view.</p>
-      <div class="tsg-grid tsg-g3">{push}</div>
-    </div>
-  </section>
+{fold("evidence", "PUSH BACK", "What if my team disagrees with the ranking?", f'<p class="tsg-lead">Change what you believe about the market and the ranking follows, so the answer reflects your view.</p><div class="tsg-grid tsg-g3">{push}</div>')}
 
   <section class="tsg-sec" id="pricing" aria-labelledby="pricing-h">
     <div class="tsg-wrap">

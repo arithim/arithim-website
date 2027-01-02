@@ -126,4 +126,4 @@ What is the stop rule on your largest AI project?
 
 ## How Arithim helps
 
-We help regulated organisations take Claude-based agents and workflows from pilot to production, with the ownership, logging and approval steps built in from the start. Where the gap is evidence for review and approval, our [compliance workflows](services-regulatory.html) capture it as the work moves through. If you're not sure which AI systems you run in the first place, the [AI model inventory](product-ai-model-inventory.html) is a place to start.
+We help regulated organisations take Claude-based agents and workflows from pilot to production, with the ownership, logging and approval steps built in from the start. Where the gap is evidence for review and approval, our [compliance workflows](services-regulatory.html) capture it as the work moves through. If you're not sure which AI systems you run in the first place, start with a list of the models each team and supplier uses. We have set out what an [AI model inventory](product-ai-model-inventory.html) would hold, though we have not built one yet.

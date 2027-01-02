@@ -1,183 +1,176 @@
 [
  {
   "slug": "ai-model-inventory",
+  "family": "Enterprise software",
   "name": "AI model inventory",
   "label": "ai-inventory",
   "area": "United Kingdom",
   "title": "How do I find out which AI models my company runs, and prove it? | Arithim",
-  "description": "An AI model inventory for CISOs and security teams: see which AI models your business and suppliers run, flag the ones you have ruled out, and prove it.",
-  "eyebrow": "AI MODEL INVENTORY · FOR CISOS AND SECURITY TEAMS · UK",
-  "h1": "Know every AI model your business runs on, and prove it.",
-  "sub": "An AI model inventory for CISOs, heads of cybersecurity and security architects. See which models your applications, suppliers and teams use, flag the ones you have ruled out, and give your board and your customers a dated report.",
-  "status": "Early access",
-  "status_note": "In early access. Tell us which models or rules you need to answer for and we will scope it with you.",
-  "cta": "Book a scoping call",
-  "benefits_h": "Why security teams choose it",
-  "benefits": [
-   [
-    "One answer for the board",
-    "Which AI models do we depend on, and are any of them ruled out? Give a clear, current answer in place of a spreadsheet nobody trusts."
-   ],
-   [
-    "Shadow AI brought into view",
-    "Find the models your teams, products and suppliers use that nobody signed off, so you can approve, replace or retire them."
-   ],
-   [
-    "Evidence on request",
-    "A dated report you can hand to customers, auditors and supervisors when they ask what runs in your estate."
-   ],
-   [
-    "A fast answer when the rules change",
-    "When a customer, a regulator or a government names a model you must stop using, see where you use it and what to do next."
-   ]
-  ],
-  "gets_h": "What you get",
-  "gets": [
-   [
-    "An AI model inventory",
-    "Every model in use, where it runs and who owns it."
-   ],
-   [
-    "A verdict on each model",
-    "Approved, review or flagged against your own policy."
-   ],
-   [
-    "Supplier visibility",
-    "Which of your suppliers' products rely on models you have ruled out, and the questions to put to them."
-   ],
-   [
-    "A dated attestation report",
-    "Its scope, date and findings stated, ready to share."
-   ],
-   [
-    "A route to fix it",
-    "Help to replace a flagged model and to check that quality holds."
-   ],
-   [
-    "Assurance that stays current",
-    "Regular refreshes, so your answer does not go stale."
-   ]
-  ],
-  "who_h": "Who is it for?",
+  "h1": "How do I find out which AI models my company runs, and prove it?",
+  "description": "A dated list of the AI models a company and its suppliers use, each one marked approved, in review or ruled out, with what could not be checked.",
+  "eyebrow": "AI MODEL INVENTORY · FOR CISOS AND SECURITY TEAMS",
+  "answer": "Start with what you already hold: sign-in logs, cloud accounts, software invoices and supplier contracts. List each AI model you find, where it runs and who owns it, then ask suppliers about the ones inside their products. This inventory would do that work with read-only access and give you a dated report that also says what it could not see.",
+  "cta": "Ask for this product",
   "who": [
    [
     "CISOs and heads of cybersecurity",
-    "Answer the AI question with evidence, for your board and your customers."
+    "The board or a customer has asked which AI models you depend on."
    ],
    [
     "Security architects",
-    "Know which models are deployed and where, so you can design controls around them."
+    "You need to know where each model runs before you design controls around it."
    ],
    [
-    "Risk, compliance and third party risk teams",
-    "Fill supplier questionnaires and AI governance registers with facts."
-   ],
-   [
-    "Suppliers to government and large customers",
-    "Answer \"does your product use this model?\" with evidence, not an email."
+    "Suppliers to large organisations",
+    "A customer asks whether your product uses a model it has banned."
    ]
   ],
-  "steps_h": "From first call to finished report",
+  "send": [
+   [
+    "Your rules",
+    "Which models are approved and which are ruled out."
+   ],
+   [
+    "Read-only access",
+    "To the sign-in, cloud and spending records we agree with you."
+   ],
+   [
+    "A supplier list",
+    "So that we know whose products to ask about."
+   ]
+  ],
+  "gets": [
+   [
+    "The inventory",
+    "Each model found, where it runs and who owns it."
+   ],
+   [
+    "A mark on each model",
+    "Approved, in review or ruled out, against your own rules."
+   ],
+   [
+    "Supplier questions",
+    "What to ask where a model sits inside somebody else's product."
+   ],
+   [
+    "A dated report",
+    "What was covered, what was found and what could not be checked."
+   ]
+  ],
   "steps": [
    [
-    "Scope",
-    "Tell us what you need to evidence, to whom, and which rules or customer requirements apply."
+    "Agree the scope",
+    "What you need to show, to whom, and which systems we may read."
    ],
    [
-    "Assess",
-    "We map the AI models in use across your business and your suppliers."
+    "Look for models",
+    "In the records you have given access to, and by asking suppliers."
    ],
    [
-    "Report",
-    "You receive your inventory, a verdict on each model and a dated report, plus a plan for anything flagged."
+    "Read the report",
+    "You would get the inventory and a list of questions still open."
    ]
   ],
-  "know_h": "Before you start",
   "know": [
-   "The report states what it covered, what it did not and how confident we are in each finding. It is an attestation, not a guarantee about every system in your company.",
-   "Some use cannot be seen from company systems, such as AI on personal devices. The report says so.",
-   "A model that runs inside a supplier's own service can only be confirmed with the supplier's help. Where it cannot be, the report marks it open.",
-   "It does not need to see your prompts or your customers' data.",
-   "It is not a legal opinion on whether a rule applies to you."
+   "It could not see AI used on personal devices or personal accounts.",
+   "A model inside a supplier's service can only be confirmed with the supplier's help. Until then it stays open.",
+   "It would not read your prompts or your customers' data.",
+   "It is a statement of what was found in an agreed scope. It is not a certificate or legal advice."
   ],
+  "sample": {
+   "caption": "Five models in use at Wexcombe Insurance",
+   "columns": [
+    "Model",
+    "Where it is used",
+    "Owner",
+    "Evidence",
+    "Mark"
+   ],
+   "rows": [
+    [
+     "Alder Large 3",
+     "Claims letter drafts",
+     "Claims",
+     "Cloud account, 12 January 2027",
+     "Approved"
+    ],
+    [
+     "Alder Small 2",
+     "Helpdesk replies",
+     "No owner",
+     "Cloud account, 12 January 2027",
+     "In review"
+    ],
+    [
+     "Brackwater Vision",
+     "Inside a supplier's document scanner",
+     "Operations",
+     "Supplier's answer, 8 January 2027",
+     "Approved"
+    ],
+    [
+     "Corrin 7B",
+     "A laptop in the data team",
+     "Data",
+     "Software list, 12 January 2027",
+     "Ruled out"
+    ],
+    [
+     "Not known",
+     "Inside a supplier's chat widget",
+     "Marketing",
+     "Supplier has not answered",
+     "Open"
+    ]
+   ],
+   "note": "Sample data. The company, models and dates are invented."
+  },
   "faq": [
    [
     "What is an AI model inventory?",
-    "A current list of the AI models your business uses, in your products, your systems and your suppliers' services, with where each runs, who owns it and whether it is approved."
+    "A current list of the AI models a company uses in its products, its systems and its suppliers' services. It says where each one runs, who owns it and whether it is approved."
    ],
    [
-    "Is this the same as AI security posture management, shadow AI discovery or a CASB?",
-    "Those tools watch and control how AI is used. This answers a different question: which models are in use, and can you prove it. It can sit alongside them."
+    "Can we make one ourselves?",
+    "Yes. A spreadsheet filled from sign-in logs, cloud bills and supplier answers is a good start. The work is in keeping it current and in finding the models nobody listed."
    ],
    [
-    "Why not just ask teams and suppliers?",
-    "You should, and we help you structure the questions. Answers from people are incomplete and go out of date quickly, and a questionnaire is not evidence. The inventory gives you something to check them against."
+    "Is it the same as an agent register?",
+    "No. This lists the models your systems call. An agent register lists what each AI agent is for and what it may do."
    ],
    [
-    "Does it find shadow AI?",
-    "It looks for AI use that is not on your approved list, across the areas we agree in scope, and says what it could not see."
+    "Would it find AI that nobody approved?",
+    "It would look for models that are not on your approved list, in the systems we agree to check. The report would name the places it could not look."
    ],
    [
-    "Does it cover AI inside our suppliers' products?",
-    "Where it shows up in your own estate and with the supplier's help. Where it cannot be confirmed, the report marks it open and suggests the question to put to the supplier."
-   ],
-   [
-    "Do you need agents on our endpoints or changes to our network?",
-    "We agree what access is needed before we start. We aim to work from what you already have, with read-only access, and we do not sit in the path of your live traffic."
-   ],
-   [
-    "Does it read our prompts or customer data?",
-    "No. It does not need to."
-   ],
-   [
-    "Can it show open models running on our own GPUs?",
-    "Yes, if you want that in scope."
-   ],
-   [
-    "Does it help with ISO 42001, the NIST AI RMF, the EU AI Act or customer questionnaires?",
-    "It gives you the factual inventory those frameworks and questionnaires ask for. It does not certify compliance and it is not legal advice."
-   ],
-   [
-    "Which models can it flag, for example DeepSeek?",
-    "Whichever your policy rules out. Governments and customers have started naming particular models, and we flag whatever you list."
-   ],
-   [
-    "Is the report a certificate?",
-    "No. It is an attestation report that states its scope and date and says what we found in that scope. It does not claim to prove that nothing ruled out exists anywhere in your company."
-   ],
-   [
-    "How do we know the answer is complete?",
-    "The report says what was covered, what was not and our confidence in each finding. Where it is partial, we tell you, and we tell you what would close the gap."
+    "Which models could it flag?",
+    "Any that you put on your list."
    ],
    [
     "Do UK firms have to keep an AI model inventory?",
-    "Not by a single UK rule that we can point to. Customers, suppliers and risk teams are asking the question, and frameworks such as ISO 42001 expect a register of AI in use. We will tell you if you do not need it."
+    "We can't point to a single UK rule that says so. Ask your own legal adviser which rules and customer contracts apply to you."
    ],
    [
-    "How long does it take, and what does it cost?",
-    "We scope it with you first, agree a first milestone, then quote."
+    "What would it cost?",
+    "We have not set a price. Tell us how many systems and suppliers you have, and we will talk about price before we build anything."
    ]
   ],
+  "form_question": "Who is asking you which AI models you run, and what do they want to see?",
+  "cta_h": "Would you use an AI model inventory?",
+  "cta_p": "Tell us who needs the answer and roughly how many systems you have.",
   "related": [
+   "agent-register",
+   "ai-vendor-check",
    "estate"
   ],
-  "service_type": "AI model inventory and attestation",
-  "audience_type": "CISOs, heads of cybersecurity, security architects and risk teams",
+  "service_type": "AI model inventory",
+  "audience_type": "CISOs, heads of cybersecurity and security architects",
   "audience": "For CISOs and security teams",
-  "card_summary": "Know which AI models your business runs on, and prove it with a dated report.",
-  "cta_h": "Need a straight answer on which AI you run?",
-  "cta_p": "Tell us what you need to show and to whom. We will tell you what the inventory would cover and whether it is worth doing.",
-  "globe": {
-   "eyebrow": "WHERE YOUR MODELS RUN",
-   "heading": "The models behind your business sit in more places than one team can see.",
-   "text": "Applications, suppliers and teams call models hosted in many regions. The inventory records which ones you rely on, so a board or a customer gets one dated answer.",
-   "alt": "A dotted globe turning slowly, with arcs linking cities on several continents. A decorative illustration, not real data."
-  },
-  "nature": {
-   "scene": "grove",
-   "title": "A grove with one tree for each AI model",
-   "desc": "Five dotted trees sway gently, one for each model in a sample inventory. Three steady trees each have a bird perched on them to show they are approved. A bird circles the fourth because that model is still in review, and the fifth wilts and carries a single amber dot because it is flagged. All names and figures are samples."
-  }
+  "card_summary": "Which AI models does your company run, and who approved them?",
+  "sources": [],
+  "status": "Not built yet",
+  "status_note": "Not built yet. Arithim builds this for the first customers who ask for it, and nobody can buy it today.",
+  "wildcard": false
  },
  {
   "area": "Great Britain",
@@ -187,20 +180,20 @@
   "name": "Landowner check",
   "label": "landowner-check",
   "title": "What should I do if a developer wants to build solar or a battery on my land? | Arithim",
-  "description": "A one page check for landowners and land agents: what the land looks like, how crowded the nearest grid point is, who the developer is and what the letter asks of you.",
+  "description": "A two page check for landowners and land agents: what is recorded on the land, a nearby grid point, the developer's schemes on the planning register and what the letter asks of you.",
   "eyebrow": "LANDOWNER CHECK · GREAT BRITAIN",
   "h1": "Had a letter from a developer? Know where you stand before you reply.",
-  "sub": "One page on your land for solar, battery or wind: the nearest grid point and how crowded it is, who the developer is and what else they hold nearby, the likely consent route, and any pressure terms in the letter.",
+  "sub": "A two page report on your land for solar, battery or wind: what is recorded on it, a nearby grid point, the likely consent route, the schemes the planning register lists under the developer's name, and any pressure terms in the letter.",
   "status_note": "Order on this page and receive your report in three working days.",
   "benefits_h": "Why landowners use it",
   "benefits": [
    [
     "Know what you have",
-    "A plain view of what your land looks like for solar, battery storage or wind."
+    "A first view of what is recorded on your land for solar, battery storage or wind."
    ],
    [
     "Know who is asking",
-    "Who the developer is and what else they hold nearby."
+    "The solar and battery schemes the planning register lists under the developer's name, which may be none."
    ],
    [
     "Spot pressure",
@@ -211,23 +204,23 @@
     "Specific points to take to a solicitor or land agent."
    ]
   ],
-  "gets_h": "What is on the page",
+  "gets_h": "What is in the report",
   "gets": [
    [
     "The land",
-    "What it looks like for solar, battery or wind."
+    "What is recorded at the place you give us, such as designations and farmland grade."
    ],
    [
     "The grid",
-    "The nearest grid point and how crowded it is."
+    "A nearby grid point and the operator's figure for spare capacity, where one is published."
    ],
    [
     "The developer",
-    "Who they are and what else they hold nearby."
+    "Solar and battery schemes listed under their name on the planning register."
    ],
    [
     "The route to consent",
-    "The likely route, and what it means for timing."
+    "Who would decide the application, and the authority's record of past decisions."
    ],
    [
     "The letter",
@@ -250,7 +243,7 @@
    ],
    [
     "Farm and estate managers",
-    "Comparing an offer with what the land could support."
+    "Looking into an approach before replying to it."
    ]
   ],
   "steps_h": "How it works",
@@ -264,8 +257,8 @@
     "We look at the land, the grid, the developer and the letter."
    ],
    [
-    "You receive a page",
-    "A one page report in three working days."
+    "You receive the report",
+    "Two pages, in three working days."
    ]
   ],
   "know_h": "Good to know",
@@ -278,7 +271,7 @@
   "faq": [
    [
     "What is a landowner check?",
-    "A one page report on your land, the nearest grid point, the developer who approached you and any pressure terms in their letter, with questions for an adviser."
+    "A two page report on your land, a nearby grid point, the developer who approached you and any pressure terms in their letter, with questions for an adviser."
    ],
    [
     "How much does it cost and how long does it take?",
@@ -298,7 +291,7 @@
    ],
    [
     "What if the developer is a company I cannot find?",
-    "We say what we could and could not find about them. We do not guess."
+    "The report says we found no scheme under that name on the planning register, and suggests you search Companies House. We do not guess."
    ],
    [
     "How do I order?",
@@ -312,9 +305,9 @@
   "service_type": "Landowner check report",
   "audience_type": "Landowners and land agents in Great Britain",
   "audience": "For landowners and land agents",
-  "card_summary": "Had a letter from a developer? One page on your land, the grid, the developer and the terms.",
+  "card_summary": "Had a letter from a developer? Two pages on your land, the grid, the developer and the terms.",
   "cta_h": "Had a letter you are unsure about?",
-  "cta_p": "Send us the postcode and the letter. We will return one page in three working days.",
+  "cta_p": "Send us the postcode, and the letter if you have it. We will return the report in three working days.",
   "price": {
    "line": "£195 a report, excluding VAT",
    "note": "Delivered in three working days.",
@@ -353,11 +346,11 @@
   "slug": "site-feasibility-report",
   "name": "Site feasibility report",
   "label": "site-feasibility",
-  "title": "How do I check whether a solar, battery or wind site is feasible? | Arithim",
+  "title": "How do I check whether a solar or battery site is feasible? | Arithim",
   "description": "A feasibility report on one site in Great Britain: a verdict with reasons, constraints on a map, grid, planning, economics, contacts and sources.",
   "eyebrow": "SITE FEASIBILITY REPORT · GREAT BRITAIN",
   "h1": "A verdict on one site, with the reasons and the sources.",
-  "sub": "For solar, battery or wind in Great Britain: a verdict with reasons, the constraints on a map, grid, planning and economics, contacts, and the sources and licences behind each number.",
+  "sub": "For a solar or battery site in Great Britain: a verdict with reasons, the constraints on a map, grid, planning and economics, contacts, and the sources and licences behind each number.",
   "status_note": "Order on this page and receive your report in three working days.",
   "benefits_h": "Why developers use it",
   "benefits": [
@@ -453,7 +446,11 @@
    ],
    [
     "How is this different from the Battery storage siting report?",
-    "The Battery storage siting report is built for battery sites, to decide whether one is worth pursuing and what would end it. The site feasibility report covers solar, battery or wind, with planning, economics, contacts and sources."
+    "For a battery site they use the same checks, at the same price. Order the battery storage siting report for a battery, and this one for solar or for solar with a battery."
+   ],
+   [
+    "Can you report on a wind site?",
+    "Not yet. The report has no wind sections, such as turbine spacing or wind speed. Our [landowner check](product-landowner-check.html) gives a first look at land for wind."
    ],
    [
     "What do I need to send?",
@@ -480,7 +477,7 @@
   "service_type": "Site feasibility report",
   "audience_type": "Renewable developers, consultants and funds in Great Britain",
   "audience": "For developers, consultants and funds",
-  "card_summary": "A verdict on one solar, battery or wind site, with the reasons and the sources.",
+  "card_summary": "A verdict on one solar or battery site, with the reasons and the sources.",
   "cta_h": "Want a verdict on a site?",
   "cta_p": "Send us the location, the technology and the size. We will return the report in three working days.",
   "price": {
@@ -508,7 +505,6 @@
      "options": [
       "Solar",
       "Battery",
-      "Wind",
       "Solar with battery"
      ]
     },
@@ -536,12 +532,12 @@
   "description": "A portfolio screen checks every claim in a seller's site list against the public record and marks it confirmed, contradicted, not verifiable or seller-supplied.",
   "eyebrow": "PORTFOLIO SCREEN · GREAT BRITAIN",
   "h1": "Test a seller's pipeline before you pay for it.",
-  "sub": "Every claim in a seller's site list is checked against the public record and marked confirmed, contradicted, not verifiable or seller-supplied, with the source for each contradiction.",
+  "sub": "Every claim in a seller's site list is checked against the public record and marked confirmed, contradicted, not verifiable or seller-supplied, with the source for each contradiction. Many lines can come back not verifiable, mostly where the names in the list do not match the registers.",
   "status_note": "Order on this page and receive your screen in five working days.",
   "benefits_h": "Why investors use it",
   "benefits": [
    [
-    "Claims, not impressions",
+    "A mark on every claim",
     "Each claim is marked confirmed, contradicted, not verifiable or seller-supplied."
    ],
    [
@@ -572,7 +568,7 @@
     "How the list stands as a whole."
    ],
    [
-    "A data-room PDF",
+    "A PDF",
     "For your committee, lender or adviser."
    ],
    [
@@ -592,7 +588,7 @@
    ],
    [
     "Lenders and advisers",
-    "Add an independent check to your diligence."
+    "Add a separate check to your diligence."
    ],
    [
     "Developers",
@@ -617,7 +613,7 @@
   "know_h": "Good to know",
   "know": [
    "It checks claims against published records. It does not replace legal, technical or commercial diligence.",
-   "Where something cannot be checked, it is marked not verifiable. We do not guess.",
+   "Many lines can come back not verifiable. A list that gives the NESO project name and the connection site for each project lets us check far more of the grid claims than one that uses only the site or planning names.",
    "It covers Great Britain.",
    "Pricing is £7,500 for up to 50 sites and £120 for each extra site, excluding VAT.",
    "Our guides explain [how to check a grid connection claim](insight-check-seller-grid-connection-claim-solar-battery.html), [what Gate 2 means for a buyer](insight-what-gate-2-means-buying-solar-battery-project.html) and [what a seller's site list should include](insight-seller-site-list-energy-due-diligence.html)."
@@ -637,11 +633,11 @@
    ],
    [
     "What do I need to send?",
-    "For the free check, three site names or coordinates. For a full screen, give the number of sites on the form and send the seller's site list as a spreadsheet, KML or GeoJSON when we reply."
+    "For the free check, three site names or coordinates. For a full screen, give the number of sites on the form and send the seller's site list as a spreadsheet, KML or GeoJSON when we reply. Ask the seller for each project's NESO name or number and its connection site."
    ],
    [
     "What does not verifiable mean?",
-    "The public record has nothing we can check the claim against. We say so and do not guess."
+    "We could not match the claim to an entry in the public record. The project may be missing from the registers, or the list may use a different name for it. It does not mean the claim is false."
    ],
    [
     "Can I share it with my lender or committee?",
@@ -649,7 +645,7 @@
    ],
    [
     "Is it a substitute for diligence?",
-    "No. It is a fast independent check on the seller's claims. Legal, technical and commercial diligence still apply."
+    "No. It is an early check on the seller's claims. Legal, technical and commercial diligence still apply."
    ],
    [
     "How do I order?",
@@ -672,11 +668,7 @@
    "amount": "7500"
   },
   "card_price": "From £7,500",
-  "nature": {
-   "scene": "orchard",
-   "title": "An orchard checked row by row",
-   "desc": "Rows of small dotted trees stand for a seller's sites. A breeze moves along the rows and each tree settles: steady for confirmed, an amber dot for contradicted, faint for not verifiable, leaning for seller supplied. A sample, not real sites."
-  },
+  "evidence": true,
   "order": {
    "product": "Portfolio screen",
    "free_note": "We check three sites free, by hand, once per company. What comes back is the record dates, and each grid and planning claim marked confirmed, contradicted or not verifiable. Many lines can come back not verifiable, especially where the names in the list do not match the public registers. We take a limited number of open requests at a time and will tell you if the queue is full.",
@@ -768,8 +760,8 @@
     "With the weekly digest to your team."
    ],
    [
-    "You see changes as they happen",
-    "In the app and in your inbox."
+    "You get the changes",
+    "In the app and in a weekly email, as the public registers are updated."
    ]
   ],
   "know_h": "Good to know",
@@ -1026,18 +1018,18 @@
   "label": "battery-siting",
   "area": "United Kingdom",
   "title": "How do I check if a site is suitable for battery storage in Great Britain? | Arithim",
-  "description": "A report on one battery storage site in Great Britain covering grid, planning, land and returns, with the source and date of every figure.",
+  "description": "A report on one battery storage site in Great Britain covering grid, planning, land and returns, with the source of every published figure and the date we read it.",
   "eyebrow": "BATTERY STORAGE SITING REPORT · GREAT BRITAIN",
   "h1": "Know if a battery site is worth pursuing before you spend on it.",
   "sub": "One report on one site in Great Britain, covering grid, planning, land and returns, so your team can say yes or no with the evidence in hand.",
-  "status": "Early access",
-  "status_note": "Ask for a report through the contact form and receive it in three working days. Ordering online and through an API is in early access.",
-  "cta": "Request a report",
+  "status": "Available",
+  "status_note": "Order on this page and receive your report in three working days.",
+  "cta": "Order a report",
   "benefits_h": "Why developers choose it",
   "benefits": [
    [
     "A faster yes or no",
-    "Reach a view on a site in days, before you commit to surveys and legal work."
+    "Reach a view on a site before you commit to surveys and legal work."
    ],
    [
     "See what could end it",
@@ -1045,34 +1037,34 @@
    ],
    [
     "Figures you can defend",
-    "Every number shows its source and date, so the report holds up when your team reviews it."
+    "Every published figure shows its source and the date we read it, so your team can check it."
    ]
   ],
   "gets_h": "What is in the report",
   "gets": [
    [
-    "A clear verdict",
-    "Pursue or pass, with the reasons."
+    "A verdict with reasons",
+    "Whether the site passes at the assumptions stated, and what stops it if it does not."
    ],
    [
     "Grid position",
-    "Nearby connection points, published headroom and the projects already holding capacity."
+    "Nearby connection points, the headroom each operator publishes, and how much is connected, contracted and queued there where a register shows it. Where no figure is published, the report says so."
    ],
    [
     "Planning and land constraints",
-    "Designations, flood zones, heritage, green belt, peat and farmland grade on one map."
+    "Designations, flood zones, heritage, green belt and peat that touch the site, with the share of the site each one covers."
    ],
    [
-    "Competing storage nearby",
-    "Operating, consented and pending battery schemes around the site."
+    "Nearby schemes and the council's record",
+    "Schemes on the planning register around the site, and how the authority decided earlier battery applications."
    ],
    [
     "Returns",
-    "Low, central and high cases, and what moves the answer."
+    "Low, central and high cases, and the build cost at which the site breaks even."
    ],
    [
     "Sources",
-    "Where each figure came from and when it was published."
+    "Where each published figure came from and when we read it."
    ]
   ],
   "who_h": "Who is it for?",
@@ -1087,7 +1079,7 @@
    ],
    [
     "Landowners",
-    "Understand whether a site suits a battery and whether an offer is fair for the location."
+    "Understand whether a site suits a battery before you answer a developer."
    ]
   ],
   "steps_h": "How it works",
@@ -1108,6 +1100,7 @@
   "know_h": "Good to know",
   "know": [
    "The report covers Great Britain. Northern Ireland is not covered.",
+   "Send a boundary if you have one. With only a point, the report describes the land around that point and says so.",
    "Grid figures are what the network operators have published, with their dates. They are not connection offers.",
    "Returns are modelled from public figures and stated assumptions. They are not a revenue forecast.",
    "The report does not replace the site studies a planning application needs."
@@ -1115,7 +1108,7 @@
   "faq": [
    [
     "Where does the grid information come from, and how current is it?",
-    "From the registers that NESO and the network operators publish. Every figure carries its source and the date that source published it."
+    "From the registers that NESO and the network operators publish. The report gives each source and the date we read it. The data itself can be older."
    ],
    [
     "Does it cover Scotland and Wales?",
@@ -1123,7 +1116,7 @@
    ],
    [
     "Can I change the assumptions?",
-    "Yes. Battery size, duration, cost and the treatment of grid reinforcement can be changed, and the report shows what moved as a result."
+    "Yes. Tell us the battery size, hours and build cost you want to use before we run it. If you change your mind afterwards, ask and we will tell you whether a second run is needed."
    ],
    [
     "Does the report predict a connection offer or a planning decision?",
@@ -1135,7 +1128,7 @@
    ],
    [
     "How long does it take, and how do I order?",
-    "Three working days from a complete order. Ask through the contact form. Ordering through an API is in early access."
+    "Three working days from a complete order. Fill in the order form on this page and we confirm the order by email."
    ]
   ],
   "related": [
@@ -1158,6 +1151,26 @@
    "scene": "pond",
    "title": "A pond with a lily pad that marks the site",
    "desc": "Ripples spread across a dotted pond from a lily pad that marks the site. Four petals grow from the pad for grid, planning, land and returns, each drawn inside a faint outline of a full score, and the shortest petal, planning, is tipped with an amber dot. A dragonfly drifts over the water. The scores are samples."
+  },
+  "order": {
+   "product": "Battery storage siting report",
+   "fields": [
+    {
+     "name": "location",
+     "label": "Location: postcode, grid reference or map pin",
+     "rows": 3
+    },
+    {
+     "name": "size_mw",
+     "label": "Battery size in MW, and hours if you know them"
+    },
+    {
+     "name": "deadline",
+     "label": "Deadline",
+     "optional": true
+    }
+   ],
+   "note": "If you have a drawn boundary, KML or shapefile, we will ask for it when we reply. A paired solar site is £500 more."
   }
  },
  {
@@ -1165,19 +1178,19 @@
   "name": "Grid pre-screen",
   "label": "grid-pre-screen",
   "area": "United Kingdom",
-  "title": "How do I find out if a site has grid capacity for a battery or large load? | Arithim",
-  "description": "Grid pre-screen shows how close a Great Britain site is to published grid headroom, who already holds capacity there and what else could stop it.",
+  "title": "How do I find out if a site has grid capacity for a battery? | Arithim",
+  "description": "A screen of one or more battery sites in Great Britain: the nearest connection points, the headroom the operator publishes and who already holds capacity.",
   "eyebrow": "GRID PRE-SCREEN · GREAT BRITAIN",
-  "h1": "See which sites have grid capacity before you shortlist them.",
-  "sub": "A fast screen of one site or many in Great Britain. For each one, how close it is to published grid headroom, who already holds capacity there and what else could stand in the way.",
-  "status": "Early access",
-  "status_note": "Available today for battery storage sites. Screening for data centres and electrolysers is planned. Screening through an API is in early access.",
-  "cta": "Request a screen",
+  "h1": "See what the grid records say before you shortlist a site.",
+  "sub": "A screen of one battery site or a list in Great Britain. For each one, the nearest connection points, the headroom the network operator publishes, who already holds capacity there and what else could stand in the way.",
+  "status": "On request",
+  "status_note": "We prepare this by hand for battery storage sites in Great Britain. There is no set price, so tell us about the sites and we will quote before we start.",
+  "cta": "Ask for a screen",
   "benefits_h": "Why developers choose it",
   "benefits": [
    [
-    "Shortlist with confidence",
-    "Rule sites in or out on grid before you spend on land and surveys."
+    "Shortlist sooner",
+    "See what the published grid figures say about a site before you spend on land and surveys."
    ],
    [
     "Know who is already there",
@@ -1196,11 +1209,11 @@
    ],
    [
     "Published headroom",
-    "The operator's own figure and rating, with its date."
+    "The operator's own figure, with the date we read it. Many substations have none, and the screen says unknown."
    ],
    [
     "Capacity already taken",
-    "Registered projects holding capacity nearby, and where the queue stands."
+    "Projects on the public registers near the site, with their size and status."
    ],
    [
     "A rough cost class",
@@ -1211,8 +1224,8 @@
     "The main constraints on the site."
    ],
    [
-    "Better sites nearby",
-    "A ranked list of stronger sites close by, where there are any."
+    "How the sites compare",
+    "Your sites side by side in one table, and how each would rank among the sites we have scored in the same planning authority."
    ]
   ],
   "who_h": "Who is it for?",
@@ -1224,38 +1237,33 @@
    [
     "Land teams and agents",
     "Know which sites are worth taking to a landowner."
-   ],
-   [
-    "Large energy users, later",
-    "Data centre and electrolyser screening is planned."
    ]
   ],
   "steps_h": "How it works",
   "steps": [
    [
     "Send your sites",
-    "Points or boundaries, and the MW you have in mind."
+    "Boundaries if you have them, or points, and the MW you have in mind."
+   ],
+   [
+    "We agree the price",
+    "You get a quote and a delivery date before any work starts."
    ],
    [
     "We screen each one",
-    "Grid, capacity held nearby and the main land constraints."
-   ],
-   [
-    "Compare side by side",
-    "One short report, and the same results as data."
+    "You receive a table of the sites and the grid detail for each."
    ]
   ],
   "know_h": "Good to know",
   "know": [
-   "The screen covers Great Britain.",
+   "The screen covers battery storage in Great Britain. We do not screen sites for data centres or electrolysers.",
    "Headroom is the figure the operator has published, on its stated date. It is not a connection offer.",
-   "Low voltage headroom is not published, and queue positions are only partly public.",
-   "Data centre and electrolyser screening is planned and is not available today."
+   "Low voltage headroom is not published, and queue positions are only partly public."
   ],
   "faq": [
    [
     "Is the headroom figure the same as the network operator's?",
-    "Yes. We show the figure the operator published, with its date and the operator's own rating, and we name the operator on every row."
+    "Yes. We show the figure the operator published, name the operator and give the date we read it. Where the operator publishes nothing we can use, we say unknown."
    ],
    [
     "Does it tell me who else is queuing at the substation?",
@@ -1263,15 +1271,19 @@
    ],
    [
     "Can I send several sites at once?",
-    "Yes. You can send a list of sites, and the screening API takes several sites per call in early access."
+    "Yes. Send the list and we will quote for it. A boundary for each site gives a firmer answer than a point."
    ],
    [
     "Does it cover data centres or electrolysers?",
-    "Not yet. That is planned. The grid screen is available today for battery storage."
+    "No. We have not built a screen for large loads. [Power for data centres and depots](product-demand-connection-screen.html) describes what one could look like."
+   ],
+   [
+    "How is it different from the battery storage siting report?",
+    "The [battery storage siting report](product-battery-siting-report.html) covers one site in full, with planning, land and returns, for a fixed price. This looks at the grid side of one site or several."
    ],
    [
     "Is the headroom live?",
-    "No. It is the figure the operator last published, with its date."
+    "No. It is the figure the operator last published."
    ]
   ],
   "related": [
@@ -1281,9 +1293,9 @@
   "service_type": "Grid capacity pre-screen",
   "audience_type": "Battery storage developers and the land teams and agents who source sites for them",
   "audience": "For battery developers and land teams",
-  "card_summary": "How close is a site to grid headroom, and who already holds capacity there?",
+  "card_summary": "What do the grid records say about your battery sites, and who already holds capacity there?",
   "cta_h": "Want to screen a list of sites?",
-  "cta_p": "Send us the sites and the MW. We will confirm what the screen covers and when you will have it.",
+  "cta_p": "Tell us how many sites you have and the MW. We will reply with what the screen would cover, a price and a date.",
   "nature": {
    "scene": "hills",
    "title": "Dotted hills with pylons above a river gauge",
@@ -1295,14 +1307,14 @@
   "name": "Planning risk screen",
   "label": "planning-risk",
   "area": "United Kingdom",
-  "title": "What planning constraints could stop a solar, battery or wind site? | Arithim",
-  "description": "A desk screen of one site in Great Britain for farmland, peat, heritage and protected sites, with the field studies an application is likely to need.",
+  "title": "What planning constraints could stop a solar or battery site? | Arithim",
+  "description": "A desk screen of one solar or battery site in Great Britain for farmland, peat, heritage and protected sites, prepared on request.",
   "eyebrow": "PLANNING RISK SCREEN · GREAT BRITAIN",
   "h1": "Find the planning constraints before you pay for surveys.",
-  "sub": "A desk screen of one site in Great Britain that flags the constraints most likely to cause trouble for a solar, battery or wind scheme, and lists the studies you will probably need.",
-  "status": "Early access",
-  "status_note": "The checks are built and appear today inside our feasibility reports. The standalone screen is in early access.",
-  "cta": "Request a screen",
+  "sub": "A desk screen of one site in Great Britain that lists the mapped constraints most likely to cause trouble for a solar or battery scheme, with the share of the site each one covers.",
+  "status": "On request",
+  "status_note": "These checks run today inside our [site feasibility report](product-site-feasibility-report.html). We do not have a finished screen to sell separately. Ask, and we will say what we can send and quote before we start.",
+  "cta": "Ask for a screen",
   "benefits_h": "Why developers choose it",
   "benefits": [
    [
@@ -1310,8 +1322,8 @@
     "See the issue that could sink an application before you commission fieldwork."
    ],
    [
-    "Plan the studies",
-    "Get the list of field studies the site will probably need."
+    "Brief your consultant",
+    "Start the conversation with the mapped constraints already listed."
    ],
    [
     "One view of the site",
@@ -1322,33 +1334,33 @@
   "gets": [
    [
     "Farmland",
-    "How much of the site falls in each agricultural land grade, and how much of that rests on a detailed survey."
+    "How much of the site is mapped as the better grades, and whether that rests on a detailed survey."
    ],
    [
     "Peat",
-    "How much deep peat there is and how far away it is."
+    "Whether deep peat is mapped on the site, and how much of it."
    ],
    [
     "Heritage",
-    "Listed buildings, monuments, parks and gardens, battlefields and World Heritage Sites on and around the site."
+    "Higher-grade listed buildings and scheduled monuments near the site, and whether a registered park, battlefield or World Heritage Site touches it."
    ],
    [
     "Protected sites",
-    "National Parks, designated landscapes and habitats, ancient woodland and wild land, with share and distance."
+    "National Parks, designated landscapes and habitats, ancient woodland and Wild Land Areas."
    ],
    [
     "Other constraints",
-    "Flood zones, green belt, open access land, and distance to aerodromes and built-up areas."
+    "Flood zones, green belt, open access land, airfields and built-up areas."
    ],
    [
-    "The study list",
-    "The field studies the application will probably need."
+    "The usual studies",
+    "The studies an application for that technology normally needs, as a checklist to take to your consultant."
    ]
   ],
   "who_h": "Who is it for?",
   "who": [
    [
-    "Solar, battery and wind developers",
+    "Solar and battery developers",
     "Check a parcel before you pay for surveys."
    ],
    [
@@ -1367,12 +1379,12 @@
     "A boundary, or a point and a size, and the technology."
    ],
    [
-    "We screen it",
-    "Farmland, peat, heritage, protected sites and other constraints."
+    "We agree what you need",
+    "You get a description of what we can send, a price and a date before any work starts."
    ],
    [
-    "Plan your next step",
-    "You receive the screen and the likely study list."
+    "We screen it",
+    "You receive the constraints found and the ones we could not check."
    ]
   ],
   "know_h": "Good to know",
@@ -1380,7 +1392,7 @@
    "The screen covers Great Britain.",
    "Farmland grades come mostly from predictive and provisional maps. A soil survey confirms them on the ground.",
    "Peat depth needs probing on site. The screen reports mapped peat only.",
-   "Glint and glare, conservation areas and archaeology records are not included.",
+   "Glint and glare, conservation areas, lower-grade listed buildings and archaeology records are not included.",
    "The screen does not predict a planning decision."
   ],
   "faq": [
@@ -1394,7 +1406,7 @@
    ],
    [
     "Which listed buildings does it count?",
-    "Those on the site and in the area around it, with the highest grades counted separately, and the distance to the nearest of each."
+    "Grade I and II* in England and Wales, and category A in Scotland. Lower grades and conservation areas need a separate check with the council."
    ],
    [
     "Does it replace a consultant's survey?",
@@ -1403,18 +1415,23 @@
    [
     "Does it predict planning outcomes?",
     "No. It reports constraints and the studies you will probably need. The planning authority decides."
+   ],
+   [
+    "Can I buy these checks today?",
+    "Yes, as part of the [site feasibility report](product-site-feasibility-report.html), which costs £1,950 a site excluding VAT and takes three working days."
    ]
   ],
   "related": [
+   "site-feasibility-report",
    "battery-siting-report",
    "grid-pre-screen"
   ],
   "service_type": "Planning constraint desk screen",
-  "audience_type": "Solar, battery and wind developers, planning consultants and land agents",
-  "audience": "For solar, battery and wind developers",
-  "card_summary": "Spot the planning constraints that could stop a site, before you pay for surveys.",
+  "audience_type": "Solar and battery developers, planning consultants and land agents",
+  "audience": "For solar and battery developers",
+  "card_summary": "Which mapped planning constraints touch your site?",
   "cta_h": "Want a site screened for planning risk?",
-  "cta_p": "Send us the boundary and the technology. We will confirm what the screen covers and when you will have it.",
+  "cta_p": "Send us the boundary and the technology. We will reply with what the screen would cover, a price and a date.",
   "nature": {
    "scene": "meadow",
    "title": "A meadow under bands of cloud",
@@ -1423,251 +1440,319 @@
  },
  {
   "slug": "uk-company-check",
+  "family": "Suppliers",
   "name": "UK company check",
   "label": "company-check",
   "area": "United Kingdom",
   "title": "How do I check a UK company before I do business with it? | Arithim",
-  "description": "Planned: a check on one UK company that confirms it exists and is active, shows who controls it and gives a dated source for every fact.",
-  "eyebrow": "UK COMPANY CHECK · PLANNED",
-  "h1": "Know who is behind a UK company before you deal with it.",
-  "sub": "A planned check for know your business (KYB) work. Send a company number or name and get a summary of the company, who controls it as far as the UK register shows, and anything that deserves a closer look, with a dated source for every fact.",
-  "status": "Planned",
-  "status_note": "Not yet available. Register your interest and we will tell you when early access opens. Early access will cover UK registered companies only.",
-  "cta": "Register your interest",
-  "benefits_h": "Why teams will choose it",
-  "benefits": [
-   [
-    "A quick first look",
-    "Confirm a company exists and is active in moments, before you spend time on it."
-   ],
-   [
-    "Flags with reasons",
-    "Anything that needs a closer look comes with a plain reason, so your team can decide."
-   ],
-   [
-    "Evidence for every item",
-    "Each fact shows where it came from and when we retrieved it."
-   ]
-  ],
-  "gets_h": "What the check will return",
-  "gets": [
-   [
-    "Company status",
-    "Whether the company is active, when it was incorporated, its registered office and its filing history."
-   ],
-   [
-    "Corporate controllers",
-    "The chain of companies that control it, as far as the UK register shows."
-   ],
-   [
-    "Flags with plain reasons",
-    "The check says clear or review. It does not tell you to accept or reject a customer."
-   ],
-   [
-    "Dated sources",
-    "The source and retrieval date for each item."
-   ],
-   [
-    "Energy holdings",
-    "For energy counterparties, the renewable and storage projects the company's group holds or has applied for."
-   ]
-  ],
-  "who_h": "Who is it for?",
+  "h1": "How do I check a UK company before I do business with it?",
+  "description": "A short report on one UK company: whether it is active, which companies control it, what it has filed and what deserves a closer look.",
+  "eyebrow": "UK COMPANY CHECK · FOR ACCOUNTANTS, LENDERS AND ENERGY DEVELOPERS",
+  "answer": "Search for the company at Companies House, which is free. Check that it is active, when it was formed, whether its accounts are on time and who controls it. Look at any charges and insolvency notices too. This report would collect those facts for one company, follow the chain of companies above it and date every source.",
+  "cta": "Ask for this check",
   "who": [
    [
-    "Accountants, lenders and platforms",
-    "Onboard UK business customers and suppliers with a sourced first check."
+    "Accountants and lenders",
+    "You take on business customers and need a first check on file."
    ],
    [
     "Energy developers",
-    "Check a landowner company or an offtaker before you sign an option or a power purchase agreement."
+    "You are about to sign with a landowning company or a power buyer."
    ]
   ],
-  "steps_h": "How it will work",
-  "steps": [
+  "send": [
    [
-    "Send a company",
-    "A company number or a name."
+    "The company",
+    "Its number, or its name and town."
    ],
    [
-    "We check the register",
-    "Status, controllers and anything unusual."
+    "Why you are asking",
+    "New customer, supplier, landowner or buyer. It changes what matters."
+   ]
+  ],
+  "gets": [
+   [
+    "Is it active?",
+    "Its status, age, registered office and filing record."
+   ],
+   [
+    "Who controls it?",
+    "The chain of companies above it, as far as the UK register goes."
+   ],
+   [
+    "What needs a closer look?",
+    "Late accounts, recent changes of director or charges, each with the reason it is listed."
+   ],
+   [
+    "Energy projects",
+    "For energy companies, schemes the planning database lists under that name."
+   ]
+  ],
+  "steps": [
+   [
+    "You send a company",
+    "A number is best, because names repeat."
+   ],
+   [
+    "We read the registers",
+    "Companies House first, then the planning database if it is an energy company."
    ],
    [
     "You decide",
-    "A summary with sources, for your own team to act on."
+    "The report would set out facts and questions. It would not say accept or reject."
    ]
   ],
-  "know_h": "Good to know",
   "know": [
-   "UK registered companies only. Ownership chains that leave the UK stop where the UK register stops.",
-   "Ownership comes from information that companies file about themselves. We report what the register says and do not verify it.",
-   "No credit scores, politically exposed persons screening or adverse media.",
-   "It is a screening aid. It does not decide whether you meet your own legal duties."
+   "It would cover companies registered in the UK. An ownership chain that leaves the UK stops there.",
+   "Companies file this information themselves. We would report what the register says and could not confirm that it is true.",
+   "It would not include a credit score, sanctions screening or press searches.",
+   "It would not settle whether you have met your own legal duties to check customers."
   ],
+  "sample": {
+   "caption": "Tarnbeck Land Holdings Ltd: the record in brief",
+   "columns": [
+    "Question",
+    "What the record shows",
+    "Read on",
+    "Mark"
+   ],
+   "rows": [
+    [
+     "Is it active?",
+     "Active, formed in May 2019",
+     "11 January 2027",
+     "Clear"
+    ],
+    [
+     "Are its accounts on time?",
+     "Last accounts filed 47 days late",
+     "11 January 2027",
+     "Look closer"
+    ],
+    [
+     "Who controls it?",
+     "Tarnbeck Group Ltd, more than 75% of shares",
+     "11 January 2027",
+     "Clear"
+    ],
+    [
+     "Who controls the parent?",
+     "A company registered in Jersey",
+     "11 January 2027",
+     "Record stops here"
+    ],
+    [
+     "Any charges?",
+     "One, registered in October 2026",
+     "11 January 2027",
+     "Look closer"
+    ]
+   ],
+   "note": "Sample data. The companies, dates and figures are invented."
+  },
   "faq": [
    [
-    "What is a KYB check?",
-    "KYB means know your business: checking that a company is real, who stands behind it and whether anything should make you look closer before you deal with it. This service supports that check. It does not make you compliant on its own."
+    "Can I check a UK company for free?",
+    "Yes. Companies House is free to search and will email you when a company's details change. This report would save you the time of reading the filings and following the parent companies."
    ],
    [
-    "Is the UK company check available now?",
-    "No. It is planned. Early access will start with a small group of named users."
+    "What is a KYB check?",
+    "KYB means know your business: finding out whether a company is real and who stands behind it before you deal with it. This report would help with that and would not make you compliant by itself."
+   ],
+   [
+    "Would it name the people who own the company?",
+    "It would follow the companies in the chain. We have not decided whether to include individuals, because that brings duties about personal data."
    ],
    [
     "Does it work for companies outside the UK?",
-    "No. Early access covers companies registered in the UK only."
+    "No. It would cover UK registered companies only."
    ],
    [
-    "Does it tell us whether to accept a customer?",
-    "No. It returns flags, reasons and evidence for your own team to decide."
-   ],
-   [
-    "Can I see where each fact came from?",
-    "Yes. Every item will show its source and the date we retrieved it."
-   ],
-   [
-    "Will it show me who owns the company?",
-    "It will show the chain of corporate owners recorded with Companies House. Individual owners are not shown in the current design."
+    "What would it cost?",
+    "We have not set a price. Tell us how many companies you check in a month."
    ]
   ],
-  "related": [],
-  "service_type": "UK company check (KYB)",
-  "audience_type": "Accountants, lenders, platforms and energy developers that check UK companies",
-  "audience": "For accountants, lenders and platforms",
-  "card_summary": "Check who is behind a UK company, with a dated source for every fact.",
-  "cta_h": "Want to hear when early access opens?",
-  "cta_p": "Tell us what you check, how often and what you need to see in the result. It shapes what we build first.",
-  "nature": {
-   "scene": "tree",
-   "title": "A tree of directors and controllers",
-   "desc": "A dotted tree has a company at its heart, joined by swaying branches to two directors, a person with significant control and a controlling company above. Fireflies drift between them, and one amber firefly hovers by a director to show something worth a closer look. A sample, not a real company."
-  }
+  "form_question": "Which companies do you check today, and what do you wish the check told you?",
+  "cta_h": "Would you use a UK company check?",
+  "cta_p": "Tell us what you check for now and how long it takes.",
+  "related": [
+   "developer-check",
+   "ai-vendor-check"
+  ],
+  "service_type": "UK company check",
+  "audience_type": "Accountants, lenders and energy developers that check UK companies",
+  "audience": "For accountants, lenders and developers",
+  "card_summary": "Is this company real, and who controls it?",
+  "sources": [
+   {
+    "claim": "Companies House shows, free, when a company was formed, its registered office, its current and former officers, its filed documents, mortgage charges and insolvency details.",
+    "url": "https://www.gov.uk/get-information-about-a-company",
+    "read_on": "2027-01-02"
+   },
+   {
+    "claim": "A person with significant control usually holds more than 25% of a company's shares or voting rights, or can appoint or remove a majority of its directors, and companies must tell Companies House who they are.",
+    "url": "https://www.gov.uk/guidance/people-with-significant-control-pscs",
+    "read_on": "2026-12-31"
+   }
+  ],
+  "status": "Not built yet",
+  "status_note": "Not built yet. Arithim builds this for the first customers who ask for it, and nobody can buy it today.",
+  "wildcard": false
  },
  {
   "slug": "solar-suitability-api",
+  "family": "Energy and land",
   "name": "Solar suitability check",
   "label": "solar-suitability",
   "area": "United Kingdom",
   "title": "How do I check whether solar will work on a building? | Arithim",
-  "description": "Planned: a solar suitability check that says whether solar is likely to work at an address, why, which constraints apply and the estimated yield.",
-  "eyebrow": "SOLAR SUITABILITY API · PLANNED",
-  "h1": "Find out if solar will work at an address before you pay for a survey.",
-  "sub": "A planned check that gives a plain verdict on whether solar is likely to work at an address or site, the reasons, the constraints in the way and an estimated annual yield, with a source for each item.",
-  "status": "Planned",
-  "status_note": "Not yet available. Register your interest and we will tell you when early access opens. We will state where it covers before anyone relies on it.",
-  "cta": "Register your interest",
-  "benefits_h": "Why teams will choose it",
-  "benefits": [
-   [
-    "Qualify leads faster",
-    "Know which addresses are worth a survey before you send anyone."
-   ],
-   [
-    "Screen a whole portfolio",
-    "Run a list of buildings in one pass."
-   ],
-   [
-    "Reasons, not a black box",
-    "Every verdict comes with the reasons and the sources behind them."
-   ]
-  ],
-  "gets_h": "What the check will return",
-  "gets": [
-   [
-    "A plain verdict",
-    "Suitable, likely suitable, constrained or unlikely."
-   ],
-   [
-    "The reasons",
-    "In plain words."
-   ],
-   [
-    "Constraints found",
-    "Listed buildings, conservation areas, flood zones and planning designations."
-   ],
-   [
-    "Grid headroom",
-    "Where the network operator publishes it."
-   ],
-   [
-    "Estimated annual yield",
-    "In kWh, for a stated system size."
-   ],
-   [
-    "An evidence list",
-    "The source and date for each item."
-   ]
-  ],
-  "who_h": "Who is it for?",
+  "h1": "How do I check whether solar will work on a building?",
+  "description": "A first answer for one address or a list of buildings: whether solar is likely to work, what could stop it and a yield estimate for a stated size.",
+  "eyebrow": "SOLAR SUITABILITY CHECK · FOR INSTALLERS, LENDERS AND LANDLORDS",
+  "answer": "Look at which way the roof faces, what shades it and whether the building is listed or in a conservation area. A free European Commission tool, PVGIS, estimates how much electricity panels would make at a location. This check would put those answers together for an address, or for a list of buildings, before anyone pays for a survey.",
+  "cta": "Ask for this check",
   "who": [
    [
     "Solar installers",
-    "Qualify leads before paying for a survey."
+    "You want to know which enquiries are worth a site visit."
    ],
    [
-    "Lenders and landlords",
-    "Screen a portfolio of buildings."
-   ],
-   [
-    "Developers",
-    "Run an early check on a larger site."
+    "Landlords and lenders",
+    "You have a list of buildings and need to know where to start."
    ]
   ],
-  "steps_h": "How it will work",
+  "send": [
+   [
+    "The address",
+    "Or a list of addresses in a spreadsheet."
+   ],
+   [
+    "The system size",
+    "If you have one in mind. Without it we would state the size we assumed."
+   ]
+  ],
+  "gets": [
+   [
+    "A plain answer",
+    "Likely to suit, constrained or unlikely, with the reasons."
+   ],
+   [
+    "What could stop it",
+    "Listed status, conservation areas and flood zones, where the data covers the address."
+   ],
+   [
+    "A yield estimate",
+    "In kWh a year, for a stated system size."
+   ],
+   [
+    "Sources",
+    "Where each answer came from and the date we read it."
+   ]
+  ],
   "steps": [
    [
-    "Send an address or site",
-    "An address, a UPRN, coordinates or a boundary."
+    "You send addresses",
+    "One, or a list."
    ],
    [
-    "We check it",
-    "Constraints and expected yield."
+    "We look each one up",
+    "Roof and location first, then planning constraints."
    ],
    [
-    "You decide",
-    "Book the survey, or move on."
+    "You pick the surveys",
+    "The report would put the buildings in order."
    ]
   ],
-  "know_h": "Good to know",
   "know": [
-   "It is not a design tool. There is no panel layout and there are no engineering drawings.",
-   "It is not a quote and gives no payback or savings figures.",
-   "It does not replace a site survey.",
-   "Grid headroom appears only where an operator publishes it.",
-   "Planning history differs between councils and will be incomplete."
+   "It would not design a system or lay out panels.",
+   "It would not give a price, a payback time or a savings figure.",
+   "National planning data is incomplete, so some constraints could be missed. The report would say where the data stops.",
+   "A roof survey and, where needed, the council's decision still come first."
   ],
+  "sample": {
+   "caption": "Four buildings owned by Oakhollow Estates",
+   "columns": [
+    "Building",
+    "Answer",
+    "Main reason",
+    "Yield estimate"
+   ],
+   "rows": [
+    [
+     "Unit 4, Fennick Park",
+     "Likely to suit",
+     "Large roof facing south, no designation found",
+     "46,000 kWh a year at 50 kWp"
+    ],
+    [
+     "Mill House",
+     "Constrained",
+     "Grade II listed",
+     "Not estimated"
+    ],
+    [
+     "12 Carrow Street",
+     "Constrained",
+     "In a conservation area",
+     "3,100 kWh a year at 3.5 kWp"
+    ],
+    [
+     "Depot, Wendle Lane",
+     "Unlikely",
+     "Shaded by the building to the south",
+     "Not estimated"
+    ]
+   ],
+   "note": "Sample data. The owner, buildings and figures are invented."
+  },
   "faq": [
    [
-    "Does it design the system for me?",
-    "No. It tells you whether solar is likely to work and what could get in the way. It does not lay out panels or produce drawings."
+    "Can I check this myself for free?",
+    "Yes, for one building. PVGIS estimates output for any location, and your council can tell you whether the building is listed or in a conservation area. This check would be for people with many addresses."
    ],
    [
     "Does it replace a site survey?",
-    "No. It helps you decide whether a survey is worth booking."
+    "No. It would help you decide which surveys to pay for."
    ],
    [
-    "Can it tell me if I will get planning permission?",
-    "No. It flags known constraints such as a conservation area or listed status. The council decides permission."
+    "Can it tell me whether I will get planning permission?",
+    "No. It would list the constraints it found. The council decides."
    ],
    [
-    "Is it available now?",
-    "No. It is planned. Early access will start with a small group of named users."
+    "Would there be an API?",
+    "It could be offered as one if the first customers ask for it. Tell us in the form how you would want to use it."
+   ],
+   [
+    "What would it cost?",
+    "We have not set a price. Tell us how many addresses you check in a month."
    ]
   ],
+  "form_question": "How many addresses do you check, and what makes you rule one out?",
+  "cta_h": "Would you use a solar suitability check?",
+  "cta_p": "Tell us what you screen today and what takes the time.",
   "related": [
+   "home-energy-check",
    "planning-risk-screen"
   ],
-  "service_type": "Solar suitability screening API",
-  "audience_type": "Solar installers, lenders, landlords and developers",
+  "service_type": "Solar suitability check for buildings",
+  "audience_type": "Solar installers, lenders and landlords",
   "audience": "For installers, lenders and landlords",
-  "card_summary": "Will solar work at this address? A plain verdict, the reasons and a yield estimate.",
-  "cta_h": "Want to hear when early access opens?",
-  "cta_p": "Tell us what you screen, how many addresses and what you need in the answer. It shapes what we build first.",
-  "contours": {
-   "title": "A sample address on a solar irradiance map",
-   "desc": "Contour lines drift across a map. A pin drops on a sample address, the lines tighten around it, and a Good fit verdict appears. Reasons follow: the roof faces south with light shading, the building is not listed or in a conservation area, and flood risk is low. A sample yield of about 3,900 kWh a year for a 3.5 kWp system counts up. All figures are samples."
-  }
+  "card_summary": "Will solar work at this address, and what could stop it?",
+  "sources": [
+   {
+    "claim": "PVGIS gives free estimates of solar radiation and the electricity panels would make at any location.",
+    "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en",
+    "read_on": "2027-01-02"
+   },
+   {
+    "claim": "The Planning Data Platform publishes planning data for England. It says the data does not yet cover all of England.",
+    "url": "https://www.planning.data.gov.uk/about",
+    "read_on": "2027-01-02"
+   }
+  ],
+  "status": "Not built yet",
+  "status_note": "Not built yet. Arithim builds this for the first customers who ask for it, and nobody can buy it today.",
+  "wildcard": false
  },
  {
   "slug": "grid-claim-check",
@@ -4683,7 +4768,7 @@
    ],
    [
     "How is this different from Find Me A Tender?",
-    "[Find Me A Tender](product-find-me-a-tender.html) is planned for small companies and would send up to three notices a morning. Bid Desk is for a bid team, with your own scoring, a decision pack and a pipeline. Neither is built yet."
+    "[Find Me A Tender](product-find-me-a-tender.html) would be for small companies and would send up to three notices a morning. Bid Desk is for a bid team, with your own scoring, a decision pack and a pipeline. Neither is built yet."
    ],
    [
     "Would our bid history be used for other customers?",
@@ -5172,6 +5257,7 @@
   "name": "Portfolio screen sample",
   "label": "sample",
   "faq_h": "Questions about the sample",
+  "evidence": true,
   "figures": "content/sample-portfolio-screen.json",
   "area": "Great Britain",
   "status": "Sample",

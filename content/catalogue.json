@@ -1,112 +1,81 @@
 {
-  "groups": [
+ "groups": [
+  {
+   "id": "energy",
+   "name": "Energy sites",
+   "lead": "Checks, reports and data on energy sites in Great Britain.",
+   "items": [
     {
-      "id": "enterprise",
-      "name": "Enterprise software",
-      "lead": "Set up for each customer on their own data, starting with a demo or a pilot.",
-      "items": [
-        {
-          "name": "Technical Sales Guide",
-          "url": "technical-sales-guide.html",
-          "status": "Demos and pilots",
-          "audience": "For chemical and ingredient distributors",
-          "summary": "Rank products by application and condition, with cost in use, landed cost and country registrations beside each one."
-        },
-        {
-          "name": "Site Finder",
-          "url": "product-site-finder.html",
-          "status": "Available",
-          "audience": "For developer and fund teams in Great Britain",
-          "summary": "The enterprise origination desk: ranked sites for solar, battery and onshore wind, with the evidence behind every number."
-        },
-        {
-          "slug": "ai-model-inventory",
-          "status": "Early access"
-        }
-      ]
+     "slug": "portfolio-screen",
+     "status": "Available"
     },
     {
-      "id": "data",
-      "name": "Data products",
-      "lead": "Sourced answers on energy sites, grid, planning and companies. Order a report, or use them through an API.",
-      "subgroups": [
-        {
-          "name": "Energy sites, grid and planning",
-          "items": [
-            {
-              "slug": "landowner-check",
-              "status": "Available"
-            },
-            {
-              "slug": "site-feasibility-report",
-              "status": "Available"
-            },
-            {
-              "slug": "portfolio-screen",
-              "status": "Available"
-            },
-            {
-              "slug": "battery-siting-report",
-              "status": "Early access"
-            },
-            {
-              "slug": "grid-pre-screen",
-              "status": "Early access"
-            },
-            {
-              "slug": "planning-risk-screen",
-              "status": "Early access"
-            },
-            {
-              "slug": "solar-suitability-api",
-              "status": "Planned"
-            }
-          ]
-        },
-        {
-          "name": "Grid market data and API",
-          "items": [
-            {
-              "slug": "market-watch",
-              "status": "Available"
-            },
-            {
-              "slug": "data-api",
-              "status": "Available"
-            }
-          ]
-        },
-        {
-          "name": "Company and counterparty data",
-          "items": [
-            {
-              "slug": "uk-company-check",
-              "status": "Planned"
-            }
-          ]
-        }
-      ]
+     "slug": "site-feasibility-report",
+     "status": "Available"
     },
     {
-      "id": "saas",
-      "name": "SaaS",
-      "lead": "Live on the web and open to anyone. Sign up on each product's site.",
-      "items": [
-        {
-          "name": "Find Me A Job",
-          "url": "https://findmeajob.uk/",
-          "status": "Live",
-          "audience": "For people looking for work",
-          "summary": "Describe yourself once and get a short list of roles worth applying for."
-        },
-        {
-          "name": "Unrejectable",
-          "url": "https://www.unrejectable.uk/",
-          "status": "Live",
-          "audience": "For people applying for jobs",
-          "summary": "Find the fixable reasons your CV could be turned down, before anyone sees it."
-        }
-      ]
+     "slug": "battery-siting-report",
+     "status": "Available"
+    },
+    {
+     "slug": "landowner-check",
+     "status": "Available"
+    },
+    {
+     "name": "Site Finder",
+     "url": "product-site-finder.html",
+     "status": "Available",
+     "audience": "For developer and fund teams in Great Britain",
+     "summary": "A map that ranks land for solar, battery and onshore wind, with the grid, planning and cost evidence for each site.",
+     "price": "From £30,000 a year"
+    },
+    {
+     "slug": "market-watch",
+     "status": "Available"
+    },
+    {
+     "slug": "data-api",
+     "status": "Available"
+    },
+    {
+     "slug": "grid-pre-screen",
+     "status": "On request"
+    },
+    {
+     "slug": "planning-risk-screen",
+     "status": "On request"
     }
-  ]
+   ]
+  },
+  {
+   "id": "chemicals",
+   "name": "Chemical distribution",
+   "lead": "Software for the people who sell chemicals and ingredients.",
+   "items": [
+    {
+     "name": "Technical Sales Guide",
+     "url": "technical-sales-guide.html",
+     "status": "Demos and pilots",
+     "audience": "For chemical and ingredient distributors",
+     "summary": "Rank products by application and condition, with cost in use, landed cost and country registrations beside each one."
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "name": "Find Me A Job",
+   "url": "https://findmeajob.uk/",
+   "status": "Live",
+   "audience": "For people looking for work",
+   "summary": "Describe yourself once and get a short list of roles worth applying for."
+  },
+  {
+   "name": "Unrejectable",
+   "url": "https://www.unrejectable.uk/",
+   "status": "Live",
+   "audience": "For people applying for jobs",
+   "summary": "Find the fixable reasons your CV could be turned down, before anyone sees it."
+  }
+ ]
 }

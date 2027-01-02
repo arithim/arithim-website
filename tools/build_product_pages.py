@@ -7,7 +7,7 @@ the same for every product and live here and in site.css. Each entry in content/
   slug, name, label            file name product-<slug>.html, the product name, the word after /arithim
   title, description           the <title> (phrased as a buyer's search) and the meta description
   eyebrow, h1, sub             the label above the headline, the headline, and the line under it
-  status, status_note          Early access or Planned, and one line of context under the buttons
+  status, status_note          Available or On request, and one line of context under the buttons
   cta                          the button label
   benefits_h, benefits         heading and [title, text] cards: why teams choose it
   gets_h, gets                 heading and [title, text] cards: what you receive
@@ -34,7 +34,8 @@ status, status_note, gets, steps, know, faq and related as above, plus
   answer                       the first 60 words of the page
   send_h, send                 optional heading and [title, text] cards: what the buyer sends
   sample                       {caption, columns, rows, note}: sample output, drawn as a table
-  price                        the price line as a string (or {line, note}), printed as given
+  price                        the price line as a string (or {line, note}), printed as given. Leave it out where no price has been
+                               published: the form then drops the price question (and NO_PRICE in functions/api/contact.js lists the product)
   form_question                the question above the form's text box
   sources                      [{claim, url, read_on}]: what was checked, and when
   personal                     true for a household product, which means the form asks for a name and email only
@@ -59,6 +60,7 @@ A larger product (a "full" page) adds any of these, and the page then reads in t
                                [when, title, text] cards for the first days and weeks
   ai_h, ai_lead, ai, ai_note   [title, text] cards for where AI helps and who decides
   trust_h, trust_lead, trust   [title, text] cards for security, data and control
+  evidence                     true on the portfolio screen and its sample: crops of real pages of the sample report sit under the hero
 A sample page (what one of our reports shows) gives its own sections instead of the usual five, and may leave out the closing call to action:
   sections                     [{id, eyebrow, heading, lead?, cards?: [title, text], list?: [text]}]
   cta_href                     where the hero button goes, when it is not the order form
@@ -81,6 +83,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import enquiry_form as ef
 import globe
+import picture
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "content" / "products.json"
@@ -218,6 +221,25 @@ def enquire_section(p: dict) -> str:
     return section("enquire", eyebrow, p["cta_h"], inner)
 
 
+EVIDENCE_CAPTION = "Sample data. The seller and the sites are invented."
+
+
+def evidence_section() -> str:
+    """Three crops of real pages of the sample report, for entries with "evidence": true. The figures in the words are read from
+    the pages themselves: if the sample PDF changes, cut new crops under a new number and change the words with them."""
+    figs = (
+        picture.figure("ps-verdicts", (1556, 556), (526, 410),
+                       "Sample report summary: of the claims on 12 sites, 8 are confirmed, 5 contradicted, 78 not verifiable, 42 seller supplied and 28 outstanding.",
+                       EVIDENCE_CAPTION, "What is confirmed and what is not?")
+        + picture.figure("ps-line", (1556, 314), (504, 766),
+                         "Sample report line for Wrenholt Solar Farm: the seller says the connection is 400 kV, the public record shows Hempton Grid at 33 and 132 kV, marked contradicted.",
+                         EVIDENCE_CAPTION, "What does a contradicted claim look like?")
+        + picture.figure("ps-sources", (1556, 484), (524, 396),
+                         "Sample report sources appendix: SP Energy Networks and SSEN Distribution data read on 26 October 2026, UK Power Networks data read on 1 January 2027.",
+                         EVIDENCE_CAPTION, "Where does the record come from?"))
+    return section("report", "THE REPORT", "What does the report look like?", figs)
+
+
 NOT_BUILT = "Not built yet"
 MONTHS = "January February March April May June July August September October November December".split()
 
@@ -254,11 +276,13 @@ def sample_table(sample: dict) -> str:
 def concept_form(p: dict, status: str) -> str:
     choices = "".join(f'<label class="ah-choice"><input type="radio" name="price_view" value="{v}" required="required"/> {v.capitalize()}</label>'
                       for v in ("yes", "too high", "would pay more"))
+    price_question = (f'<fieldset class="ah-choices"><legend class="ah-3a5403">Is the price about right?</legend><p class="ah-price"><strong>{e(price_text(p))}</strong></p>{choices}</fieldset>'
+                      if price_text(p) else "")
     personal = p.get("personal")  # sold to a household: ask for a name and an email address only
     body = f"""<input type="hidden" name="question" value="{e(p['form_question'], quote=True)}"/>
           {ef.who("eq", company=not personal, email_label="Email" if personal else "Work email", company_label="Organisation")}
           {ef.field("eq-use", "use", p['form_question'], rows=4)}
-          <fieldset class="ah-choices"><legend class="ah-3a5403">Is the price about right?</legend><p class="ah-price"><strong>{e(price_text(p))}</strong></p>{choices}</fieldset>
+          {price_question}
           {status}"""
     return ef.form("concept", p["slug"], body, p.get("cta") or "Ask for this product",
                    done=f"{p['name']} is not built yet. We build it for the first customers who ask.")
@@ -305,6 +329,7 @@ def render_concept(p: dict, products: list[dict]) -> str:
         sections.append(section("related", "RELATED", "What else should you look at?", f'<p class="tsg-lead">{related}</p>'))
     label = p.get("label") or p["slug"]
     cta = p.get("cta") or "Ask for this product"
+    price_line = f'<p class="ah-price"><strong>{e(price_text(p))}</strong></p>' if price_text(p) else ""
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -319,10 +344,10 @@ def render_concept(p: dict, products: list[dict]) -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/assets/og-image.png">
+<meta property="og:image" content="{SITE}/assets/og/site-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="{SITE}/assets/og-image.png">
+<meta name="twitter:image" content="{SITE}/assets/og/site-1.png">
 {ld(service)}
 {ld(faq_ld)}
 {ld(crumbs)}
@@ -346,7 +371,7 @@ def render_concept(p: dict, products: list[dict]) -> str:
       <h1 id="pp-h1" class="tsg-hero-h ah-h1">{e(p['h1'])}</h1>
       <p class="as-def">{r(p['answer'])}</p>
       {status}
-      <div class="ah-actions">{BTN.format(href="#enquire", label=e(cta) + " →")}<p class="ah-price"><strong>{e(price_text(p))}</strong></p></div>
+      <div class="ah-actions">{BTN.format(href="#enquire", label=e(cta) + " →")}{price_line}</div>
     </div>
   </section>
 
@@ -384,7 +409,8 @@ def render(p: dict, products: list[dict]) -> str:
     cta = p["cta"]
     hero_href = p.get("cta_href") or contact
     two = p["slug"] == "portfolio-screen"
-    hero_btn = BTN.format(href="#check" if two else hero_href, label=e(cta) + " →")
+    # the portfolio screen's main button is the solid amber one of the home page, not the outlined ring
+    hero_btn = f'<a href="#check" class="pp-btn ev-main">{e(cta)}</a>' if two else BTN.format(href=hero_href, label=e(cta) + " →")
     if two:
         hero_btn += '<a class="tsg-link" href="product-portfolio-screen.html?want=full#check" data-pick="want=full">Order a full screen</a>'
     if hero_href.startswith("assets/samples/"):
@@ -465,6 +491,9 @@ def render(p: dict, products: list[dict]) -> str:
             section("steps", "HOW IT WORKS", p["steps_h"], cards(p["steps"], numbered=True)),
             section("know", "GOOD TO KNOW", p["know_h"], f'<ul class="as-list">{know}</ul>'),
         ]
+    if p.get("evidence"):
+        sections.insert(0, evidence_section())
+    og = f"{SITE}/assets/og/{'portfolio-screen' if p.get('evidence') else 'site'}-1.png"
     page_js = (f'<script src="/assets/fanim.js?v={FANIM_VERSION}" defer></script>' if full else "") + (f'<script src="/assets/herovideo.js?v={HEROVIDEO_VERSION}" defer></script>' if p.get("video") else "")
     closing = f"""  <section class="as-cta" id="contact" data-hero aria-labelledby="contact-h">
     <canvas class="ah-rb" data-ribbons="soft" aria-hidden="true"></canvas><div class="ah-rb-scrim ah-rb-c"></div>
@@ -492,10 +521,10 @@ def render(p: dict, products: list[dict]) -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/assets/og-image.png">
+<meta property="og:image" content="{og}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="{SITE}/assets/og-image.png">
+<meta name="twitter:image" content="{og}">
 {ld(service)}
 {ld(faq_ld)}
 {ld(crumbs)}
