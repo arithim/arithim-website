@@ -6,29 +6,26 @@ Arithim Ltd is based in London. It also sells other data products and software, 
 
 ## Products
 
-- [Technical Sales Guide](https://arithim.com/technical-sales-guide.html): Help every salesperson find the right product for the application, with cost in use, landed cost and registrations by country. Built for chemical and ingredient distributors in the Gulf, with an Arabic interface.
-- [Site Finder](https://arithim.com/product-site-finder.html): Screen land in Great Britain for solar, battery and onshore wind, and see the grid, planning and economics for each site before you spend on surveys. The enterprise platform licence is from £30,000 a year ex VAT.
-- [AI model inventory](https://arithim.com/product-ai-model-inventory.html): An AI model inventory for CISOs and security teams: see which AI models your business and suppliers run, flag the ones you have ruled out, and prove it.
-- [Landowner check](https://arithim.com/product-landowner-check.html): A one page check for landowners and land agents: what the land looks like, how crowded the nearest grid point is, who the developer is and what the letter asks of you.
-- [Site feasibility report](https://arithim.com/product-site-feasibility-report.html): A feasibility report on one site in Great Britain: a verdict with reasons, constraints on a map, grid, planning, economics, contacts and sources.
 - [Portfolio screen](https://arithim.com/product-portfolio-screen.html): A portfolio screen checks every claim in a seller's site list against the public record and marks it confirmed, contradicted, not verifiable or seller-supplied.
-- [Battery storage siting report](https://arithim.com/product-battery-siting-report.html): A report on one battery storage site in Great Britain covering grid, planning, land and returns, with the source and date of every figure.
-- [Grid pre-screen](https://arithim.com/product-grid-pre-screen.html): Grid pre-screen shows how close a Great Britain site is to published grid headroom, who already holds capacity there and what else could stop it.
-- [Planning risk screen](https://arithim.com/product-planning-risk-screen.html): A desk screen of one site in Great Britain for farmland, peat, heritage and protected sites, with the field studies an application is likely to need.
-- [Solar suitability check](https://arithim.com/product-solar-suitability-api.html): Planned: a solar suitability check that says whether solar is likely to work at an address, why, which constraints apply and the estimated yield.
+- [Site feasibility report](https://arithim.com/product-site-feasibility-report.html): A feasibility report on one site in Great Britain: a verdict with reasons, constraints on a map, grid, planning, economics, contacts and sources.
+- [Battery storage siting report](https://arithim.com/product-battery-siting-report.html): A report on one battery storage site in Great Britain covering grid, planning, land and returns, with the source of every published figure and the date we read it.
+- [Landowner check](https://arithim.com/product-landowner-check.html): A two page check for landowners and land agents: what is recorded on the land, a nearby grid point, the developer's schemes on the planning register and what the letter asks of you.
+- [Site Finder](https://arithim.com/product-site-finder.html): Screen land in Great Britain for solar, battery and onshore wind, and see the grid, planning and economics for each site before you spend on surveys. The enterprise platform licence is from £30,000 a year ex VAT.
 - [Market Watch](https://arithim.com/product-market-watch.html): Market Watch follows company holdings by group and substation, exposed Gate 2 positions, idle connections and changes, with a weekly email digest.
 - [Data API and MCP](https://arithim.com/product-data-api.html): A read-only API and MCP server for your tools and AI assistants: projects, substations, map cells, company holdings and changes, each with its source, date and licence.
-- [UK company check](https://arithim.com/product-uk-company-check.html): Planned: a check on one UK company that confirms it exists and is active, shows who controls it and gives a dated source for every fact.
+- [Grid pre-screen](https://arithim.com/product-grid-pre-screen.html): A screen of one or more battery sites in Great Britain: the nearest connection points, the headroom the operator publishes and who already holds capacity.
+- [Planning risk screen](https://arithim.com/product-planning-risk-screen.html): A desk screen of one solar or battery site in Great Britain for farmland, peat, heritage and protected sites, prepared on request.
+- [Technical Sales Guide](https://arithim.com/technical-sales-guide.html): Help every salesperson find the right product for the application, with cost in use, landed cost and registrations by country. Built for chemical and ingredient distributors in the Gulf, with an Arabic interface.
 - [Find Me A Job](https://findmeajob.uk/)
 - [Unrejectable](https://www.unrejectable.uk/)
 - [Technical Sales Guide: security and trust](https://arithim.com/technical-sales-guide-security.html): How the Technical Sales Guide protects distributor and principal data: tenant separation, sign-in, audit log, hosting in Frankfurt, AI use, sub-processors and certification status.
-- [All products](https://arithim.com/products.html): Arithim products for distributors, energy developers, landowners, risk teams and job seekers: the Technical Sales Guide, the AI model inventory, Site Finder, landowner checks, site and grid reports, company checks and SaaS.
+- [All products](https://arithim.com/products.html): Checks and reports on energy sites in Great Britain, with prices, and a technical sales guide for chemical distributors. Products we have not built yet are marked.
 
 ## Services
 
 - [AI services for operations, finance and IT teams overview](https://arithim.com/services.html): Six Arithim services for operations, finance and IT teams: AI readiness, document automation, SAP ERP reporting, AI search readiness for your website, AI training for teams and regulated approval workflows.
 - [What does an AI readiness assessment involve?](https://arithim.com/services-ai-readiness.html): An AI readiness assessment shows which AI use cases are worth doing in your business, which to start with and what needs to be in place first, backed by evidence from your own workflows.
-- [How can AI automate work in your existing systems?](https://arithim.com/services-automation.html): Workflow automation and document automation built into the systems you already run, designed so your team can audit and maintain them. Most builds go live on a 90-day model.
+- [How can AI automate work in your existing systems?](https://arithim.com/services-automation.html): Workflow automation and document automation built into the systems you already run, designed so your team can audit and maintain them.
 - [How do you build compliance workflows with an audit trail?](https://arithim.com/services-regulatory.html): Compliance workflows for regulated businesses, with evidence captured as work moves through review and approval, a clear audit trail and human review wherever judgment matters.
 - [How can you get more from SAP ERP without replacing it?](https://arithim.com/services-sap.html): Reporting on SAP ERP your team can trust. A read-only reporting layer on top of your existing SAP ERP, for less manual month-end reporting, with the core system left as it is.
 - [How do you train your team to run AI systems themselves?](https://arithim.com/services-training.html): AI training for teams: practical workshops built on your own workflows, so the people who run your AI systems can operate, govern and improve them without relying on us.
@@ -36,10 +33,10 @@ Arithim Ltd is based in London. It also sells other data products and software, 
 
 ## Case studies
 
-- [Case Studies overview](https://arithim.com/case-studies.html): Client work across energy, industrial, telecoms and regulated environments. Each one shipped into real operations.
+- [What has Arithim built? Products and case studies overview](https://arithim.com/case-studies.html): Arithim's own products, and three write-ups of reporting, approval and billing projects. No client is named and no measured results are claimed.
 - [Compliance & Vendor Approval System](https://arithim.com/case-compliance-vendor-approval.html): Structured workflows for approval, evidence collection and stakeholder coordination, without flattening the human judgment compliance depends on.
-- [Find Me A Job](https://arithim.com/case-find-me-a-job.html): An AI job-search product that reads a candidate's profile, matches it against live listings, and surfaces only the roles genuinely worth applying to.
-- [Operational Intelligence Platform](https://arithim.com/case-operational-intelligence-platform.html): A connected reporting and decision-support layer built over fragmented operational data, so one team could finally see how the business actually runs.
+- [Find Me A Job](https://arithim.com/case-find-me-a-job.html): An AI job-search product that reads a candidate's profile, matches it against live listings, and returns a short list of roles worth applying for.
+- [Operational Intelligence Platform](https://arithim.com/case-operational-intelligence-platform.html): A connected reporting and decision-support layer built over fragmented operational data, designed to give teams one view of how the business runs.
 - [Telecommunications Billing Infrastructure](https://arithim.com/case-telecommunications-billing.html): Process modernisation and systems integration for reliable billing coordination, where precision across data, process and commercial operations is non-negotiable.
 - [Unrejectable](https://arithim.com/case-unrejectable.html): An AI tool that pressure-tests a job application before a human sees it, then tells the candidate exactly what to fix to get past the first cut.
 
@@ -67,9 +64,9 @@ Arithim Ltd is based in London. It also sells other data products and software, 
 
 ## Company
 
-- [About](https://arithim.com/about.html): Arithim checks the grid and planning claims behind energy sites in Great Britain, and builds technical sales software for chemical distributors.
+- [What does Arithim do, and who runs it?](https://arithim.com/about.html): Arithim checks the grid and planning claims behind energy sites in Great Britain, and builds technical sales software for chemical distributors.
 - [Tarun Bulchandani, AI Speaker and Fractional Chief AI Officer](https://arithim.com/speaking.html): Tarun Bulchandani is an AI speaker and fractional Chief AI Officer in London. Founder of Arithim, available for panels, roundtables, workshops and coaching on agentic AI, AI governance and ISO 42001.
-- [Research](https://arithim.com/research.html): Not abstract AI capability in isolation, but the systems required to make intelligence useful inside real operational environments.
+- [What does Arithim research?](https://arithim.com/research.html): Not abstract AI capability in isolation, but the systems required to make intelligence useful inside real operational environments.
 - [How do I ask Arithim for a site check, a demo or a review?](https://arithim.com/contact.html): Ask for three energy sites to be checked, a demo of our software, or a review of a technology or AI programme. Tarun, who runs Arithim, replies.
 
 ## Optional
