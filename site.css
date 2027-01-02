@@ -2754,6 +2754,7 @@ a.ah-founder-card:focus-visible { outline: 2px solid var(--ah-amber); outline-of
   /* On a phone the floating buttons would sit on the text. "Call us" has a fixed place at the end of the page; the theme bar is for previews only. */
   body:has(.hm) > .callus-link, body:has(.hm) .ah-theme-picker { display: none; }
   .hm .hm-call { display: inline-flex; justify-content: center; min-height: 52px; padding: 0 var(--ah-s-24); background: transparent; border: 1px solid var(--ah-cream-25); color: var(--ah-cream); font-size: var(--ah-fs-16); box-shadow: none; }
+}
 /* ---------- Enquiry forms (enquiry.js) ---------- */
 .enq [hidden], form.enq[hidden], .tsg-form[hidden] { display: none !important; }
 .enq label.ah-3a5403, .enq legend.ah-3a5403 { text-transform: uppercase; }
