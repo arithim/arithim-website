@@ -55,6 +55,12 @@ A larger product (a "full" page) adds any of these, and the page then reads in t
                                [when, title, text] cards for the first days and weeks
   ai_h, ai_lead, ai, ai_note   [title, text] cards for where AI helps and who decides
   trust_h, trust_lead, trust   [title, text] cards for security, data and control
+A sample page (what one of our reports shows) gives its own sections instead of the usual five, and may leave out the closing call to action:
+  sections                     [{id, eyebrow, heading, lead?, cards?: [title, text], list?: [text]}]
+  cta_href                     where the hero button goes, when it is not the order email
+  figures                      a JSON file of numbers, relative to the repository root; {name} in any text of the entry is replaced by that number.
+                               The sample page's file is written by the generator of the sample, so its counts cannot drift from the PDF
+  faq_h                        heading of the questions, when "Questions about <name>" does not read well
 Statuses are exactly Early access, Soon, Planned or Later. gets_h and gets are optional on a full page.
 
 Run `python3 tools/build_product_pages.py`, then `python3 tools/build_insights.py` to stamp the shared
@@ -402,6 +408,7 @@ def render(p: dict, products: list[dict]) -> str:
     url = f"{SITE}/product-{p['slug']}.html"
     contact = order_mailto(p["order"]) if p.get("order") else f"contact.html?product={p['slug']}"
     cta = p["cta"]
+    hero_href = p.get("cta_href") or contact
     service = {"@context": "https://schema.org", "@type": "Service", "name": p["name"], "serviceType": p["service_type"], "url": url, "description": p["description"],
                "provider": {"@type": "Organization", "name": "Arithim Ltd", "url": f"{SITE}/"}, "areaServed": {"@type": "Place" if p.get("area") == "Worldwide" else "Country", "name": p.get("area", "United Kingdom")},
                "audience": {"@type": "Audience", "audienceType": p["audience_type"]}}
@@ -446,7 +453,11 @@ def render(p: dict, products: list[dict]) -> str:
     lead = lambda k: f'<p class="tsg-lead">{r(p[k])}</p>' if p.get(k) else ""
     note = lambda k: f'<p class="as-note">{r(p[k])}</p>' if p.get(k) else ""
     full = bool(p.get("features"))
-    if full:
+    if p.get("sections"):
+        sections = [section(s["id"], s["eyebrow"], s["heading"], (f'<p class="tsg-lead">{r(s["lead"])}</p>' if s.get("lead") else "")
+                            + (cards(s["cards"]) if s.get("cards") else "")
+                            + ('<ul class="as-list">' + "".join(f"<li>{r(x)}</li>" for x in s["list"]) + "</ul>" if s.get("list") else "")) for s in p["sections"]]
+    elif full:
         import feature_anim
         parts = {
             "usecases": section("usecases", "WHERE TO START", p["usecases_h"], lead("usecases_lead") + usecase_cards(p["usecases"])),
@@ -475,6 +486,16 @@ def render(p: dict, products: list[dict]) -> str:
             section("know", "GOOD TO KNOW", p["know_h"], f'<ul class="as-list">{know}</ul>'),
         ]
     page_js = (f'<script src="/assets/fanim.js?v={FANIM_VERSION}" defer></script>' if full else "") + (f'<script src="/assets/herovideo.js?v={HEROVIDEO_VERSION}" defer></script>' if p.get("video") else "")
+    closing = f"""  <section class="as-cta" id="contact" data-hero aria-labelledby="contact-h">
+    <canvas class="ah-rb" data-ribbons="soft" aria-hidden="true"></canvas><div class="ah-rb-scrim ah-rb-c"></div>
+    <div class="tsg-wrap ah-rel">
+      <h2 id="contact-h">{e(p['cta_h'])}</h2>
+      <p>{e(p['cta_p'])}</p>
+      {BTN.format(href=contact, label=e(cta) + " →")}
+      <p class="tsg-note ah-note-c">Prefer email? Write to <a class="tsg-link" href="mailto:hello@arithim.com">hello@arithim.com</a>.</p>
+    </div>
+  </section>
+""" if p.get("cta_h") else ""
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -515,8 +536,8 @@ def render(p: dict, products: list[dict]) -> str:
       {'<div class="ah-hero-copy">' if n else ''}<div class="ah-eyebrow-amber">{e(p['eyebrow'])}</div>
       <h1 id="pp-h1" class="tsg-hero-h ah-h1">{e(p['h1'])}</h1>
       <p class="as-def">{e(p['sub'])}</p>
-      <div class="ah-actions">{BTN.format(href=contact, label=e(cta) + " →")}<span class="pp-st">{e(p['status'])}</span></div>
-      <div class="ah-hero-foot">{price_html}<p class="as-note">{e(p['status_note'])}</p></div>{nature_html}
+      <div class="ah-actions">{BTN.format(href=hero_href, label=e(cta) + " →")}<span class="pp-st">{e(p['status'])}</span></div>
+      <div class="ah-hero-foot">{price_html}<p class="as-note">{r(p['status_note'])}</p></div>{nature_html}
     </div>
   </section>{nature_js}{contours_html}{page_js}
 
@@ -525,22 +546,13 @@ def render(p: dict, products: list[dict]) -> str:
   <section class="tsg-sec" id="faq" aria-labelledby="faq-h">
     <div class="tsg-wrap">
       <div class="tsg-eyebrow">FREQUENTLY ASKED</div>
-      <h2 class="tsg-h2" id="faq-h">Questions about {e(p['name'])}</h2>
+      <h2 class="tsg-h2" id="faq-h">{e(p.get('faq_h') or 'Questions about ' + p['name'])}</h2>
       <div class="tsg-faq">{faq_html}</div>
       <p class="as-note">{('Related: ' + related) if related else ''}</p>
     </div>
   </section>
 
-  <section class="as-cta" id="contact" data-hero aria-labelledby="contact-h">
-    <canvas class="ah-rb" data-ribbons="soft" aria-hidden="true"></canvas><div class="ah-rb-scrim ah-rb-c"></div>
-    <div class="tsg-wrap ah-rel">
-      <h2 id="contact-h">{e(p['cta_h'])}</h2>
-      <p>{e(p['cta_p'])}</p>
-      {BTN.format(href=contact, label=e(cta) + " →")}
-      <p class="tsg-note ah-note-c">Prefer email? Write to <a class="tsg-link" href="mailto:hello@arithim.com">hello@arithim.com</a>.</p>
-    </div>
-  </section>
-</main>
+{closing}</main>
 
 <!-- partial:footer {{"back_href": "products.html", "back_text": "← ALL PRODUCTS"}} -->
 <!-- /partial:footer -->
@@ -563,8 +575,22 @@ class Component extends DCLogic {{
 """
 
 
+def fill(value, figures: dict):
+    """Replace {name} in every string of a product entry with its figure."""
+    if isinstance(value, str):
+        for k, v in figures.items():
+            value = value.replace("{" + k + "}", f"{v:,}")
+        return value
+    if isinstance(value, list):
+        return [fill(x, figures) for x in value]
+    if isinstance(value, dict):
+        return {k: fill(x, figures) for k, x in value.items()}
+    return value
+
+
 def main():
     products = json.loads(DATA.read_text(encoding="utf-8"))
+    products = [fill(p, json.loads((ROOT / p["figures"]).read_text(encoding="utf-8"))) if p.get("figures") else p for p in products]
     sys.path.insert(0, str(ROOT / "tools"))
     import centralise_styles as cs
     registry = cs.load_registry()
