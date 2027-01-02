@@ -28,7 +28,7 @@ LEAD = "Enterprise software for distributors and regulated firms, data products 
 
 FAQ = [
     ("Which Arithim products can I try or buy now?",
-     "Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet."),
+     "Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered on their pages. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet."),
     ("What is the difference between enterprise software, data products and SaaS?",
      "Enterprise software is set up for each customer on their own data, starting with a demo or a pilot. Data products give you sourced answers on a site, a grid connection, a planning risk or a company, as a report or through an API. SaaS products are the same for everyone, and you sign up on their website."),
     ("Does Arithim build software for clients too?",
@@ -59,7 +59,7 @@ DEV_LEAD = "We have not built these. Each page shows what the product would look
 
 def unbuilt() -> list[dict]:
     """Products we have not built. They come straight from content/products.json and stay out of the catalogue,
-    so the header menu, the home page and the structured list of products only ever show things that exist."""
+    so the header menu, the case studies page and the structured list of products only ever show things that exist."""
     data = json.loads((ROOT / "content" / "products.json").read_text(encoding="utf-8"))
     return [p for p in data if p["status"] == NOT_BUILT]
 
@@ -193,32 +193,27 @@ class Component extends DCLogic {{
 '''
 
 
-HOME_CARD = ('<a href="{url}" class="ah-a8498e ah-h-0826d6">{chip}<div class="ah-b79a62">{eyebrow}</div>'
+CASE_CARD = ('<a href="{url}" class="ah-a8498e ah-h-0826d6">{chip}<div class="ah-b79a62">{eyebrow}</div>'
              '<div class="ah-cc198a">{name}</div><p class="ah-515d06">{summary}</p></a>')
 
 
-def home_cards(groups) -> str:
+def case_cards(groups) -> str:
     out = []
     for g in groups:
         items = g.get("items") or [i for s in g["subgroups"] for i in s["items"]]
         for i in items:
-            out.append(HOME_CARD.format(chip=chip(i), url=e(i["url"]), eyebrow=e((g["name"] + " · " + i["status"]).upper()), name=e(i["name"]), summary=e(i["summary"])))
+            out.append(CASE_CARD.format(chip=chip(i), url=e(i["url"]), eyebrow=e((g["name"] + " · " + i["status"]).upper()), name=e(i["name"]), summary=e(i["summary"])))
     return "".join(out)
 
 
-def patch_home(groups) -> bool:
-    """Write every product from the catalogue between the markers on the home page and the case studies page."""
-    stale = False
-    cards = home_cards(groups)
-    for name in ("index.html", "case-studies.html"):
-        path = ROOT / name
-        text = path.read_text(encoding="utf-8")
-        new = re.sub(r"(<!-- catalogue:start -->).*?(<!-- catalogue:end -->)", lambda m: m.group(1) + cards + m.group(2), text, flags=re.S)
-        if new != text:
-            stale = True
-            if "--check" not in sys.argv:
-                path.write_text(new, encoding="utf-8")
-    return stale
+def patch_case_studies(groups) -> bool:
+    """Write every product from the catalogue between the markers on the case studies page. The home page links to products.html instead."""
+    path = ROOT / "case-studies.html"
+    text = path.read_text(encoding="utf-8")
+    new = re.sub(r"(<!-- catalogue:start -->).*?(<!-- catalogue:end -->)", lambda m: m.group(1) + case_cards(groups) + m.group(2), text, flags=re.S)
+    if new != text and "--check" not in sys.argv:
+        path.write_text(new, encoding="utf-8")
+    return new != text
 
 
 def main():
@@ -230,10 +225,10 @@ def main():
     out = ROOT / "products.html"
     strip = lambda t: re.sub(r"<!-- partial:(\w+)[^>]*?-->.*?<!-- /partial:\1 -->", "", t, flags=re.S)
     same = out.exists() and strip(out.read_text(encoding="utf-8")) == strip(page)
-    home_stale = patch_home(groups)
+    cases_stale = patch_case_studies(groups)
     if "--check" in sys.argv:
-        print("ok: products page is up to date" if same and not home_stale else "stale: products.html or the products list on index.html")
-        sys.exit(0 if same and not home_stale else 1)
+        print("ok: products page is up to date" if same and not cases_stale else "stale: products.html or the products list on case-studies.html")
+        sys.exit(0 if same and not cases_stale else 1)
     if not same:
         out.write_text(page, encoding="utf-8")
         print("wrote products.html")

@@ -10,13 +10,14 @@ import html
 import json
 import sys
 from pathlib import Path
-from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import enquiry_form as ef
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "product-site-finder.html"
 URL = "https://arithim.com/product-site-finder.html"
 A = "/assets/site-finder/"
-ORDER_EMAIL = "tarun@arithim.com"
 
 TITLE = "Where to build solar, battery or wind in Great Britain | Arithim"
 DESC = ("Screen land in Great Britain for solar, battery and onshore wind, and see the grid, planning and "
@@ -74,19 +75,14 @@ PUSHBACK = [
     ("Share the scenario", "Save a set of assumptions under a name, compare two side by side and send one to a colleague as a link."),
 ]
 
-YOUR_DETAILS = ["Name:", "Company:", "Invoice address:", "Purchase order number (if any):"]
-SUB_NEEDS_END = ["Preferred start date:", "Demo first (yes or no):"]
-
-# (name, price, what you get, what we need from you, delivery or None)
+# (name, price, what you get, delivery or None)
 SUBS = [
     ("Site Finder platform", "From £30,000 a year for 5 seats",
-     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks and feasibility reports.",
-     ["Number of seats (the price includes 5):"] + SUB_NEEDS_END),
+     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks and feasibility reports."),
 ]
 
 ENTERPRISE = ("Enterprise terms", "On quote",
-              "More seats, internal redistribution and named support.",
-              ["Seats, internal redistribution or named support:"])
+              "More seats, internal redistribution and named support.")
 
 # (who, what they get, product to order, price as shown on its card)
 AUDIENCE = [
@@ -138,39 +134,38 @@ FAQ = [
     ("How much does Site Finder cost?",
      "The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and your team makes unlimited landowner checks and feasibility reports. Enterprise terms for more seats, internal redistribution and named support are on quote. If you only need a single report, the landowner check (£195), the site feasibility report (£1,950 a site) and the portfolio screen (£7,500 for up to 50 sites) are sold on their own pages."),
     ("How do I order?",
-     "Press Order on the platform in the pricing section. Your email app opens a message to tarun@arithim.com with the details we need. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice."),
+     "Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice."),
     ("Who is Site Finder for, and can I see a demo first?",
      "Enterprise teams: developers and their land and origination teams, and funds and acquisition teams with their own analysts. Book a demo and we run Site Finder on a brief you choose: the technology, the project size, how you want to connect and the regions you care about. Landowners, first-time developers and consultants usually want one of the single reports instead."),
 ]
-
-
-def mailto(product: str, needs: list[str]) -> str:
-    quote_only = product == ENTERPRISE[0]
-    first = f"I would like a quote for Site Finder {product.lower()}" if quote_only else f"I would like to order: {product}"
-    details = YOUR_DETAILS[:2] if quote_only else YOUR_DETAILS
-    subject = f"Site Finder quote: {product.lower()}" if quote_only else f"Site Finder order: {product}"
-    lines = [first, "", "Order details:" if not quote_only else "What we need:"]
-    lines += [f"- {n}" for n in needs]
-    lines += ["", "My details:"] + [f"- {d}" for d in details]
-    body = "\r\n".join(lines) + "\r\n"
-    return f"mailto:{ORDER_EMAIL}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
 
 
 def slug(name: str) -> str:
     return "order-" + "".join(c if c.isalnum() else "-" for c in name.lower()).strip("-").replace("--", "-")
 
 
-def order_btn(product: str, needs: list[str]) -> str:
-    label = "Ask for a quote" if product == ENTERPRISE[0] else "Order"
-    return (f'<a class="sf-order" href="{e(mailto(product, needs))}" '
-            f'aria-label="{label}: {e(product)}">{label}</a>')
+def order_btn(product: str) -> str:
+    label, item = ("Ask for a quote", "enterprise") if product == ENTERPRISE[0] else ("Order", "platform")
+    return f'<a class="sf-order" href="#enquire" data-pick="order_item={item}" aria-label="{label}: {e(product)}">{label}</a>'
 
 
-def price_card(name: str, price: str, what: str, needs: list[str], delivery: str | None) -> str:
+def price_card(name: str, price: str, what: str, delivery: str | None) -> str:
     dl = f'<p class="sf-pr-dl">Delivered in {e(delivery.lower())}</p>' if delivery and delivery[0].isdigit() else (
         f'<p class="sf-pr-dl">Delivered {e(delivery.lower())}</p>' if delivery else "")
     return (f'<li class="tsg-card sf-pr" id="{slug(name)}"><h4>{e(name)}</h4><p class="sf-pr-p">{e(price)}</p>'
-            f'{dl}<p>{e(what)}</p>{order_btn(name, needs)}</li>')
+            f'{dl}<p>{e(what)}</p>{order_btn(name)}</li>')
+
+
+def order_form() -> str:
+    body = f"""<div class="ah-7dde5e"><label for="sf-item" class="ah-3a5403">What would you like?</label><select id="sf-item" name="order_item" class="ah-0da9d5"><option value="platform">Order the Site Finder platform</option><option value="enterprise">Ask for a quote on enterprise terms</option></select></div>
+          {ef.who("sf")}
+          <div data-when="order_item=platform">{ef.field("sf-seats", "seats", "Number of seats (the price includes 5)")}</div>
+          <div data-when="order_item=enterprise">{ef.field("sf-enterprise", "enterprise", "Seats, internal redistribution or named support", rows=3)}</div>
+          {ef.field("sf-start", "start_date", "Preferred start date", required=False)}
+          {ef.field("sf-demo", "demo_first", "Demo first?", required=False, options=["Yes", "No"])}"""
+    terms = ef.note(f"Sending this is a request. An agreement is made only when we confirm it by email (see our {ef.TERMS}). "
+                    "We ask for your invoice address and order number when we confirm, and invoice after confirmation.")
+    return ef.form("energy", "site-finder", body, "Send request", terms=terms)
 
 
 def scene(key: str, *, hero: bool = False) -> str:
@@ -215,7 +210,7 @@ def build() -> str:
     limits = LIMITS_HTML
     why = "".join(f"<li>{e(x)}</li>" for x in WHY_PRICE)
     also = '<div class="tsg-grid tsg-g3">' + "".join(f'<a class="tsg-card ah-pcard" href="{e(u)}"><h3>{e(n)}</h3><p>{e(w)}</p><span class="ah-pcard-price">{e(pr)}</span><span class="ah-pcard-more">Learn more →</span></a>' for n, u, w, pr in ALSO) + '</div>'
-    subs = "".join(price_card(n, p, w, nd, None) for n, p, w, nd in SUBS)
+    subs = "".join(price_card(n, p, w, None) for n, p, w in SUBS)
     ent = price_card(*ENTERPRISE, None)
     btn = '<a href="contact.html?product=site-finder" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Book a demo →</span></a>'
     return f'''<!DOCTYPE html>
@@ -258,7 +253,7 @@ def build() -> str:
         <h1 id="sf-h1" class="tsg-hero-h ah-h1">{e(H1)}</h1>
         <p class="as-def">Say what you want to build: solar, battery storage, solar with a battery, or onshore wind. Site Finder ranks land across England, Scotland and Wales by grid headroom, planning record and project economics, so you know which sites deserve a visit and can show your investment committee why.</p>
         <div class="ah-actions">{btn}<a href="#pricing" class="tsg-link">See prices and order</a><a href="#see" class="tsg-link">See it work</a></div>
-        <div class="ah-hero-foot"><p class="ah-price"><strong>{hero_prices}</strong> <span>Prices ex VAT. Order by email and pay by invoice.</span></p></div>
+        <div class="ah-hero-foot"><p class="ah-price"><strong>{hero_prices}</strong> <span>Prices ex VAT. Order on this page and pay by invoice.</span></p></div>
       </div>
       <figure class="ah-nature"><canvas class="ah-nature-cv" data-dotscene="landscape" role="img" aria-label="{e(NATURE_ALT, quote=True)}">{e(NATURE_ALT)}</canvas></figure>
     </div>
@@ -331,11 +326,20 @@ def build() -> str:
     <div class="tsg-wrap">
       <div class="tsg-eyebrow">PRICES</div>
       <h2 class="tsg-h2" id="pricing-h">How much does Site Finder cost?</h2>
-      <p class="tsg-lead">Prices exclude VAT. The platform licence starts at the price shown. Press Order and your email app opens a message with the details we need.</p>
+      <p class="tsg-lead">Prices exclude VAT. The platform licence starts at the price shown. Press Order and fill in the form below.</p>
       <div class="sf-proof" id="why-price"><h3 id="why-price-h">What do I get for the price?</h3><ul class="sf-list" aria-labelledby="why-price-h">{why}</ul></div>
       <h3 class="sf-sub" id="pr-subs">Enterprise licence</h3>
       <ul class="sf-prices" aria-labelledby="pr-subs">{subs}{ent}</ul>
       <p class="sf-note sf-pr-terms">We confirm every order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice.</p>
+    </div>
+  </section>
+
+  <section class="tsg-sec" id="enquire" aria-labelledby="enquire-h">
+    <div class="tsg-wrap">
+      <div class="tsg-eyebrow">ORDER</div>
+      <h2 class="tsg-h2" id="enquire-h">How do I order Site Finder?</h2>
+      {order_form()}
+      {ef.below()}
     </div>
   </section>
 
@@ -392,6 +396,7 @@ class Component extends DCLogic {{
   renderVals() {{ return {{}}; }}
 }}
 </script>
+{ef.SCRIPT}
 <a class="callus-link" href="/contact.html"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call us</a>
 <script src="/assets/callus.js?v=4" defer></script>
 </body>

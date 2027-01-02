@@ -1,8 +1,8 @@
 # Arithim
 
-> Arithim builds practical AI systems, workflow automation, and operational infrastructure that make complex, regulated businesses measurably clearer to run.
+> Arithim checks the grid and planning claims behind energy sites in Great Britain, and builds technical sales software for chemical distributors.
 
-Arithim Ltd is based in London. It builds enterprise software and SaaS products and takes on applied AI, automation and reporting work for operational, regulated businesses. Contact: hello@arithim.com. Pages are plain HTML, and the sitemap lists every public page.
+Arithim Ltd is based in London. It also sells other data products and software, and takes on advisory, AI and automation work. Contact: hello@arithim.com. Pages are plain HTML, and the sitemap lists every public page.
 
 ## Products
 
@@ -63,10 +63,10 @@ Arithim Ltd is based in London. It builds enterprise software and SaaS products 
 
 ## Company
 
-- [About](https://arithim.com/about.html): Arithim is a London software company. We make enterprise software and SaaS products, and we help energy, industrial, telecoms and regulated businesses put AI into their operations.
+- [About](https://arithim.com/about.html): Arithim checks the grid and planning claims behind energy sites in Great Britain, and builds technical sales software for chemical distributors.
 - [Tarun Bulchandani, AI Speaker and Fractional Chief AI Officer](https://arithim.com/speaking.html): Tarun Bulchandani is an AI speaker and fractional Chief AI Officer in London. Founder of Arithim, available for panels, roundtables, workshops and coaching on agentic AI, AI governance and ISO 42001.
 - [Research](https://arithim.com/research.html): Not abstract AI capability in isolation, but the systems required to make intelligence useful inside real operational environments.
-- [Contact](https://arithim.com/contact.html): Share the operational problem. We will tell you honestly whether AI is the right tool, and what we would build.
+- [How do I ask Arithim for a site check, a demo or a review?](https://arithim.com/contact.html): Ask for three energy sites to be checked, a demo of our software, or a review of a technology or AI programme. Tarun, who runs Arithim, replies.
 
 ## Optional
 
