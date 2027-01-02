@@ -49,7 +49,7 @@ def form(path: str, product: str, body: str, button: str, terms: str = "", done:
           <div class="enq-ts ah-7dde5e" data-turnstile></div>
           <p class="ah-form-error" role="alert" data-enquiry-err></p>
           {terms}
-          <button type="submit" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">{e(button)} →</span></button>
+          <button type="submit" class="pp-btn ah-cta">{e(button)} →</button>
         </form>
       </div>"""
 
