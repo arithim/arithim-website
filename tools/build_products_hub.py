@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build products.html from content/catalogue.json.
 
-Every product is its own card, grouped as enterprise software, data products (with subgroups) and SaaS.
+What can be ordered or piloted comes first, in two groups: energy sites and chemical distribution. Then the products we have
+not built, read from content/products.json, and one line for the job search sites.
 The header menu reads the same catalogue (tools/build_insights.py). Add a product by editing the catalogue
 (and content/products.json for a generated page), then run this script and tools/build_insights.py.
 `--check` fails if the page is stale.
@@ -21,29 +22,25 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://arithim.com"
 e = html.escape
 
-TITLE = "Arithim products: enterprise software, data products and SaaS"
-DESC = "Arithim products for distributors, energy developers, landowners, risk teams and job seekers: the Technical Sales Guide, the AI model inventory, Site Finder, landowner checks, site and grid reports, company checks and SaaS."
-H1 = "Software and data products from Arithim"
-LEAD = "Enterprise software for distributors and regulated firms, data products for energy developers and risk teams, and SaaS for people looking for work."
+TITLE = "What can I buy from Arithim? Energy site checks and sales software | Arithim"
+DESC = "Checks and reports on energy sites in Great Britain, with prices, and a technical sales guide for chemical distributors. Products we have not built yet are marked."
+H1 = "What can I buy from Arithim?"
+LEAD = "Checks, reports and data on energy sites, and sales software for chemical distributors."
 
 FAQ = [
-    ("Which Arithim products can I try or buy now?",
-     "Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned."),
-    ("What is the difference between enterprise software, data products and SaaS?",
-     "Enterprise software is set up for each customer on their own data, starting with a demo or a pilot. Data products give you sourced answers on a site, a grid connection, a planning risk or a company, as a report or through an API. SaaS products are the same for everyone, and you sign up on their website."),
-    ("Does Arithim build software for clients too?",
-     "Yes. We also take on AI readiness work, automation, SAP ERP reporting, websites, training and regulatory systems for clients. The services page has the details."),
+    ("Which Arithim products can I buy now?",
+     "For energy sites: the portfolio screen, the site feasibility report, the battery storage siting report, the landowner check, Site Finder and the data API. Each page has a price and a form. Market Watch, the grid pre-screen and the planning risk screen are on request. The Technical Sales Guide for chemical distributors starts with a demo and a pilot."),
+    ("What does \"Not built yet\" mean?",
+     "The product does not exist and nobody can buy it. Its page shows an invented sample of what it could look like, so that you can tell us whether you would use it."),
+    ("Does Arithim take on other work?",
+     "Yes. We take on AI readiness, automation, SAP ERP reporting, websites, training and regulated approval workflows. The services page has the details."),
 ]
-
-
-def chip(i: dict) -> str:
-    return f'<span class="ah-icon-chip" aria-hidden="true"><svg class="ah-icon"><use href="assets/icons.svg#{i["icon"]}"></use></svg></span>' if i.get("icon") else ""
 
 
 def card(i: dict) -> str:
     price = f'<span class="ah-pcard-price">{e(i["price"])}</span>' if i.get("price") else ""
     more = "Visit the site" if i["url"].startswith("http") else "Learn more"
-    return (f'<a class="tsg-card ah-pcard" href="{e(i["url"])}">{chip(i)}<span class="ah-pcard-aud">{e(i["audience"])}</span>'
+    return (f'<a class="tsg-card ah-pcard" href="{e(i["url"])}"><span class="ah-pcard-aud">{e(i["audience"])}</span>'
             f'<h3>{e(i["name"])}</h3><span class="pp-st">{e(i["status"])}</span><p>{e(i["summary"])}</p>{price}'
             f'<span class="ah-pcard-more">{more} →</span></a>')
 
@@ -53,8 +50,48 @@ def grid(items: list[dict]) -> str:
     return f'<div class="tsg-grid {cols}">' + "".join(card(i) for i in items) + "</div>"
 
 
+NOT_BUILT = "Not built yet"
+SHELVES = [("Energy and land", {"Energy and land"}), ("Chemicals and trade", {"Chemicals and trade"}), ("Checks on suppliers and companies", {"Suppliers"}),
+           ("Software for running a company", {"Find", "Run", "Enterprise software"})]  # heading, and the "family" values in products.json shown under it
+DEV_LEAD = "None of these exists yet. We are asking who would use them before we build any, and we take no payment for them now."
+
+
+def unbuilt() -> list[dict]:
+    """Products we have not built. They come straight from content/products.json and stay out of the catalogue,
+    so the header menu, the case studies page and the structured list of products only ever show things that exist."""
+    data = json.loads((ROOT / "content" / "products.json").read_text(encoding="utf-8"))
+    return [p for p in data if p["status"] == NOT_BUILT]
+
+
+def development(items: list[dict]) -> str:
+    if not items:
+        return ""
+    body = ""
+    unknown = {p["family"] for p in items} - {f for _, families in SHELVES for f in families}
+    if unknown:
+        raise ValueError(f"add these families to SHELVES: {sorted(unknown)}")
+    for shelf, families in SHELVES:
+        cards = ""
+        group = [p for p in items if p["family"] in families]
+        for p in group:
+            price = p.get("card_price") or ""
+            price = f'<span class="ah-pcard-price">{e(price)}</span>' if price else ""
+            cards += (f'<a class="tsg-card ah-pcard" href="product-{e(p["slug"])}.html"><h4>{e(p["name"])}</h4><p>{e(p["h1"])}</p>'
+                      f'{price}<span class="pp-st">{NOT_BUILT}</span></a>')
+        cols = "tsg-g2" if len(group) % 2 == 0 and len(group) <= 4 else "tsg-g3"
+        body += f'<h3 class="ah-sub">{e(shelf)}</h3><div class="tsg-grid {cols}">{cards}</div>'
+    return f"""  <section class="tsg-sec ah-develop" id="development" aria-labelledby="development-h">
+    <div class="tsg-wrap">
+      <h2 class="tsg-h2" id="development-h">In development</h2>
+      <p class="tsg-lead">{e(DEV_LEAD)}</p>
+      {body}
+    </div>
+  </section>"""
+
+
 def render(groups: list[dict]) -> str:
-    items = catalogue.flat(groups)
+    also = catalogue.also()
+    items = catalogue.flat(groups) + also
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Arithim products", "itemListElement": [
         {"@type": "ListItem", "position": n, "name": i["name"], "url": i["url"] if i["url"].startswith("http") else f"{SITE}/{i['url']}"} for n, i in enumerate(items, 1)]}
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
@@ -64,20 +101,18 @@ def render(groups: list[dict]) -> str:
     jump = "".join(f'<a href="#{g["id"]}">{e(g["name"])}</a>' for g in groups)
     sections = []
     for g in groups:
-        body = ""
-        if "subgroups" in g:
-            for s in g["subgroups"]:
-                body += f'<h3 class="ah-sub">{e(s["name"])}</h3>{grid(s["items"])}'
-        else:
-            body = grid(g["items"])
         sections.append(f'''  <section class="tsg-sec" id="{g["id"]}" aria-labelledby="{g["id"]}-h">
     <div class="tsg-wrap">
-      <div class="tsg-eyebrow">{e(g["name"].upper())}</div>
       <h2 class="tsg-h2" id="{g["id"]}-h">{e(g["name"])}</h2>
       <p class="tsg-lead">{e(g["lead"])}</p>
-      {body}
+      {grid(g["items"])}
     </div>
   </section>''')
+    dev = development(unbuilt())
+    if dev:
+        jump += '<a href="#development">In development</a>'
+        sections.append(dev)
+    sites = " and ".join(f'<a class="tsg-link" href="{e(i["url"])}">{e(i["name"])}</a>' for i in also)
     faq_html = "".join(f'<details><summary>{e(q)}</summary><div class="ans"><p>{e(a)}</p></div></details>' for q, a in FAQ)
     return f'''<!DOCTYPE html>
 <html lang="en-GB">
@@ -93,10 +128,10 @@ def render(groups: list[dict]) -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{SITE}/products.html">
 <meta property="og:url" content="{SITE}/products.html">
-<meta property="og:image" content="{SITE}/assets/og-image.png">
+<meta property="og:image" content="{SITE}/assets/og/site-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="{SITE}/assets/og-image.png">
+<meta name="twitter:image" content="{SITE}/assets/og/site-1.png">
 {ld(itemlist)}
 {ld(faq)}
 {ld(crumbs)}
@@ -127,9 +162,9 @@ def render(groups: list[dict]) -> str:
 
   <section class="tsg-sec" id="faq" aria-labelledby="faq-h">
     <div class="tsg-wrap">
-      <div class="tsg-eyebrow">FREQUENTLY ASKED</div>
       <h2 class="tsg-h2" id="faq-h">Questions about our products</h2>
       <div class="tsg-faq">{faq_html}</div>
+      <p class="as-note">We also run two job search sites, {sites}.</p>
     </div>
   </section>
 </main>
@@ -155,32 +190,26 @@ class Component extends DCLogic {{
 '''
 
 
-HOME_CARD = ('<a href="{url}" class="ah-a8498e ah-h-0826d6">{chip}<div class="ah-b79a62">{eyebrow}</div>'
+CASE_CARD = ('<a href="{url}" class="ah-a8498e ah-h-0826d6"><div class="ah-b79a62">{eyebrow}</div>'
              '<div class="ah-cc198a">{name}</div><p class="ah-515d06">{summary}</p></a>')
 
 
-def home_cards(groups) -> str:
+def case_cards(groups) -> str:
     out = []
     for g in groups:
-        items = g.get("items") or [i for s in g["subgroups"] for i in s["items"]]
-        for i in items:
-            out.append(HOME_CARD.format(chip=chip(i), url=e(i["url"]), eyebrow=e((g["name"] + " · " + i["status"]).upper()), name=e(i["name"]), summary=e(i["summary"])))
+        for i in g["items"]:
+            out.append(CASE_CARD.format(url=e(i["url"]), eyebrow=e((g["name"] + " · " + i["status"]).upper()), name=e(i["name"]), summary=e(i["summary"])))
     return "".join(out)
 
 
-def patch_home(groups) -> bool:
-    """Write every product from the catalogue between the markers on the home page and the case studies page."""
-    stale = False
-    cards = home_cards(groups)
-    for name in ("index.html", "case-studies.html"):
-        path = ROOT / name
-        text = path.read_text(encoding="utf-8")
-        new = re.sub(r"(<!-- catalogue:start -->).*?(<!-- catalogue:end -->)", lambda m: m.group(1) + cards + m.group(2), text, flags=re.S)
-        if new != text:
-            stale = True
-            if "--check" not in sys.argv:
-                path.write_text(new, encoding="utf-8")
-    return stale
+def patch_case_studies(groups) -> bool:
+    """Write every product from the catalogue between the markers on the case studies page. The home page links to products.html instead."""
+    path = ROOT / "case-studies.html"
+    text = path.read_text(encoding="utf-8")
+    new = re.sub(r"(<!-- catalogue:start -->).*?(<!-- catalogue:end -->)", lambda m: m.group(1) + case_cards(groups) + m.group(2), text, flags=re.S)
+    if new != text and "--check" not in sys.argv:
+        path.write_text(new, encoding="utf-8")
+    return new != text
 
 
 def main():
@@ -192,10 +221,10 @@ def main():
     out = ROOT / "products.html"
     strip = lambda t: re.sub(r"<!-- partial:(\w+)[^>]*?-->.*?<!-- /partial:\1 -->", "", t, flags=re.S)
     same = out.exists() and strip(out.read_text(encoding="utf-8")) == strip(page)
-    home_stale = patch_home(groups)
+    cases_stale = patch_case_studies(groups)
     if "--check" in sys.argv:
-        print("ok: products page is up to date" if same and not home_stale else "stale: products.html or the products list on index.html")
-        sys.exit(0 if same and not home_stale else 1)
+        print("ok: products page is up to date" if same and not cases_stale else "stale: products.html or the products list on case-studies.html")
+        sys.exit(0 if same and not cases_stale else 1)
     if not same:
         out.write_text(page, encoding="utf-8")
         print("wrote products.html")

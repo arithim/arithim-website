@@ -12,19 +12,20 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://arithim.com/live-batteries-gb.html">
 <meta property="og:url" content="https://arithim.com/live-batteries-gb.html">
-<meta property="og:image" content="https://arithim.com/assets/og-image.png">
+<meta property="og:image" content="https://arithim.com/assets/og/site-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Live", "item": "https://arithim.com/live.html"}, {"@type": "ListItem", "position": 2, "name": "Batteries", "item": "https://arithim.com/live-batteries.html"}, {"@type": "ListItem", "position": 3, "name": "Great Britain", "item": "https://arithim.com/live-batteries-gb.html"}]}]}</script>
+<meta name="twitter:image" content="https://arithim.com/assets/og/site-1.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Live", "item": "https://arithim.com/live.html"}, {"@type": "ListItem", "position": 2, "name": "Batteries", "item": "https://arithim.com/live-batteries.html"}, {"@type": "ListItem", "position": 3, "name": "Great Britain", "item": "https://arithim.com/live-batteries-gb.html"}]}, {"@type": "Dataset", "name": "Great Britain grid battery charging and discharging, half-hourly", "description": "Live charging and discharging of grid batteries in Great Britain, with the highest discharge and the energy through them in the last 24 hours.", "url": "https://arithim.com/live-batteries-gb.html", "creator": {"@type": "Organization", "name": "Arithim Ltd", "url": "https://arithim.com/"}, "isBasedOn": "https://bmrs.elexon.co.uk/", "creditText": "Contains BMRS data © Elexon Limited copyright and database right 2026.", "spatialCoverage": "Great Britain", "variableMeasured": "Planned discharging and charging of battery units in Great Britain's Balancing Mechanism each half hour, in MW", "isAccessibleForFree": true}]}</script>
 <!-- partial:head -->
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#070C16">
 <script src="./support.js"></script>
-<link rel="stylesheet" href="/site.css?v=10">
+<link rel="stylesheet" href="/site.css?v=14">
 <script src="/theme.js?v=46eb8bb1"></script>
+<script src="/signal.js?v=1" defer></script>
 <!-- /partial:head -->
 <script src="/assets/live/d3.v7.9.0.min.js"></script>
 <script src="/assets/live/live-dash.js?v=efecab39"></script>
@@ -45,27 +46,19 @@
         <span class="ah-nav-item">
         <a href="products.html" class="ah-nav-link">Products</a>
         <div class="ah-menu" role="group" aria-label="Products">
-          <div class="ah-menu-group"><div class="ah-menu-title">Enterprise software</div>
-            <a class="ah-menu-link" href="technical-sales-guide.html">Technical Sales Guide</a>
-            <a class="ah-menu-link" href="product-site-finder.html">Site Finder</a>
-            <a class="ah-menu-link" href="product-ai-model-inventory.html">AI model inventory</a>
-            <a class="ah-menu-link" href="product-estate.html">Arithim Estate</a>
-          </div>
-          <div class="ah-menu-group"><div class="ah-menu-title">Data products</div>
-            <a class="ah-menu-link" href="product-landowner-check.html">Landowner check</a>
-            <a class="ah-menu-link" href="product-site-feasibility-report.html">Site feasibility report</a>
+          <div class="ah-menu-group"><div class="ah-menu-title">Energy sites</div>
             <a class="ah-menu-link" href="product-portfolio-screen.html">Portfolio screen</a>
+            <a class="ah-menu-link" href="product-site-feasibility-report.html">Site feasibility report</a>
             <a class="ah-menu-link" href="product-battery-siting-report.html">Battery storage siting report</a>
-            <a class="ah-menu-link" href="product-grid-pre-screen.html">Grid pre-screen</a>
-            <a class="ah-menu-link" href="product-planning-risk-screen.html">Planning risk screen</a>
-            <a class="ah-menu-link" href="product-solar-suitability-api.html">Solar suitability check</a>
-            <a class="ah-menu-link" href="product-market-watch.html">Market Watch</a>
+            <a class="ah-menu-link" href="product-landowner-check.html">Landowner check</a>
+            <a class="ah-menu-link" href="product-site-finder.html">Site Finder</a>
             <a class="ah-menu-link" href="product-data-api.html">Data API and MCP</a>
-            <a class="ah-menu-link" href="product-uk-company-check.html">UK company check</a>
           </div>
-          <div class="ah-menu-group"><div class="ah-menu-title">SaaS</div>
-            <a class="ah-menu-link" href="https://findmeajob.uk/">Find Me A Job</a>
-            <a class="ah-menu-link" href="https://www.unrejectable.uk/">Unrejectable</a>
+          <div class="ah-menu-group"><div class="ah-menu-title">Chemical distribution</div>
+            <a class="ah-menu-link" href="technical-sales-guide.html">Technical Sales Guide</a>
+          </div>
+          <div class="ah-menu-group">
+            <a class="ah-menu-link" href="products.html#development">In development</a>
           </div>
         </div>
         </span>
@@ -115,12 +108,12 @@
         <div class="ah-menu" role="group" aria-label="Insights">
           <div class="ah-menu-group">
             <a class="ah-menu-link" href="insights.html">All insights</a>
+            <a class="ah-menu-link" href="insight-what-gate-2-means-buying-solar-battery-project.html">What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?</a>
+            <a class="ah-menu-link" href="insight-what-an-ai-governance-gap-assessment-covers.html">What Does an AI Governance Gap Assessment Cover?</a>
+            <a class="ah-menu-link" href="insight-seller-site-list-energy-due-diligence.html">What Should a Seller's Site List Include for Energy Due Diligence?</a>
+            <a class="ah-menu-link" href="insight-check-seller-grid-connection-claim-solar-battery.html">How Do I Check a Seller's Grid Connection Claim for a Solar or Battery Site?</a>
             <a class="ah-menu-link" href="insight-which-ai-coding-agent-should-our-engineering-team-use.html">Which AI Coding Agent Should Our Engineering Team Use?</a>
             <a class="ah-menu-link" href="insight-why-ai-pilots-stall-before-production.html">Why Do AI Pilots Stall Before Production in Regulated Industries?</a>
-            <a class="ah-menu-link" href="insight-what-is-process-intelligence-vs-process-mining.html">What Is Process Intelligence, and How Is It Different From Process Mining?</a>
-            <a class="ah-menu-link" href="insight-how-to-onboard-ai-agents.html">How Do You Onboard AI Agents the Way You Onboard Staff?</a>
-            <a class="ah-menu-link" href="insight-how-to-review-ai-written-code.html">How Should You Review AI-Written Code Before You Merge It?</a>
-            <a class="ah-menu-link" href="insight-what-is-agentic-ai-where-is-it-working.html">What Is Agentic AI, and Where Is It Actually Working in 2026?</a>
           </div>
         </div>
         </span>
@@ -164,6 +157,7 @@
 <h1>How much are grid batteries charging and discharging in Great Britain right now?</h1>
 <p>Great Britain over the last two days, and an average day on a clock.</p>
 </header>
+<p class="live-figure" data-live-figure="gb-batteries">At 02:00 on 2 January 2027 (UK time), grid batteries in Great Britain's Balancing Mechanism planned to discharge 4 MW and charge 483 MW, going by the plans they filed with the system operator (Elexon data).</p>
 <nav class="live-switch" aria-label="Live pages"><a href="/live">Live</a><a href="/live-solar">Solar</a><a href="/live-wind">Wind</a><a href="/live-batteries" aria-current="page">Batteries</a><a href="/live-renewables">All renewables</a><a href="/live-credits">Credits</a></nav>
 <nav class="live-regionnav" aria-label="Batteries regions"><a href="/live-batteries">Overview</a><a href="/live-batteries-gb" aria-current="page" data-live-needs="gb_bat_summary gb_battery">Great Britain</a><a href="/live-batteries-europe" data-live-needs="bat_stats battery_live">Europe</a><a href="/live-batteries-americas" data-live-needs="battery_live">Americas</a><a href="/live-batteries-asia" data-live-needs="battery_live">Asia-Pacific</a></nav>
 <div class="gsl">
@@ -180,16 +174,23 @@
         <div class="gsl-chart" data-draw="gb-lines" data-source="gb_battery"></div>
       </div>
     </div>
-  </section>
+  <p class="live-note">Buying a battery project? <a href="/insight-what-gate-2-means-buying-solar-battery-project">What Gate 2 means for a buyer</a></p>
+</section>
 <p class="live-note live-none" data-live-none hidden>No live data for this region is published here yet. Some grids are held back until their operators allow display on a commercial website.</p>
 </div>
+<section class="live-section live-method" id="method">
+<h2>How is this worked out?</h2>
+<p>Each battery unit in the Balancing Mechanism files a plan with the system operator about an hour ahead, called a physical notification. We read those plans from Elexon and, every half hour, add up the units planning to discharge and the units planning to charge. Elexon has no fuel type for batteries, so we pick the units out of its register by name and identifier. The figures are what the batteries planned to do, and later instructions from the system operator can change what happens. Batteries outside the Balancing Mechanism are not counted.</p>
+<p>Contains BMRS data © Elexon Limited copyright and database right 2026.</p>
+<p>Buying energy sites? The <a href="/product-portfolio-screen.html">portfolio screen</a> checks each claim in a seller&#x27;s site list against the public record.</p>
+</section>
 <p class="live-foot"><a href="/live-credits">Sources and credits</a></p>
 </div>
 </div>
 </main>
 
 <!-- partial:footer {"back_href": "live.html", "back_text": "\u2190 BACK TO LIVE"} -->
-  <footer class="ah-footer"><div class="ah-foot-mark"><a href="index.html" aria-label="arithim.com home"><img src="/assets/arithim-capsule.svg" alt="arithim.com" width="146" height="44" loading="lazy" decoding="async"></a></div><div class="r-pad r-foot ah-2b8fb5"><span>© 2026 ARITHIM LTD · <a class="ah-h-d4e703" href="privacy.html">PRIVACY</a> · <a class="ah-h-d4e703" href="legal.html">LEGAL</a> · <a class="ah-h-d4e703" href="terms.html">TERMS</a></span><a class="ah-h-d4e703" href="live.html">← BACK TO LIVE</a><span>UNITED KINGDOM · HELLO@ARITHIM.COM</span></div></footer>
+  <footer class="ah-footer"><div class="ah-foot-mark"><a href="index.html" aria-label="arithim.com home"><img src="/assets/arithim-capsule.svg" alt="arithim.com" width="146" height="44" loading="lazy" decoding="async"></a></div><div class="r-pad r-foot ah-2b8fb5"><span>© 2027 ARITHIM LTD · <a class="ah-h-d4e703" href="privacy.html">PRIVACY</a> · <a class="ah-h-d4e703" href="legal.html">LEGAL</a> · <a class="ah-h-d4e703" href="terms.html">TERMS</a></span><a class="ah-h-d4e703" href="live.html">← BACK TO LIVE</a><span>UNITED KINGDOM · HELLO@ARITHIM.COM</span></div></footer>
 <!-- /partial:footer -->
 
 </div>

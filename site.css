@@ -23,6 +23,7 @@
    9. Header product menu, product cards and generated page heroes.
    10. The theme switch in the header and the preview-only picker.
    11. Legal pages (.ah-doc-*).
+   12. Products we have not built yet.
    Three blocks are generated: the design tokens at the top (tools/centralise_styles.py), the classes
    moved out of inline styles near the end (the same script), and the themes at the very end
    (tools/build_themes.py). This is the only stylesheet on the site. */
@@ -355,14 +356,15 @@ html:has(.tsg) { scroll-behavior: smooth; }
 .tsg-skip { position:absolute; left:-999px; top:8px; background:var(--ah-amber); color:var(--ah-on-accent); padding:var(--ah-s-10) var(--ah-s-16); border-radius:var(--ah-r-8); z-index:100; font-weight:600; }
 .tsg-skip:focus { left:12px; }
 .tsg-wrap { max-width:1100px; margin:0 auto; padding:0 var(--ah-s-40); }
-.tsg-sec { padding:76px 0 0; }
+.tsg-sec { padding:76px 0 var(--ah-s-28); } /* the bottom space keeps captions and cards off the edge of the band */
 .tsg-band { padding:76px 0; margin-top:76px; }
 .tsg-light { background:var(--ah-cream); color:var(--ah-on-accent); }
 .tsg-eyebrow { font-family:var(--ah-font-mono); font-size:var(--ah-fs-12); letter-spacing:0.14em; color:var(--ah-amber); margin-bottom:var(--ah-s-16); }
 .tsg-light .tsg-eyebrow { color:#8A5200; }
 .tsg-h2 { font-weight:700; font-size:var(--ah-fs-38); line-height:1.06; letter-spacing:-0.03em; color:var(--ah-cream); max-width:820px; }
 .tsg-light .tsg-h2 { color:var(--ah-on-accent); }
-.tsg-lead { font-size:var(--ah-fs-18); line-height:1.6; color:var(--ah-text-2); max-width:720px; margin-top:var(--ah-s-14); }
+.tsg-lead { font-size:var(--ah-fs-18); line-height:1.6; color:var(--ah-text-2); max-width:720px; }
+.tsg p.tsg-lead { margin-top:var(--ah-s-14); } /* outranks .tsg p { margin:0 } */
 .tsg-light .tsg-lead { color:#3B465A; }
 .tsg-hero-grid { display:grid; grid-template-columns:1.02fr 0.98fr; gap:var(--ah-s-44); align-items:center; }
 .tsg-proof { display:flex; flex-wrap:wrap; gap:var(--ah-s-6) 26px; margin-top:34px; padding-top:var(--ah-s-20); border-top:1px solid var(--ah-cream-10); font:400 13px 'JetBrains Mono',monospace; letter-spacing:0.04em; color:var(--ah-text-3); }
@@ -399,7 +401,7 @@ html:has(.tsg) { scroll-behavior: smooth; }
 .tsg-desc p { font-size:var(--ah-fs-14-5) !important; line-height:1.6 !important; color:var(--ah-text-3) !important; margin-top:var(--ah-s-6); }
 .tsg-fig { position:relative; width:100%; aspect-ratio:520/450; max-width:520px; margin:0 auto; border-radius:var(--ah-r-18); overflow:hidden; background:var(--ah-card); border:1px solid var(--ah-cream-10); }
 .tsg-fig::before { content:''; position:absolute; inset:0; background:radial-gradient(circle at 80% 0%,var(--ah-blue-18),transparent 55%); pointer-events:none; }
-.tsg-ctl { display:flex; align-items:center; gap:var(--ah-s-12); max-width:520px; margin:var(--ah-s-12) auto 0; }
+.tsg-ctl { display:flex; flex-wrap:wrap; align-items:center; gap:var(--ah-s-12); max-width:520px; margin:var(--ah-s-12) auto 0; }
 .tsg-btn { display:inline-flex; align-items:center; gap:var(--ah-s-8); background:transparent; color:var(--ah-cream); border:1px solid var(--ah-cream-25); border-radius:var(--ah-r-999); padding:9px var(--ah-s-16); font:500 14px 'Hanken Grotesk',sans-serif; cursor:pointer; min-height:44px; }
 .tsg-btn:hover { border-color:var(--ah-amber); }
 .tsg-prog { flex:1; height:3px; background:var(--ah-cream-10); border-radius:var(--ah-r-3); overflow:hidden; min-width:20px; }
@@ -558,14 +560,14 @@ html:has(.tsg) { scroll-behavior: smooth; }
 .pp-jump { display:flex; flex-wrap:wrap; gap:var(--ah-s-8); margin-top:var(--ah-s-28); padding-top:var(--ah-s-22); border-top:1px solid var(--ah-cream-10); }
 .pp-jump a { border:1px solid var(--ah-cream-20); border-radius:var(--ah-r-999); padding:var(--ah-s-10) var(--ah-s-18); font:500 15px 'Hanken Grotesk',sans-serif; color:var(--ah-text-1); min-height:44px; display:inline-flex; align-items:center; }
 .pp-jump a:hover { border-color:var(--ah-amber); color:var(--ah-cream); }
-.pp-prod { padding:76px 0 0; }
+.pp-prod { padding:76px 0 var(--ah-s-28); }
 .pp-prod .tsg-wrap.tsg-panel { padding:0 var(--ah-s-40); }
 .pp-prod .tsg-panel > div:first-child > p { margin-top:var(--ah-s-14); }
 .pp-flip > div:first-child { order:2; }
 .pp-st { display:inline-block; margin-top:var(--ah-s-12); font:500 12px 'JetBrains Mono',monospace; letter-spacing:0.08em; text-transform:uppercase; color:var(--ah-amber-light); background:var(--ah-amber-12); border:1px solid var(--ah-amber-40); border-radius:var(--ah-r-999); padding:3px var(--ah-s-10); }
 .pp-st.live { color:var(--ah-sage-text); background:rgba(143,178,155,0.12); border-color:rgba(143,178,155,0.45); }
 .pp-links { display:flex; flex-wrap:wrap; gap:var(--ah-s-12) var(--ah-s-24); margin-top:var(--ah-s-20); font-size:var(--ah-fs-16); }
-.pp-group { padding:96px 0 0; }
+.pp-group { padding:96px 0 var(--ah-s-28); }
 .pp-group .tsg-wrap { border-top:1px solid var(--ah-cream-12); padding-top:var(--ah-s-40); }
 .pp-group .tsg-h2 { font-size:var(--ah-fs-46); }
 .pp-prod .tsg-h2 { font-size:var(--ah-fs-32); }
@@ -574,6 +576,10 @@ html:has(.tsg) { scroll-behavior: smooth; }
 .pp-jump span:first-child { padding-left:0; }
 .pp-btn { display:inline-flex; align-items:center; min-height:44px; background:var(--ah-amber); color:var(--ah-on-accent); font-weight:600; font-size:var(--ah-fs-15); padding:var(--ah-s-10) var(--ah-s-20); border-radius:var(--ah-r-999); }
 .pp-btn:hover { background:var(--ah-amber-light); }
+/* The one main action of a page or form: the home page's amber button, sized for a thumb. */
+.pp-btn.ah-cta { justify-content:center; box-sizing:border-box; min-height:52px; padding:0 var(--ah-s-28); border:0; font-family:inherit; font-size:var(--ah-fs-16); cursor:pointer; }
+.pp-btn.ah-cta:focus-visible, .tsg-submit:focus-visible { outline:2px solid var(--ah-amber); outline-offset:3px; }
+.pp-btn.ah-cta[aria-disabled="true"], .tsg-submit[aria-disabled="true"] { opacity:.65; cursor:progress; transform:none; filter:none; }
 .pp-links { align-items:center; }
 @media (max-width: 900px) {
   .pp-group { padding-top:var(--ah-s-64); }
@@ -600,36 +606,8 @@ html { scroll-padding-top: 96px; }
 .tsg-job .tsg-panel h3 { font-size:var(--ah-fs-26); }
 @media (max-width: 900px) { .tsg-faq-2 { grid-template-columns:1fr; } html { scroll-padding-top: 76px; } }
 
-/* Homepage service explorer (index.html). Desktop: buttons in the left column, the open panel fills the
-   right column. Phones: one column, so the open panel sits directly under the button that opened it. */
-.svc-x { display:grid; grid-template-columns:0.8fr 1.2fr; column-gap:var(--ah-s-32); row-gap:var(--ah-s-8); align-items:start; }
-.svc-tab { grid-column:1; display:flex; align-items:center; gap:var(--ah-s-16); width:100%; padding:var(--ah-s-20) var(--ah-s-22); border-radius:var(--ah-r-14); border:1px solid transparent; background:var(--ah-cream-02); color:var(--ah-text-3); text-align:left; cursor:pointer; font:inherit; }
-.svc-tab:hover { color:var(--ah-cream); }
-.svc-tab.on { background:var(--ah-amber-10); border-color:var(--ah-amber-40); color:var(--ah-cream); box-shadow:var(--ah-shadow-437d94); }
-.svc-tab:focus-visible { outline:2px solid var(--ah-amber); outline-offset:3px; }
-.svc-n { font:400 13px 'JetBrains Mono',monospace; color:var(--ah-sage); }
-.svc-tab.on .svc-n { color:var(--ah-amber); }
-.svc-t { font:600 19px 'Schibsted Grotesk',sans-serif; letter-spacing:-0.01em; }
-.svc-panel { grid-column:2; grid-row:1 / span 6; display:none; }
-.svc-panel.on { display:block; }
-.svc-panel .tsg-fig { max-width:none; }
-.svc-more { display:inline-block; margin-top:var(--ah-s-14); color:var(--ah-amber); font-size:var(--ah-fs-15); border-bottom:1px solid var(--ah-amber-40); }
 .tsg-fig.bare { cursor:default; }
 .tsg-fig.bare:focus-visible { outline:2px solid var(--ah-amber); outline-offset:3px; }
-@media (max-width: 900px) {
-  .svc-x { display:block; }
-  .svc-tab { margin-top:var(--ah-s-8); }
-  .svc-panel { padding:var(--ah-s-12) 0 var(--ah-s-8); }
-}
-
-/* Homepage "Where we help": problem cards that lead to a service or product */
-.hk-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--ah-s-14); margin-top:var(--ah-s-36); }
-.hk-card { display:flex; flex-direction:column; justify-content:space-between; gap:var(--ah-s-14); padding:var(--ah-s-22) var(--ah-s-24); border-radius:var(--ah-r-16); background:var(--ah-card); border:1px solid var(--ah-cream-08); transition:border-color .2s; }
-.hk-p { font:600 19px/1.3 'Schibsted Grotesk',sans-serif; letter-spacing:-0.015em; color:var(--ah-cream); }
-.hk-s { font:500 13px 'JetBrains Mono',monospace; letter-spacing:0.04em; color:var(--ah-amber); }
-.hk-cta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--ah-s-18) 30px; margin-top:var(--ah-s-28); padding:var(--ah-s-24) var(--ah-s-28); border:1px solid var(--ah-amber-35); border-radius:var(--ah-r-18); background:var(--ah-amber-05); }
-.hk-cta p { font:600 19px/1.4 'Schibsted Grotesk',sans-serif; color:var(--ah-cream); margin:0; max-width:640px; }
-@media (max-width: 700px) { .hk-grid { grid-template-columns:1fr; } }
 
 /* Ribbon hero: on phones the scrim covers the full width so the headline stays readable. */
 @media (max-width: 640px) { .r-scrim { background: linear-gradient(90deg, var(--ah-ink-80), var(--ah-ink-40)), linear-gradient(0deg, var(--ah-ink) 0%, transparent 18%) !important; } }
@@ -755,7 +733,6 @@ html:has(.sf) { scroll-behavior: smooth; }
 }
 
 /* .tsg p resets margins with higher specificity than a bare class, so restate them under .sf */
-.sf .tsg-lead { margin-top: var(--ah-s-14); }
 .sf .sf-lead { margin-top: var(--ah-s-22); }
 .sf .sf-cap { margin-top: var(--ah-s-12); }
 .sf .sf-fig h4 + .sf-cap { margin-top: var(--ah-s-6); }
@@ -1161,14 +1138,6 @@ html:not([data-mode="light"]) .ah-ico-moon { display: none; }
   .ah-globe h2.ah-globe-h { font-size: var(--ah-fs-29); }
 }
 
-/* home page link to the live dashboards */
-.ah-live-strip { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ah-s-8) var(--ah-s-16); max-width: var(--ah-w-max, 1200px); margin: 0 auto var(--ah-s-40); padding: var(--ah-s-16) var(--ah-s-20); border: 1px solid var(--ah-rule-faint); border-radius: var(--ah-r-16, 16px); background: var(--ah-card); color: var(--ah-text-2); }
-.ah-live-strip:hover { border-color: var(--ah-amber); }
-.ah-live-dot { width: 9px; height: 9px; border-radius: 50%; background: #6FA884; box-shadow: 0 0 0 4px rgba(111, 168, 132, 0.2); }
-.ah-live-tag { font-family: var(--ah-font-mono); font-size: 12px; letter-spacing: 0.12em; color: var(--ah-amber); }
-.ah-live-text { flex: 1 1 260px; font-size: 15px; }
-.ah-live-go { font-family: var(--ah-font-mono); font-size: 13px; color: var(--ah-cream); }
-
 /* ---- live energy dashboards (live*.html, built by tools/build_live.py) ---- */
 /* Live energy dashboards on arithim.com.
    The dashboard markup comes from the Claude dashboard artifacts and uses the artifact's design
@@ -1378,7 +1347,7 @@ body.live-page main > .r-gut { padding-left: var(--ah-s-40); padding-right: var(
 @media (max-width: 960px) { .live-band { grid-template-columns: minmax(0, 1fr); } .live-cards { grid-template-columns: minmax(0, 1fr); } }
 
 /* the page never scrolls inside itself: tables run to full height, long ones show ten rows and a button */
-.gsl-tablebox { max-height: none; overflow: visible; }
+.gsl-tablebox { max-height: none; overflow-x: auto; } /* a wide table scrolls in its own box on a phone */
 .gsl-table th { position: static; }
 .gsl-table tr[hidden] { display: none; }
 .gsl-showall { margin-top: 10px; }
@@ -1391,6 +1360,54 @@ body.live-page #dc-root .sc-host, body.live-page #dc-root .ah-page { min-height:
 /* the header's sticky position only works inside its own short wrapper, so the wrapper sticks instead */
 body.live-page #dc-root { position: sticky; top: 0; z-index: 50; height: auto !important; }
 /* ---- end of live energy dashboards ---- */
+
+/* ---- 12. Products we have not built yet (product pages with status "Not built yet", and "In development" on products.html) ---- */
+.ah-status.ah-status { margin: var(--ah-s-24) 0 var(--ah-s-20); padding: var(--ah-s-4) 0 var(--ah-s-4) var(--ah-s-16); border-left: 3px solid var(--ah-amber); font-size: var(--ah-fs-17); line-height: 1.55; color: var(--ah-cream); max-width: 640px; }
+.ah-status strong { font-weight: 700; }
+.ah-concept .ah-actions { margin-top: 0; padding-bottom: var(--ah-s-8); }
+.ah-concept .ah-actions .ah-price { margin: 0; }
+.ah-concept section[id] { scroll-margin-top: 76px; }
+.ah-concept main { padding-bottom: var(--ah-s-80); }
+.ah-report table { width: 100%; border-collapse: collapse; font-size: var(--ah-fs-15); line-height: 1.5; color: var(--ah-text-2); }
+.ah-report caption { text-align: left; font-family: var(--ah-font-display); font-weight: 600; font-size: var(--ah-fs-19); color: var(--ah-cream); padding-bottom: var(--ah-s-16); border-bottom: 1px solid var(--ah-cream-18); }
+.ah-report-mark { display: block; margin-bottom: var(--ah-s-8); font: 500 12px var(--ah-font-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ah-amber); }
+.ah-report th { text-align: left; vertical-align: bottom; font: 500 11px var(--ah-font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ah-text-4); padding: var(--ah-s-12) var(--ah-s-12) var(--ah-s-10) 0; border-bottom: 1px solid var(--ah-cream-16); }
+.ah-report td { vertical-align: top; padding: var(--ah-s-12) var(--ah-s-12) var(--ah-s-12) 0; border-bottom: 1px solid var(--ah-cream-08); overflow-wrap: anywhere; }
+.ah-report td:first-child { color: var(--ah-cream); font-weight: 600; }
+.ah-enquiry { margin-top: var(--ah-s-28); max-width: 640px; }
+.ah-enquiry input[type="radio"] { width: 18px; height: 18px; margin: 0; accent-color: var(--ah-amber); }
+.ah-choices { border: 0; padding: 0; margin: 0 0 var(--ah-s-20); min-width: 0; }
+.ah-choices .ah-price { margin: 0 0 var(--ah-s-8); }
+.ah-choice { display: flex; align-items: center; gap: var(--ah-s-12); min-height: 44px; font-size: var(--ah-fs-16); color: var(--ah-text-1); cursor: pointer; }
+.ah-enquiry button:focus-visible, .ah-enquiry input:focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 3px; }
+.ah-form-error { color: var(--ah-amber-light); font-size: var(--ah-fs-15); margin-bottom: var(--ah-s-16); }
+.ah-sources li { overflow-wrap: anywhere; }
+/* Nothing floats over the price or the status line on a phone. The theme picker is added by theme.js on preview hosts only; the
+   Call us button is left off these pages at phone width, where the header and the form already give a way to get in touch.
+   Shortcut: worth replacing with a button that moves out of the way if visitors on phones ask to call from these pages. */
+@media (max-width: 600px) {
+  body:has(.ah-concept) .callus-link:not(.callus-cta), body:has(.ah-concept) .ah-theme-picker, body:has(.ah-develop) .ah-theme-picker { display: none; }
+}
+.ah-develop { padding-top: var(--ah-s-80); }
+.ah-develop .tsg-wrap { border-top: 1px solid var(--ah-cream-12); padding-top: var(--ah-s-40); }
+.ah-develop .ah-pcard h4 { font-weight: 600; font-size: var(--ah-fs-19); letter-spacing: -0.015em; color: var(--ah-cream); margin: 0 0 var(--ah-s-10); line-height: 1.25; }
+.ah-develop .ah-pcard .pp-st { align-self: flex-start; }
+/* The header overflowed a 375px screen by 7px. A product slug beside the wordmark is too long for a phone. */
+@media (max-width: 420px) { .ah-header-in.ah-header-in { padding-left: var(--ah-s-16) !important; padding-right: var(--ah-s-16) !important; } .ah-wordmark-sub.ah-wordmark-sub { display: none; } }
+@media (max-width: 600px) {
+  .ah-concept .ah-wordmark-sub { display: none; }
+  /* keeps the status line on the first screen of a phone under a two-line question and a 60-word answer */
+  .ah-concept .ah-hero-in { padding-top: var(--ah-s-28); }
+  .ah-concept .ah-h1.tsg-hero-h { font-size: var(--ah-fs-32) !important; }
+}
+@media (max-width: 640px) {
+  .ah-report table, .ah-report tbody, .ah-report tr, .ah-report td, .ah-report caption { display: block; }
+  .ah-report thead { position: absolute; left: -9999px; }
+  .ah-report tr { padding: var(--ah-s-10) 0; border-bottom: 1px solid var(--ah-cream-16); }
+  .ah-report td { border: 0; padding: var(--ah-s-4) 0; }
+  .ah-report td::before { content: attr(data-label); display: block; font: 500 11px var(--ah-font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ah-text-4); }
+  .ah-enquiry.ah-25da09 { padding: var(--ah-s-20); }
+}
 
 /* ah-classes:start (generated by tools/centralise_styles.py from inline styles; rename or edit freely, the script only adds) */
 .ah-001013.ah-001013 { display:grid;grid-template-columns:1fr 1fr;gap:var(--ah-s-16); }
@@ -2672,3 +2689,149 @@ a.ah-founder-card:hover .ah-1c2238, a.ah-founder-card:focus-visible .ah-1c2238 {
 a.ah-founder-card:hover .ah-founder-go, a.ah-founder-card:focus-visible .ah-founder-go { text-decoration: underline; text-underline-offset: 4px; }
 a.ah-founder-card:focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { a.ah-founder-card, a.ah-founder-card .ah-1c2238 { transition: none; } a.ah-founder-card:hover, a.ah-founder-card:focus-visible, a.ah-founder-card:hover .ah-1c2238, a.ah-founder-card:focus-visible .ah-1c2238 { transform: none; } }
+
+/* ---------- Home page (index.html). Task: home ---------- */
+/* No drifting colour here: these sections are short, and the glow of each one stops in a hard line at the next. */
+.hm main > section:not([data-hero]):not(.ah-globe):not(.ah-contours)::before, .hm main > section:not([data-hero]):not(.ah-globe):not(.ah-contours)::after { content: none; }
+.hm p.as-note { margin-top: var(--ah-s-16); }
+.hm-hero-in { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--ah-s-72); align-items: end; padding-top: var(--ah-s-72); }
+.hm .hm-hero .ah-h1 { max-width: 640px; text-wrap: balance; }
+.hm .ah-actions { gap: var(--ah-s-12); }
+.hm .pp-btn, .hm-btn2 { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; box-sizing: border-box; }
+.hm-btn2 { padding: 0 var(--ah-s-24); border: 1px solid var(--ah-cream-25); border-radius: var(--ah-r-pill); font-weight: 600; color: var(--ah-cream); }
+.hm-btn2:hover { border-color: var(--ah-amber); }
+.hm .hm-price { max-width: 640px; margin-top: var(--ah-s-24); font-size: var(--ah-fs-16); line-height: 1.55; color: var(--ah-text-2); }
+.hm-price strong { font-weight: 600; color: var(--ah-cream); }
+.hm-other { display: grid; gap: var(--ah-s-24); padding-left: var(--ah-s-28); border-left: 1px solid var(--ah-cream-14); }
+.hm .hm-other h2 { margin-bottom: var(--ah-s-6); font-weight: 600; font-size: var(--ah-fs-18); line-height: 1.3; color: var(--ah-cream); }
+.hm-other p { font-size: var(--ah-fs-16); line-height: 1.55; color: var(--ah-text-2); }
+.hm-quiet { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.hm-table { width: 100%; margin-top: var(--ah-s-28); border-collapse: collapse; font-size: var(--ah-fs-16); line-height: 1.5; text-align: left; color: var(--ah-text-2); }
+.hm-table caption { padding-bottom: var(--ah-s-12); text-align: left; font-size: var(--ah-fs-14); color: var(--ah-text-3); }
+.hm-sample { display: inline-block; margin-right: var(--ah-s-8); padding: 3px var(--ah-s-10); border: 1px solid var(--ah-cream-25); border-radius: var(--ah-r-pill); font-weight: 600; color: var(--ah-cream); }
+.hm-table thead th { padding: var(--ah-s-10) var(--ah-s-20) var(--ah-s-10) 0; border-bottom: 1px solid var(--ah-cream-25); font-size: var(--ah-fs-14); font-weight: 500; color: var(--ah-text-3); }
+.hm-table tbody th, .hm-table td { padding: var(--ah-s-16) var(--ah-s-20) var(--ah-s-16) 0; border-bottom: 1px solid var(--ah-cream-12); vertical-align: top; }
+.hm-table tbody th { font-weight: 600; color: var(--ah-cream); }
+.hm-table tbody th span, .hm-table td > span:not(.hm-mark) { display: block; font-size: var(--ah-fs-14); font-weight: 400; color: var(--ah-text-3); }
+.hm-mark { display: inline-block; padding: 3px var(--ah-s-10); border: 1px solid var(--ah-cream-25); border-radius: var(--ah-r-pill); font-size: var(--ah-fs-14); font-weight: 600; white-space: nowrap; color: var(--ah-text-2); }
+.hm-yes { border-color: var(--ah-sage-50); background: var(--ah-sage-12); color: var(--ah-sage-text); }
+.hm-no { border-color: var(--ah-amber-50); color: var(--ah-amber); }
+.hm-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--ah-s-36); margin: var(--ah-s-28) 0 0; padding: 0; list-style: none; counter-reset: hm; }
+.hm-steps li { counter-increment: hm; }
+.hm .hm-steps h3 { margin-bottom: var(--ah-s-8); font-weight: 600; font-size: var(--ah-fs-19); line-height: 1.3; color: var(--ah-cream); }
+.hm-steps h3::before { content: counter(hm) ". "; color: var(--ah-amber); }
+.hm-steps p { font-size: var(--ah-fs-16); line-height: 1.6; color: var(--ah-text-2); }
+.hm-who { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: var(--ah-s-40); align-items: center; }
+.hm-who img { display: block; width: 100%; height: auto; border-radius: var(--ah-r-16); }
+.hm-end { padding-bottom: var(--ah-s-80); }
+.hm .hm-call { display: none; }
+.hm-foot { max-width: var(--ah-w-max); margin: 0 auto; padding: var(--ah-s-44) var(--ah-s-40) var(--ah-s-32); }
+.hm-foot-top { display: flex; justify-content: space-between; gap: var(--ah-s-44); margin-bottom: var(--ah-s-32); }
+.hm .hm-foot .ah-63e409 { font-size: var(--ah-fs-12); color: var(--ah-text-4); }
+.hm-foot-nav { display: grid; grid-template-columns: repeat(3, auto); gap: var(--ah-s-4) var(--ah-s-44); align-content: start; font-size: var(--ah-fs-14-5); }
+.hm-foot-nav a { padding: var(--ah-s-4) 0; }
+@media (max-width: 900px) {
+  .hm-hero-in { grid-template-columns: minmax(0, 1fr); gap: var(--ah-s-32); padding-top: var(--ah-s-32); }
+  .hm-other { gap: var(--ah-s-18); padding: var(--ah-s-20) 0 0; border-left: 0; border-top: 1px solid var(--ah-cream-14); }
+  .hm-steps { grid-template-columns: minmax(0, 1fr); gap: var(--ah-s-22); }
+  .hm-foot-top { flex-direction: column; gap: var(--ah-s-28); }
+}
+@media (max-width: 700px) {
+  .hm .as-def, .hm .tsg-lead { font-size: var(--ah-fs-17); line-height: 1.5; }
+  .hm .tsg-sec { padding-top: var(--ah-s-44); }
+  .hm .hm-end { padding-bottom: var(--ah-s-44); }
+  .hm .ah-actions > a { flex: 1 1 100%; }
+  /* Each row becomes a block of label and value, so nothing scrolls sideways. The ARIA roles in the page keep it a table for screen readers. */
+  .hm-table, .hm-table caption, .hm-table tbody, .hm-table tr, .hm-table tbody th, .hm-table td { display: block; }
+  .hm-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .hm-table tr { padding: var(--ah-s-14) 0; border-top: 1px solid var(--ah-cream-14); }
+  .hm-table tbody th, .hm-table td { padding: 0; border: 0; }
+  .hm-table td { display: grid; grid-template-columns: 104px minmax(0, 1fr); margin-top: var(--ah-s-6); }
+  .hm-table td::before { content: attr(data-label); grid-row: 1 / span 2; font-size: var(--ah-fs-14); line-height: 1.7; color: var(--ah-text-3); }
+  .hm-table td > * { grid-column: 2; justify-self: start; }
+  .hm-who { grid-template-columns: minmax(0, 1fr); gap: var(--ah-s-20); }
+  .hm-who img { width: 120px; }
+  .hm-foot { padding: var(--ah-s-32) var(--ah-s-20); }
+  .hm-foot-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--ah-s-20); }
+  .hm-foot-nav a { padding: var(--ah-s-10) 0; }
+  /* On a phone the floating buttons would sit on the text. "Call us" has a fixed place at the end of the page; the theme bar is for previews only. */
+  body:has(.hm) > .callus-link, body:has(.hm) .ah-theme-picker { display: none; }
+  .hm .hm-call { display: inline-flex; justify-content: center; min-height: 52px; padding: 0 var(--ah-s-24); background: transparent; border: 1px solid var(--ah-cream-25); color: var(--ah-cream); font-size: var(--ah-fs-16); box-shadow: none; }
+}
+/* ---------- Enquiry forms (enquiry.js) ---------- */
+.enq [hidden], form.enq[hidden], .tsg-form[hidden] { display: none !important; }
+.enq label.ah-3a5403, .enq legend.ah-3a5403 { text-transform: uppercase; }
+.enq select, .enq textarea, .enq input { max-width: 100%; }
+.enq select:focus-visible, .enq textarea:focus-visible, .enq .ah-choice input:focus-visible, .tsg-form[data-enquiry] :focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 3px; }
+.enq .ah-form-error:empty { display: none; }
+.enq p.enq-note, .enq-note { font-size: var(--ah-fs-14-5); line-height: 1.6; color: var(--ah-text-2); margin: 0 0 var(--ah-s-18); max-width: 60ch; }
+.enq .ah-cta { margin-top: var(--ah-s-4); }
+.enq-note strong { color: var(--ah-cream); }
+.enq-done:focus { outline: none; }
+.enq-done:focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 6px; }
+.enq-done h3 { margin-top: 0; }
+.enq-wide.ah-enquiry { max-width: none; margin-top: 0; }
+.enq-other { font-size: var(--ah-fs-15-5); line-height: 1.6; color: var(--ah-text-2); }
+.enq-other p { margin: 0 0 var(--ah-s-14); overflow-wrap: anywhere; }
+#check, #enquire { scroll-margin-top: var(--ah-s-80); }
+@media (max-width: 600px) {
+  .ah-enquiry.ah-enquiry.ah-enquiry { padding: var(--ah-s-16); } /* leaves room for the 300px human check at 375px */
+}
+/* ---------- readable: service pages, case studies and the dated live sentence ---------- */
+button.cs-chip.cs-chip { line-height: inherit; }
+.ah-plan-cs[hidden] { display: none; }
+.live-wrap .live-figure { margin: var(--ah-s-16) 0 var(--ah-s-8, 8px); max-width: 70ch; font-size: var(--ah-fs-18); line-height: 1.5; color: var(--ah-cream); }
+.live-wrap .live-method p { max-width: 70ch; }
+.live-wrap .live-method a { color: var(--ah-cream); text-decoration: underline; text-decoration-color: var(--ah-amber); text-underline-offset: 3px; }
+
+/* ==== Articles and the insights list on a phone (rebuild: answers) ====
+   The floating buttons would sit on the text, so on a phone "Call us" has a fixed place at the end of the page
+   and the preview-only theme bar is hidden. Wider screens keep the floating button. */
+.callus-link.callus-cta.ai-call { display: none; }
+@media (max-width: 760px) {
+  body:has(.ai-call) > .callus-link, body:has(.ai-call) .ah-theme-picker { display: none; }
+  .callus-link.callus-cta.ai-call { display: flex; justify-content: center; width: fit-content; margin: var(--ah-s-20) auto 0; min-height: 52px; padding: 0 var(--ah-s-24); background: transparent; border: 1px solid var(--ah-cream-25); color: var(--ah-cream); box-shadow: none; }
+}
+.live-wrap .gsl .live-note a { color: var(--ah-amber); text-decoration: underline; text-underline-offset: 3px; }
+/* ---------- status: products page, and nothing floating over text on a phone ---------- */
+.ah-develop .ah-sub:not(:first-of-type) { margin-top: var(--ah-s-44); }
+.ah-develop .tsg-lead + .ah-sub { margin-top: var(--ah-s-28); }
+#faq .tsg-faq + .as-note { margin-top: var(--ah-s-28); }
+/* Shortcut: on a phone "Call us" is reached from the contact page ("Let's talk" in the header) and not from a floating button, which sat on
+   top of the cards. Worth replacing with a fixed "Call us" line in the footer if phone visitors ask to call from other pages. */
+@media (max-width: 600px) { .callus-link:not(.callus-cta), .ah-theme-picker { display: none; } }
+
+/* ================ Task: evidence. Report crops, product screenshots and folded text ================ */
+.ev-main { min-height:52px; }
+.ev-fig { margin:var(--ah-s-36) auto 0; max-width:900px; }
+.ev-fig h3 { margin-bottom:var(--ah-s-12); font-size:var(--ah-fs-21); color:var(--ah-cream); }
+.ev-fig img { display:block; width:100%; height:auto; border:1px solid var(--ah-cream-12); border-radius:var(--ah-r-12); background:#fff; }
+.ev-fig figcaption { margin-top:var(--ah-s-10); font-family:var(--ah-font-mono); font-size:var(--ah-fs-12); color:var(--ah-text-3); }
+.tsg-panel.ev-wide { grid-template-columns:minmax(0, 1fr); gap:0; }
+.ev-hero { max-width:760px; }
+.tsg-lead + .ev-confirm, .ev-confirm { margin-top:var(--ah-s-16); padding-left:var(--ah-s-14); border-left:2px solid var(--ah-amber); color:var(--ah-cream); font-size:var(--ah-fs-16); line-height:1.6; }
+.ev-fold { border-bottom:1px solid var(--ah-cream-10); }
+.ev-fold > summary { display:flex; justify-content:space-between; align-items:center; gap:var(--ah-s-16); padding:var(--ah-s-20) 0; cursor:pointer; list-style:none; }
+.ev-fold > summary::-webkit-details-marker { display:none; }
+.ev-fold > summary::after { content:'+'; flex:none; font:400 24px var(--ah-font-mono); color:var(--ah-amber); }
+.ev-fold[open] > summary::after { content:'−'; }
+.ev-fold > summary h2, .ev-fold > summary h3 { margin:0; }
+.ev-fold > summary h3 { font-family:var(--ah-font-display); font-weight:600; font-size:var(--ah-fs-19, 19px); color:var(--ah-cream); }
+.ev-body { max-width:760px; padding-bottom:var(--ah-s-24); line-height:1.65; color:var(--ah-text-2); }
+.ev-body ul { padding-left:var(--ah-s-20); }
+.ev-body p { margin-top:var(--ah-s-10); }
+.tsg-panel .ev-fold > summary { padding:var(--ah-s-14) 0; color:var(--ah-amber); font-size:var(--ah-fs-16); }
+.sp-rail picture, .hm-who picture, .ah-founder-card picture { display:contents; }
+picture > source { display:none; } /* inside a display:contents picture a source would otherwise take a grid cell */
+.ev-sec .ev-fold > summary h2 { font-size:var(--ah-fs-26); }
+.ev-fold[open] { padding-bottom:var(--ah-s-24); }
+@media (max-width: 700px) {
+  .ev-fig { max-width:420px; margin-top:var(--ah-s-24); }
+  .ev-fig picture { display:block; margin:0 calc(-1 * var(--ah-s-8)); }
+  .ev-sec .ev-fold > summary h2 { font-size:var(--ah-fs-21); }
+  .ev-sec.ev-sec { padding-top:var(--ah-s-16); }
+  .ev-tsg .pp-prod, .ev-tsg .pp-group, .ev-tsg .tsg-sec:not(.ev-sec) { padding-top:var(--ah-s-36); }
+}
+
+.ev-v2 { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+@media (max-width: 900px) { .ev-v2 { grid-template-columns:minmax(0, 1fr); } }

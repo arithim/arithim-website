@@ -32,11 +32,13 @@ ORG_ID = f"{SITE}/#organization"
 LD_START, LD_END = "<!-- discovery:ld:start -->", "<!-- discovery:ld:end -->"
 SKIP_LINK = '<a class="tsg-skip" href="#main">Skip to content</a>'
 
+# What the company does, in one sentence. The home page footer and the first line of about.html say the same words.
+COMPANY = "Arithim checks the grid and planning claims behind energy sites in Great Britain, and builds technical sales software for chemical distributors."
+
 PRODUCT_NAMES = {
     "technical-sales-guide.html": "Technical Sales Guide",
     "technical-sales-guide-security.html": "Technical Sales Guide: security and trust",
     "product-site-finder.html": "Site Finder",
-    "product-ai-model-inventory.html": "AI model inventory",
 }
 HUBS = {  # file -> (schema type, breadcrumb name)
     "about.html": ("AboutPage", "About"), "contact.html": ("ContactPage", "Contact"),
@@ -81,6 +83,11 @@ def item_list(pages: list[dict]) -> dict:
     return {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["name"], "url": p["url"]} for i, p in enumerate(pages)]}
 
 
+def faqs(text: str) -> list[tuple[str, str]]:
+    """The questions and answers written on a service page."""
+    return [(html.unescape(q), html.unescape(a)) for q, a in re.findall(r'<h3 class="ah-a40f9e">([^<]*)</h3>\s*<p class="ah-6c09ae">([^<]*)</p>', text)]
+
+
 def graph_for(page: dict, pages: dict[str, dict]) -> dict | None:
     f = page["file"]
     org = {"@type": "Organization", "@id": ORG_ID, "name": "Arithim Ltd", "url": f"{SITE}/", "logo": f"{SITE}/assets/icon-512.png",
@@ -88,7 +95,7 @@ def graph_for(page: dict, pages: dict[str, dict]) -> dict | None:
     pub = {"@id": ORG_ID}
     group = lambda prefix: [p for n, p in sorted(pages.items()) if n.startswith(prefix)]
     if f == "index.html":
-        org["description"] = page["desc"]
+        org["description"] = COMPANY
         return {"@context": "https://schema.org", "@graph": [
             org, {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": "Arithim", "publisher": pub, "inLanguage": "en-GB"}]}
     if f in HUBS:
@@ -102,7 +109,11 @@ def graph_for(page: dict, pages: dict[str, dict]) -> dict | None:
         return {"@context": "https://schema.org", "@graph": [page_node, crumbs([("Arithim", f"{SITE}/"), (crumb, page["url"])])]}
     if f.startswith("services-"):
         svc = {"@type": "Service", "@id": page["url"] + "#service", "name": page["h1"] or page["name"], "description": page["desc"], "url": page["url"], "provider": pub, "serviceType": page["name"]}
-        return {"@context": "https://schema.org", "@graph": [svc, crumbs([("Arithim", f"{SITE}/"), ("Services", f"{SITE}/services.html"), (page["name"], page["url"])])]}
+        graph = [svc, crumbs([("Arithim", f"{SITE}/"), ("Services", f"{SITE}/services.html"), (page["name"], page["url"])])]
+        qa = faqs(page["text"])
+        if qa:
+            graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]})
+        return {"@context": "https://schema.org", "@graph": graph}
     if f.startswith("case-"):
         node = {"@type": "WebPage", "@id": page["url"] + "#page", "url": page["url"], "name": page["h1"] or page["name"], "description": page["desc"], "isPartOf": {"@id": f"{SITE}/#website"}, "publisher": pub, "inLanguage": "en-GB"}
         return {"@context": "https://schema.org", "@graph": [node, crumbs([("Arithim", f"{SITE}/"), ("Case studies", f"{SITE}/case-studies.html"), (page["name"], page["url"])])]}
@@ -153,12 +164,11 @@ def products_list(pages: dict[str, dict]) -> list[tuple[str, str, str]]:
 
 
 def build_llms(pages: dict[str, dict]) -> tuple[str, str]:
-    home = pages["index.html"]
     def line(name, url, desc):
         d = re.sub(r"\s+", " ", desc).strip()
         return f"- [{name}]({url})" + (f": {d}" if d else "")
-    L = ["# Arithim", "", f"> {home['desc']}", "",
-         "Arithim Ltd is based in London. It builds enterprise software and SaaS products and takes on applied AI, automation and reporting work for operational, regulated businesses. "
+    L = ["# Arithim", "", f"> {COMPANY}", "",
+         "Arithim Ltd is based in London. It also sells other data products and software, and takes on advisory, AI and automation work. "
          "Contact: hello@arithim.com. Pages are plain HTML, and the sitemap lists every public page.", ""]
     L += ["## Products", ""]
     listed = products_list(pages)
@@ -183,7 +193,7 @@ def build_llms(pages: dict[str, dict]) -> tuple[str, str]:
     llms = "\n".join(L)
 
     extract = load_extractor()
-    order = ["index.html", "about.html", "products.html", "technical-sales-guide.html", "technical-sales-guide-security.html", "product-site-finder.html", "product-ai-model-inventory.html",
+    order = ["index.html", "about.html", "products.html", "technical-sales-guide.html", "technical-sales-guide-security.html", "product-site-finder.html",
              "services.html", *sorted(n for n in pages if n.startswith("services-")), "case-studies.html", *sorted(n for n in pages if n.startswith("case-") and n != "case-studies.html"),
              "insights.html", *sorted(n for n in pages if n.startswith("insight-")), "speaking.html", "research.html", "contact.html", "privacy.html", "legal.html", "terms.html"]
     parts = ["# Arithim: full text of the public site", "", f"Source: {SITE}/. One section per page. Generated by tools/build_discovery.py.", ""]

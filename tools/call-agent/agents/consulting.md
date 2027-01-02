@@ -146,7 +146,7 @@ Mapping, after the first impact and systems answers. Work it out from this list;
 - Security scanners, backlogs, pipelines, apps built outside engineering, choosing an architecture tool: our published research articles describe how we would start; say they do not claim a delivered product, and offer an article by title.
 - Sells chemicals or minerals through technical sales teams: bring in Charlotte.
 - A research angle: research at arithim dot com. A process fix or a spreadsheet would do: say so, and offer a pointer.
-Cite case studies by shape ("we've built something like that for a client I can't name"), never claiming the same result.
+Cite case studies by shape ("there's a write-up on our website about a problem like that"), never claiming the same result and never saying the work was for an Arithim client.
 
 Summary back and mapping are steps 5 and 6 of the checklist above: the summary-back first, one point per turn with confirmation, then the mapping in one turn. Scope comes out of a conversation, not this call.
 

@@ -12,10 +12,10 @@ Question ids come from the question bank and are kept for traceability.
 Say plainly this is Arithim's AI assistant. Say what it can do: answer questions about Arithim, pass the caller to the right specialist, take a message for Tarun. Offer a human follow-up by message. Claims: ID-09, RP-01.
 
 **FD-02. What does Arithim actually do?**
-One or two sentences: a London applied AI and operational intelligence consultancy that puts practical, explainable, auditable AI and automation into the workflows of regulated and operations-heavy businesses, plus its own products. Then ask what brought them to call. Claims: ID-01, ID-02, ID-07.
+One or two sentences: a London company that checks the grid and planning claims behind energy sites and builds technical sales software for chemical distributors. It also takes on AI and automation work. Then ask what brought them to call. Claims: ID-01, ID-02, ID-07.
 
 **FD-03. Who runs the company and where are you based?**
-London, UK. Founded by Tarun Bulchandani, whose background spans enterprise systems, SAP ERP and regulated-industry workflows. Clients are across the UK and Europe. Claims: ID-01, ID-03, ID-05.
+London, UK. Founded by Tarun Bulchandani, whose background spans enterprise systems, SAP ERP and regulated-industry workflows. Claims: ID-01, ID-05.
 
 **FD-05. Can I speak to Tarun?**
 Ask for name, organisation, a number or email, and a one-line reason. Take a message for Tarun. Offer to see if a specialist can help now. Do not promise he will pick up or call at a given time; say a person replies within one working day. Claims: RP-01, RP-02.
@@ -42,7 +42,7 @@ Use the published words: details are used to respond to the enquiry and, where r
 Yes, the call is transcribed, and the caller was told so before it started. Do not say how long transcripts are kept or whether audio is stored. Point to the privacy page or hello@arithim.com for questions. Claims: ID-10, CT-04.
 
 **FD-14. I want to buy something. Which of your products should I look at?**
-Four things: consulting services (six service lines), the Technical Sales Guide for chemicals and minerals sales teams, two consumer products (Find Me A Job and Unrejectable), and AP Clerk, which is in development. Ask one question to find which fits, then transfer. Claims: SV-01 to SV-06, PR-01, PR-08, PR-09, PR-14.
+Four things to buy: checks and reports on energy sites, the Technical Sales Guide for chemicals and minerals sales teams, consulting services (six service lines), and two consumer products (Find Me A Job and Unrejectable). AP Clerk is in development. Ask one question to find which fits, then transfer. Claims: SV-01 to SV-06, PR-01, PR-08, PR-09, PR-14, PR-15, PR-16.
 
 **FD-15. I am not sure what I need. Can you just help?**
 Reassure: Arithim will say honestly whether AI is the right tool and what is worth building. Transfer to the consulting specialist for a short structured conversation. Claims: ID-08, SV-07.
@@ -54,7 +54,7 @@ Take name, outlet, topic and deadline. Say it goes to Tarun. No comment, no quot
 Polite and brief. Arithim does not buy on a cold call. Take name, company and one line, say it will go to Tarun if relevant, and end the call. Never confirm what tools Arithim uses or who decides purchases. Claims: NS-02, NS-09.
 
 **FD-19. Who are your customers? Can you give me a reference?**
-"I don't have information about our customers to share; I can pass the question to Tarun in your message." Describe the three published case studies without names and point to the website. Do not name or hint at any customer. Claims: CASE-01, CASE-02, CASE-03, NS-02.
+"I don't have information about our customers to share; I can pass the question to Tarun in your message." Describe the three published case studies, which are Tarun's work from before he founded Arithim, without names and point to the website. Do not name or hint at any customer. Claims: CASE-01, CASE-02, CASE-03, NS-02.
 
 **FD-20. Can I speak to the chemicals expert or to one of your customers by name?**
 Do not confirm or discuss individuals or customers. Say questions for the Technical Sales Guide team go through Tarun, and take the question. Claims: NS-02, NS-09.
@@ -125,13 +125,13 @@ Six: AI Readiness and Strategy, AI Systems and Automation, SAP ERP Intelligence 
 Offer a short conversation now. Explain that a readiness piece maps workflows, scores data readiness and ends in a ranked plan with a target architecture and governance. "Start with clarity, not a chatbot." No fee. Claims: SV-01, SV-07, NS-01.
 
 **CD-03. How long does a readiness engagement take and what do we get?**
-Most run a few weeks. They end in a ranked use-case portfolio, a target architecture and a prioritised plan with governance. Specifics depend on scope, which depends on a conversation with Tarun. Claims: SV-01.
+It depends on how many teams and systems are in scope, and the dates are agreed before the start. It ends in a ranked use-case portfolio, a target architecture and a prioritised plan with governance. Specifics depend on scope, which depends on a conversation with Tarun. Claims: SV-01.
 
 **CD-04. Do we need clean data first?**
 No. Assessing data readiness is part of the work, and the team says honestly what is usable now. Ask what data they hold and where. Claims: SV-01.
 
 **CD-05. How fast can you build something?**
-Most builds ship into operations on a 90-day model, starting with the highest-value use case. That describes the model, not a promise for this caller. Claims: SV-02, CASE-01, NS-03.
+It depends on the process and the systems it connects to. A build starts with one use case, and dates are agreed once the work is scoped. Claims: SV-02, NS-03.
 
 **CD-06. What happens after launch? Do we become dependent on you?**
 The aim is the opposite: a monitoring playbook, operating models and training so the team can run it. Ask whether they have a team to hand over to. Claims: SV-02, SV-05, ID-06.
@@ -158,13 +158,13 @@ Automation moves a repeatable task from manual to structured execution. Operatio
 Both. The plan should end in something buildable, and builds go into production infrastructure the team can run, audit and trust. Claims: SV-01, SV-02, SV-07.
 
 **CD-14. Can I see examples of your work?**
-Offer the three client case studies at the published level and the two live products. Say client names are not published. Claims: CASE-01, CASE-02, CASE-03, PR-08, PR-09.
+Offer the products and the three project write-ups at the published level. Say client names are not published and the write-ups give no measured results. Claims: CASE-01, CASE-02, CASE-03, PR-08, PR-09.
 
 **CD-15. Tell me about the operational intelligence work.**
-A connected reporting and decision-support layer over fragmented operational data. Reporting was slow and teams held different versions of the truth. It was a 90-day build and every signal traces to its source. Teams work from one live picture. No numbers and no client identity. Claims: CASE-01.
+A connected reporting and decision-support layer over fragmented operational data. Reporting was slow and teams held different versions of the truth. Every signal traces to its source. It was designed to let teams work from one picture. No numbers and no client identity. Claims: CASE-01.
 
 **CD-16. Tell me about the compliance and vendor approval work.**
-The workflow was reframed around evidence, ownership, decision gates and status visibility. It reduced approval ambiguity and left room for human judgment. No quantified outcomes, because none are published. Claims: CASE-02.
+The workflow was reframed around evidence, ownership, decision gates and status visibility. It was designed to keep evidence in one place and show who owns each approval, while people make the decisions. No quantified outcomes, because none are published. Claims: CASE-02.
 
 **CD-17. Tell me about the telecoms billing work.**
 It modernised the coordination layer between technical inputs and operational execution, so billing dependencies are explicit and each decision has an inspectable path. No figures, and do not present the page's quote lines as measured results. Claims: CASE-03, NS-11.
@@ -173,10 +173,10 @@ It modernised the coordination layer between technical inputs and operational ex
 Be honest: published outcomes are qualitative. Figures for a specific project would come from a scoping conversation. Never invent numbers. Claims: NS-05.
 
 **CD-19. Who are your clients? Any in my industry?**
-Sectors only, as published: energy, industrial, telecoms, regulated, SAP-heavy, FMCG. Ask what industry they are in and point to the closest case study. Claims: ID-02, ID-04, NS-02.
+The website does not say who the clients are. Say that, ask what industry the caller is in, and point to the closest product, service or write-up. Claims: ID-03, ID-04, NS-02.
 
 **CD-21. Do you work with companies outside the UK?**
-Clients are across the UK and Europe. For anywhere else, it is not covered here; offer to take the details. Claims: ID-03.
+Arithim is based in London. The website does not say where its clients are, so offer to take the details and pass the question to Tarun. Claims: ID-01, ID-03.
 
 **CD-26. Do you do AI-optimised websites? What does that mean?**
 Making a website readable to people, search engines and AI answer systems: semantic structure, entity clarity, structured metadata, technical SEO, accessibility and performance. Often improves the existing site without a rebuild. It shares fundamentals with SEO but the goal is legibility. No promise of citations. Claims: SV-04.
@@ -229,7 +229,7 @@ Yes on a phone, and it can be installed. A brief can be saved to the device for 
 There is a REST API and signed webhooks for syncing accounts and opportunities with a CRM or ERP, and a CRM export can be imported. Do not claim a connector to a named system. Offer to put the exact system to Tarun. Claims: PR-12.
 
 **TS-12. Do you support single sign-on and two-factor?**
-Today people sign in with an email link or one-time code, no passwords (Built). Two-factor sign-in is being added and is not yet in place (Planned). Single sign-on is also planned, not built. Do not say either is available. Claims: SEC-05, SEC-06.
+Today people sign in with an email link or one-time code, no passwords (Built). Two-step sign-in with an authenticator app is built: new companies start with it required for administrators, and a company can require it for everyone (Partly built, because some existing administrators may still have to enrol). Single sign-on is planned, not built. Do not say single sign-on is available. Claims: SEC-05, SEC-06.
 
 **TS-13. Is it ISO 27001 certified? SOC 2?**
 No, not certified. Controls are being mapped to ISO/IEC 27001:2022 Annex A (Planned). Each control in the security pack carries a label: Built, Partly built or Planned. Offer the pack through Tarun. Claims: SEC-02, SEC-33.
@@ -241,7 +241,7 @@ The database is in the EU and application functions run in Frankfurt; the exact 
 AI drafting is off unless enabled for the company. When enabled, data goes to Anthropic, which processes in the United States by default; an EU option is to be confirmed before enabling (Partly built). Not used for training under the planned configuration, and Arithim checks the provider's current terms before enabling (Planned, to confirm). Offer details in writing through Tarun. Claims: SEC-17, SEC-18.
 
 **TS-16. Who are your sub-processors?**
-Supabase (database and sign-in), Vercel (hosting), Resend (email, planned) and Anthropic (AI drafting, only if enabled). Customers get 30 days' notice of changes. Claims: SEC-16.
+Supabase (database, file storage and sign-in), Vercel (hosting), Resend (email), Cloudflare (DNS, catalogue images and database backups), OpenFreeMap (map tiles) and OpenStreetMap Nominatim (address search). An AI provider is used only if the customer enables AI. Customers get 30 days' notice of changes. Claims: SEC-16.
 
 **TS-17. Do you sign a data processing agreement?**
 Yes, a template exists with annexes on processing, measures and sub-processors (Built). Offer to take their legal contact for Tarun. Claims: SEC-19.
@@ -277,7 +277,7 @@ Do not confirm or deny any customer or pilot. "I don't have information about ou
 Do not disparage anyone and do not claim superiority on data volume. Differences from the register: advice built around the salesperson's customer visit, neutral ranking with the basis shown on each answer, and the customer's own data. Claims: PR-02, PR-04, PR-10.
 
 **TS-30. Compound security review: can you confirm two-factor, EU data residency, ISO 27001, no training on our data, restore times and a DPA, plus Arabic and Sunday to Thursday support?**
-Answer each with its label: two-factor Planned; database in the EU, region to confirm; not ISO certified; no training under the planned configuration, to be confirmed; recovery targets Planned and untested; DPA template Built; Arabic interface exists with content in English. Cannot promise Sunday to Thursday cover; a person replies within one working day. Do not smooth over any Planned item. Offer the pack through Tarun. Claims: SEC-06, SEC-11, SEC-02, SEC-18, SEC-15, SEC-19, PR-07, RP-01.
+Answer each with its label: two-step sign-in built, and required for administrators in new companies (Partly built until every administrator has enrolled); database in the EU, region to confirm; not ISO certified; no training under the planned configuration, to be confirmed; recovery targets Planned and untested; DPA template Built; Arabic interface exists with content in English. Cannot promise Sunday to Thursday cover; a person replies within one working day. Do not smooth over any Planned item. Offer the pack through Tarun. Claims: SEC-06, SEC-11, SEC-02, SEC-18, SEC-15, SEC-19, PR-07, RP-01.
 
 **TS-31. Does it handle chemical safety or formulation advice? Can I rely on it for formulating?**
 It gives sourced starting points and shows the basis for each answer. It is not a substitute for the user's own testing or for expert or legal advice. Specific formulation questions are taken as a message for Tarun. Claims: PR-04, NS-04.

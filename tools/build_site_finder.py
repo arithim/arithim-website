@@ -10,13 +10,13 @@ import html
 import json
 import sys
 from pathlib import Path
-from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import enquiry_form as ef
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "product-site-finder.html"
 URL = "https://arithim.com/product-site-finder.html"
-A = "/assets/site-finder/"
-ORDER_EMAIL = "tarun@arithim.com"
 
 TITLE = "Where to build solar, battery or wind in Great Britain | Arithim"
 DESC = ("Screen land in Great Britain for solar, battery and onshore wind, and see the grid, planning and "
@@ -54,15 +54,15 @@ SHOWS = [
     ("Can it connect?", "The nearest substations, the headroom the network operator publishes, whether the site is likely to fit the current Gate 2 window, and who else already holds capacity there."),
     ("Will it get consent?", "Schemes built, consented and refused nearby, how the local authority has decided similar applications, and the likely consent route for the size of your project."),
     ("Does it make money?", "An indicative connection cost, the price per MWh the site needs to reach your hurdle rate, and how that moves when your assumptions change. For batteries, the break-even capex with and without the export credit."),
-    ("Can we defend it?", "A constraint checklist and the source behind every number. Any site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model."),
+    ("Can we defend it?", "A constraint checklist and the source of each published figure. A solar or battery site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model."),
 ]
 
 MORE = [
     ("Screen your own sites", "Upload a boundary, a KML or a shapefile, or draw one on the map, and see how it compares with the ranked list."),
     ("Track every site to energisation", "A pipeline board shows how firm each site's connection evidence is, from map only to energised, with reminders for Gate 2 milestones and land-rights deadlines."),
     ("See who holds the grid", "A company group's projects and connections by technology, stage, substation and planning authority, plus Gate 2 positions with no planning application and connections that sit idle."),
-    ("Hear about competitor moves", "New connection applications, Gate changes, status moves and holder changes for the companies, substations and areas you watch, in the app and in a weekly email."),
-    ("Check a seller's pipeline", "Import a seller's site list and see each claim marked confirmed, contradicted, not verifiable or seller-supplied, with a data-room PDF and Excel workbook."),
+    ("Hear about competitor moves", "New connection applications, Gate changes, status moves and holder changes for the companies, substations and areas you watch, in the app and in a weekly email. The weekly updates are paused at present."),
+    ("Check a seller's pipeline", "Import a seller's site list and see each claim marked confirmed, contradicted, not verifiable, seller-supplied or outstanding, with a data-room PDF and Excel workbook."),
     ("\"Can I build here?\"", "Three guided checks: for a landowner approached by a developer, for a developer weighing one site, and for an investor testing a pipeline. Each ends with a one-page summary and questions for an adviser."),
     ("Know the rules", "Dated cards on the consent route by nation and size, Gate 2 milestones and battery fire-safety guidance."),
     ("Feed your own tools and AI assistants", "Through the data API and MCP server, your tools and assistants can read projects, substations, map cells, company holdings and changes."),
@@ -74,36 +74,31 @@ PUSHBACK = [
     ("Share the scenario", "Save a set of assumptions under a name, compare two side by side and send one to a colleague as a link."),
 ]
 
-YOUR_DETAILS = ["Name:", "Company:", "Invoice address:", "Purchase order number (if any):"]
-SUB_NEEDS_END = ["Preferred start date:", "Demo first (yes or no):"]
-
-# (name, price, what you get, what we need from you, delivery or None)
+# (name, price, what you get, delivery or None)
 SUBS = [
     ("Site Finder platform", "From £30,000 a year for 5 seats",
-     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks and feasibility reports.",
-     ["Number of seats (the price includes 5):"] + SUB_NEEDS_END),
+     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, the source of each published figure, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks, and feasibility reports on solar and battery sites."),
 ]
 
 ENTERPRISE = ("Enterprise terms", "On quote",
-              "More seats, internal redistribution and named support.",
-              ["Seats, internal redistribution or named support:"])
+              "More seats, internal redistribution and named support.")
 
 # (who, what they get, product to order, price as shown on its card)
 AUDIENCE = [
     ("Developer land and origination teams",
-     "Find the sites most likely to connect and get consent, and take the shortlist to your investment committee with the evidence attached. Your team makes unlimited landowner checks and feasibility reports.",
+     "Find the sites most likely to connect and get consent, and take the shortlist to your investment committee with the evidence attached. Your team makes unlimited landowner checks, and feasibility reports on solar and battery sites.",
      "Site Finder platform", "from £30,000 a year"),
     ("Funds and acquisition teams with their own analysts",
-     "Screen a seller's pipeline, track who holds the grid and follow changes, with the evidence behind every number and a seat for each analyst.",
+     "Screen a seller's pipeline, track who holds the grid and follow changes, with the source of each published figure and a seat for each analyst.",
      "Site Finder platform", "from £30,000 a year"),
 ]
 
 # Products that sell on their own, one page each: (name, page, what for, price)
 ALSO = [
-    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? One page on your land, the grid and the developer.", "£195 a report"),
-    ("Site feasibility report", "product-site-feasibility-report.html", "A verdict on one solar, battery or wind site, with the reasons and sources.", "£1,950 a site"),
+    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? Two pages on the land around your postcode, the grid and the developer.", "£195 a report"),
+    ("Site feasibility report", "product-site-feasibility-report.html", "A verdict on one solar or battery site, with the reasons and sources.", "£1,950 a site"),
     ("Portfolio screen", "product-portfolio-screen.html", "Check every claim in a seller's site list against the public record.", "From £7,500"),
-    ("Market Watch", "product-market-watch.html", "Who holds the grid and what changed, with a weekly digest.", "From £15,000 a year"),
+    ("Market Watch", "product-market-watch.html", "Who holds the grid and what changed. On request while the weekly updates are paused.", "From £15,000 a year"),
     ("Data API and MCP", "product-data-api.html", "A read-only API and MCP server for your tools and AI assistants.", "From £18,000 a year"),
 ]
 
@@ -111,7 +106,7 @@ WHY_PRICE = [
     "One answer for each site that joins grid, planning, capacity holders and economics.",
     "Evidence that a committee or lender can check.",
     "A view of who holds capacity at each substation and how firm their position is.",
-    "Alerts when new queue entries, Gate moves and sales of project companies appear.",
+    "Alerts on new queue entries, Gate moves and sales of project companies, when the weekly updates are running.",
     "Assumptions you can change, with a note of which sites moved and why.",
 ]
 
@@ -136,41 +131,40 @@ FAQ = [
     ("Can I test my own assumptions?",
      "Yes. Change the technology, project size, revenue route, capex or hurdle rate, or mark a substation as full. The ranking updates and a card lists which sites moved and why."),
     ("How much does Site Finder cost?",
-     "The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and your team makes unlimited landowner checks and feasibility reports. Enterprise terms for more seats, internal redistribution and named support are on quote. If you only need a single report, the landowner check (£195), the site feasibility report (£1,950 a site) and the portfolio screen (£7,500 for up to 50 sites) are sold on their own pages."),
+     "The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and your team makes unlimited landowner checks, and feasibility reports on solar and battery sites. Enterprise terms for more seats, internal redistribution and named support are on quote. If you only need a single report, the landowner check (£195), the site feasibility report (solar or battery, £1,950 a site) and the portfolio screen (£7,500 for up to 50 sites) are sold on their own pages."),
     ("How do I order?",
-     "Press Order on the platform in the pricing section. Your email app opens a message to tarun@arithim.com with the details we need. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice."),
+     "Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice under our terms of sale."),
     ("Who is Site Finder for, and can I see a demo first?",
      "Enterprise teams: developers and their land and origination teams, and funds and acquisition teams with their own analysts. Book a demo and we run Site Finder on a brief you choose: the technology, the project size, how you want to connect and the regions you care about. Landowners, first-time developers and consultants usually want one of the single reports instead."),
 ]
-
-
-def mailto(product: str, needs: list[str]) -> str:
-    quote_only = product == ENTERPRISE[0]
-    first = f"I would like a quote for Site Finder {product.lower()}" if quote_only else f"I would like to order: {product}"
-    details = YOUR_DETAILS[:2] if quote_only else YOUR_DETAILS
-    subject = f"Site Finder quote: {product.lower()}" if quote_only else f"Site Finder order: {product}"
-    lines = [first, "", "Order details:" if not quote_only else "What we need:"]
-    lines += [f"- {n}" for n in needs]
-    lines += ["", "My details:"] + [f"- {d}" for d in details]
-    body = "\r\n".join(lines) + "\r\n"
-    return f"mailto:{ORDER_EMAIL}?subject={quote(subject, safe='')}&body={quote(body, safe='')}"
 
 
 def slug(name: str) -> str:
     return "order-" + "".join(c if c.isalnum() else "-" for c in name.lower()).strip("-").replace("--", "-")
 
 
-def order_btn(product: str, needs: list[str]) -> str:
-    label = "Ask for a quote" if product == ENTERPRISE[0] else "Order"
-    return (f'<a class="sf-order" href="{e(mailto(product, needs))}" '
-            f'aria-label="{label}: {e(product)}">{label}</a>')
+def order_btn(product: str) -> str:
+    label, item = ("Ask for a quote", "enterprise") if product == ENTERPRISE[0] else ("Order", "platform")
+    return f'<a class="sf-order" href="#enquire" data-pick="order_item={item}" aria-label="{label}: {e(product)}">{label}</a>'
 
 
-def price_card(name: str, price: str, what: str, needs: list[str], delivery: str | None) -> str:
+def price_card(name: str, price: str, what: str, delivery: str | None) -> str:
     dl = f'<p class="sf-pr-dl">Delivered in {e(delivery.lower())}</p>' if delivery and delivery[0].isdigit() else (
         f'<p class="sf-pr-dl">Delivered {e(delivery.lower())}</p>' if delivery else "")
     return (f'<li class="tsg-card sf-pr" id="{slug(name)}"><h4>{e(name)}</h4><p class="sf-pr-p">{e(price)}</p>'
-            f'{dl}<p>{e(what)}</p>{order_btn(name, needs)}</li>')
+            f'{dl}<p>{e(what)}</p>{order_btn(name)}</li>')
+
+
+def order_form() -> str:
+    body = f"""<div class="ah-7dde5e"><label for="sf-item" class="ah-3a5403">What would you like?</label><select id="sf-item" name="order_item" class="ah-0da9d5"><option value="platform">Order the Site Finder platform</option><option value="enterprise">Ask for a quote on enterprise terms</option></select></div>
+          {ef.who("sf")}
+          <div data-when="order_item=platform">{ef.field("sf-seats", "seats", "Number of seats (the price includes 5)")}</div>
+          <div data-when="order_item=enterprise">{ef.field("sf-enterprise", "enterprise", "Seats, internal redistribution or named support", rows=3)}</div>
+          {ef.field("sf-start", "start_date", "Preferred start date", required=False)}
+          {ef.field("sf-demo", "demo_first", "Demo first?", required=False, options=["Yes", "No"])}"""
+    terms = ef.note(f"Sending this is a request. An agreement is made only when we confirm it by email (see our {ef.TERMS}). "
+                    "We ask for your invoice address and order number when we confirm, and invoice under those terms.")
+    return ef.form("energy", "site-finder", body, "Send request", terms=terms)
 
 
 def scene(key: str, *, hero: bool = False) -> str:
@@ -181,6 +175,23 @@ def scene(key: str, *, hero: bool = False) -> str:
         return f'<figure class="sf-fig">{mount}{desc_html}</figure>'
     return (f'<figure class="sf-fig"><div class="sf-sc-v">{mount}</div>'
             f'<div class="sf-sc-t"><h4>{e(title)}</h4><p class="sf-cap">{e(cap)}</p>{desc_html}</div></figure>')
+
+
+def fold(sid: str, eyebrow: str, heading: str, inner: str) -> str:
+    """A section closed under its question. The words stay in the page; a press opens them."""
+    return f"""  <section class="tsg-sec ev-sec" id="{sid}" aria-labelledby="{sid}-h">
+    <div class="tsg-wrap">
+      <details class="ev-fold"><summary><h2 class="tsg-h2" id="{sid}-h">{e(heading)}</h2></summary>
+      <div class="tsg-eyebrow">{e(eyebrow)}</div>
+      {inner}
+      </details>
+    </div>
+  </section>"""
+
+
+def features_text() -> str:
+    """The four feature examples as words only: the page keeps three animations."""
+    return "".join(f'<h3 class="sf-sub">{e(SCENES[k][0])}</h3><p>{e(SCENES[k][1])}</p>' for k in ("f1", "f2", "f3", "f4"))
 
 
 def ld() -> str:
@@ -215,7 +226,7 @@ def build() -> str:
     limits = LIMITS_HTML
     why = "".join(f"<li>{e(x)}</li>" for x in WHY_PRICE)
     also = '<div class="tsg-grid tsg-g3">' + "".join(f'<a class="tsg-card ah-pcard" href="{e(u)}"><h3>{e(n)}</h3><p>{e(w)}</p><span class="ah-pcard-price">{e(pr)}</span><span class="ah-pcard-more">Learn more →</span></a>' for n, u, w, pr in ALSO) + '</div>'
-    subs = "".join(price_card(n, p, w, nd, None) for n, p, w, nd in SUBS)
+    subs = "".join(price_card(n, p, w, None) for n, p, w in SUBS)
     ent = price_card(*ENTERPRISE, None)
     btn = '<a href="contact.html?product=site-finder" class="ah-btn-ring"><span class="ah-ring-spin"></span><span class="ah-btn-face">Book a demo →</span></a>'
     return f'''<!DOCTYPE html>
@@ -232,10 +243,10 @@ def build() -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{URL}">
 <meta property="og:url" content="{URL}">
-<meta property="og:image" content="https://arithim.com/assets/og-image.png">
+<meta property="og:image" content="https://arithim.com/assets/og/site-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://arithim.com/assets/og-image.png">
+<meta name="twitter:image" content="https://arithim.com/assets/og/site-1.png">
 {ld()}
 <!-- partial:head -->
 <!-- /partial:head -->
@@ -258,7 +269,7 @@ def build() -> str:
         <h1 id="sf-h1" class="tsg-hero-h ah-h1">{e(H1)}</h1>
         <p class="as-def">Say what you want to build: solar, battery storage, solar with a battery, or onshore wind. Site Finder ranks land across England, Scotland and Wales by grid headroom, planning record and project economics, so you know which sites deserve a visit and can show your investment committee why.</p>
         <div class="ah-actions">{btn}<a href="#pricing" class="tsg-link">See prices and order</a><a href="#see" class="tsg-link">See it work</a></div>
-        <div class="ah-hero-foot"><p class="ah-price"><strong>{hero_prices}</strong> <span>Prices ex VAT. Order by email and pay by invoice.</span></p></div>
+        <div class="ah-hero-foot"><p class="ah-price"><strong>{hero_prices}</strong> <span>Prices ex VAT. Order on this page and pay by invoice.</span></p></div>
       </div>
       <figure class="ah-nature"><canvas class="ah-nature-cv" data-dotscene="landscape" role="img" aria-label="{e(NATURE_ALT, quote=True)}">{e(NATURE_ALT)}</canvas></figure>
     </div>
@@ -278,64 +289,42 @@ def build() -> str:
     </div>
   </section>
 
-  <section class="tsg-sec" id="who" aria-labelledby="who-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">WHO IT IS FOR</div>
-      <h2 class="tsg-h2" id="who-h">Who uses Site Finder?</h2>
-      <p class="tsg-lead">Developers, funds and landowners who need to decide where to spend time and money.</p>
-      {cards_audience}
-      <p class="sf-note">Site Finder narrows where to look. Your team still visits the land, talks to the network operator and takes planning advice.</p>
-    </div>
-  </section>
+{fold("who", "WHO IT IS FOR", "Who uses Site Finder?", '<p class="tsg-lead">Developers, funds and landowners who need to decide where to spend time and money.</p>' + cards_audience + '<p class="sf-note">Site Finder narrows where to look. Your team still visits the land, talks to the network operator and takes planning advice.</p>')}
 
-  <section class="tsg-sec" id="shows" aria-labelledby="shows-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">FOR EVERY SITE</div>
-      <h2 class="tsg-h2" id="shows-h">What will I know about a site before I visit?</h2>
-      <p class="tsg-lead">Every site opens into four answers you can take to a land agent, a network operator or your committee.</p>
-      <div class="tsg-grid tsg-g2">{shows}</div>
-    </div>
-  </section>
+{fold("shows", "FOR EVERY SITE", "What will I know about a site before I visit?", f'<p class="tsg-lead">Every site opens into four answers you can take to a land agent, a network operator or your committee.</p><div class="tsg-grid tsg-g2">{shows}</div>')}
 
-  <section class="tsg-sec" id="more" aria-labelledby="more-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">BEYOND THE MAP</div>
-      <h2 class="tsg-h2" id="more-h">What can I do once I have a shortlist?</h2>
-      <p class="tsg-lead">Keep working the shortlist: track each site to energisation, watch what other developers are doing and check a seller's claims.</p>
-      <div class="tsg-grid tsg-g2">{more}</div>
-    </div>
-  </section>
+{fold("more", "BEYOND THE MAP", "What can I do once I have a shortlist?", f'<p class="tsg-lead">Keep working the shortlist: track each site to energisation, watch what other developers are doing and check a seller\'s claims.</p><div class="tsg-grid tsg-g2">{more}</div>')}
 
   <section class="tsg-sec" id="videos" aria-labelledby="videos-h">
     <div class="tsg-wrap">
       <div class="tsg-eyebrow">SEE IT IN USE</div>
-      <h2 class="tsg-h2" id="videos-h">What does Site Finder look like in use?</h2>
-      <p class="tsg-lead">Animated scenes of the interface. The names and figures are made up to show how the tool works. They are not results for any project.</p>
-      <h3 class="sf-sub">A working session</h3>
-      <div class="sf-vgrid sf-v3">{"".join(scene(k) for k in ("j1", "j2", "j3"))}</div>
-      <h3 class="sf-sub">Features up close</h3>
-      <div class="sf-vgrid sf-v4">{"".join(scene(k) for k in ("f1", "f2", "f3", "f4"))}</div>
+      <h2 class="tsg-h2" id="videos-h">How do I open the evidence and test an assumption?</h2>
+      <p class="tsg-lead">Two more animated scenes of the interface. The names and figures are made up to show how the tool works. They are not results for any project.</p>
+      <div class="sf-vgrid sf-v3 ev-v2">{"".join(scene(k) for k in ("j2", "j3"))}</div>
+      <details class="ev-fold"><summary><h3>What else can I look at for a site?</h3></summary><div class="ev-body">{features_text()}</div></details>
     </div>
   </section>
 
-  <section class="tsg-sec" id="evidence" aria-labelledby="evidence-h">
-    <div class="tsg-wrap">
-      <div class="tsg-eyebrow">PUSH BACK</div>
-      <h2 class="tsg-h2" id="evidence-h">What if my team disagrees with the ranking?</h2>
-      <p class="tsg-lead">Change what you believe about the market and the ranking follows, so the answer reflects your view.</p>
-      <div class="tsg-grid tsg-g3">{push}</div>
-    </div>
-  </section>
+{fold("evidence", "PUSH BACK", "What if my team disagrees with the ranking?", f'<p class="tsg-lead">Change what you believe about the market and the ranking follows, so the answer reflects your view.</p><div class="tsg-grid tsg-g3">{push}</div>')}
 
   <section class="tsg-sec" id="pricing" aria-labelledby="pricing-h">
     <div class="tsg-wrap">
       <div class="tsg-eyebrow">PRICES</div>
       <h2 class="tsg-h2" id="pricing-h">How much does Site Finder cost?</h2>
-      <p class="tsg-lead">Prices exclude VAT. The platform licence starts at the price shown. Press Order and your email app opens a message with the details we need.</p>
+      <p class="tsg-lead">Prices exclude VAT. The platform licence starts at the price shown. Press Order and fill in the form below.</p>
       <div class="sf-proof" id="why-price"><h3 id="why-price-h">What do I get for the price?</h3><ul class="sf-list" aria-labelledby="why-price-h">{why}</ul></div>
       <h3 class="sf-sub" id="pr-subs">Enterprise licence</h3>
       <ul class="sf-prices" aria-labelledby="pr-subs">{subs}{ent}</ul>
-      <p class="sf-note sf-pr-terms">We confirm every order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice.</p>
+      <p class="sf-note sf-pr-terms">We confirm every order by email and invoice under our <a class="tsg-link" href="terms.html">terms of sale</a>.</p>
+    </div>
+  </section>
+
+  <section class="tsg-sec" id="enquire" aria-labelledby="enquire-h">
+    <div class="tsg-wrap">
+      <div class="tsg-eyebrow">ORDER</div>
+      <h2 class="tsg-h2" id="enquire-h">How do I order Site Finder?</h2>
+      {order_form()}
+      {ef.below()}
     </div>
   </section>
 
@@ -392,6 +381,7 @@ class Component extends DCLogic {{
   renderVals() {{ return {{}}; }}
 }}
 </script>
+{ef.SCRIPT}
 <a class="callus-link" href="/contact.html"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call us</a>
 <script src="/assets/callus.js?v=4" defer></script>
 </body>

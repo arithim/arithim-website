@@ -46,10 +46,10 @@ def render(p: dict) -> str:
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/assets/og-image.png">
+<meta property="og:image" content="{SITE}/assets/og/site-1.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="{SITE}/assets/og-image.png">
+<meta name="twitter:image" content="{SITE}/assets/og/site-1.png">
 {ld(webpage)}
 {ld(crumbs)}
 <!-- partial:head -->

@@ -7,7 +7,7 @@
    "title": "Privacy Policy | Arithim",
    "h1": "Privacy policy",
    "description": "What limited information Arithim Ltd collects through this website, and how we handle it.",
-   "updated": "28 OCTOBER 2026",
+   "updated": "2 JANUARY 2027",
    "note": "Retention periods approved by Tarun on 28 October 2026 (enquiries 24 months, orders 6 years, ElevenLabs 30 days, call records 90 days). Tarun decided not to file or monitor provider data processing agreements; the policy links to each provider's published sub-processor list instead and makes no claim about model training. ICO fee and record of processing are Tarun's to-do items (via the chief of staff). Agentic legal review accepted for now.",
    "sections": [
     {
@@ -20,14 +20,24 @@
     {
      "h": "What we collect",
      "p": [
-      "We collect the information you choose to send us: the details you enter in a contact or demo form, and any messages you send to hello@arithim.com or research@arithim.com. The contact and demo request forms use Cloudflare Turnstile to block automated submissions and Resend to deliver your message to our inbox. You do not have to give us any personal information. If you leave out a required field we cannot deal with your request, and without a name and contact details we cannot reply.",
+      "We collect the information you choose to send us: the details you enter in a contact, demo, order or check form, and any messages you send to hello@arithim.com or research@arithim.com. The order and check forms ask for your name, work email address, company and details of the work, such as site names or coordinates, what a seller says about them and a deadline.",
+      "Pages for products we have not built ask for your name, email address and, except on the household page, your organisation, whether the price looks right where we show one, and your answer to a question about how you would use it. We use this to reply and to decide what to build. The Landowner check form asks for the location of the land and the name of the developer. If you send us a letter, it may name other people, and we use it only to prepare your report. Please do not send meter readings or other private documents through these forms.",
+      "All our forms use Cloudflare Turnstile to block automated submissions and Resend to deliver your message to our inbox. You do not have to give us any personal information. If you leave out a required field we cannot deal with your request, and without a name and contact details we cannot reply.",
       "When you visit, Cloudflare, which hosts this site, processes technical data such as your IP address and request details so that it can deliver and protect the site. The site loads its fonts from our own servers and uses no advertising trackers."
      ]
     },
     {
      "h": "Your device and browser",
      "p": [
-      "The site stores one item in your browser's local storage, your light or dark theme choice, and only when you use the theme switch. It stays on your device and is not sent to us. We use no advertising cookies or similar tools. To see which pages are read, we use Cloudflare Web Analytics, which sets no cookies, does not identify or track individual visitors and does not build a profile of you. It reports page views, referrers, countries, device types and page speed in aggregate. Our lawful basis is legitimate interests in understanding and improving the site. Because it stores nothing on your device, we show no cookie banner. Cloudflare Turnstile, which protects our forms and the Call us button, may use browser storage to tell people from automated software. This is for security and is needed to provide what you ask for."
+      "The site stores one item in your browser's local storage, your light or dark theme choice, and only when you use the theme switch. It stays on your device and is not sent to us. We use no advertising cookies or similar tools. We count visits ourselves without storing anything on your device, as described under Counting visits, and we show no cookie banner. Cloudflare Turnstile, which protects our forms and the Call us button, may use browser storage to tell people from automated software. This is for security and is needed to provide what you ask for."
+     ]
+    },
+    {
+     "h": "Counting visits",
+     "p": [
+      "We count how the site is used so that we can see which pages and products people are interested in and whether our forms get used. We count page views, opened samples, forms that someone has started to fill in and forms that have been sent. These are kept as daily totals by page, product and the kind of site the visitor came from: a search engine, an AI assistant, a social network, another website, our own site or none.",
+      "Counting sets no cookie and stores nothing on your device. The page reads the referring address your browser gives it and whether your browser asks not to be tracked. It works out which kind of site you came from and sends us that category, the page, the product and what was counted. The counts hold no IP address, visitor identifier, device detail or anything you typed. Cloudflare, which hosts the site, handles your IP address to deliver it. While a count is being recorded we check the browser's description of itself to leave out automated visitors, and we do not keep it.",
+      "Our lawful basis is legitimate interests in understanding and improving the site. We delete the daily totals after 25 months, which is long enough to compare one year with the next. You can object to being counted, free of charge, by turning on Global Privacy Control or Do Not Track in your browser's settings or through a browser extension. While either is on, we do not count your visits. Some browsers offer neither setting. The totals do not identify anyone, so we cannot find and remove visits that have already been counted."
      ]
     },
     {
@@ -66,7 +76,7 @@
     {
      "h": "What we collect from calls and chats",
      "p": [
-      "Your voice is processed live so that it can be turned into text. We ask the voice provider not to keep the audio. We keep the transcript of the conversation, the details you choose to give (such as your name, organisation, email address or phone number, and what you want to talk about), a short summary, and technical data such as your IP address, which we store only as a salted hash and use to prevent abuse and limit repeated use.",
+      "Your voice is processed live so that it can be turned into text. We ask the voice provider not to keep the audio. We keep the transcript of the conversation, the details you choose to give (such as your name, organisation, email address or phone number, and what you want to talk about), a short summary, and technical data such as your IP address, which we store only as a salted hash and use to prevent abuse and limit repeated use. The transcript and summary are emailed to us so that a person can reply.",
       "If a call or chat fails to connect, your browser sends us a short technical report (browser type and the steps that failed, with no transcript text) so that we can fix the fault."
      ]
     },
@@ -79,7 +89,7 @@
     {
      "h": "Who processes it for us",
      "p": [
-      "ElevenLabs processes your voice and runs the voice conversation. Anthropic provides the AI model that writes the assistants' replies. Cloudflare hosts this site, provides Turnstile and Web Analytics, and stores the call records. Resend delivers the messages from our forms and the internal notification emails to our inbox. Each acts as a processor on our instructions, under its data processing terms. We do not sell this information and do not use it for marketing.",
+      "ElevenLabs processes your voice and runs the voice conversation. Anthropic provides the AI model that writes the assistants' replies. Cloudflare hosts this site, provides Turnstile, and stores the call records and the daily visit counts. Resend delivers the messages from our forms and the internal notification emails, which include call transcripts, to our inbox. Each acts as a processor on our instructions, under its data processing terms. We do not sell this information and do not use it for marketing.",
       "Each provider publishes the list of companies it uses to deliver its service: <a href=\"https://www.cloudflare.com/gdpr/subprocessors/\" rel=\"noopener\">Cloudflare sub-processors</a>, <a href=\"https://resend.com/legal/subprocessors\" rel=\"noopener\">Resend sub-processors</a>, <a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener\">Anthropic sub-processors</a> and <a href=\"https://compliance.elevenlabs.io/subprocessors\" rel=\"noopener\">ElevenLabs sub-processors</a>. Those lists change from time to time, and the provider is responsible for keeping its own up to date."
      ]
     },
@@ -92,7 +102,7 @@
     {
      "h": "How long we keep it",
      "p": [
-      "ElevenLabs does not keep the audio and keeps conversation data for no more than 30 days. Our own records of calls and chats are deleted after 90 days. We keep enquiries for up to 24 months after our last contact with you. If you become a client or customer we keep the records for the relationship and six years after it ends. Order and invoice records are kept for six years after the end of the tax year."
+      "ElevenLabs does not keep the audio and keeps conversation data for no more than 30 days. The records of calls and chats in our database are deleted after 90 days. We also receive each transcript by email. We keep those emails for up to 24 months after our last contact with you, like any other enquiry. We keep enquiries for up to 24 months after our last contact with you. If you become a client or customer we keep the records for the relationship and six years after it ends. Order and invoice records are kept for six years after the end of the tax year. Daily visit counts are deleted after 25 months."
      ]
     },
     {
