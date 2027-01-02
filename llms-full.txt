@@ -116,12 +116,6 @@ AI model inventory
 
 Know which AI models your business runs on, and prove it with a dated report.
 
-ENTERPRISE SOFTWARE · EARLY ACCESS
-
-Arithim Estate
-
-Find shadow AI and shadow IT, then keep one record of the applications you run, what they cost and what will change them. SaaS management, enterprise architecture and portfolio management on the same data.
-
 DATA PRODUCTS · AVAILABLE
 
 Landowner check
@@ -348,14 +342,6 @@ Early access
 
 Know which AI models your business runs on, and prove it with a dated report.
 
-Learn more →For CIOs, architects and PMOs at companies of 1,000 to 10,000 people
-
-### Arithim Estate
-
-Early access
-
-Find shadow AI and shadow IT, then keep one record of the applications you run, what they cost and what will change them. SaaS management, enterprise architecture and portfolio management on the same data.
-
 Learn more →
 
 DATA PRODUCTS
@@ -480,13 +466,133 @@ Find the fixable reasons your CV could be turned down, before anyone sees it.
 
 Visit the site →
 
+NOT BUILT YET
+
+## In development
+
+We have not built these. Each page shows what the product would look like, with sample data and a price to test. We build one for the first customers who ask.
+
+### Energy and land
+
+#### Grid claim check
+
+How do I check if a solar or battery site really has a grid connection?
+
+Expected price: £120 a site, for up to five sitesNot built yet
+
+#### Developer check
+
+A solar developer has written to me about my land. Who are they?
+
+Expected price: £95 a developerNot built yet
+
+#### Portfolio watch
+
+How do I know when a project in my pipeline loses its grid date or its planning consent?
+
+Expected price: £250 a month for up to 50 sitesNot built yet
+
+#### Power for data centres and depots
+
+Where in Great Britain can a data centre get a grid connection?
+
+Expected price: £2,500 a screen for up to 20 sitesNot built yet
+
+#### Home energy check
+
+What is using electricity in my house at night?
+
+Expected price: £9 a reportNot built yet
+
+### Chemicals and trade
+
+#### UK REACH position report
+
+Do I need a UK REACH registration to export chemicals to Britain?
+
+Expected price: £395 for up to 5 substances, £695 for up to 15Not built yet
+
+#### Restriction exposure check
+
+Which of our products are affected by the PFAS restriction and the latest SVHC list?
+
+Expected price: £1,500 for up to 200 productsNot built yet
+
+#### UK CBAM check
+
+Does the UK carbon border tax apply to what I import?
+
+Expected price: £450 a checkNot built yet
+
+### Suppliers
+
+#### AI vendor check
+
+Is it safe to let staff use this AI tool at work?
+
+Expected price: £49 a vendor, or £99 a month to watch up to 20Not built yet
+
+### Find
+
+#### Find Me A Tender
+
+How do I find public tenders my company can actually win?
+
+Expected price: £49 a monthNot built yet
+
+### Run
+
+#### Agent register
+
+How do I keep track of what the AI agents in my company are allowed to do?
+
+Expected price: from £400 a monthNot built yet
+
+#### Front desk
+
+Can an AI answer my company's phone and website enquiries?
+
+Expected price: £99 a month plus call minutesNot built yet
+
+### Enterprise software
+
+#### Estate
+
+What is an alternative to LeanIX and Ardoq that shows the source of every fact?
+
+Expected price: from £18,000 a yearNot built yet
+
+#### Project Office
+
+What PMO software shows which projects change which systems?
+
+Expected price: from £24,000 a yearNot built yet
+
+#### Bid Desk
+
+How do we decide which tenders to bid for?
+
+Expected price: from £15,000 a yearNot built yet
+
+#### Approval Desk
+
+How do we approve new software and AI tools quickly without losing control?
+
+Expected price: from £9,000 a yearNot built yet
+
+#### Service desk review
+
+Why is our IT service desk slow?
+
+Expected price: £3,500, fixedNot built yet
+
 FREQUENTLY ASKED
 
 ## Questions about our products
 
 Which Arithim products can I try or buy now?
 
-Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned.
+Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet.
 
 What is the difference between enterprise software, data products and SaaS?
 
@@ -1452,7 +1558,7 @@ How long does it take, and what does it cost?
 
 We scope it with you first, agree a first milestone, then quote.
 
-Related: Arithim Estate
+Related: Estate
 
 ## Need a straight answer on which AI you run?
 
@@ -1528,7 +1634,7 @@ PRODUCTS
 
 ## Our products →
 
-Besides client work, we build and sell our own software: the Technical Sales Guide for chemical and ingredient distributors, Site Finder and site reports for solar, battery and wind developers in Great Britain, the AI model inventory and Arithim Estate for IT and risk teams, and Find Me A Job and Unrejectable for people looking for work.
+Besides client work, we build and sell our own software: the Technical Sales Guide for chemical and ingredient distributors, Site Finder and site reports for solar, battery and wind developers in Great Britain, the AI model inventory for IT and risk teams, and Find Me A Job and Unrejectable for people looking for work.
 
 ## Not sure where to start?
 
@@ -2081,12 +2187,6 @@ ENTERPRISE SOFTWARE · EARLY ACCESS
 AI model inventory
 
 Know which AI models your business runs on, and prove it with a dated report.
-
-ENTERPRISE SOFTWARE · EARLY ACCESS
-
-Arithim Estate
-
-Find shadow AI and shadow IT, then keep one record of the applications you run, what they cost and what will change them. SaaS management, enterprise architecture and portfolio management on the same data.
 
 DATA PRODUCTS · AVAILABLE
 
@@ -2762,7 +2862,7 @@ Keeping the repository current is the job we think agents should take on first. 
 
 This works with whichever EA tool you already own, provided it has a usable API or MCP server. The architect still decides what goes into the repository; the agent takes over the data entry that most architects would happily give up.
 
-If you want a current record of the applications and AI tools in use, including the ones nobody registered, see how Arithim Estate keeps an architecture record up to date from live feeds.
+If you want a current record of the applications and AI tools in use, including the ones nobody registered, see how Estate, which we have not built yet, would keep an architecture record up to date from live feeds.
 
 ## Common questions
 
@@ -3776,7 +3876,7 @@ Most of this process is repetitive coordination. Someone has to watch the discov
 
 This is one of the agents we described in our application security research. As far as we can see, no vendor covers it end to end yet. Several discover AI assets, but finding an app is only the first step.
 
-To find the apps and AI tools nobody told IT about in the first place, see shadow app discovery in Arithim Estate.
+To find the apps and AI tools nobody told IT about in the first place, see how Estate, which we have not built yet, would find them.
 
 ## Common questions
 

@@ -28,7 +28,7 @@ LEAD = "Enterprise software for distributors and regulated firms, data products 
 
 FAQ = [
     ("Which Arithim products can I try or buy now?",
-     "Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned."),
+     "Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered by email. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet."),
     ("What is the difference between enterprise software, data products and SaaS?",
      "Enterprise software is set up for each customer on their own data, starting with a demo or a pilot. Data products give you sourced answers on a site, a grid connection, a planning risk or a company, as a report or through an API. SaaS products are the same for everyone, and you sign up on their website."),
     ("Does Arithim build software for clients too?",
@@ -51,6 +51,40 @@ def card(i: dict) -> str:
 def grid(items: list[dict]) -> str:
     cols = "tsg-g2" if len(items) % 2 == 0 and len(items) <= 4 else "tsg-g3"
     return f'<div class="tsg-grid {cols}">' + "".join(card(i) for i in items) + "</div>"
+
+
+NOT_BUILT = "Not built yet"
+DEV_LEAD = "We have not built these. Each page shows what the product would look like, with sample data and a price to test. We build one for the first customers who ask."
+
+
+def unbuilt() -> list[dict]:
+    """Products we have not built. They come straight from content/products.json and stay out of the catalogue,
+    so the header menu, the home page and the structured list of products only ever show things that exist."""
+    data = json.loads((ROOT / "content" / "products.json").read_text(encoding="utf-8"))
+    return [p for p in data if p["status"] == NOT_BUILT]
+
+
+def development(items: list[dict]) -> str:
+    if not items:
+        return ""
+    body = ""
+    for family in dict.fromkeys(p["family"] for p in items):
+        cards = ""
+        group = [p for p in items if p["family"] == family]
+        for p in group:
+            price = p.get("card_price") or (p["price"]["line"] if isinstance(p["price"], dict) else p["price"])
+            cards += (f'<a class="tsg-card ah-pcard" href="product-{e(p["slug"])}.html"><h4>{e(p["name"])}</h4><p>{e(p["h1"])}</p>'
+                      f'<span class="ah-pcard-price">{e(price)}</span><span class="pp-st">{NOT_BUILT}</span></a>')
+        cols = "tsg-g2" if len(group) % 2 == 0 and len(group) <= 4 else "tsg-g3"
+        body += f'<h3 class="ah-sub">{e(family)}</h3><div class="tsg-grid {cols}">{cards}</div>'
+    return f"""  <section class="tsg-sec ah-develop" id="development" aria-labelledby="development-h">
+    <div class="tsg-wrap">
+      <div class="tsg-eyebrow">NOT BUILT YET</div>
+      <h2 class="tsg-h2" id="development-h">In development</h2>
+      <p class="tsg-lead">{e(DEV_LEAD)}</p>
+      {body}
+    </div>
+  </section>"""
 
 
 def render(groups: list[dict]) -> str:
@@ -78,6 +112,10 @@ def render(groups: list[dict]) -> str:
       {body}
     </div>
   </section>''')
+    dev = development(unbuilt())
+    if dev:
+        jump += '<a href="#development">In development</a>'
+        sections.append(dev)
     faq_html = "".join(f'<details><summary>{e(q)}</summary><div class="ans"><p>{e(a)}</p></div></details>' for q, a in FAQ)
     return f'''<!DOCTYPE html>
 <html lang="en-GB">

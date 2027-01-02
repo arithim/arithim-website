@@ -23,6 +23,7 @@
    9. Header product menu, product cards and generated page heroes.
    10. The theme switch in the header and the preview-only picker.
    11. Legal pages (.ah-doc-*).
+   12. Products we have not built yet.
    Three blocks are generated: the design tokens at the top (tools/centralise_styles.py), the classes
    moved out of inline styles near the end (the same script), and the themes at the very end
    (tools/build_themes.py). This is the only stylesheet on the site. */
@@ -1391,6 +1392,54 @@ body.live-page #dc-root .sc-host, body.live-page #dc-root .ah-page { min-height:
 /* the header's sticky position only works inside its own short wrapper, so the wrapper sticks instead */
 body.live-page #dc-root { position: sticky; top: 0; z-index: 50; height: auto !important; }
 /* ---- end of live energy dashboards ---- */
+
+/* ---- 12. Products we have not built yet (product pages with status "Not built yet", and "In development" on products.html) ---- */
+.ah-status.ah-status { margin: var(--ah-s-24) 0 var(--ah-s-20); padding: var(--ah-s-4) 0 var(--ah-s-4) var(--ah-s-16); border-left: 3px solid var(--ah-amber); font-size: var(--ah-fs-17); line-height: 1.55; color: var(--ah-cream); max-width: 640px; }
+.ah-status strong { font-weight: 700; }
+.ah-concept .ah-actions { margin-top: 0; padding-bottom: var(--ah-s-8); }
+.ah-concept .ah-actions .ah-price { margin: 0; }
+.ah-concept section[id] { scroll-margin-top: 76px; }
+.ah-concept main { padding-bottom: var(--ah-s-80); }
+.ah-report table { width: 100%; border-collapse: collapse; font-size: var(--ah-fs-15); line-height: 1.5; color: var(--ah-text-2); }
+.ah-report caption { text-align: left; font-family: var(--ah-font-display); font-weight: 600; font-size: var(--ah-fs-19); color: var(--ah-cream); padding-bottom: var(--ah-s-16); border-bottom: 1px solid var(--ah-cream-18); }
+.ah-report-mark { display: block; margin-bottom: var(--ah-s-8); font: 500 12px var(--ah-font-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ah-amber); }
+.ah-report th { text-align: left; vertical-align: bottom; font: 500 11px var(--ah-font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ah-text-4); padding: var(--ah-s-12) var(--ah-s-12) var(--ah-s-10) 0; border-bottom: 1px solid var(--ah-cream-16); }
+.ah-report td { vertical-align: top; padding: var(--ah-s-12) var(--ah-s-12) var(--ah-s-12) 0; border-bottom: 1px solid var(--ah-cream-08); overflow-wrap: anywhere; }
+.ah-report td:first-child { color: var(--ah-cream); font-weight: 600; }
+.ah-enquiry { margin-top: var(--ah-s-28); max-width: 640px; }
+.ah-enquiry input[type="radio"] { width: 18px; height: 18px; margin: 0; accent-color: var(--ah-amber); }
+.ah-choices { border: 0; padding: 0; margin: 0 0 var(--ah-s-20); min-width: 0; }
+.ah-choices .ah-price { margin: 0 0 var(--ah-s-8); }
+.ah-choice { display: flex; align-items: center; gap: var(--ah-s-12); min-height: 44px; font-size: var(--ah-fs-16); color: var(--ah-text-1); cursor: pointer; }
+.ah-enquiry button:focus-visible, .ah-enquiry input:focus-visible { outline: 2px solid var(--ah-amber); outline-offset: 3px; }
+.ah-form-error { color: var(--ah-amber-light); font-size: var(--ah-fs-15); margin-bottom: var(--ah-s-16); }
+.ah-sources li { overflow-wrap: anywhere; }
+/* Nothing floats over the price or the status line on a phone. The theme picker is added by theme.js on preview hosts only; the
+   Call us button is left off these pages at phone width, where the header and the form already give a way to get in touch.
+   Shortcut: worth replacing with a button that moves out of the way if visitors on phones ask to call from these pages. */
+@media (max-width: 600px) {
+  body:has(.ah-concept) .callus-link:not(.callus-cta), body:has(.ah-concept) .ah-theme-picker, body:has(.ah-develop) .ah-theme-picker { display: none; }
+}
+.ah-develop { padding-top: var(--ah-s-80); }
+.ah-develop .tsg-wrap { border-top: 1px solid var(--ah-cream-12); padding-top: var(--ah-s-40); }
+.ah-develop .ah-pcard h4 { font-weight: 600; font-size: var(--ah-fs-19); letter-spacing: -0.015em; color: var(--ah-cream); margin: 0 0 var(--ah-s-10); line-height: 1.25; }
+.ah-develop .ah-pcard .pp-st { align-self: flex-start; }
+/* The header overflowed a 375px screen by 7px. A product slug beside the wordmark is too long for a phone. */
+@media (max-width: 420px) { .ah-header-in.ah-header-in { padding-left: var(--ah-s-16) !important; padding-right: var(--ah-s-16) !important; } .ah-wordmark-sub.ah-wordmark-sub { display: none; } }
+@media (max-width: 600px) {
+  .ah-concept .ah-wordmark-sub { display: none; }
+  /* keeps the status line on the first screen of a phone under a two-line question and a 60-word answer */
+  .ah-concept .ah-hero-in { padding-top: var(--ah-s-28); }
+  .ah-concept .ah-h1.tsg-hero-h { font-size: var(--ah-fs-32) !important; }
+}
+@media (max-width: 640px) {
+  .ah-report table, .ah-report tbody, .ah-report tr, .ah-report td, .ah-report caption { display: block; }
+  .ah-report thead { position: absolute; left: -9999px; }
+  .ah-report tr { padding: var(--ah-s-10) 0; border-bottom: 1px solid var(--ah-cream-16); }
+  .ah-report td { border: 0; padding: var(--ah-s-4) 0; }
+  .ah-report td::before { content: attr(data-label); display: block; font: 500 11px var(--ah-font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ah-text-4); }
+  .ah-enquiry.ah-25da09 { padding: var(--ah-s-20); }
+}
 
 /* ah-classes:start (generated by tools/centralise_styles.py from inline styles; rename or edit freely, the script only adds) */
 .ah-001013.ah-001013 { display:grid;grid-template-columns:1fr 1fr;gap:var(--ah-s-16); }

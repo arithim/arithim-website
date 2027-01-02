@@ -13,6 +13,8 @@ const TURNSTILE_HOSTNAMES = new Set([
   "www.arithim.com",
 ]);
 
+const PRICE_VIEWS = new Set(["yes", "too high", "would pay more"]);
+
 export async function onRequestPost({ request, env }) {
   const json = (status, body) =>
     new Response(JSON.stringify(body), {
@@ -80,11 +82,14 @@ export async function onRequestPost({ request, env }) {
   // "demo" requests come from the Technical Sales Guide page. Same Turnstile and
   // honeypot checks as above; the required fields differ (email and company, no challenge text).
   const isDemo = (form.type || "").toString() === "demo";
+  // "product" is sent by the pages for products we have not built yet. It adds the slug, the price answer and
+  // the page's own question to the same message; a form without it behaves exactly as before.
+  const product = (form.product || "").toString().trim();
   // Strip control characters (newlines, tabs and so on) from single-line fields.
   const clean = (v) => (v || "").toString().replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim();
   const name = isDemo ? clean(form.name) : (form.name || "").toString().trim();
   const demoNote = (form.note || "").toString().trim();
-  const challenge = isDemo ? demoNote : (form.challenge || "").toString().trim();
+  const challenge = isDemo ? demoNote : ((product ? form.use : form.challenge) || "").toString().trim();
   if (isDemo) {
     const em = (form.email || "").toString().trim();
     const co = (form.company || "").toString().trim();
@@ -92,6 +97,16 @@ export async function onRequestPost({ request, env }) {
     const rl = (form.role || "").toString().trim();
     if (!name || !co || !ctry || !rl || em.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) {
       return json(400, { error: "name, work email, company, country and role are required" });
+    }
+  } else if (product) {
+    const em = (form.email || "").toString().trim();
+    if (!/^[a-z0-9-]{1,60}$/.test(product) || !PRICE_VIEWS.has((form.price_view || "").toString())) {
+      return json(400, { error: "please answer the question about the price" });
+    }
+    // Shortcut: the page's form also requires an organisation, except on household products, so it is not checked here.
+    // Worth checking here, from a list of products and their fields, if enquiries start arriving without one.
+    if (!name || !challenge || em.length > 200 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) {
+      return json(400, { error: "name, email and your answer are required" });
     }
   } else if (!name || !challenge) {
     return json(400, { error: "name and challenge are required" });
@@ -109,12 +124,16 @@ export async function onRequestPost({ request, env }) {
   const country = isDemo ? clean(form.country).slice(0, 100) : "";
   const role = isDemo ? clean(form.role).slice(0, 100) : "";
 
+  const priceView = product ? (form.price_view || "").toString() : "";
+  const question = product ? clean(form.question).slice(0, 300) : "";
+  const challengeLabel = isDemo ? "Note" : product ? question || "What they would use it for" : "Challenge";
+
   const esc = (s) =>
     s.replace(/[&<>"']/g, (c) => ({
       "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
     }[c]));
 
-  const subject = `${isDemo ? "Demo request (Technical Sales Guide)" : topic ? "Enquiry: " + topic : "New enquiry"} — ${name}${company ? " (" + company + ")" : ""}`;
+  const subject = `${isDemo ? "Demo request (Technical Sales Guide)" : product ? "Enquiry, not built yet: " + product : topic ? "Enquiry: " + topic : "New enquiry"} — ${name}${company ? " (" + company + ")" : ""}`;
 
   const text =
     `${isDemo ? "Demo request for the Technical Sales Guide" : "New enquiry from arithim.com"}\n\n` +
@@ -123,10 +142,11 @@ export async function onRequestPost({ request, env }) {
     (company ? `Company:   ${company}\n` : "") +
     (country ? `Country:   ${country}\n` : "") +
     (role ? `Role:      ${role}\n` : "") +
+    (product ? `Product:   ${product} (not built yet)\nPrice about right: ${priceView}\n` : "") +
     (topic ? `Topic:     ${topic}\n` : "") +
     (industry ? `Industry:  ${industry}\n` : "") +
     (timeline ? `Timeline:  ${timeline}\n` : "") +
-    (challenge ? `\n${isDemo ? "Note" : "Challenge"}:\n${challenge}\n` : "") +
+    (challenge ? `\n${challengeLabel}:\n${challenge}\n` : "") +
     (success ? `\nSuccess looks like:\n${success}\n` : "");
 
   const html =
@@ -137,12 +157,14 @@ export async function onRequestPost({ request, env }) {
     (company ? `<tr><td style="padding:4px 12px 4px 0;color:#555;">Company</td><td>${esc(company)}</td></tr>` : "") +
     (country ? `<tr><td style="padding:4px 12px 4px 0;color:#555;">Country</td><td>${esc(country)}</td></tr>` : "") +
     (role ? `<tr><td style="padding:4px 12px 4px 0;color:#555;">Role</td><td>${esc(role)}</td></tr>` : "") +
+    (product ? `<tr><td style="padding:4px 12px 4px 0;color:#555;">Product</td><td>${esc(product)} (not built yet)</td></tr>` +
+      `<tr><td style="padding:4px 12px 4px 0;color:#555;">Price about right</td><td>${esc(priceView)}</td></tr>` : "") +
     (topic ? `<tr><td style="padding:4px 12px 4px 0;color:#555;">Topic</td><td>${esc(topic)}</td></tr>` : "") +
     (industry ? `<tr><td style="padding:4px 12px 4px 0;color:#555;">Industry</td><td>${esc(industry)}</td></tr>` : "") +
     (timeline ? `<tr><td style="padding:4px 12px 4px 0;color:#555;">Timeline</td><td>${esc(timeline)}</td></tr>` : "") +
     `</table>` +
     (challenge
-      ? `<p style="font-family:system-ui,sans-serif;font-size:14px;margin-top:20px;"><strong>${isDemo ? "Note" : "Challenge"}</strong></p>` +
+      ? `<p style="font-family:system-ui,sans-serif;font-size:14px;margin-top:20px;"><strong>${esc(challengeLabel)}</strong></p>` +
         `<p style="font-family:system-ui,sans-serif;font-size:14px;white-space:pre-wrap;">${esc(challenge)}</p>`
       : "") +
     (success
