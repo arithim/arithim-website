@@ -2783,3 +2783,13 @@ button.cs-chip.cs-chip { line-height: inherit; }
 .live-wrap .live-figure { margin: var(--ah-s-16) 0 var(--ah-s-8, 8px); max-width: 70ch; font-size: var(--ah-fs-18); line-height: 1.5; color: var(--ah-cream); }
 .live-wrap .live-method p { max-width: 70ch; }
 .live-wrap .live-method a { color: var(--ah-cream); text-decoration: underline; text-decoration-color: var(--ah-amber); text-underline-offset: 3px; }
+
+/* ==== Articles and the insights list on a phone (rebuild: answers) ====
+   The floating buttons would sit on the text, so on a phone "Call us" has a fixed place at the end of the page
+   and the preview-only theme bar is hidden. Wider screens keep the floating button. */
+.callus-link.callus-cta.ai-call { display: none; }
+@media (max-width: 760px) {
+  body:has(.ai-call) > .callus-link, body:has(.ai-call) .ah-theme-picker { display: none; }
+  .callus-link.callus-cta.ai-call { display: flex; justify-content: center; width: fit-content; margin: var(--ah-s-20) auto 0; min-height: 52px; padding: 0 var(--ah-s-24); background: transparent; border: 1px solid var(--ah-cream-25); color: var(--ah-cream); box-shadow: none; }
+}
+.live-wrap .gsl .live-note a { color: var(--ah-amber); text-decoration: underline; text-underline-offset: 3px; }

@@ -1816,6 +1816,8 @@ It is scoped first, after a conversation about your process. We do not publish p
 
 The people who own the process and the controls today, and whoever signs off in your organisation.
 
+Working out what AI governance you need first? Read what an AI governance gap assessment covers.
+
 ## Need a compliance process with a clearer audit trail?
 
 Tell us about the process and the rules it has to meet.
@@ -2574,6 +2576,40 @@ INSIGHTS
 
 Short, opinionated pieces on where AI creates durable operational value, written for people who have to run the result.
 
+ANSWERS FOR BUYERS
+
+## What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+
+What Gate 2 gives a project, how Phase 1 and Phase 2 differ since the December 2026 reset, and what to ask a seller.
+
+ENERGY
+
+02 JAN 2027
+
+## What Does an AI Governance Gap Assessment Cover?
+
+What is compared with ISO/IEC 42001, the EU AI Act and the NIST framework, what you should receive, and what it leaves out.
+
+AI GOVERNANCE
+
+02 JAN 2027
+
+## What Should a Seller's Site List Include for Energy Due Diligence?
+
+The fields to ask for, where each one can be checked, and what still has to come from the data room.
+
+ENERGY
+
+02 JAN 2027
+
+## How Do I Check a Seller's Grid Connection Claim for a Solar or Battery Site?
+
+The registers to search, how to match a site to an entry, and what to ask for when the record runs out.
+
+ENERGY
+
+02 JAN 2027
+
 WHAT WE'VE BUILT
 
 All products →
@@ -2712,6 +2748,134 @@ Call us
 
 ---
 
+## How Do I Check a Seller's Grid Connection Claim for a Solar or Battery Site?
+
+URL: https://arithim.com/insight-check-seller-grid-connection-claim-solar-battery.html
+
+Insights / Energy
+
+# How Do I Check a Seller's Grid Connection Claim for a Solar or Battery Site?
+
+ENERGY·02 JAN 2027·5 MIN READ·BY TARUN BULCHANDANI
+
+Find the project in NESO's Transmission Entry Capacity register or the local network's Embedded Capacity Register, then compare its name, capacity, connection point, date and holder with the seller's list. A match shows that a contract or accepted offer is on record. It does not show the terms, so ask for the signed offer too.
+
+## Which register should you look in?
+
+It depends on which network the site connects to. Projects that connect to, or contract to use, the transmission network are on a list kept by NESO. Projects on the local distribution network are on a register kept by each operator.
+
+RegisterWhat it coversWhat you can compare
+
+Transmission Entry Capacity (TEC) register, from NESOProjects that hold contracts for transmission entry capacity, built and unbuiltProject name and number, customer, connection site, MW, effective date, status, gate
+
+Embedded Capacity Register, from each distribution network operatorSites connected, or with an accepted offer, at 1 MW of export or moreCustomer, site, substation, capacity, connection status, date accepted
+
+The size threshold varies. The industry rules require the distribution registers to list sites with 1 MW or more of export capacity. National Grid Electricity Distribution says its own register goes down to 50 kW. The rules also say each register must be updated within 10 working days of the end of the month, so an entry can be several weeks behind events.
+
+The TEC register also lists some projects connected to a distribution network, marked "Embedded". It is worth searching both.
+
+## How do you check a claim, step by step?
+
+Ask the seller for the exact name on the register and the project number. In NESO's file the number starts with PRO.
+
+Download the current file and write down its date. Registers change, and the person who repeats your check will need to know which edition you used.
+
+Search by project number, then by name, then by connection site.
+
+Compare the capacity. Check whether the seller is quoting export capacity, import capacity or the size of the panels or batteries, because these can differ on one site.
+
+Compare the connection point. A substation with a similar name a few miles away is a different claim.
+
+Compare the customer name with the company you would be buying. If they differ, ask how the contract gets from one to the other.
+
+Read the gate and status columns, then ask for the signed offer and check it against all of the above.
+
+## Why is a matching substation not enough?
+
+Many projects share one. In NESO's file of 29 December 2026 we counted 1,414 unbuilt projects whose plant type includes solar or battery storage. They were spread over 838 connection sites, and 276 of those sites had more than one project. Two of them had ten projects each.
+
+Names repeat as well. We found 80 project names that appeared against more than one project number. Treat an entry as the seller's only when the number matches, or when the name, connection site and capacity all agree.
+
+## What does the gate column tell you?
+
+NESO added a column called "Gate" in November 2025. It says whether the agreement is classed as Gate 1 or Gate 2, and NESO fills it in once the agreement has been countersigned. Of the 1,414 projects we counted, 866 were marked Gate 1, 119 were marked Gate 2 and 429 were blank.
+
+The difference matters to a buyer. NESO says a Gate 1 outcome does not reserve capacity or a place in the queue. A blank tells you only that the field has not been filled in. Our guide to what Gate 2 means when you are buying covers the rest, including the offers that stopped on 18 December 2026.
+
+## What can the public record not show?
+
+the terms, cost and conditions of the connection offer
+
+whether securities have been paid, or milestones missed
+
+which phase of Gate 2 a project is in, because the TEC register has no column for it
+
+whether the connection date will hold
+
+These are in the seller's documents or the network operator's files. Ask for the signed offer, any later variation, the milestone schedule and recent letters from the network operator. A connection engineer should read the offer before you rely on it.
+
+## Where can we help?
+
+Our portfolio screen makes this comparison for every site on a seller's list, along with planning and other claims. We will check three sites free, by hand, so you can see what comes back. The sample screen uses invented sites and shows how many lines end up "not verifiable". We have also described a one page grid claim check for single sites, but it is not built yet.
+
+## Common questions
+
+### Is there one register of every grid connection in Great Britain?
+
+No. NESO lists projects that hold transmission capacity contracts, and each distribution network publishes its own register. A project can be in one, in both or in neither.
+
+### If a site is missing from the registers, is the seller wrong?
+
+You can't tell from that alone. The project may be listed under an older name or sit below the register's size threshold, and UK Power Networks has removed Gate 1 projects from its register. Ask for the register reference and the offer letter.
+
+### Does a register entry prove the project can connect on time?
+
+No. An entry shows what was recorded when the file was published. Ofgem said in November 2026 that most projects in the reformed queue were seeing delays against their earlier dates.
+
+### Can I check a site from its coordinates alone?
+
+Sometimes. UK Power Networks' register has fields for eastings and northings. NESO's transmission register has no coordinates, so there you need the project name, project number or connection site.
+
+## Sources
+
+Transmission Entry Capacity (TEC) register, NESO. Page and the file dated 29 December 2026 read 2 January 2027.
+
+Embedded Capacity Register, DCUSA, which sets the rules for the distribution registers. Read 2 January 2027.
+
+Embedded Capacity Register, 1 MW and above, UK Power Networks. Dataset notes and field list read 2 January 2027.
+
+Embedded capacity register, National Grid Electricity Distribution. Read 2 January 2027.
+
+Gate 1 information, NESO. Read 2 January 2027.
+
+Open letter on Connections Reform Gate 2 Phase 2 reset, Department for Energy Security and Net Zero, 18 December 2026. Read 2 January 2027.
+
+Inquiry into phase 1 projects, Ofgem, November 2026. Read 2 January 2027.
+
+This article describes public records in Great Britain. It is not legal, engineering or investment advice. The counts are ours, from the file NESO published on 29 December 2026.
+
+MORE INSIGHTS
+
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+
+ENERGY · 02 JAN 2027
+
+### What Should a Seller's Site List Include for Energy Due Diligence?
+
+ENERGY · 02 JAN 2027
+
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
+## Want three of a seller's sites checked?
+
+Check three sites free →
+
+Call us
+
+---
+
 ## Designing Websites for AI Discoverability
 
 URL: https://arithim.com/insight-designing-websites-for-ai-discoverability.html
@@ -2734,17 +2898,17 @@ AI discoverability starts with the same fundamentals that make a website better 
 
 MORE INSIGHTS
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
+ENERGY · 02 JAN 2027
 
-### Why Do AI Pilots Stall Before Production in Regulated Industries?
+### What Does an AI Governance Gap Assessment Cover?
 
-AI GOVERNANCE · 15 NOV 2026
+AI GOVERNANCE · 02 JAN 2027
 
-### What Is Process Intelligence, and How Is It Different From Process Mining?
+### What Should a Seller's Site List Include for Energy Due Diligence?
 
-PROCESS · RESEARCH · 15 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Want a site that reads clearly to humans and machines?
 
@@ -2882,17 +3046,17 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
+ENERGY · 02 JAN 2027
 
-### Why Do AI Pilots Stall Before Production in Regulated Industries?
+### What Does an AI Governance Gap Assessment Cover?
 
-AI GOVERNANCE · 15 NOV 2026
+AI GOVERNANCE · 02 JAN 2027
 
-### What Is Process Intelligence, and How Is It Different From Process Mining?
+### What Should a Seller's Site List Include for Energy Due Diligence?
 
-PROCESS · RESEARCH · 15 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Is your architecture repository out of date the week after it's updated?
 
@@ -3234,17 +3398,17 @@ List them. You cannot govern agents you cannot list. Once you have the list, nam
 
 MORE INSIGHTS
 
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
 ### Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 AI GOVERNANCE · 15 NOV 2026
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
-
-### What Is Process Intelligence, and How Is It Different From Process Mining?
-
-PROCESS · RESEARCH · 15 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Not sure who owns the agents already running in your business?
 
@@ -3334,7 +3498,7 @@ It depends on whether the vulnerability is known to be exploited and whether the
 
 ## Sources
 
-Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930. Complimentary reprint; the link may expire.
+Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930. Read as a complimentary reprint that expires in January 2027, so it is not linked here.
 
 Gartner, Magic Quadrant for Software Supply Chain Security, Aaron Lord, Johnny Walters et al., 17 June 2026, ID G00843814. Complimentary reprint; the link may expire.
 
@@ -3654,17 +3818,17 @@ Once I read the code and changed it to store each advert once, that table shrank
 
 MORE INSIGHTS
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
+ENERGY · 02 JAN 2027
 
-### Why Do AI Pilots Stall Before Production in Regulated Industries?
+### What Does an AI Governance Gap Assessment Cover?
 
-AI GOVERNANCE · 15 NOV 2026
+AI GOVERNANCE · 02 JAN 2027
 
-### What Is Process Intelligence, and How Is It Different From Process Mining?
+### What Should a Seller's Site List Include for Energy Due Diligence?
 
-PROCESS · RESEARCH · 15 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Want a review standard your team can use for AI-written code?
 
@@ -3762,7 +3926,7 @@ SLSA (Supply-chain Levels for Software Artifacts) is an open framework that defi
 
 ## Sources
 
-Gartner, Magic Quadrant for Software Supply Chain Security, Aaron Lord, Johnny Walters et al., 17 June 2026, ID G00843814; Gartner, Hype Cycle for Secure Software Engineering, 2026, ID G00847347; Gartner, Critical Capabilities for Application Security Testing, ID G00795985. Complimentary reprints; links may expire.
+Gartner, Magic Quadrant for Software Supply Chain Security, Aaron Lord, Johnny Walters et al., 17 June 2026, ID G00843814; Gartner, Hype Cycle for Secure Software Engineering, 2026, ID G00847347; Gartner, Critical Capabilities for Application Security Testing, 13 October 2025, ID G00795985, read as a reprint that expires in January 2027 and not linked here. The first two are complimentary reprints; links may expire.
 
 CISA, Supply Chain Compromise of Third-Party tj-actions/changed-files (CVE-2025-30066) and reviewdog/action-setup (CVE-2025-30154), 18 March 2025; CISA, Widespread Supply Chain Compromise Impacting npm Ecosystem, 23 September 2025.
 
@@ -3890,7 +4054,7 @@ The person or team that uses it should be its named business owner, responsible 
 
 Gartner, Hype Cycle for Secure Software Engineering, 2026, Aaron Harrison et al., 2 June 2026, ID G00847347. Complimentary reprint; the link may expire.
 
-Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930. Complimentary reprint; the link may expire.
+Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930. Read as a complimentary reprint that expires in January 2027, so it is not linked here.
 
 Jessica Ji, Jenny Jun, Maggie Wu and Rebecca Gelles, Cybersecurity Risks of AI-Generated Code, Center for Security and Emerging Technology, Georgetown University, November 2024.
 
@@ -4068,7 +4232,7 @@ Give each agent least-privilege credentials for each tool, require human approva
 
 ## Sources
 
-Gartner, Critical Capabilities for Application Security Testing, Mark Horvath, Jason Gross et al., 13 October 2025, ID G00795985. Ratings as of 9 September 2025. Complimentary reprint; the link may expire.
+Gartner, Critical Capabilities for Application Security Testing, Mark Horvath, Jason Gross et al., 13 October 2025, ID G00795985. Ratings as of 9 September 2025. Read as a complimentary reprint that expires in January 2027, so it is not linked here.
 
 Vendor product pages and documentation as linked above, accessed 20 October 2026.
 
@@ -4222,21 +4386,293 @@ Strong systems usually contain both. The discipline is knowing which one a given
 
 MORE INSIGHTS
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
+ENERGY · 02 JAN 2027
+
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
+### What Should a Seller's Site List Include for Energy Due Diligence?
+
+ENERGY · 02 JAN 2027
+
+## Want help telling them apart for your operation?
+
+Start a conversation →
+
+Call us
+
+---
+
+## What Should a Seller's Site List Include for Energy Due Diligence?
+
+URL: https://arithim.com/insight-seller-site-list-energy-due-diligence.html
+
+Insights / Energy
+
+# What Should a Seller's Site List Include for Energy Due Diligence?
+
+ENERGY·02 JAN 2027·5 MIN READ·BY TARUN BULCHANDANI
+
+For each site, ask for the grid register name and number, coordinates, technology, export capacity, connection point, gate and phase, planning reference and decision date, land rights with expiry dates, and the company holding each right. Add the date each fact was last checked. A buyer can then test the grid, planning and company claims against public records.
+
+## Which fields should be on the list?
+
+Each row below is a claim that someone can test, or a document that someone can ask to see. If a field is missing, the buyer has to take the point on trust or spend time finding it.
+
+FieldWhy it mattersWhere it can be checked
+
+Grid register name and numberWithout it the site may not be matched to an entryNESO's TEC register (numbers start PRO) or the local network's Embedded Capacity Register
+
+Coordinates, and a boundary if there is oneSeparates sites with similar namesPlanning documents and maps
+
+Technology, and capacity of each partA solar and battery site can be treated as two projectsRegisters and the planning application
+
+Export and import capacity, in MWOften confused with the installed sizeRegisters, then the connection offer
+
+Connection point and network operatorFixes which register appliesRegisters
+
+Gate, phase and offer statusPhase 2 offers stopped in December 2026TEC register for the gate; the seller's documents for the phase
+
+Connection date, and the document it comes fromDates have movedThe register entry, then the signed offer
+
+Planning reference, authority, status and decision dateA consent can lapse or be refusedThe planning authority's file, or the national planning database
+
+Type of land right, date signed and expiryGate 2 has rules on landThe seller's documents
+
+Company holding the grid, land and planning rights, with its numberThe rights may sit in different companiesCompanies House for the company; documents for the rights
+
+Date each fact was last checkedAn old list can be honest and wrongThe buyer's own check
+
+## Why does the register name matter so much?
+
+It makes the biggest difference we have found to what can be checked. A project may be sold under one name and registered under another. In our tests on lists of 30 sites without register names, about one site in 30 could be matched to a grid register entry. When the register names and connection sites were added, 22 or 23 in 30 could be matched.
+
+It costs the seller almost nothing to supply, because the name and number should be on its own connection paperwork. Ask for it first if you ask for only one thing.
+
+## What should the land columns say?
+
+Ask for the type of agreement, because the words matter. NESO's criteria for Gate 2 accept an option, a lease or ownership that meets set terms. They do not accept heads of terms or an exclusivity agreement as evidence of land rights. An option normally needs a period of at least three years from signing.
+
+A list that says "land secured" could mean any of these. Ask for one column with the document type, one with the date it was signed, and one with the date it ends. A solicitor should then read the documents themselves.
+
+## How do you use the list once it arrives?
+
+Count the blanks. A list with no register numbers, planning references or company numbers is not ready to be checked, so send it back with the missing columns named.
+
+Look for repeats. Two rows with the same connection point or nearby coordinates may be one project counted twice.
+
+Check five sites by hand before you check fifty. If two of the five disagree with the record, ask the seller how the list was made.
+
+Record both values where they differ, along with the source and the date you read it.
+
+Send the differences to the seller as questions. A difference can come from an old register, a change of name or a mistake on either side.
+
+Our guide to checking a seller's grid claim covers the grid columns in step 3. What Gate 2 means for a buyer explains the gate and phase columns.
+
+## What can the public record not show?
+
+Option agreements, connection offers, securities, construction costs and revenue contracts are private. So is the phase of a Gate 2 project. The planning database has limits too. It starts at 150 kW, is updated each quarter, and its publisher says the data comes mostly from the web and from developers. Use it to find the application, then read the planning authority's own file.
+
+Use the public record to see which of the seller's statements have support and which need a document behind them. Whether the project is worth its price is a separate judgement.
+
+## Where can we help?
+
+Our portfolio screen takes a list like this and marks each claim confirmed, contradicted, not verifiable or seller-supplied, with sources. The sample screen shows what comes back for 12 invented sites. You can also send us three sites to check free. Please leave out confidential seller documents.
+
+## Common questions
+
+### What file format should the list be in?
+
+A spreadsheet with one row per site and one fact per column is the easiest to check. If the seller has site boundaries, ask for them as KML or GeoJSON, which can be laid over maps.
+
+### Should the seller fill in fields they don't know?
+
+Yes, with "not known" or "not applied for". A blank cell could mean either, and the buyer then has to ask.
+
+### Is a postcode good enough for the location?
+
+Rarely. A rural postcode can cover several farms. Coordinates for the middle of the site, plus a boundary where there is one, let you compare it with planning records and maps.
+
+### Do I need an NDA before asking for the list?
+
+That is for you, the seller and your solicitors. The register names, planning references and company numbers are drawn from public records, so a seller can often share those columns first.
+
+## Sources
+
+Transmission Entry Capacity (TEC) register, NESO. Read 2 January 2027.
+
+Embedded Capacity Register, 1 MW and above, UK Power Networks. Field list read 2 January 2027.
+
+Renewable Energy Planning Database, Department for Energy Security and Net Zero. Page and October 2026 edition read 2 January 2027.
+
+Gate 2 Criteria Methodology, 19 December 2025, NESO. Read 2 January 2027.
+
+Information for customers on Phase 2 connection offers, NESO and the network companies, updated 21 December 2026. Read 2 January 2027.
+
+Get information about a company, GOV.UK. Read 2 January 2027.
+
+Portfolio screen sample, Arithim, 1 January 2027, for our own test results.
+
+This article covers sites in Great Britain. It is a list for a first check against public records, and does not replace legal, technical or commercial due diligence.
+
+MORE INSIGHTS
+
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+
+ENERGY · 02 JAN 2027
+
+### How Do I Check a Seller's Grid Connection Claim for a Solar or Battery Site?
+
+ENERGY · 02 JAN 2027
+
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
+## Have a seller's list in front of you?
+
+Check three sites free →
+
+Call us
+
+---
+
+## What Does an AI Governance Gap Assessment Cover?
+
+URL: https://arithim.com/insight-what-an-ai-governance-gap-assessment-covers.html
+
+Insights / AI governance
+
+# What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE·02 JAN 2027·5 MIN READ·BY TARUN BULCHANDANI
+
+An AI governance gap assessment compares how you manage AI today with what a chosen framework asks for, then lists what is missing, who should fix it and in what order. Common choices are ISO/IEC 42001, the EU AI Act and the NIST AI Risk Management Framework. It does not certify you, test your models or give legal advice.
+
+## How do the three frameworks differ?
+
+They are different kinds of document, so a gap against one means something different from a gap against another.
+
+ISO/IEC 42001EU AI ActNIST AI RMF
+
+What it isInternational standard for an AI management systemEU lawVoluntary guidance from a US agency
+
+What it looks atHow the organisation runs AIParticular AI systems, uses and rolesHow AI risks are governed, mapped, measured and managed
+
+Can you be certified?Yes, by an independent body. ISO itself does not certifyThe Act sets duties by system. High-risk systems will have to meet theirs before saleNo. It is guidance you use as you need
+
+What a gap meansThe management system does not meet a requirementA possible legal duty is not metA suggested practice is missing
+
+ISO says its standard does not replace laws or regulations. Meeting it is useful evidence of good management, but you still have to check the AI Act separately.
+
+## What does the assessment look at?
+
+The list of AI systems. This includes tools staff use, features inside bought software and anything you build. Every later step depends on it.
+
+Your role in each one. The AI Act treats a provider of a system differently from a deployer that uses it.
+
+Ownership and policy. Someone should be named for each system, and there should be a policy that people have read.
+
+Risk. For each system, is there a record of what could go wrong, who would be affected and what was decided?
+
+Data, testing and monitoring. What goes in, how the results are checked, and who notices when they get worse.
+
+Transparency and human oversight. Are people told when they are dealing with AI, and can a person step in?
+
+Suppliers. Contracts and answers from the companies whose AI you rely on.
+
+Evidence. An assessor should mark a control as present only after seeing the record that proves it.
+
+These steps are our reading of the themes that the three frameworks share. A formal assessment should use the numbered requirements of the framework you choose.
+
+## Which EU AI Act dates matter now?
+
+The dates changed in July 2026, so an older assessment may be wrong. As amended, Article 113 sets these:
+
+DateWhat applies
+
+2 February 2025Most bans on prohibited practices, and the AI literacy article
+
+2 August 2025Rules for general-purpose AI models
+
+2 August 2026The general date for the rest of the Act, including its transparency rules
+
+2 December 2026New bans added by the 2026 amendment
+
+2 December 2027High-risk rules for the uses listed in Annex III, such as recruitment
+
+2 August 2028High-risk rules for AI in products covered by Annex I
+
+The literacy duty was reworded too. Providers and deployers must take measures to support the AI literacy of their staff, and the text now says they need not guarantee any specific level.
+
+## Is the NIST framework changing?
+
+Yes. NIST published a draft of version 2.0 on 9 December 2026 and is taking comments until 8 February 2027. The draft is called the Super Intelligence Risk Management Framework, following a US executive order on terminology. It keeps the four functions: govern, map, measure and manage. Version 1.0 is still the published final version, so we would assess against that and note what the draft would change.
+
+## What should you receive at the end?
+
+Ask for the list of systems, a table showing each requirement with the evidence seen and the gap, and a ranked plan with a named owner for each action. It should also say what was not looked at. A score on its own is hard to act on, because it doesn't tell anyone what to do next.
+
+## What will it not do?
+
+It won't make you compliant or certified. An outside certification body has to audit you for ISO/IEC 42001. It won't test whether a model is accurate or safe, which is technical work on that system. It also can't settle whether a system is high-risk in law. The assessor can flag the question, and a lawyer should answer it.
+
+## What does Arithim offer?
+
+We don't sell a gap assessment as a fixed package with a published price. Our AI readiness assessment ends in a ranked plan that includes risk and governance. We also build compliance workflows with an audit trail, and our training covers who owns each AI system. If you need a gap assessment against one of these frameworks, tell us which one and why, and we will say whether we are the right people and agree the scope first. We are not a certification body or a law firm.
+
+## Common questions
+
+### Do we need a gap assessment before ISO/IEC 42001 certification?
+
+ISO's public guidance does not list one as a requirement. Many of its suggested first steps are the same work, such as finding where AI is used, assigning responsibility and assessing risks.
+
+### Does the EU AI Act apply to a UK company?
+
+It can. The Act covers providers that place AI systems on the EU market wherever they are based, and providers and deployers outside the EU where the system's output is used in the EU. Ask a lawyer whether your case is caught.
+
+### Is the NIST framework mandatory?
+
+No. NIST describes it as voluntary. It is useful as a structure for the work, and a customer may still ask you to follow it.
+
+### Who needs to be involved?
+
+Someone who can name the AI systems in use, the people who own them, and whoever handles risk, privacy, security and buying. The assessor also needs to see documents as well as hear descriptions of them.
+
+## Sources
+
+ISO/IEC 42001:2023 and ISO/IEC 42001 explained, ISO. Read 2 January 2027 in archived copies of 21 December and 20 September 2026.
+
+Regulation (EU) 2026/1744, which amends the AI Act, EUR-Lex, 24 July 2026. Read 2 January 2027 in an archived copy of 24 December 2026.
+
+Article 2 and Article 113 of the AI Act as amended, European Commission AI Act Service Desk. Read 2 January 2027.
+
+AI Act overview, European Commission, updated 27 November 2026. Read 2 January 2027.
+
+AI Risk Management Framework, version 1.0 and draft version 2.0, NIST. Read 2 January 2027.
+
+This article describes published standards and law as we read them on 2 January 2027. It is not legal advice. ISO/IEC 42001 is a paid standard, and this article relies on ISO's own public summary of it.
+
+MORE INSIGHTS
 
 ### Why Do AI Pilots Stall Before Production in Regulated Industries?
 
 AI GOVERNANCE · 15 NOV 2026
 
-### What Is Process Intelligence, and How Is It Different From Process Mining?
+### How Do You Onboard AI Agents the Way You Onboard Staff?
 
-PROCESS · RESEARCH · 15 NOV 2026
+AI GOVERNANCE · 14 NOV 2026
 
-## Want help telling them apart for your operation?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-Start a conversation →
+ENERGY · 02 JAN 2027
+
+## Need to know where your AI governance falls short?
+
+Ask about AI governance →
 
 Call us
 
@@ -4370,21 +4806,145 @@ That is the whole game. Not the model, not the demo, but the system around it th
 
 MORE INSIGHTS
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
+ENERGY · 02 JAN 2027
 
-### Why Do AI Pilots Stall Before Production in Regulated Industries?
+### What Does an AI Governance Gap Assessment Cover?
 
-AI GOVERNANCE · 15 NOV 2026
+AI GOVERNANCE · 02 JAN 2027
 
-### What Is Process Intelligence, and How Is It Different From Process Mining?
+### What Should a Seller's Site List Include for Energy Due Diligence?
 
-PROCESS · RESEARCH · 15 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Ready to find the version that actually helps?
 
 Start a conversation →
+
+Call us
+
+---
+
+## What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+
+URL: https://arithim.com/insight-what-gate-2-means-buying-solar-battery-project.html
+
+Insights / Energy
+
+# What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
+
+ENERGY·02 JAN 2027·5 MIN READ·BY TARUN BULCHANDANI
+
+Gate 2 means a project passed NESO's tests for readiness and strategic alignment, so it can be offered a confirmed connection date, connection point and queue position. Ask which phase it is in. Phase 1 offers continue. Phase 2 offers stopped on 18 December 2026, so a Phase 2 project still waiting has no date you can rely on.
+
+## What did the project have to show?
+
+Two things. The first is readiness, which for most projects means secured land rights over enough land for the capacity. Projects using the national development consent route can show a validated planning application instead. The second is strategic alignment. The project had to fit the capacity set out for its technology and area in the government's Clean Power 2030 plan, qualify for a protection, be designated by NESO or fall outside the plan's scope.
+
+Nothing in those tests looks at price or returns, so passing them tells a buyer little about value.
+
+## What is the difference between Phase 1 and Phase 2?
+
+Phase 1 offers largely have connection dates up to 2030. Phase 2 was for later connections, up to the mid-2030s. The date alone won't settle which one you are looking at, because the government's letter says some Phase 1 offers fall after 2030.
+
+What the seller hasWhat it means todayWhat to ask for
+
+A signed Gate 2 offer, Phase 1Confirmed date, connection point and queue position, subject to milestonesThe signed offer, the milestone schedule and evidence of each milestone met
+
+A Phase 1 offer not yet signedTransmission customers have 90 days to accept, or the project drops to Gate 1The offer, its date and the signing deadline
+
+A Gate 2 notification for Phase 2, no offerNo offer will be issued for now, and NESO cannot say what happens to its placeThe notification and all letters since 18 December 2026
+
+Parts in both phasesThe Phase 2 part is caught by the stopThe capacity in each part
+
+Gate 1No capacity or queue place reservedWhy it fell short, and what would change that
+
+## Where do the official sources differ?
+
+NESO's page about its December 2025 notifications says Gate 2 projects "have secured a place in the new connections pipeline". Its note of 21 December 2026 says the effect of the reset on a Phase 2 project's place in the queue is unknown. A seller may show you one of those notifications in good faith. For Phase 2, go by the later note.
+
+The two December 2026 documents also differ slightly on Phase 1. The government's letter says it is unaffected. NESO agrees that the stop does not cover Phase 1, and says any wider implications for projects that depend on Phase 2 activity need to be clarified. If the site relies on shared reinforcement works, ask the network operator about them.
+
+## What should a buyer check, in order?
+
+Ask for the offer itself. A statement that a project "has Gate 2" could refer to a notification, an unsigned offer or a signed agreement.
+
+Confirm the phase in writing, for each technology on the site. A solar and battery project can be split.
+
+Look up the project in NESO's register and read its gate column. Our guide to checking a seller's grid claim gives the steps.
+
+Check that the land documents and the connection agreement sit with the company you are buying. If they don't, ask how each will be moved. NESO has a novation process for a change of project ownership.
+
+Read the milestone dates. For transmission projects, land, planning application and consent are the early ones, and missing them can end the agreement.
+
+Have a connection engineer and a solicitor read the offer before you agree a price.
+
+## Is there anything extra to check on batteries?
+
+Yes, because far more batteries reached Gate 2 than the plan calls for. Ofgem put it at about 83 GW with Gate 2 status, against a requirement of 24 to 29 GW by 2035. On 1 December 2026 it approved a minimum financial commitment for oversubscribed technologies. It starts at £3,000 per MW and can rise to £25,000 per MW.
+
+The fee is not in force yet. It can start only after the current exercise and the first new application window are finished, and NESO has to decide to activate it with Ofgem's agreement. A buyer of a battery project should still ask how the seller's budget treats it.
+
+## What can the public record not show?
+
+NESO published its results as totals. It said individual outcomes were held back because they are commercially sensitive. The transmission register shows Gate 1 or Gate 2 once an agreement is countersigned, and has no column for the phase. That leaves the phase, the offer terms and the securities to come from the seller.
+
+Our portfolio screen sets each claim beside the public record and marks what cannot be verified, so you know which documents to ask for. The sample screen shows the layout.
+
+## Common questions
+
+### Is a Gate 2 project certain to connect?
+
+No. The developer has to keep meeting milestones for planning, land and construction. Under the transmission rules, NESO must end the agreement if a planning or land milestone is missed and not put right in the time allowed.
+
+### Are Phase 1 projects safe from the reset?
+
+The government says Phase 1 offers are unaffected, even where the connection date is after 2030. NESO's customer note adds that wider effects on projects that depend on Phase 2 work still have to be clarified.
+
+### What is Gate 1 worth to a buyer?
+
+NESO says a Gate 1 outcome does not reserve capacity, hold a place in the queue or guarantee a connection. The project would have to apply again in a future window, and no date for the next window will be announced while the reset is being assessed.
+
+### When will Phase 2 offers start again?
+
+Nobody has published a date. The government says it will publish a timetable for reform as early as possible in 2027.
+
+## Sources
+
+Open letter on Connections Reform Gate 2 Phase 2 reset, Department for Energy Security and Net Zero, 18 December 2026. Read 2 January 2027.
+
+Information for customers on Phase 2 connection offers, NESO and the network companies, updated 21 December 2026. Read 2 January 2027.
+
+Connections reform timeline, NESO. Read 2 January 2027.
+
+Gate 2 Criteria Methodology, 19 December 2025, NESO. A revised version was sent to Ofgem in June 2026. Read 2 January 2027.
+
+CUSC Section 16, Queue Management Process and Understanding your offer, NESO. Read 2 January 2027.
+
+Gate 1 information and Detailed Results Data, January 2026, NESO. Read 2 January 2027.
+
+Decision to approve CMP470, Ofgem, 1 December 2026. Read 2 January 2027.
+
+This article covers Great Britain and describes published documents as they stood on 2 January 2027. The position on Phase 2 may change. It is not legal, engineering or investment advice.
+
+MORE INSIGHTS
+
+### What Should a Seller's Site List Include for Energy Due Diligence?
+
+ENERGY · 02 JAN 2027
+
+### How Do I Check a Seller's Grid Connection Claim for a Solar or Battery Site?
+
+ENERGY · 02 JAN 2027
+
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
+## Does the seller's list say Gate 2?
+
+Check three sites free →
 
 Call us
 
@@ -4736,17 +5296,17 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
+ENERGY · 02 JAN 2027
 
-### Why Do AI Pilots Stall Before Production in Regulated Industries?
+### What Does an AI Governance Gap Assessment Cover?
 
-AI GOVERNANCE · 15 NOV 2026
+AI GOVERNANCE · 02 JAN 2027
 
-### What Is Process Intelligence, and How Is It Different From Process Mining?
+### What Should a Seller's Site List Include for Energy Due Diligence?
 
-PROCESS · RESEARCH · 15 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Want to know which of your processes an agent could take on first?
 
@@ -4862,17 +5422,17 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
+ENERGY · 02 JAN 2027
 
-### Why Do AI Pilots Stall Before Production in Regulated Industries?
+### What Does an AI Governance Gap Assessment Cover?
 
-AI GOVERNANCE · 15 NOV 2026
+AI GOVERNANCE · 02 JAN 2027
 
-### How Do You Onboard AI Agents the Way You Onboard Staff?
+### What Should a Seller's Site List Include for Energy Due Diligence?
 
-AI GOVERNANCE · 14 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Do you know how your order-to-cash process really runs today?
 
@@ -4996,17 +5556,17 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 MORE INSIGHTS
 
-### Why Do AI Pilots Stall Before Production in Regulated Industries?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI GOVERNANCE · 15 NOV 2026
+ENERGY · 02 JAN 2027
 
-### What Is Process Intelligence, and How Is It Different From Process Mining?
+### What Does an AI Governance Gap Assessment Cover?
 
-PROCESS · RESEARCH · 15 NOV 2026
+AI GOVERNANCE · 02 JAN 2027
 
-### How Do You Onboard AI Agents the Way You Onboard Staff?
+### What Should a Seller's Site List Include for Energy Due Diligence?
 
-AI GOVERNANCE · 14 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Want to know how a coding agent would fit the review and release controls you already run?
 
@@ -5362,17 +5922,17 @@ Regulation (EU) 2024/1689 (the EU AI Act), Article 12: Record-keeping and Articl
 
 MORE INSIGHTS
 
+### What Does an AI Governance Gap Assessment Cover?
+
+AI GOVERNANCE · 02 JAN 2027
+
 ### How Do You Onboard AI Agents the Way You Onboard Staff?
 
 AI GOVERNANCE · 14 NOV 2026
 
-### Which AI Coding Agent Should Our Engineering Team Use?
+### What Does Gate 2 Mean When You Are Buying a Solar or Battery Project?
 
-AI ENGINEERING · RESEARCH · 17 NOV 2026
-
-### What Is Process Intelligence, and How Is It Different From Process Mining?
-
-PROCESS · RESEARCH · 15 NOV 2026
+ENERGY · 02 JAN 2027
 
 ## Have a pilot that works but can't get past risk and compliance?
 

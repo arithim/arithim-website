@@ -7,7 +7,8 @@ Usage:
 
 Generated outputs:
     insight-<slug>.html   one page per article (template: tools/templates/insight.html)
-    insights.html         article list between <!-- insights:start --> / <!-- insights:end -->
+    insights.html         article list between <!-- insights:start --> / <!-- insights:end -->, and the articles
+                          marked "answers = true" above it, between <!-- answers:start --> / <!-- answers:end -->
     research.html         "Latest research" between <!-- research:start --> / <!-- research:end -->
     every *.html page     head, header and footer between <!-- partial:name --> / <!-- /partial:name -->
                           (sources in tools/partials/, see its README)
@@ -46,6 +47,7 @@ REQUIRED_FIELDS = ("title", "slug", "date", "category", "breadcrumb", "descripti
 OPTIONAL_FIELDS = (
     "updated", "read_minutes", "author", "keywords", "research", "faq", "sources",
     "citation", "mentions", "about", "card_label", "summary", "footnote",
+    "answers", "cta_url", "cta_label",
 )
 
 # Pages that get priority 0.8 in the sitemap. index.html is 1.0, everything else 0.6.
@@ -281,6 +283,8 @@ def _validate(meta: dict, path: Path) -> None:
         raise ValueError(f"{path.name}: unknown front matter field(s): {', '.join(unknown)}")
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", str(meta["slug"])):
         raise ValueError(f"{path.name}: slug must be lowercase letters, digits and hyphens")
+    if not _SAFE_URL_RE.match(meta.get("cta_url", "contact.html")):
+        raise ValueError(f"{path.name}: unsafe or malformed cta_url: {meta['cta_url']!r}")
     for key in ("date", "updated"):
         if key in meta and not isinstance(meta[key], dt.date):
             raise ValueError(f"{path.name}: {key} must be a TOML date, e.g. 2026-10-20 (unquoted)")
@@ -305,6 +309,7 @@ def load_article(path: Path) -> dict:
     a["body_md"] = body_md
     a["author"] = a.get("author") or DEFAULT_AUTHOR
     a["research"] = bool(a.get("research", False))
+    a["answers"] = bool(a.get("answers", False))
     a["modified"] = a.get("updated") or a["date"]
     a["body_html"] = render_markdown(body_md)
     if not a.get("read_minutes"):
@@ -507,6 +512,8 @@ def _render_article_raw(a: dict, articles: list[dict], template: str | None = No
         "sources": render_sources(a),
         "more_insights": render_more_insights(more_insights(a, articles)),
         "cta": esc(a["cta"]),
+        "cta_url": attr(a.get("cta_url") or "contact.html"),
+        "cta_label": esc(a.get("cta_label") or "Start a conversation"),
         "deck": "",
         "deck_script": "",
     }
@@ -541,6 +548,15 @@ def render_insights_list(articles: list[dict]) -> str:
             f'    </a>'
         )
     return "\n".join(rows)
+
+
+def render_answers_section(articles: list[dict]) -> str:
+    """The articles marked "answers = true", in their own block at the top of insights.html."""
+    items = [a for a in articles if a["answers"]]
+    if not items:
+        return ""
+    return ('  <div class="r-gut ah-e9a347">\n    <div class="ah-abb9ff">ANSWERS FOR BUYERS</div>\n'
+            + render_insights_list(items) + "\n  </div>")
 
 
 def render_research_section(articles: list[dict]) -> str:
@@ -723,7 +739,8 @@ def generate(root: Path = ROOT, articles: list[dict] | None = None) -> dict[Path
     for a in articles:
         outputs[root / a["file"]] = render_article(a, articles, template)
     insights_path = root / "insights.html"
-    outputs[insights_path] = replace_between(insights_path.read_text(encoding="utf-8"), "insights", render_insights_list(articles))
+    page = replace_between(insights_path.read_text(encoding="utf-8"), "answers", render_answers_section(articles))
+    outputs[insights_path] = replace_between(page, "insights", render_insights_list([a for a in articles if not a["answers"]]))
     research_path = root / "research.html"
     outputs[research_path] = replace_between(research_path.read_text(encoding="utf-8"), "research", render_research_section(articles))
     partials_dir = root / "tools" / "partials"

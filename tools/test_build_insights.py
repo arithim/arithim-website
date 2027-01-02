@@ -314,8 +314,21 @@ class RepoBuildTests(unittest.TestCase):
         page = outputs[self.tmp / "insights.html"]
         # Only the listing itself; the header menus also link articles.
         listing = re.search(r"<!-- insights:start -->(.*?)<!-- insights:end -->", page, re.S).group(1)
-        order = [listing.index(f'href="{a["file"]}"') for a in articles]
+        order = [listing.index(f'href="{a["file"]}"') for a in articles if not a["answers"]]
         self.assertEqual(order, sorted(order))
+
+    def test_answers_for_buyers_are_listed_once_above_the_rest(self):
+        articles, outputs = self._write_all()
+        page = outputs[self.tmp / "insights.html"]
+        answers, rest = (re.search(rf"<!-- {n}:start -->(.*?)<!-- {n}:end -->", page, re.S).group(1) for n in ("answers", "insights"))
+        for a in articles:
+            self.assertEqual((a["file"] in answers, a["file"] in rest), (a["answers"], not a["answers"]), a["slug"])
+        self.assertEqual("ANSWERS FOR BUYERS" in page, any(a["answers"] for a in articles))
+
+    def test_call_to_action_link_can_be_set_and_has_a_default(self):
+        articles, outputs = self._write_all()
+        for a in articles:
+            self.assertIn(f'<a href="{a.get("cta_url", "contact.html")}" class="ah-btn-ring"', outputs[self.tmp / a["file"]], a["slug"])
 
     def test_hand_edited_partial_is_restamped(self):
         _, outputs = self._write_all()

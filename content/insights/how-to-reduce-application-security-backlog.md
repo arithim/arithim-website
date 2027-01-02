@@ -29,7 +29,6 @@ name = "Magic Quadrant for Application Security Testing"
 publisher = "Gartner, Inc."
 date = 2025-10-06
 identifier = "G00795930"
-url = "https://www.gartner.com/doc/reprints?id=1-2M3L9X6H&ct=251014&st=sb"
 
 [[mentions]]
 name = "Gartner"
@@ -76,7 +75,7 @@ q = "What is a reasonable fix deadline for a critical vulnerability?"
 a = "It depends on whether the vulnerability is known to be exploited and whether the affected code is exposed. Many organisations use days for critical issues that appear in CISA's Known Exploited Vulnerabilities catalog on internet-facing systems, and weeks or months for issues with no known exploit in internal code. Set the deadlines by risk tier and allow time-limited exceptions with a named approver."
 
 [[sources]]
-text = "Gartner, [Magic Quadrant for Application Security Testing](https://www.gartner.com/doc/reprints?id=1-2M3L9X6H&ct=251014&st=sb), Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930. Complimentary reprint; the link may expire."
+text = "Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930. Read as a complimentary reprint that expires in January 2027, so it is not linked here."
 
 [[sources]]
 text = "Gartner, [Magic Quadrant for Software Supply Chain Security](https://www.gartner.com/doc/reprints?id=1-2NK0VAB8&ct=260617&st=sb), Aaron Lord, Johnny Walters et al., 17 June 2026, ID G00843814. Complimentary reprint; the link may expire."
@@ -84,7 +83,7 @@ text = "Gartner, [Magic Quadrant for Software Supply Chain Security](https://www
 [[sources]]
 text = "[CISA Known Exploited Vulnerabilities catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog); [FIRST Exploit Prediction Scoring System (EPSS)](https://www.first.org/epss/); [Renovate](https://docs.renovatebot.com/); [GitHub supply chain security and Dependabot](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain); [Veracode Fix](https://www.veracode.com/products/fix/); [Backstage](https://backstage.io/). Accessed 20 October 2026."
 +++
-This is the third piece in our application security series, after [whether you need more than one AST tool](insight-more-than-one-application-security-testing-tool.html) and [how to secure vibe-coded apps](insight-how-to-secure-vibe-coded-apps.html). It draws on Gartner's 2025 [Magic Quadrant for Application Security Testing](https://www.gartner.com/doc/reprints?id=1-2M3L9X6H&ct=251014&st=sb) and its 2026 [Magic Quadrant for Software Supply Chain Security](https://www.gartner.com/doc/reprints?id=1-2NK0VAB8&ct=260617&st=sb).
+This is the third piece in our application security series, after [whether you need more than one AST tool](insight-more-than-one-application-security-testing-tool.html) and [how to secure vibe-coded apps](insight-how-to-secure-vibe-coded-apps.html). It draws on Gartner's 2025 Magic Quadrant for Application Security Testing and its 2026 [Magic Quadrant for Software Supply Chain Security](https://www.gartner.com/doc/reprints?id=1-2NK0VAB8&ct=260617&st=sb).
 
 ## Why backlogs keep growing
 

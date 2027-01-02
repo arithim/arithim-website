@@ -25,7 +25,7 @@ What gets published: everything in the repo root except `content/`, `tools/`, `.
 ## Publishing an article
 
 1. Create `content/insights/<slug>.md`. Copy an existing file for the front matter fields. The file name must match `slug`.
-   - Front matter is TOML between `+++` lines: `title`, `slug`, `date` (unquoted `2026-10-20`), `category`, `breadcrumb`, `description`, `lede`, `cta`. Optional: `updated`, `read_minutes` (otherwise 230 words per minute), `author`, `keywords`, `research = true`, `faq`, `sources`, `citation`, `mentions`, `about`, `card_label`, `summary`, `footnote`.
+   - Front matter is TOML between `+++` lines: `title`, `slug`, `date` (unquoted `2026-10-20`), `category`, `breadcrumb`, `description`, `lede`, `cta`. Optional: `updated`, `read_minutes` (otherwise 230 words per minute), `author`, `keywords`, `research = true`, `faq`, `sources`, `citation`, `mentions`, `about`, `card_label`, `summary`, `footnote`, `cta_url` and `cta_label` (the closing button, otherwise "Start a conversation" to the contact page), `answers = true` (lists the article under "Answers for buyers" at the top of `insights.html`).
    - The body is a small Markdown subset: `##` and `###` headings, paragraphs, `-` and `1.` lists, `> pull quote`, pipe tables, `**bold**`, `*italic*`, `[links](url)`, and a trailing `{.note}` to make a paragraph small print. Raw HTML is escaped.
 2. Build: `python3 tools/build_insights.py`. This writes `insight-<slug>.html`, refreshes the lists in `insights.html` and `research.html` (between their marker comments) and regenerates `sitemap.xml`. Running it again changes nothing.
 3. Run the tests: `python3 -m unittest tools/test_build_insights.py`.

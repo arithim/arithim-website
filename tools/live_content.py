@@ -208,6 +208,7 @@ TECHS = [
              "description": "Live charging and discharging of grid batteries in Great Britain, with the highest discharge and the energy through them in the last 24 hours.",
              "lede": "What Great Britain's grid batteries are doing now and over the last two days, and what an average day looks like for them.",
              "blurb": "Great Britain over the last two days, and an average day on a clock.",
+             "read": ("Buying a battery project?", "insight-what-gate-2-means-buying-solar-battery-project", "What Gate 2 means for a buyer"),
              "faq": [
                  ("How is the Great Britain figure worked out?", "No one publishes a live total for GB batteries. We add up the physical notifications of battery units in the Balancing Mechanism, the plan each unit sends to the system operator an hour ahead, from Elexon's data. It is an estimate: instructions after that hour change what actually happens, and smaller batteries outside the Balancing Mechanism are not counted."),
                  ("Are small batteries included?", "No. Batteries outside the Balancing Mechanism are not counted, so the figure is below the true total."),

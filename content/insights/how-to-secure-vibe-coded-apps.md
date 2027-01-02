@@ -71,7 +71,7 @@ a = "The person or team that uses it should be its named business owner, respons
 text = "Gartner, [Hype Cycle for Secure Software Engineering, 2026](https://www.gartner.com/doc/reprints?id=1-2NII8O1Z&ct=260610&st=sb), Aaron Harrison et al., 2 June 2026, ID G00847347. Complimentary reprint; the link may expire."
 
 [[sources]]
-text = "Gartner, [Magic Quadrant for Application Security Testing](https://www.gartner.com/doc/reprints?id=1-2M3L9X6H&ct=251014&st=sb), Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930. Complimentary reprint; the link may expire."
+text = "Gartner, Magic Quadrant for Application Security Testing, Jason Gross, Mark Horvath et al., 6 October 2025, ID G00795930. Read as a complimentary reprint that expires in January 2027, so it is not linked here."
 
 [[sources]]
 text = "Jessica Ji, Jenny Jun, Maggie Wu and Rebecca Gelles, [Cybersecurity Risks of AI-Generated Code](https://cset.georgetown.edu/publication/cybersecurity-risks-of-ai-generated-code/), Center for Security and Emerging Technology, Georgetown University, November 2024."
