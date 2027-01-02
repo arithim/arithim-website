@@ -54,15 +54,15 @@ SHOWS = [
     ("Can it connect?", "The nearest substations, the headroom the network operator publishes, whether the site is likely to fit the current Gate 2 window, and who else already holds capacity there."),
     ("Will it get consent?", "Schemes built, consented and refused nearby, how the local authority has decided similar applications, and the likely consent route for the size of your project."),
     ("Does it make money?", "An indicative connection cost, the price per MWh the site needs to reach your hurdle rate, and how that moves when your assumptions change. For batteries, the break-even capex with and without the export credit."),
-    ("Can we defend it?", "A constraint checklist and the source behind every number. A solar or battery site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model."),
+    ("Can we defend it?", "A constraint checklist and the source of each published figure. A solar or battery site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model."),
 ]
 
 MORE = [
     ("Screen your own sites", "Upload a boundary, a KML or a shapefile, or draw one on the map, and see how it compares with the ranked list."),
     ("Track every site to energisation", "A pipeline board shows how firm each site's connection evidence is, from map only to energised, with reminders for Gate 2 milestones and land-rights deadlines."),
     ("See who holds the grid", "A company group's projects and connections by technology, stage, substation and planning authority, plus Gate 2 positions with no planning application and connections that sit idle."),
-    ("Hear about competitor moves", "New connection applications, Gate changes, status moves and holder changes for the companies, substations and areas you watch, in the app and in a weekly email."),
-    ("Check a seller's pipeline", "Import a seller's site list and see each claim marked confirmed, contradicted, not verifiable or seller-supplied, with a data-room PDF and Excel workbook."),
+    ("Hear about competitor moves", "New connection applications, Gate changes, status moves and holder changes for the companies, substations and areas you watch, in the app and in a weekly email. The weekly updates are paused at present."),
+    ("Check a seller's pipeline", "Import a seller's site list and see each claim marked confirmed, contradicted, not verifiable, seller-supplied or outstanding, with a data-room PDF and Excel workbook."),
     ("\"Can I build here?\"", "Three guided checks: for a landowner approached by a developer, for a developer weighing one site, and for an investor testing a pipeline. Each ends with a one-page summary and questions for an adviser."),
     ("Know the rules", "Dated cards on the consent route by nation and size, Gate 2 milestones and battery fire-safety guidance."),
     ("Feed your own tools and AI assistants", "Through the data API and MCP server, your tools and assistants can read projects, substations, map cells, company holdings and changes."),
@@ -77,7 +77,7 @@ PUSHBACK = [
 # (name, price, what you get, delivery or None)
 SUBS = [
     ("Site Finder platform", "From £30,000 a year for 5 seats",
-     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks, and feasibility reports on solar and battery sites."),
+     "The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, the source of each published figure, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks, and feasibility reports on solar and battery sites."),
 ]
 
 ENTERPRISE = ("Enterprise terms", "On quote",
@@ -89,16 +89,16 @@ AUDIENCE = [
      "Find the sites most likely to connect and get consent, and take the shortlist to your investment committee with the evidence attached. Your team makes unlimited landowner checks, and feasibility reports on solar and battery sites.",
      "Site Finder platform", "from £30,000 a year"),
     ("Funds and acquisition teams with their own analysts",
-     "Screen a seller's pipeline, track who holds the grid and follow changes, with the evidence behind every number and a seat for each analyst.",
+     "Screen a seller's pipeline, track who holds the grid and follow changes, with the source of each published figure and a seat for each analyst.",
      "Site Finder platform", "from £30,000 a year"),
 ]
 
 # Products that sell on their own, one page each: (name, page, what for, price)
 ALSO = [
-    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? Two pages on your land, the grid and the developer.", "£195 a report"),
+    ("Landowner check", "product-landowner-check.html", "Had a letter from a developer? Two pages on the land around your postcode, the grid and the developer.", "£195 a report"),
     ("Site feasibility report", "product-site-feasibility-report.html", "A verdict on one solar or battery site, with the reasons and sources.", "£1,950 a site"),
     ("Portfolio screen", "product-portfolio-screen.html", "Check every claim in a seller's site list against the public record.", "From £7,500"),
-    ("Market Watch", "product-market-watch.html", "Who holds the grid and what changed, with a weekly digest.", "From £15,000 a year"),
+    ("Market Watch", "product-market-watch.html", "Who holds the grid and what changed. On request while the weekly updates are paused.", "From £15,000 a year"),
     ("Data API and MCP", "product-data-api.html", "A read-only API and MCP server for your tools and AI assistants.", "From £18,000 a year"),
 ]
 
@@ -106,7 +106,7 @@ WHY_PRICE = [
     "One answer for each site that joins grid, planning, capacity holders and economics.",
     "Evidence that a committee or lender can check.",
     "A view of who holds capacity at each substation and how firm their position is.",
-    "Alerts when new queue entries, Gate moves and sales of project companies appear.",
+    "Alerts on new queue entries, Gate moves and sales of project companies, when the weekly updates are running.",
     "Assumptions you can change, with a note of which sites moved and why.",
 ]
 
@@ -133,7 +133,7 @@ FAQ = [
     ("How much does Site Finder cost?",
      "The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and your team makes unlimited landowner checks, and feasibility reports on solar and battery sites. Enterprise terms for more seats, internal redistribution and named support are on quote. If you only need a single report, the landowner check (£195), the site feasibility report (solar or battery, £1,950 a site) and the portfolio screen (£7,500 for up to 50 sites) are sold on their own pages."),
     ("How do I order?",
-     "Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice."),
+     "Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice under our terms of sale."),
     ("Who is Site Finder for, and can I see a demo first?",
      "Enterprise teams: developers and their land and origination teams, and funds and acquisition teams with their own analysts. Book a demo and we run Site Finder on a brief you choose: the technology, the project size, how you want to connect and the regions you care about. Landowners, first-time developers and consultants usually want one of the single reports instead."),
 ]
@@ -163,7 +163,7 @@ def order_form() -> str:
           {ef.field("sf-start", "start_date", "Preferred start date", required=False)}
           {ef.field("sf-demo", "demo_first", "Demo first?", required=False, options=["Yes", "No"])}"""
     terms = ef.note(f"Sending this is a request. An agreement is made only when we confirm it by email (see our {ef.TERMS}). "
-                    "We ask for your invoice address and order number when we confirm, and invoice after confirmation.")
+                    "We ask for your invoice address and order number when we confirm, and invoice under those terms.")
     return ef.form("energy", "site-finder", body, "Send request", terms=terms)
 
 
@@ -315,7 +315,7 @@ def build() -> str:
       <div class="sf-proof" id="why-price"><h3 id="why-price-h">What do I get for the price?</h3><ul class="sf-list" aria-labelledby="why-price-h">{why}</ul></div>
       <h3 class="sf-sub" id="pr-subs">Enterprise licence</h3>
       <ul class="sf-prices" aria-labelledby="pr-subs">{subs}{ent}</ul>
-      <p class="sf-note sf-pr-terms">We confirm every order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice.</p>
+      <p class="sf-note sf-pr-terms">We confirm every order by email and invoice under our <a class="tsg-link" href="terms.html">terms of sale</a>.</p>
     </div>
   </section>
 

@@ -14,7 +14,7 @@ Send us the site list. We compare each grid and planning claim with the public r
 
 Check three sites freeSee a sample report
 
-A full screen costs £7,500 plus VAT for up to 50 sites. The free check is done by hand, once per company.
+A full screen costs £7,500, excluding VAT, for up to 50 sites. The free check is done by hand, once per company.
 
 ## Selling chemicals?
 
@@ -26,11 +26,11 @@ Ask for an independent review, or read about our services.
 
 ## What does a checked site list look like?
 
-These are three lines from our sample report. The seller, Quillbarrow Land and Power, and its sites are invented. The consent rules and substations are real.
+These are three lines from our sample report. The seller, Quillbarrow Land and Power, and its sites are invented. The substations are real. The confirmed lines in this sample come from our list of planning consent rules, and not from a record of the site.
 
 Sample data Invented seller and sites
 
-Site and claimSeller saysPublic recordResult
+Site and claimSeller saysRecord or ruleResult
 
 Fernwhistle Solar Consent routeLocal planning authorityRule: Local planning authority at 35 MW (England) Read on 24 October 2026Confirmed
 
@@ -44,7 +44,7 @@ The whole sample has 161 lines on 12 sites: 8 confirmed, 5 contradicted, 78 not 
 
 ### You send the sites
 
-Site names or coordinates are enough to start. Add the name or project number each site has in the grid registers if the seller gives it. In our tests on lists of 30 sites, 22 or 23 matched a register row with those details, and about one did without them.
+For the free check, send three sites, with what the seller says about grid and planning. Give each site's name or coordinates, or paste three rows from the seller's list. Add the NESO project name and connection site if you have them. In our tests, names and connection sites copied exactly from the registers led to far more register matches than planning names did. A match finds the register entry, and some claims about that site can still come back not verifiable.
 
 ### We look up each claim
 
@@ -82,7 +82,7 @@ Usually because we can't match the site to a row in a public register, often for
 
 Does confirmed mean the project can connect?
 
-No. It means one public record says the same as the seller's list on the date we read it. It doesn't show that a connection offer was accepted, or when the connection will be ready.
+No. It means a public record, or our consent rule for a project of that size, says the same as the seller's list on the date we read it. It doesn't show that a connection offer was accepted, or when the connection will be ready.
 
 Does this replace legal and technical due diligence?
 
@@ -108,7 +108,7 @@ Arithim checks the grid and planning claims behind energy sites in Great Britain
 
 HOW WE THINK
 
-Practical AI should be explainable, auditable, and built into real workflows. We would rather ship one system a team trusts than ten demos nobody uses.
+Practical AI should be explainable, auditable, and built into real workflows.
 
 ### Operations first
 
@@ -116,11 +116,11 @@ We map the real workflow before proposing a model. The system has to fit how you
 
 ### Explainable by default
 
-Every decision the system makes can be traced, audited, and defended. No black boxes in regulated settings.
+Every decision the system makes can be traced, audited, and defended.
 
 ### Built to be handed over
 
-We leave you with operating models and training, not a dependency on us to keep the lights on.
+We leave you with operating models and training, so your team can run it.
 
 FOUNDER
 
@@ -142,7 +142,7 @@ Regulated workflows
 
 Operational intelligence
 
-## Let's build something that lasts.
+## How do I contact Arithim?
 
 hello@arithim.com
 
@@ -190,13 +190,13 @@ Available
 
 Is this site worth pursuing as a battery site, and what would end it? One site, one report.
 
-£1,950 a siteLearn more →For landowners and land agents
+£1,950 a siteLearn more →For farm businesses and land agents
 
 ### Landowner check
 
 Available
 
-Had a letter from a developer? Two pages on your land, the grid, the developer and the terms.
+Had a letter from a developer? Two pages on the land around your postcode, the grid, the developer and the terms.
 
 £195 a reportLearn more →For developer and fund teams in Great Britain
 
@@ -210,9 +210,9 @@ From £30,000 a yearLearn more →For developers, funds and advisers
 
 ### Market Watch
 
-Available
+On request
 
-Who holds the grid, which positions are exposed and what changed, with a weekly digest.
+Who holds the grid, which positions are exposed and what changed. On request while the weekly updates are paused.
 
 From £15,000 a yearLearn more →For data teams and analysts
 
@@ -256,7 +256,7 @@ Learn more →
 
 ## In development
 
-We will build these for the first customers who ask, and we take no payment for them now.
+None of these exists yet. We are asking who would use them before we build any, and we take no payment for them now.
 
 ### Energy and land
 
@@ -390,7 +390,7 @@ Expected price: £3,500, fixedNot built yet
 
 Which Arithim products can I buy now?
 
-For energy sites: the portfolio screen, the site feasibility report, the battery storage siting report, the landowner check, Site Finder, Market Watch and the data API. Each page has a price and a form. The grid pre-screen and planning risk screen are quoted on request. The Technical Sales Guide for chemical distributors starts with a demo and a pilot.
+For energy sites: the portfolio screen, the site feasibility report, the battery storage siting report, the landowner check, Site Finder and the data API. Each page has a price and a form. Market Watch, the grid pre-screen and the planning risk screen are on request. The Technical Sales Guide for chemical distributors starts with a demo and a pilot.
 
 What does "Not built yet" mean?
 
@@ -642,9 +642,9 @@ People sign in with an emailed link or a one-time code. A company can require tw
 
 Administrators can see changes, imports, exports and sign-ins.
 
-### Hosted in Frankfurt
+### Hosted in the EU
 
-The application and its data are hosted in Frankfurt, as of 22 October 2026.
+As of 1 January 2027 the application's server functions run in Frankfurt and the database is in the EU.
 
 ### AI is off by default
 
@@ -748,7 +748,7 @@ TECHNICAL SALES GUIDE · SECURITY AND TRUST
 
 # Is the Technical Sales Guide secure enough for our principals' data?
 
-These answers describe what was in place on 22 October 2026, and what was still to come. Your security team can ask for the questionnaire answers and the data processing agreement at security@arithim.com.
+These answers describe what was in place on 22 October 2026, and what was still to come. We checked the answers on sign-in, file uploads and hosting again on 2 January 2027. Your security team can ask for the questionnaire answers and the data processing agreement at security@arithim.com.
 
 ## Security questions and answers
 
@@ -760,7 +760,7 @@ People are limited by role, and sales roles are limited by territory. There are 
 
 How do people sign in?
 
-There are no passwords in the product. People sign in with an emailed link or a one-time code. Two-step sign-in with an authenticator app is available, and a company can require it for its administrators or for everyone. The default is optional.
+There are no passwords in the product. People sign in with an emailed link or a one-time code. Two-step sign-in with an authenticator app is available. New companies start with it required for administrators, and a company can change that to optional or to everyone.
 
 Each company can set an idle timeout and a maximum session length. People can sign out of every device, and administrators can end a person's sessions.
 
@@ -774,19 +774,25 @@ Administrators create API keys with scopes and an expiry. Keys are stored only a
 
 How is the application itself secured?
 
-Database queries use bound parameters, and user text is rendered as text. CSV exports neutralise spreadsheet formula injection. The only file uploads are CSV or text files for import, which are read and not stored.
+Database queries use bound parameters, and user text is rendered as text. CSV exports neutralise spreadsheet formula injection. People can upload CSV, text and JSON files for import. They can also add documents to the library, safety data sheets and a logo for templates.
 
 Arithim reviewed the whole codebase for security on 19 October 2026 and fixed the findings in code. That was an internal review, not an independent penetration test. The codebase has an automated test suite of more than 200 test files, including tests for tenant isolation and access rules.
 
 Where is my data hosted, and who processes it?
 
-The application runs in Vercel's Frankfurt region (fra1) and the database is Supabase in Frankfurt (eu-central-1), as of 22 October 2026. Arithim acts as a processor for customer personal data, offers a data processing agreement, and gives 30 days' notice of changes to this list.
+As of 1 January 2027 the application runs on Vercel, with its server functions in Frankfurt (fra1). The database is Supabase, in the EU. Arithim acts as a processor for customer personal data, offers a data processing agreement, and gives 30 days' notice of changes to this list.
 
 Sub-processorPurposeData it receives
 
-SupabaseDatabase, sign-in and sessionsAll customer data
+SupabaseDatabase, file storage, sign-in and sessionsAll customer data
 
 VercelHosting and server functionsRequests and responses, application logs
+
+ResendEmail, such as sign-in codes, invitations and noticesEmail addresses and message content
+
+CloudflareDNS, catalogue images and database backupsCatalogue images, and backups that contain customer data, in a private store
+
+OpenFreeMapMap tiles, requested by the browserThe visitor's IP address and the tiles viewed
 
 OpenStreetMap NominatimAddress search when a place is addedAddress text only
 
@@ -866,7 +872,7 @@ Site Finder platform, from £30,000 a year →
 
 ### Funds and acquisition teams with their own analysts
 
-Screen a seller's pipeline, track who holds the grid and follow changes, with the evidence behind every number and a seat for each analyst.
+Screen a seller's pipeline, track who holds the grid and follow changes, with the source of each published figure and a seat for each analyst.
 
 Site Finder platform, from £30,000 a year →
 
@@ -892,7 +898,7 @@ An indicative connection cost, the price per MWh the site needs to reach your hu
 
 ### Can we defend it?
 
-A constraint checklist and the source behind every number. A solar or battery site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model.
+A constraint checklist and the source of each published figure. A solar or battery site can go into a feasibility report, a grid pack, an investment committee pack or an Excel model.
 
 ## What can I do once I have a shortlist?
 
@@ -914,11 +920,11 @@ A company group's projects and connections by technology, stage, substation and 
 
 ### Hear about competitor moves
 
-New connection applications, Gate changes, status moves and holder changes for the companies, substations and areas you watch, in the app and in a weekly email.
+New connection applications, Gate changes, status moves and holder changes for the companies, substations and areas you watch, in the app and in a weekly email. The weekly updates are paused at present.
 
 ### Check a seller's pipeline
 
-Import a seller's site list and see each claim marked confirmed, contradicted, not verifiable or seller-supplied, with a data-room PDF and Excel workbook.
+Import a seller's site list and see each claim marked confirmed, contradicted, not verifiable, seller-supplied or outstanding, with a data-room PDF and Excel workbook.
 
 ### "Can I build here?"
 
@@ -1004,7 +1010,7 @@ Evidence that a committee or lender can check.
 
 A view of who holds capacity at each substation and how firm their position is.
 
-Alerts when new queue entries, Gate moves and sales of project companies appear.
+Alerts on new queue entries, Gate moves and sales of project companies, when the weekly updates are running.
 
 Assumptions you can change, with a note of which sites moved and why.
 
@@ -1014,7 +1020,7 @@ Assumptions you can change, with a note of which sites moved and why.
 
 From £30,000 a year for 5 seats
 
-The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, evidence for every number, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks, and feasibility reports on solar and battery sites.
+The origination desk: the ranked map for solar, battery, hybrid and onshore wind, pushback with what changed, the source of each published figure, site upload, the pipeline board, documents, GB rules cards and alerts. Your own team can make unlimited landowner checks, and feasibility reports on solar and battery sites.
 
 Order
 
@@ -1026,7 +1032,7 @@ More seats, internal redistribution and named support.
 
 Ask for a quote
 
-We confirm every order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice.
+We confirm every order by email and invoice under our terms of sale.
 
 ORDER
 
@@ -1050,7 +1056,7 @@ Preferred start date (optional)
 
 Demo first? (optional)Choose oneYesNo
 
-Sending this is a request. An agreement is made only when we confirm it by email (see our terms of sale). We ask for your invoice address and order number when we confirm, and invoice after confirmation.
+Sending this is a request. An agreement is made only when we confirm it by email (see our terms of sale). We ask for your invoice address and order number when we confirm, and invoice under those terms.
 
 Send request →
 
@@ -1064,7 +1070,7 @@ Each has its own page, a fixed price and an order button. No demo needed.
 
 ### Landowner check
 
-Had a letter from a developer? Two pages on your land, the grid and the developer.
+Had a letter from a developer? Two pages on the land around your postcode, the grid and the developer.
 
 £195 a reportLearn more →
 
@@ -1082,7 +1088,7 @@ From £7,500Learn more →
 
 ### Market Watch
 
-Who holds the grid and what changed, with a weekly digest.
+Who holds the grid and what changed. On request while the weekly updates are paused.
 
 From £15,000 a yearLearn more →
 
@@ -1128,7 +1134,7 @@ The Site Finder platform is from £30,000 a year for 5 seats, excluding VAT, and
 
 How do I order?
 
-Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice after confirmation. Orders are subject to our terms, sent with the invoice.
+Press Order on the platform in the pricing section and fill in the form below the prices. We confirm the order by email and invoice under our terms of sale.
 
 Who is Site Finder for, and can I see a demo first?
 
@@ -1184,7 +1190,7 @@ No core replacementProcess automationOperational reporting
 
 ## AI-Optimised Websites →
 
-Be found and quoted by AI search. We structure your website so people, search engines and AI assistants can read it, which makes AI answers more likely to cite you.
+Make your site easy for AI search to read and quote. We structure your website so people, search engines and AI assistants can read it, which makes AI answers more likely to cite you.
 
 Semantic structureStructured metadataTechnical SEOAccessibility
 
@@ -1362,7 +1368,7 @@ It goes live, with a playbook for your team to keep it running.
 
 01
 
-Hours back from repetitive document and data work
+Less repetitive document and data work
 
 02
 
@@ -1636,7 +1642,7 @@ Services / Training & Enablement
 
 SERVICE 05 · TRAINING
 
-## A team that runs its AI systems without calling us.
+## Training so your team can run its own AI systems.
 
 AI training for the teams and leaders who will own and run AI systems day to day. Sessions use your own workflows and the systems you actually use, so your people finish able to operate, govern and improve those systems without relying on us.
 
@@ -1724,7 +1730,7 @@ Services / AI-Optimised Websites
 
 SERVICE 04 · AI-OPTIMISED WEBSITES
 
-## Be found and quoted by AI search.
+## Make your site easy for AI search to read and quote.
 
 When someone asks ChatGPT, Perplexity or Gemini who does what you do, your site needs to be easy for them to understand. We improve how your site is structured and described so people, search engines and AI answer tools can all read it. That is AI search readiness: answer engine optimisation built on clear structure, consistent descriptions and structured data, alongside technical SEO, accessibility and performance.
 
@@ -1822,7 +1828,7 @@ CASE STUDIES
 
 # What has Arithim built?
 
-Our own products come first. Below them are three write-ups of reporting, approval and billing projects. They describe the problem and the approach. They do not name the client or give measured results.
+Our own products come first. Below them are three write-ups of projects Tarun worked on before he founded Arithim. They describe the problem and the approach. They do not name the organisation or give measured results.
 
 OUR PRODUCTS
 
@@ -1850,7 +1856,7 @@ ENERGY SITES · AVAILABLE
 
 Landowner check
 
-Had a letter from a developer? Two pages on your land, the grid, the developer and the terms.
+Had a letter from a developer? Two pages on the land around your postcode, the grid, the developer and the terms.
 
 ENERGY SITES · AVAILABLE
 
@@ -1858,11 +1864,11 @@ Site Finder
 
 A map that ranks land for solar, battery and onshore wind, with the grid, planning and cost evidence for each site.
 
-ENERGY SITES · AVAILABLE
+ENERGY SITES · ON REQUEST
 
 Market Watch
 
-Who holds the grid, which positions are exposed and what changed, with a weekly digest.
+Who holds the grid, which positions are exposed and what changed. On request while the weekly updates are paused.
 
 ENERGY SITES · AVAILABLE
 
@@ -1942,13 +1948,13 @@ WORKFLOW COORDINATION
 
 # Compliance & Vendor Approval System
 
-Structured workflows for approval, evidence collection, and stakeholder coordination, without flattening the human judgment that compliance depends on.
+Structured workflows for approval, evidence collection, and stakeholder coordination, without flattening the human judgment that compliance depends on. Tarun worked on this project before he founded Arithim.
 
 SECTOR
 
 Workflow coordination
 
-ENGAGEMENT
+TYPE OF WORK
 
 Systems design
 
@@ -1962,7 +1968,7 @@ Vendor approval and compliance workflows often fail because the system of record
 
 THE APPROACH
 
-We reframed the workflow around four things that were previously implicit: evidence, ownership, decision gates, and clear status visibility.
+Tarun reframed the workflow around four things that were previously implicit: evidence, ownership, decision gates, and clear status visibility.
 
 Evidence
 
@@ -1974,7 +1980,7 @@ Status visibility
 
 THE OUTCOME
 
-The system was designed to keep evidence in one place and to show who owns each approval, while leaving the judgment to people. We have no measured results to publish.
+The system was designed to keep evidence in one place and to show who owns each approval, while leaving the judgment to people. Tarun has no measured results to publish.
 
 MORE WORK
 
@@ -2068,13 +2074,13 @@ OPERATIONAL MODERNISATION
 
 # Operational Intelligence Platform
 
-A connected reporting and decision-support layer built over fragmented operational data, designed to give teams one view of how the business runs.
+A connected reporting and decision-support layer built over fragmented operational data, designed to give teams one view of how the business runs. Tarun worked on this project before he founded Arithim.
 
 SECTOR
 
 Operational modernisation
 
-ENGAGEMENT
+TYPE OF WORK
 
 Design & build
 
@@ -2088,7 +2094,7 @@ The organisation needed a clearer view of operational activity across disconnect
 
 THE APPROACH
 
-We focused on structuring data flows, clarifying what reporting actually needed to answer, and designing a system that supports coordination without adding process overhead. Every signal traces back to its source.
+Tarun focused on structuring data flows, clarifying what reporting actually needed to answer, and designing a system that supports coordination without adding process overhead. Every signal traces back to its source.
 
 SOURCES
 
@@ -2100,7 +2106,7 @@ DECISIONS
 
 THE OUTCOME
 
-The layer was designed to let teams work from one picture and to make routine decisions easier to inspect and explain. We have no measured results to publish.
+The layer was designed to let teams work from one picture and to make routine decisions easier to inspect and explain. Tarun has no measured results to publish.
 
 MORE WORK
 
@@ -2130,13 +2136,13 @@ TECHNICAL SYSTEMS
 
 # Telecommunications Billing Infrastructure
 
-Process modernisation and systems integration for reliable billing coordination, where precision across data, process, and commercial operations is non-negotiable.
+Process modernisation and systems integration for reliable billing coordination, where small errors are costly. Tarun worked on this project before he founded Arithim.
 
 SECTOR
 
 Technical systems
 
-ENGAGEMENT
+TYPE OF WORK
 
 Systems integration
 
@@ -2154,7 +2160,7 @@ The work centred on modernising the coordination layer between technical inputs 
 
 THE OUTCOME
 
-The design makes billing dependencies visible, so that an error can be traced to where it began. We have no measured results to publish.
+The design makes billing dependencies visible, so that an error can be traced to where it began. Tarun has no measured results to publish.
 
 MORE WORK
 
@@ -2442,7 +2448,7 @@ Transmission Entry Capacity (TEC) register, from NESOProjects that hold contract
 
 Embedded Capacity Register, from each distribution network operatorSites connected, or with an accepted offer, at 1 MW of export or moreCustomer, site, substation, capacity, connection status, date accepted
 
-The size threshold varies. The industry rules require the distribution registers to list sites with 1 MW or more of export capacity. National Grid Electricity Distribution says its own register goes down to 50 kW. The rules also say each register must be updated within 10 working days of the end of the month, so an entry can be several weeks behind events.
+The size threshold varies. The industry rules require the distribution registers to list sites with 1 MW or more of export capacity. National Grid Electricity Distribution says its own register goes down to 50 kW. UK Power Networks now asks people to register and log in to see its data, so you may need a free account to view it. The rules also say each register must be updated within 10 working days of the end of the month, so an entry can be several weeks behind events.
 
 The TEC register also lists some projects connected to a distribution network, marked "Embedded". It is worth searching both.
 
@@ -4120,13 +4126,13 @@ Date each fact was last checkedAn old list can be honest and wrongThe buyer's ow
 
 ## Why does the register name matter so much?
 
-It makes the biggest difference we have found to what can be checked. A project may be sold under one name and registered under another. In our tests on lists of 30 sites without register names, about one site in 30 could be matched to a grid register entry. When the register names and connection sites were added, 22 or 23 in 30 could be matched.
+It makes the biggest difference we have found to what can be checked. A project may be sold under one name and registered under another. In our tests, very few sites on lists that used planning names could be matched to a grid register entry. In a separate test on lists taken from the registers, with names and connection sites copied exactly, most of the sites could be matched. A match finds the right entry. Whether each claim then agrees with it, or can be checked at all, is a separate question.
 
 It costs the seller almost nothing to supply, because the name and number should be on its own connection paperwork. Ask for it first if you ask for only one thing.
 
 ## What should the land columns say?
 
-Ask for the type of agreement, because the words matter. NESO's criteria for Gate 2 accept an option, a lease or ownership that meets set terms. They do not accept heads of terms or an exclusivity agreement as evidence of land rights. An option normally needs a period of at least three years from signing.
+Ask for the type of agreement, because the words matter. NESO's criteria for Gate 2 accept an option, a lease or ownership that meets set terms. They do not accept heads of terms or an exclusivity agreement as evidence of land rights. An option normally needs a period of at least three years from signing, and NESO allows exceptions, for example where the connection is less than three years away.
 
 A list that says "land secured" could mean any of these. Ask for one column with the document type, one with the date it was signed, and one with the date it ends. A solicitor should then read the documents themselves.
 
@@ -4152,7 +4158,7 @@ Use the public record to see which of the seller's statements have support and w
 
 ## Where can we help?
 
-Our portfolio screen takes a list like this and marks each claim confirmed, contradicted, not verifiable or seller-supplied, with sources. The sample screen shows what comes back for 12 invented sites. You can also send us three sites to check free. Please leave out confidential seller documents.
+Our portfolio screen takes a list like this and marks each claim confirmed, contradicted, not verifiable, seller-supplied or outstanding, with sources. The sample screen shows what comes back for 12 invented sites. You can also send us three sites to check free. Please leave out confidential seller documents.
 
 ## Common questions
 
@@ -4186,7 +4192,7 @@ Information for customers on Phase 2 connection offers, NESO and the network com
 
 Get information about a company, GOV.UK. Read 2 January 2027.
 
-Portfolio screen sample, Arithim, 1 January 2027, for our own test results.
+Portfolio screen sample, Arithim, 1 January 2027, for what a checked list looks like.
 
 This article covers sites in Great Britain. It is a list for a first check against public records, and does not replace legal, technical or commercial due diligence.
 
@@ -4277,6 +4283,8 @@ DateWhat applies
 2 December 2027High-risk rules for the uses listed in Annex III, such as recruitment
 
 2 August 2028High-risk rules for AI in products covered by Annex I
+
+Generators of synthetic content that were on the market before 2 August 2026 had until 2 December 2026 to meet the marking rule. A high-risk system already in use before its date is mostly caught only if its design changes significantly.
 
 The literacy duty was reworded too. Providers and deployers must take measures to support the AI literacy of their staff, and the text now says they need not guarantee any specific level.
 
@@ -4530,7 +4538,7 @@ A Gate 2 notification for Phase 2, no offerNo offer will be issued for now, and 
 
 Parts in both phasesThe Phase 2 part is caught by the stopThe capacity in each part
 
-Gate 1No capacity or queue place reservedWhy it fell short, and what would change that
+Gate 1No capacity or queue place reserved. A project described as Gate 1 with Reservation is different, so ask for the letterWhy it fell short, and what would change that
 
 ## Where do the official sources differ?
 
@@ -4556,7 +4564,7 @@ Have a connection engineer and a solicitor read the offer before you agree a pri
 
 Yes, because far more batteries reached Gate 2 than the plan calls for. Ofgem put it at about 83 GW with Gate 2 status, against a requirement of 24 to 29 GW by 2035. On 1 December 2026 it approved a minimum financial commitment for oversubscribed technologies. It starts at £3,000 per MW and can rise to £25,000 per MW.
 
-The fee is not in force yet. It can start only after the current exercise and the first new application window are finished, and NESO has to decide to activate it with Ofgem's agreement. A buyer of a battery project should still ask how the seller's budget treats it.
+The fee is not being charged yet. It can start only after the current exercise and the first new application window are finished, and NESO has to decide to activate it with Ofgem's agreement. Some batteries that share a site with another technology are exempt if they add no transmission capacity and meet other conditions. Ask how the seller's budget treats the fee and whether the project expects to be exempt.
 
 ## What can the public record not show?
 
@@ -5830,6 +5838,8 @@ What can we help with?
 
 By when? (optional)
 
+For each site, give its name or coordinates and what the seller claims, such as the MW, the connection point, the grid status and the planning reference. You can paste three rows from the seller's list. Add the NESO project name or number if you have it. Please leave out confidential documents.
+
 Please do not paste confidential seller documents.
 
 Send enquiry →
@@ -5868,7 +5878,11 @@ Arithim Ltd is a private limited company registered in England and Wales, compan
 
 ## What we collect
 
-We collect the information you choose to send us: the details you enter in a contact, demo, order or check form, and any messages you send to hello@arithim.com or research@arithim.com. The order and check forms ask for your name, work email address, company and details of the work, such as site names or coordinates and a deadline. All these forms use Cloudflare Turnstile to block automated submissions and Resend to deliver your message to our inbox. You do not have to give us any personal information. If you leave out a required field we cannot deal with your request, and without a name and contact details we cannot reply.
+We collect the information you choose to send us: the details you enter in a contact, demo, order or check form, and any messages you send to hello@arithim.com or research@arithim.com. The order and check forms ask for your name, work email address, company and details of the work, such as site names or coordinates, what a seller says about them and a deadline.
+
+Pages for products we have not built ask for your name, email address and, except on the household page, your organisation, whether the price looks right where we show one, and your answer to a question about how you would use it. We use this to reply and to decide what to build. The Landowner check form asks for the location of the land and the name of the developer. If you send us a letter, it may name other people, and we use it only to prepare your report. Please do not send meter readings or other private documents through these forms.
+
+All our forms use Cloudflare Turnstile to block automated submissions and Resend to deliver your message to our inbox. You do not have to give us any personal information. If you leave out a required field we cannot deal with your request, and without a name and contact details we cannot reply.
 
 When you visit, Cloudflare, which hosts this site, processes technical data such as your IP address and request details so that it can deliver and protect the site. The site loads its fonts from our own servers and uses no advertising trackers.
 
@@ -5880,9 +5894,9 @@ The site stores one item in your browser's local storage, your light or dark the
 
 We count how the site is used so that we can see which pages and products people are interested in and whether our forms get used. We count page views, opened samples, forms that someone has started to fill in and forms that have been sent. These are kept as daily totals by page, product and the kind of site the visitor came from: a search engine, an AI assistant, a social network, another website, our own site or none.
 
-Counting sets no cookie, stores nothing on your device and reads nothing stored there. The page looks at the referring address your browser gives it, works out which kind of site it is and sends us only that category. The counts hold no IP address, visitor identifier, device detail or anything you typed. Cloudflare, which hosts the site, handles your IP address to deliver it. While a count is being recorded we check the browser's description of itself to leave out automated visitors, and we do not keep it.
+Counting sets no cookie and stores nothing on your device. The page reads the referring address your browser gives it and whether your browser asks not to be tracked. It works out which kind of site you came from and sends us that category, the page, the product and what was counted. The counts hold no IP address, visitor identifier, device detail or anything you typed. Cloudflare, which hosts the site, handles your IP address to deliver it. While a count is being recorded we check the browser's description of itself to leave out automated visitors, and we do not keep it.
 
-Our lawful basis is legitimate interests in understanding and improving the site. We delete the daily totals after 25 months, which is long enough to compare one year with the next. If your browser sends Global Privacy Control or Do Not Track, we do not count your visit.
+Our lawful basis is legitimate interests in understanding and improving the site. We delete the daily totals after 25 months, which is long enough to compare one year with the next. You can object to being counted, free of charge, by turning on Global Privacy Control or Do Not Track in your browser's settings or through a browser extension. While either is on, we do not count your visits. Some browsers offer neither setting. The totals do not identify anyone, so we cannot find and remove visits that have already been counted.
 
 ## How we use it
 
@@ -5912,7 +5926,7 @@ The Call us button on this site lets you speak or type to Arithim's AI assistant
 
 ## What we collect from calls and chats
 
-Your voice is processed live so that it can be turned into text. We ask the voice provider not to keep the audio. We keep the transcript of the conversation, the details you choose to give (such as your name, organisation, email address or phone number, and what you want to talk about), a short summary, and technical data such as your IP address, which we store only as a salted hash and use to prevent abuse and limit repeated use.
+Your voice is processed live so that it can be turned into text. We ask the voice provider not to keep the audio. We keep the transcript of the conversation, the details you choose to give (such as your name, organisation, email address or phone number, and what you want to talk about), a short summary, and technical data such as your IP address, which we store only as a salted hash and use to prevent abuse and limit repeated use. The transcript and summary are emailed to us so that a person can reply.
 
 If a call or chat fails to connect, your browser sends us a short technical report (browser type and the steps that failed, with no transcript text) so that we can fix the fault.
 
@@ -5922,7 +5936,7 @@ We use this information to answer your enquiry, to pass your message to a person
 
 ## Who processes it for us
 
-ElevenLabs processes your voice and runs the voice conversation. Anthropic provides the AI model that writes the assistants' replies. Cloudflare hosts this site, provides Turnstile, and stores the call records and the daily visit counts. Resend delivers the messages from our forms and the internal notification emails to our inbox. Each acts as a processor on our instructions, under its data processing terms. We do not sell this information and do not use it for marketing.
+ElevenLabs processes your voice and runs the voice conversation. Anthropic provides the AI model that writes the assistants' replies. Cloudflare hosts this site, provides Turnstile, and stores the call records and the daily visit counts. Resend delivers the messages from our forms and the internal notification emails, which include call transcripts, to our inbox. Each acts as a processor on our instructions, under its data processing terms. We do not sell this information and do not use it for marketing.
 
 Each provider publishes the list of companies it uses to deliver its service: Cloudflare sub-processors, Resend sub-processors, Anthropic sub-processors and ElevenLabs sub-processors. Those lists change from time to time, and the provider is responsible for keeping its own up to date.
 
@@ -5932,7 +5946,7 @@ Some of our providers handle data in the United States and other countries outsi
 
 ## How long we keep it
 
-ElevenLabs does not keep the audio and keeps conversation data for no more than 30 days. Our own records of calls and chats are deleted after 90 days. We keep enquiries for up to 24 months after our last contact with you. If you become a client or customer we keep the records for the relationship and six years after it ends. Order and invoice records are kept for six years after the end of the tax year. Daily visit counts are deleted after 25 months.
+ElevenLabs does not keep the audio and keeps conversation data for no more than 30 days. The records of calls and chats in our database are deleted after 90 days. We also receive each transcript by email. We keep those emails for up to 24 months after our last contact with you, like any other enquiry. We keep enquiries for up to 24 months after our last contact with you. If you become a client or customer we keep the records for the relationship and six years after it ends. Order and invoice records are kept for six years after the end of the tax year. Daily visit counts are deleted after 25 months.
 
 ## Your rights
 

@@ -6,12 +6,12 @@ Arithim Ltd is based in London. It also sells other data products and software, 
 
 ## Products
 
-- [Portfolio screen](https://arithim.com/product-portfolio-screen.html): A portfolio screen checks every claim in a seller's site list against the public record and marks it confirmed, contradicted, not verifiable or seller-supplied.
+- [Portfolio screen](https://arithim.com/product-portfolio-screen.html): A portfolio screen checks every claim in a seller's site list against the public record and marks it confirmed, contradicted, not verifiable, seller-supplied or outstanding.
 - [Site feasibility report](https://arithim.com/product-site-feasibility-report.html): A feasibility report on one site in Great Britain: a verdict with reasons, constraints on a map, grid, planning, economics, contacts and sources.
 - [Battery storage siting report](https://arithim.com/product-battery-siting-report.html): A report on one battery storage site in Great Britain covering grid, planning, land and returns, with the source of every published figure and the date we read it.
-- [Landowner check](https://arithim.com/product-landowner-check.html): A two page check for landowners and land agents: what is recorded on the land, a nearby grid point, the developer's schemes on the planning register and what the letter asks of you.
+- [Landowner check](https://arithim.com/product-landowner-check.html): A two page check for farm businesses and land agents: what is recorded on the land around a postcode, a nearby grid point, the developer's schemes on the planning register and what the letter asks of you.
 - [Site Finder](https://arithim.com/product-site-finder.html): Screen land in Great Britain for solar, battery and onshore wind, and see the grid, planning and economics for each site before you spend on surveys. The enterprise platform licence is from £30,000 a year ex VAT.
-- [Market Watch](https://arithim.com/product-market-watch.html): Market Watch follows company holdings by group and substation, exposed Gate 2 positions, idle connections and changes, with a weekly email digest.
+- [Market Watch](https://arithim.com/product-market-watch.html): Market Watch follows company holdings by group and substation, exposed Gate 2 positions, idle connections and changes. It is on request while the weekly updates are paused.
 - [Data API and MCP](https://arithim.com/product-data-api.html): A read-only API and MCP server for your tools and AI assistants: projects, substations, map cells, company holdings and changes, each with its source, date and licence.
 - [Grid pre-screen](https://arithim.com/product-grid-pre-screen.html): A screen of one or more battery sites in Great Britain: the nearest connection points, the headroom the operator publishes and who already holds capacity.
 - [Planning risk screen](https://arithim.com/product-planning-risk-screen.html): A desk screen of one solar or battery site in Great Britain for farmland, peat, heritage and protected sites, prepared on request.
@@ -33,11 +33,11 @@ Arithim Ltd is based in London. It also sells other data products and software, 
 
 ## Case studies
 
-- [What has Arithim built? Products and case studies overview](https://arithim.com/case-studies.html): Arithim's own products, and three write-ups of reporting, approval and billing projects. No client is named and no measured results are claimed.
+- [What has Arithim built? Products and case studies overview](https://arithim.com/case-studies.html): Arithim's own products, and three write-ups of projects Tarun worked on before he founded Arithim. No organisation is named and no measured results are claimed.
 - [Compliance & Vendor Approval System](https://arithim.com/case-compliance-vendor-approval.html): Structured workflows for approval, evidence collection and stakeholder coordination, without flattening the human judgment compliance depends on.
 - [Find Me A Job](https://arithim.com/case-find-me-a-job.html): An AI job-search product that reads a candidate's profile, matches it against live listings, and returns a short list of roles worth applying for.
 - [Operational Intelligence Platform](https://arithim.com/case-operational-intelligence-platform.html): A connected reporting and decision-support layer built over fragmented operational data, designed to give teams one view of how the business runs.
-- [Telecommunications Billing Infrastructure](https://arithim.com/case-telecommunications-billing.html): Process modernisation and systems integration for reliable billing coordination, where precision across data, process and commercial operations is non-negotiable.
+- [Telecommunications Billing Infrastructure](https://arithim.com/case-telecommunications-billing.html): Process modernisation and systems integration for reliable billing coordination, where small errors are costly.
 - [Unrejectable](https://arithim.com/case-unrejectable.html): An AI tool that pressure-tests a job application before a human sees it, then tells the candidate exactly what to fix to get past the first cut.
 
 ## Insights

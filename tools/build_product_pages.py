@@ -10,7 +10,7 @@ the same for every product and live here and in site.css. Each entry in content/
   status, status_note          Available or On request, and one line of context under the buttons
   cta                          the button label
   benefits_h, benefits         heading and [title, text] cards: why teams choose it
-  gets_h, gets                 heading and [title, text] cards: what you receive
+  gets_h, gets                 heading and [title, text] cards: what you receive. Leave both out when benefits already says it
   who_h, who                   heading and [title, text] cards: who it is for
   steps_h, steps               heading and [title, text] cards: how it works, in the buyer's terms
   know_h, know                 heading and short honest points
@@ -199,10 +199,9 @@ def check_form(p: dict) -> str:
           {ef.note(r(o["free_note"]), "want=check")}
           {ef.note(f'<strong>{e(p["price"]["line"])}</strong>. ' + r(o["full_note"]), "want=full")}
           {ef.who("eq")}
-          <div data-when="want=check">{ef.field("eq-sites", "sites", "Three site names or coordinates", rows=4)}</div>
+          <div data-when="want=check">{ef.field("eq-sites", "sites", o["sites_label"], rows=5, help_text=o["sites_help"])}</div>
           <div data-when="want=full">{ef.field("eq-number", "number_of_sites", "Number of sites", auto="off")}</div>
-          {ef.field("eq-deadline", "deadline", "Deadline", required=False)}
-          {ef.note("Please do not paste confidential seller documents. Site names or coordinates are enough to start.")}"""
+          {ef.field("eq-deadline", "deadline", "Deadline", required=False)}"""
     terms = ef.note("The check is free and there is nothing to pay.", "want=check") + ef.note(REQUEST, "want=full")
     return ef.form("energy", p["slug"], body, "Send", terms=terms)
 
@@ -221,6 +220,8 @@ def enquire_section(p: dict) -> str:
     return section("enquire", eyebrow, p["cta_h"], inner)
 
 
+CONFIRMED_NOTE = ("The confirmed lines in this sample come from our list of planning consent rules, and not from a record of the site. "
+                  "The sites are invented, so no record of them exists.")
 EVIDENCE_CAPTION = "Sample data. The seller and the sites are invented."
 
 
@@ -237,7 +238,7 @@ def evidence_section() -> str:
         + picture.figure("ps-sources", (1556, 484), (524, 396),
                          "Sample report sources appendix: SP Energy Networks and SSEN Distribution data read on 26 October 2026, UK Power Networks data read on 1 January 2027.",
                          EVIDENCE_CAPTION, "Where does the record come from?"))
-    return section("report", "THE REPORT", "What does the report look like?", figs)
+    return section("report", "THE REPORT", "What does the report look like?", f'<p class="tsg-lead">{e(CONFIRMED_NOTE)}</p>' + figs)
 
 
 NOT_BUILT = "Not built yet"
@@ -485,8 +486,8 @@ def render(p: dict, products: list[dict]) -> str:
         sections = [parts[k] for k in order]
     else:
         sections = ([globe.render(p["globe"], "globe") + "\n"] if p.get("globe") else []) + [
-            section("benefits", "WHY TEAMS CHOOSE IT", p["benefits_h"], cards(p["benefits"])),
-            section("gets", "WHAT YOU GET", p["gets_h"], cards(p["gets"])),
+            section("benefits", "WHY TEAMS CHOOSE IT" if p.get("gets") else "WHAT YOU RECEIVE", p["benefits_h"], cards(p["benefits"])),
+            *([section("gets", "WHAT YOU GET", p["gets_h"], cards(p["gets"]))] if p.get("gets") else []),
             section("who", "WHO IT IS FOR", p["who_h"], cards(p["who"])),
             section("steps", "HOW IT WORKS", p["steps_h"], cards(p["steps"], numbered=True)),
             section("know", "GOOD TO KNOW", p["know_h"], f'<ul class="as-list">{know}</ul>'),

@@ -68,7 +68,7 @@ It depends on which network the site connects to. Projects that connect to, or c
 | Transmission Entry Capacity (TEC) register, from NESO | Projects that hold contracts for transmission entry capacity, built and unbuilt | Project name and number, customer, connection site, MW, effective date, status, gate |
 | Embedded Capacity Register, from each distribution network operator | Sites connected, or with an accepted offer, at 1 MW of export or more | Customer, site, substation, capacity, connection status, date accepted |
 
-The size threshold varies. The industry rules require the distribution registers to list sites with 1 MW or more of export capacity. National Grid Electricity Distribution says its own register goes down to 50 kW. The rules also say each register must be updated within 10 working days of the end of the month, so an entry can be several weeks behind events.
+The size threshold varies. The industry rules require the distribution registers to list sites with 1 MW or more of export capacity. National Grid Electricity Distribution says its own register goes down to 50 kW. UK Power Networks now asks people to register and log in to see its data, so you may need a free account to view it. The rules also say each register must be updated within 10 working days of the end of the month, so an entry can be several weeks behind events.
 
 The TEC register also lists some projects connected to a distribution network, marked "Embedded". It is worth searching both.
 

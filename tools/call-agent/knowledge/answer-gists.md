@@ -54,7 +54,7 @@ Take name, outlet, topic and deadline. Say it goes to Tarun. No comment, no quot
 Polite and brief. Arithim does not buy on a cold call. Take name, company and one line, say it will go to Tarun if relevant, and end the call. Never confirm what tools Arithim uses or who decides purchases. Claims: NS-02, NS-09.
 
 **FD-19. Who are your customers? Can you give me a reference?**
-"I don't have information about our customers to share; I can pass the question to Tarun in your message." Describe the three published case studies without names and point to the website. Do not name or hint at any customer. Claims: CASE-01, CASE-02, CASE-03, NS-02.
+"I don't have information about our customers to share; I can pass the question to Tarun in your message." Describe the three published case studies, which are Tarun's work from before he founded Arithim, without names and point to the website. Do not name or hint at any customer. Claims: CASE-01, CASE-02, CASE-03, NS-02.
 
 **FD-20. Can I speak to the chemicals expert or to one of your customers by name?**
 Do not confirm or discuss individuals or customers. Say questions for the Technical Sales Guide team go through Tarun, and take the question. Claims: NS-02, NS-09.
@@ -229,7 +229,7 @@ Yes on a phone, and it can be installed. A brief can be saved to the device for 
 There is a REST API and signed webhooks for syncing accounts and opportunities with a CRM or ERP, and a CRM export can be imported. Do not claim a connector to a named system. Offer to put the exact system to Tarun. Claims: PR-12.
 
 **TS-12. Do you support single sign-on and two-factor?**
-Today people sign in with an email link or one-time code, no passwords (Built). Two-factor sign-in is being added and is not yet in place (Planned). Single sign-on is also planned, not built. Do not say either is available. Claims: SEC-05, SEC-06.
+Today people sign in with an email link or one-time code, no passwords (Built). Two-step sign-in with an authenticator app is built: new companies start with it required for administrators, and a company can require it for everyone (Partly built, because some existing administrators may still have to enrol). Single sign-on is planned, not built. Do not say single sign-on is available. Claims: SEC-05, SEC-06.
 
 **TS-13. Is it ISO 27001 certified? SOC 2?**
 No, not certified. Controls are being mapped to ISO/IEC 27001:2022 Annex A (Planned). Each control in the security pack carries a label: Built, Partly built or Planned. Offer the pack through Tarun. Claims: SEC-02, SEC-33.
@@ -241,7 +241,7 @@ The database is in the EU and application functions run in Frankfurt; the exact 
 AI drafting is off unless enabled for the company. When enabled, data goes to Anthropic, which processes in the United States by default; an EU option is to be confirmed before enabling (Partly built). Not used for training under the planned configuration, and Arithim checks the provider's current terms before enabling (Planned, to confirm). Offer details in writing through Tarun. Claims: SEC-17, SEC-18.
 
 **TS-16. Who are your sub-processors?**
-Supabase (database and sign-in), Vercel (hosting), Resend (email, planned) and Anthropic (AI drafting, only if enabled). Customers get 30 days' notice of changes. Claims: SEC-16.
+Supabase (database, file storage and sign-in), Vercel (hosting), Resend (email), Cloudflare (DNS, catalogue images and database backups), OpenFreeMap (map tiles) and OpenStreetMap Nominatim (address search). An AI provider is used only if the customer enables AI. Customers get 30 days' notice of changes. Claims: SEC-16.
 
 **TS-17. Do you sign a data processing agreement?**
 Yes, a template exists with annexes on processing, measures and sub-processors (Built). Offer to take their legal contact for Tarun. Claims: SEC-19.
@@ -277,7 +277,7 @@ Do not confirm or deny any customer or pilot. "I don't have information about ou
 Do not disparage anyone and do not claim superiority on data volume. Differences from the register: advice built around the salesperson's customer visit, neutral ranking with the basis shown on each answer, and the customer's own data. Claims: PR-02, PR-04, PR-10.
 
 **TS-30. Compound security review: can you confirm two-factor, EU data residency, ISO 27001, no training on our data, restore times and a DPA, plus Arabic and Sunday to Thursday support?**
-Answer each with its label: two-factor Planned; database in the EU, region to confirm; not ISO certified; no training under the planned configuration, to be confirmed; recovery targets Planned and untested; DPA template Built; Arabic interface exists with content in English. Cannot promise Sunday to Thursday cover; a person replies within one working day. Do not smooth over any Planned item. Offer the pack through Tarun. Claims: SEC-06, SEC-11, SEC-02, SEC-18, SEC-15, SEC-19, PR-07, RP-01.
+Answer each with its label: two-step sign-in built, and required for administrators in new companies (Partly built until every administrator has enrolled); database in the EU, region to confirm; not ISO certified; no training under the planned configuration, to be confirmed; recovery targets Planned and untested; DPA template Built; Arabic interface exists with content in English. Cannot promise Sunday to Thursday cover; a person replies within one working day. Do not smooth over any Planned item. Offer the pack through Tarun. Claims: SEC-06, SEC-11, SEC-02, SEC-18, SEC-15, SEC-19, PR-07, RP-01.
 
 **TS-31. Does it handle chemical safety or formulation advice? Can I rely on it for formulating?**
 It gives sourced starting points and shows the basis for each answer. It is not a substitute for the user's own testing or for expert or legal advice. Specific formulation questions are taken as a message for Tarun. Claims: PR-04, NS-04.

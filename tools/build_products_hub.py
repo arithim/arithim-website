@@ -29,7 +29,7 @@ LEAD = "Checks, reports and data on energy sites, and sales software for chemica
 
 FAQ = [
     ("Which Arithim products can I buy now?",
-     "For energy sites: the portfolio screen, the site feasibility report, the battery storage siting report, the landowner check, Site Finder, Market Watch and the data API. Each page has a price and a form. The grid pre-screen and planning risk screen are quoted on request. The Technical Sales Guide for chemical distributors starts with a demo and a pilot."),
+     "For energy sites: the portfolio screen, the site feasibility report, the battery storage siting report, the landowner check, Site Finder and the data API. Each page has a price and a form. Market Watch, the grid pre-screen and the planning risk screen are on request. The Technical Sales Guide for chemical distributors starts with a demo and a pilot."),
     ("What does \"Not built yet\" mean?",
      "The product does not exist and nobody can buy it. Its page shows an invented sample of what it could look like, so that you can tell us whether you would use it."),
     ("Does Arithim take on other work?",
@@ -53,7 +53,7 @@ def grid(items: list[dict]) -> str:
 NOT_BUILT = "Not built yet"
 SHELVES = [("Energy and land", {"Energy and land"}), ("Chemicals and trade", {"Chemicals and trade"}), ("Checks on suppliers and companies", {"Suppliers"}),
            ("Software for running a company", {"Find", "Run", "Enterprise software"})]  # heading, and the "family" values in products.json shown under it
-DEV_LEAD = "We will build these for the first customers who ask, and we take no payment for them now."
+DEV_LEAD = "None of these exists yet. We are asking who would use them before we build any, and we take no payment for them now."
 
 
 def unbuilt() -> list[dict]:
