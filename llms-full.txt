@@ -96,15 +96,15 @@ Call us
 
 ---
 
-## A production-minded AI practice, not a hype machine.
+## What does Arithim do, and who runs it?
 
 URL: https://arithim.com/about.html
 
 ABOUT ARITHIM
 
-# A production-minded AI practice, not a hype machine.
+# What does Arithim do, and who runs it?
 
-Arithim checks the grid and planning claims behind energy sites in Great Britain, and builds technical sales software for chemical distributors. We are based in London. We also make other software and data products, and help regulated businesses put AI into the workflows they already run.
+Arithim checks the grid and planning claims behind energy sites in Great Britain, and builds technical sales software for chemical distributors. We are based in London. We also make other software and data products, and take on AI and automation work for regulated businesses.
 
 HOW WE THINK
 
@@ -128,7 +128,7 @@ FOUNDER
 
 Applied AI & operational systems, London
 
-Tarun founded Arithim to close the gap between AI potential and operational reality. With a background spanning enterprise systems, SAP ERP environments, and regulated industry workflows, he builds AI that survives contact with real operations, where auditability, integration, and trust matter more than novelty.
+Tarun founded Arithim in 2026. His background is in enterprise systems, SAP ERP and regulated industries, where people need to trace an answer back to its source. He does the work and replies to enquiries himself.
 
 Talks and speaker profile →
 
@@ -152,73 +152,21 @@ Call us
 
 ---
 
-## Software and data products from Arithim
+## What can I buy from Arithim?
 
 URL: https://arithim.com/products.html
 
 PRODUCTS
 
-# Software and data products from Arithim
+# What can I buy from Arithim?
 
-Enterprise software for distributors and regulated firms, data products for energy developers and risk teams, and SaaS for people looking for work.
+Checks, reports and data on energy sites, and sales software for chemical distributors.
 
-ENTERPRISE SOFTWARE
+## Energy sites
 
-## Enterprise software
+Checks, reports and data on energy sites in Great Britain.
 
-Set up for each customer on their own data, starting with a demo or a pilot.
-
-For chemical and ingredient distributors
-
-### Technical Sales Guide
-
-Demos and pilots
-
-Rank products by application and condition, with cost in use, landed cost and country registrations beside each one.
-
-Learn more →For developer and fund teams in Great Britain
-
-### Site Finder
-
-Available
-
-The enterprise origination desk: ranked sites for solar, battery and onshore wind, with the evidence behind every number.
-
-Learn more →For CISOs and security teams
-
-### AI model inventory
-
-Early access
-
-Know which AI models your business runs on, and prove it with a dated report.
-
-Learn more →
-
-DATA PRODUCTS
-
-## Data products
-
-Sourced answers on energy sites, grid, planning and companies. Order a report, or use them through an API.
-
-### Energy sites, grid and planning
-
-For landowners and land agents
-
-### Landowner check
-
-Available
-
-Had a letter from a developer? One page on your land, the grid, the developer and the terms.
-
-£195 a reportLearn more →For developers, consultants and funds
-
-### Site feasibility report
-
-Available
-
-A verdict on one solar, battery or wind site, with the reasons and the sources.
-
-£1,950 a siteLearn more →For funds, lenders and developers
+For funds, lenders and developers
 
 ### Portfolio screen
 
@@ -226,43 +174,39 @@ Available
 
 Check every claim in a seller's site list against the public record before you pay.
 
-From £7,500Learn more →For battery developers and landowners in Great Britain
+From £7,500Learn more →For developers, consultants and funds
+
+### Site feasibility report
+
+Available
+
+A verdict on one solar or battery site, with the reasons and the sources.
+
+£1,950 a siteLearn more →For battery developers and landowners in Great Britain
 
 ### Battery storage siting report
 
-Early access
+Available
 
 Is this site worth pursuing as a battery site, and what would end it? One site, one report.
 
-£1,950 a siteLearn more →For battery developers and land teams
+£1,950 a siteLearn more →For landowners and land agents
 
-### Grid pre-screen
+### Landowner check
 
-Early access
+Available
 
-How close is a site to grid headroom, and who already holds capacity there?
+Had a letter from a developer? Two pages on your land, the grid, the developer and the terms.
 
-Learn more →For solar, battery and wind developers
+£195 a reportLearn more →For developer and fund teams in Great Britain
 
-### Planning risk screen
+### Site Finder
 
-Early access
+Available
 
-Spot the planning constraints that could stop a site, before you pay for surveys.
+A map that ranks land for solar, battery and onshore wind, with the grid, planning and cost evidence for each site.
 
-Learn more →For installers, lenders and landlords
-
-### Solar suitability check
-
-Planned
-
-Will solar work at this address? A plain verdict, the reasons and a yield estimate.
-
-Learn more →
-
-### Grid market data and API
-
-For developers, funds and advisers
+From £30,000 a yearLearn more →For developers, funds and advisers
 
 ### Market Watch
 
@@ -278,51 +222,49 @@ Available
 
 A read-only API and MCP server so your tools and AI assistants can read the grid, with sources.
 
-From £18,000 a yearLearn more →
+From £18,000 a yearLearn more →For battery developers and land teams
 
-### Company and counterparty data
+### Grid pre-screen
 
-For accountants, lenders and platforms
+On request
 
-### UK company check
+What do the grid records say about your battery sites, and who already holds capacity there?
 
-Planned
+Learn more →For solar and battery developers
 
-Check who is behind a UK company, with a dated source for every fact.
+### Planning risk screen
+
+On request
+
+Which mapped planning constraints touch your site?
 
 Learn more →
 
-SAAS
+## Chemical distribution
 
-## SaaS
+Software for the people who sell chemicals and ingredients.
 
-Live on the web and open to anyone. Sign up on each product's site.
+For chemical and ingredient distributors
 
-For people looking for work
+### Technical Sales Guide
 
-### Find Me A Job
+Demos and pilots
 
-Live
+Rank products by application and condition, with cost in use, landed cost and country registrations beside each one.
 
-Describe yourself once and get a short list of roles worth applying for.
-
-Visit the site →For people applying for jobs
-
-### Unrejectable
-
-Live
-
-Find the fixable reasons your CV could be turned down, before anyone sees it.
-
-Visit the site →
-
-NOT BUILT YET
+Learn more →
 
 ## In development
 
-We have not built these. Each page shows what the product would look like, with sample data and a price to test. We build one for the first customers who ask.
+We will build these for the first customers who ask, and we take no payment for them now.
 
 ### Energy and land
+
+#### Solar suitability check
+
+How do I check whether solar will work on a building?
+
+Not built yet
 
 #### Grid claim check
 
@@ -374,7 +316,13 @@ Does the UK carbon border tax apply to what I import?
 
 Expected price: £450 a checkNot built yet
 
-### Suppliers
+### Checks on suppliers and companies
+
+#### UK company check
+
+How do I check a UK company before I do business with it?
+
+Not built yet
 
 #### AI vendor check
 
@@ -382,15 +330,19 @@ Is it safe to let staff use this AI tool at work?
 
 Expected price: £49 a vendor, or £99 a month to watch up to 20Not built yet
 
-### Find
+### Software for running a company
+
+#### AI model inventory
+
+How do I find out which AI models my company runs, and prove it?
+
+Not built yet
 
 #### Find Me A Tender
 
 How do I find public tenders my company can actually win?
 
 Expected price: £49 a monthNot built yet
-
-### Run
 
 #### Agent register
 
@@ -403,8 +355,6 @@ Expected price: from £400 a monthNot built yet
 Can an AI answer my company's phone and website enquiries?
 
 Expected price: £99 a month plus call minutesNot built yet
-
-### Enterprise software
 
 #### Estate
 
@@ -436,21 +386,21 @@ Why is our IT service desk slow?
 
 Expected price: £3,500, fixedNot built yet
 
-FREQUENTLY ASKED
-
 ## Questions about our products
 
-Which Arithim products can I try or buy now?
+Which Arithim products can I buy now?
 
-Site Finder, the landowner check, the site feasibility report, the portfolio screen, Market Watch and the data API are available now, ordered on their pages. The Technical Sales Guide runs as demos and pilots. Find Me A Job and Unrejectable are live. The AI model inventory and three of the data products are in early access, and two more are planned. The products listed under In development are not built yet.
+For energy sites: the portfolio screen, the site feasibility report, the battery storage siting report, the landowner check, Site Finder, Market Watch and the data API. Each page has a price and a form. The grid pre-screen and planning risk screen are quoted on request. The Technical Sales Guide for chemical distributors starts with a demo and a pilot.
 
-What is the difference between enterprise software, data products and SaaS?
+What does "Not built yet" mean?
 
-Enterprise software is set up for each customer on their own data, starting with a demo or a pilot. Data products give you sourced answers on a site, a grid connection, a planning risk or a company, as a report or through an API. SaaS products are the same for everyone, and you sign up on their website.
+The product does not exist and nobody can buy it. Its page shows an invented sample of what it could look like, so that you can tell us whether you would use it.
 
-Does Arithim build software for clients too?
+Does Arithim take on other work?
 
-Yes. We also take on AI readiness work, automation, SAP ERP reporting, websites, training and regulatory systems for clients. The services page has the details.
+Yes. We take on AI readiness, automation, SAP ERP reporting, websites, training and regulated approval workflows. The services page has the details.
+
+We also run two job search sites, Find Me A Job and Unrejectable.
 
 Call us
 
@@ -1242,208 +1192,6 @@ Call us
 
 ---
 
-## Know every AI model your business runs on, and prove it.
-
-URL: https://arithim.com/product-ai-model-inventory.html
-
-AI MODEL INVENTORY · FOR CISOS AND SECURITY TEAMS · UK
-
-# Know every AI model your business runs on, and prove it.
-
-An AI model inventory for CISOs, heads of cybersecurity and security architects. See which models your applications, suppliers and teams use, flag the ones you have ruled out, and give your board and your customers a dated report.
-
-Book a scoping call →Early access
-
-In early access. Tell us which models or rules you need to answer for and we will scope it with you.
-
-Five dotted trees sway gently, one for each model in a sample inventory. Three steady trees each have a bird perched on them to show they are approved. A bird circles the fourth because that model is still in review, and the fifth wilts and carries a single amber dot because it is flagged. All names and figures are samples.
-
-WHERE YOUR MODELS RUN
-
-## The models behind your business sit in more places than one team can see.
-
-Applications, suppliers and teams call models hosted in many regions. The inventory records which ones you rely on, so a board or a customer gets one dated answer.
-
-A dotted globe turning slowly, with arcs linking cities on several continents. A decorative illustration, not real data.
-
-WHY TEAMS CHOOSE IT
-
-## Why security teams choose it
-
-### One answer for the board
-
-Which AI models do we depend on, and are any of them ruled out? Give a clear, current answer in place of a spreadsheet nobody trusts.
-
-### Shadow AI brought into view
-
-Find the models your teams, products and suppliers use that nobody signed off, so you can approve, replace or retire them.
-
-### Evidence on request
-
-A dated report you can hand to customers, auditors and supervisors when they ask what runs in your estate.
-
-### A fast answer when the rules change
-
-When a customer, a regulator or a government names a model you must stop using, see where you use it and what to do next.
-
-WHAT YOU GET
-
-## What you get
-
-### An AI model inventory
-
-Every model in use, where it runs and who owns it.
-
-### A verdict on each model
-
-Approved, review or flagged against your own policy.
-
-### Supplier visibility
-
-Which of your suppliers' products rely on models you have ruled out, and the questions to put to them.
-
-### A dated attestation report
-
-Its scope, date and findings stated, ready to share.
-
-### A route to fix it
-
-Help to replace a flagged model and to check that quality holds.
-
-### Assurance that stays current
-
-Regular refreshes, so your answer does not go stale.
-
-WHO IT IS FOR
-
-## Who is it for?
-
-### CISOs and heads of cybersecurity
-
-Answer the AI question with evidence, for your board and your customers.
-
-### Security architects
-
-Know which models are deployed and where, so you can design controls around them.
-
-### Risk, compliance and third party risk teams
-
-Fill supplier questionnaires and AI governance registers with facts.
-
-### Suppliers to government and large customers
-
-Answer "does your product use this model?" with evidence, not an email.
-
-HOW IT WORKS
-
-## From first call to finished report
-
-01
-
-### Scope
-
-Tell us what you need to evidence, to whom, and which rules or customer requirements apply.
-
-02
-
-### Assess
-
-We map the AI models in use across your business and your suppliers.
-
-03
-
-### Report
-
-You receive your inventory, a verdict on each model and a dated report, plus a plan for anything flagged.
-
-GOOD TO KNOW
-
-## Before you start
-
-The report states what it covered, what it did not and how confident we are in each finding. It is an attestation, not a guarantee about every system in your company.
-
-Some use cannot be seen from company systems, such as AI on personal devices. The report says so.
-
-A model that runs inside a supplier's own service can only be confirmed with the supplier's help. Where it cannot be, the report marks it open.
-
-It does not need to see your prompts or your customers' data.
-
-It is not a legal opinion on whether a rule applies to you.
-
-FREQUENTLY ASKED
-
-## Questions about AI model inventory
-
-What is an AI model inventory?
-
-A current list of the AI models your business uses, in your products, your systems and your suppliers' services, with where each runs, who owns it and whether it is approved.
-
-Is this the same as AI security posture management, shadow AI discovery or a CASB?
-
-Those tools watch and control how AI is used. This answers a different question: which models are in use, and can you prove it. It can sit alongside them.
-
-Why not just ask teams and suppliers?
-
-You should, and we help you structure the questions. Answers from people are incomplete and go out of date quickly, and a questionnaire is not evidence. The inventory gives you something to check them against.
-
-Does it find shadow AI?
-
-It looks for AI use that is not on your approved list, across the areas we agree in scope, and says what it could not see.
-
-Does it cover AI inside our suppliers' products?
-
-Where it shows up in your own estate and with the supplier's help. Where it cannot be confirmed, the report marks it open and suggests the question to put to the supplier.
-
-Do you need agents on our endpoints or changes to our network?
-
-We agree what access is needed before we start. We aim to work from what you already have, with read-only access, and we do not sit in the path of your live traffic.
-
-Does it read our prompts or customer data?
-
-No. It does not need to.
-
-Can it show open models running on our own GPUs?
-
-Yes, if you want that in scope.
-
-Does it help with ISO 42001, the NIST AI RMF, the EU AI Act or customer questionnaires?
-
-It gives you the factual inventory those frameworks and questionnaires ask for. It does not certify compliance and it is not legal advice.
-
-Which models can it flag, for example DeepSeek?
-
-Whichever your policy rules out. Governments and customers have started naming particular models, and we flag whatever you list.
-
-Is the report a certificate?
-
-No. It is an attestation report that states its scope and date and says what we found in that scope. It does not claim to prove that nothing ruled out exists anywhere in your company.
-
-How do we know the answer is complete?
-
-The report says what was covered, what was not and our confidence in each finding. Where it is partial, we tell you, and we tell you what would close the gap.
-
-Do UK firms have to keep an AI model inventory?
-
-Not by a single UK rule that we can point to. Customers, suppliers and risk teams are asking the question, and frameworks such as ISO 42001 expect a register of AI in use. We will tell you if you do not need it.
-
-How long does it take, and what does it cost?
-
-We scope it with you first, agree a first milestone, then quote.
-
-Related: Estate
-
-## Need a straight answer on which AI you run?
-
-Tell us what you need to show and to whom. We will tell you what the inventory would cover and whether it is worth doing.
-
-Book a scoping call →
-
-Prefer email? Write to hello@arithim.com.
-
-Call us
-
----
-
 ## What can Arithim build or fix for your business?
 
 URL: https://arithim.com/services.html
@@ -1466,7 +1214,7 @@ Workflow analysisData readinessRanked use casesRisk & governance
 
 ## AI Systems & Automation →
 
-Less time spent on invoices, forms and reports. They are read, checked and sent to the right person, and your staff can ask questions of their own documents. Built on a 90-day model.
+Less time spent on invoices, forms and reports. They are read, checked and sent to the right person, and your staff can ask questions of their own documents.
 
 Document processingAnswers from your documentsIntegrationsMonitoring
 
@@ -1506,11 +1254,11 @@ PRODUCTS
 
 ## Our products →
 
-Besides client work, we build and sell our own software: the Technical Sales Guide for chemical and ingredient distributors, Site Finder and site reports for solar, battery and wind developers in Great Britain, the AI model inventory for IT and risk teams, and Find Me A Job and Unrejectable for people looking for work.
+We also build and sell our own products: the Technical Sales Guide for chemical and ingredient distributors, Site Finder and site reports for energy developers and buyers in Great Britain, and Find Me A Job and Unrejectable for people looking for work.
 
 ## Not sure where to start?
 
-Most engagements begin with a readiness assessment. We will tell you honestly what is worth building.
+A readiness assessment is a good place to begin. We will tell you honestly what is worth building.
 
 Book a readiness call →
 
@@ -1586,7 +1334,7 @@ A short piece of work that tells you where AI will pay off in your organisation 
 
 ### How long does an AI readiness assessment take?
 
-Most take a few weeks.
+It depends on how many teams and systems you want covered. We agree the dates with you before we start.
 
 ### Do we need clean data before we start?
 
@@ -1610,7 +1358,7 @@ It is scoped first, after a conversation about what you need. We do not publish 
 
 ### Do we have to build with you afterwards?
 
-No. The plan is yours and is written so your team or another supplier can build from it. Most of our engagements do begin with a readiness assessment.
+No. The plan is yours and is written so your team or another supplier can build from it.
 
 ## Want to know where AI will pay off for you?
 
@@ -1634,7 +1382,7 @@ SERVICE 02 · AI SYSTEMS AND AUTOMATION
 
 ## Less manual work, inside the systems you already use.
 
-We take the manual, repetitive work out of your operations: reading documents and pulling out what you need, answering questions from your own information, and keeping reports current. It runs inside the systems you already have, and your team can audit and maintain it. Most builds go live on a 90-day model.
+We take the manual, repetitive work out of your operations: reading documents and pulling out what you need, answering questions from your own information, and keeping reports current. It runs inside the systems you already have, and your team can audit and maintain it.
 
 Scope a build →
 
@@ -1686,7 +1434,7 @@ FREQUENTLY ASKED
 
 ### How long does it take to build an AI automation?
 
-Most builds go into operation on a 90-day model, starting with the use case that offers the most value.
+It depends on the process and the systems it connects to. We start with one use case and agree the dates with you once we have scoped it.
 
 ### Will it work with our existing systems?
 
@@ -2110,111 +1858,81 @@ Call us
 
 ---
 
-## Evidence over adjectives.
+## What has Arithim built?
 
 URL: https://arithim.com/case-studies.html
 
 CASE STUDIES
 
-# Evidence over adjectives.
+# What has Arithim built?
 
-Selected work across energy, industrial, telecoms, and regulated environments. Each one shipped into real operations.
+Our own products come first. Below them are three write-ups of reporting, approval and billing projects. They describe the problem and the approach. They do not name the client or give measured results.
 
 OUR PRODUCTS
 
-Each product has its own page. The case studies below are client work. All products →
+Each product has its own page. All products →
 
-ENTERPRISE SOFTWARE · DEMOS AND PILOTS
-
-Technical Sales Guide
-
-Rank products by application and condition, with cost in use, landed cost and country registrations beside each one.
-
-ENTERPRISE SOFTWARE · AVAILABLE
-
-Site Finder
-
-The enterprise origination desk: ranked sites for solar, battery and onshore wind, with the evidence behind every number.
-
-ENTERPRISE SOFTWARE · EARLY ACCESS
-
-AI model inventory
-
-Know which AI models your business runs on, and prove it with a dated report.
-
-DATA PRODUCTS · AVAILABLE
-
-Landowner check
-
-Had a letter from a developer? One page on your land, the grid, the developer and the terms.
-
-DATA PRODUCTS · AVAILABLE
-
-Site feasibility report
-
-A verdict on one solar, battery or wind site, with the reasons and the sources.
-
-DATA PRODUCTS · AVAILABLE
+ENERGY SITES · AVAILABLE
 
 Portfolio screen
 
 Check every claim in a seller's site list against the public record before you pay.
 
-DATA PRODUCTS · EARLY ACCESS
+ENERGY SITES · AVAILABLE
+
+Site feasibility report
+
+A verdict on one solar or battery site, with the reasons and the sources.
+
+ENERGY SITES · AVAILABLE
 
 Battery storage siting report
 
 Is this site worth pursuing as a battery site, and what would end it? One site, one report.
 
-DATA PRODUCTS · EARLY ACCESS
+ENERGY SITES · AVAILABLE
 
-Grid pre-screen
+Landowner check
 
-How close is a site to grid headroom, and who already holds capacity there?
+Had a letter from a developer? Two pages on your land, the grid, the developer and the terms.
 
-DATA PRODUCTS · EARLY ACCESS
+ENERGY SITES · AVAILABLE
 
-Planning risk screen
+Site Finder
 
-Spot the planning constraints that could stop a site, before you pay for surveys.
+A map that ranks land for solar, battery and onshore wind, with the grid, planning and cost evidence for each site.
 
-DATA PRODUCTS · PLANNED
-
-Solar suitability check
-
-Will solar work at this address? A plain verdict, the reasons and a yield estimate.
-
-DATA PRODUCTS · AVAILABLE
+ENERGY SITES · AVAILABLE
 
 Market Watch
 
 Who holds the grid, which positions are exposed and what changed, with a weekly digest.
 
-DATA PRODUCTS · AVAILABLE
+ENERGY SITES · AVAILABLE
 
 Data API and MCP
 
 A read-only API and MCP server so your tools and AI assistants can read the grid, with sources.
 
-DATA PRODUCTS · PLANNED
+ENERGY SITES · ON REQUEST
 
-UK company check
+Grid pre-screen
 
-Check who is behind a UK company, with a dated source for every fact.
+What do the grid records say about your battery sites, and who already holds capacity there?
 
-SAAS · LIVE
+ENERGY SITES · ON REQUEST
 
-Find Me A Job
+Planning risk screen
 
-Describe yourself once and get a short list of roles worth applying for.
+Which mapped planning constraints touch your site?
 
-SAAS · LIVE
+CHEMICAL DISTRIBUTION · DEMOS AND PILOTS
 
-Unrejectable
+Technical Sales Guide
 
-Find the fixable reasons your CV could be turned down, before anyone sees it.
+Rank products by application and condition, with cost in use, landed cost and country registrations beside each one.
 
-CLIENT WORK
+PROJECT WRITE-UPS
 
 All work
 
@@ -2226,7 +1944,7 @@ Technical
 
 3 projects
 
-OPERATIONALJAN 2026
+OPERATIONAL
 
 ### Operational Intelligence Platform
 
@@ -2234,7 +1952,7 @@ A connected reporting and decision-support layer for fragmented operational data
 
 Read case study →
 
-WORKFLOWJAN 2026
+WORKFLOW
 
 ### Compliance & Vendor Approval System
 
@@ -2242,7 +1960,7 @@ Structured workflows for approval, evidence collection, and stakeholder coordina
 
 Read case study →
 
-TECHNICALJAN 2026
+TECHNICAL
 
 ### Telecommunications Billing Infrastructure
 
@@ -2300,7 +2018,7 @@ Status visibility
 
 THE OUTCOME
 
-Reduced approval ambiguity and improved evidence handling across operational teams. The system created a more dependable path for approvals while leaving room for human judgment where it mattered.
+The system was designed to keep evidence in one place and to show who owns each approval, while leaving the judgment to people. We have no measured results to publish.
 
 MORE WORK
 
@@ -2348,7 +2066,7 @@ Live
 
 THE PROBLEM
 
-Job seekers drown in near-duplicate listings spread across dozens of boards. Search is keyword-shallow, relevance is low, and the effort of filtering good roles from noise falls entirely on the candidate. Most people give up long before they run out of suitable jobs.
+The same job can appear on several boards, and keyword searches return many that do not fit. The work of sorting the good roles from the rest falls on the candidate.
 
 HOW IT WORKS
 
@@ -2364,7 +2082,7 @@ SHORTLIST
 
 WHY IT MATTERS
 
-Find Me A Job turns a demoralising scroll into a short list of roles a person can actually act on. It's a working example of Arithim's thesis: AI is most useful when it removes effort from a decision people already have to make.
+Find Me A Job gives a person a short list they can act on. The decision to apply stays with them.
 
 MORE WORK
 
@@ -2390,11 +2108,11 @@ URL: https://arithim.com/case-operational-intelligence-platform.html
 
 Case Studies / Operational Intelligence Platform
 
-OPERATIONAL MODERNIZATION
+OPERATIONAL MODERNISATION
 
 # Operational Intelligence Platform
 
-A connected reporting and decision-support layer built over fragmented operational data, so one team could finally see how the business actually runs.
+A connected reporting and decision-support layer built over fragmented operational data, designed to give teams one view of how the business runs.
 
 SECTOR
 
@@ -2404,13 +2122,13 @@ ENGAGEMENT
 
 Design & build
 
-TIMELINE
+FOCUS
 
-90-day build
+Operational reporting
 
 THE CHALLENGE
 
-The organisation needed a clearer view of operational activity across disconnected information sources. Reporting was slow, every team held a slightly different version of the truth, and coordination decisions were being made on stale numbers.
+The organisation needed a clearer view of operational activity across disconnected information sources. Reporting was slow, teams held slightly different figures, and coordination decisions were being made on stale numbers.
 
 THE APPROACH
 
@@ -2426,7 +2144,7 @@ DECISIONS
 
 THE OUTCOME
 
-An operational intelligence layer that made routine decisions easier to inspect, explain, and improve. Teams work from one live picture instead of reconciling spreadsheets.
+The layer was designed to let teams work from one picture and to make routine decisions easier to inspect and explain. We have no measured results to publish.
 
 MORE WORK
 
@@ -2476,11 +2194,11 @@ Telecommunications billing depends on precision across data, process, and commer
 
 THE APPROACH
 
-The work centered on modernising the coordination layer between technical inputs and operational execution, so dependencies are explicit and every billing decision has a clear, inspectable path.
+The work centred on modernising the coordination layer between technical inputs and operational execution, so dependencies are explicit and every billing decision has a clear, inspectable path.
 
 THE OUTCOME
 
-A clearer infrastructure for managing billing dependencies, resolving issues, and supporting repeatable operational control. Fewer surprises, faster resolution, and a foundation that holds up as volume grows.
+The design makes billing dependencies visible, so that an error can be traced to where it began. We have no measured results to publish.
 
 MORE WORK
 
@@ -2528,11 +2246,11 @@ Live
 
 THE PROBLEM
 
-Most applications are rejected at automated or first-pass screening, and the candidate never learns why. Good people get filtered out for fixable reasons, such as weak framing, missing keywords or unclear evidence, and keep repeating the same mistakes across every application.
+An application can be turned down at the first screening without the candidate learning why. Sometimes the reason is one they could have fixed, such as missing keywords or unclear evidence, and the same problem goes into the next application.
 
 HOW IT WORKS
 
-The candidate drops in their CV and the role they're targeting. Unrejectable analyses it against how screening actually works, pinpoints the weaknesses that get applications binned, and rewrites the framing so that what reaches a recruiter is hard to turn down.
+The candidate drops in their CV and the role they're targeting. Unrejectable compares the two, points out the weaknesses a screener could reject, and suggests clearer wording.
 
 DRAFT
 
@@ -5330,7 +5048,7 @@ What is the stop rule on your largest AI project?
 
 ## How Arithim helps
 
-We help regulated organisations take Claude-based agents and workflows from pilot to production, with the ownership, logging and approval steps built in from the start. Where the gap is evidence for review and approval, our compliance workflows capture it as the work moves through. If you're not sure which AI systems you run in the first place, the AI model inventory is a place to start.
+We help regulated organisations take Claude-based agents and workflows from pilot to production, with the ownership, logging and approval steps built in from the start. Where the gap is evidence for review and approval, our compliance workflows capture it as the work moves through. If you're not sure which AI systems you run in the first place, start with a list of the models each team and supplier uses. We have set out what an AI model inventory would hold, though we have not built one yet.
 
 ## Common questions
 
@@ -5390,13 +5108,13 @@ AI speaker · Fractional Chief AI Officer · London
 
 # Tarun Bulchandani
 
-Tarun Bulchandani gets AI agents out of the pilot stage and into real work at companies where an auditor will ask questions. He runs Arithim, a London AI consultancy in Anthropic's Claude Partner Network, and works as a fractional Chief AI Officer. He's now taking bookings for panels, roundtables, workshops and leadership coaching on agentic AI and AI governance.
+Tarun Bulchandani gets AI agents out of the pilot stage and into real work at companies where an auditor will ask questions. He runs Arithim, a London AI consultancy in Anthropic's Claude Partner Network, and is available as a fractional Chief AI Officer. He's now taking bookings for panels, roundtables, workshops and leadership coaching on agentic AI and AI governance.
 
 17mBritish Gas customer accounts moved onto one SAP billing system
 
 CHF 3bnNestlé's GLOBE SAP estate, which he helped simplify
 
-22%fewer UK IT applications at Aviva
+11%fewer UK IT applications at Aviva in 2021, as Aviva reported it, while he led architecture governance there
 
 ## SAP systems for household names
 
@@ -5408,19 +5126,19 @@ Billing came round again at British Gas. He worked on Project Jupiter, the £300
 
 GLOBE was Nestlé's attempt to run the whole company on one set of SAP systems. When it began in the early 2000s it was the world's largest SAP rollout, with an estimated cost of CHF 3 billion. By 2013 it served more than 170,000 users, and Nestlé started a Landscape Simplification programme to cut its complexity.
 
-Tarun joined the programme at Nestlé's head office in Vevey in 2015, as a senior enterprise architect. He also worked with SAP on whether Nestlé could move to S/4HANA. At Aviva he led architecture governance and IT simplification for the global insurer. His programme cut UK IT applications by 11% in its first year and 22% by 2022 and retired legacy systems, helping Aviva deliver £327m of cost savings.
+Tarun joined the programme at Nestlé's head office in Vevey in 2015, as a senior enterprise architect. He also worked with SAP on whether Nestlé could move to S/4HANA. At Aviva he led architecture governance and IT simplification for the global insurer. Aviva reported that it ran 11% fewer UK IT applications by the end of 2021 than in 2020.
 
 ## On the buyer's side at Sonnedix
 
 From 2023 to 2026 Tarun was Head of Architecture at Sonnedix, a global renewable energy producer. He built its first enterprise architecture function, started its Digital Lab for AI, led the architecture for its move to SAP S/4HANA Public Cloud and Salesforce, and ran Palantir Foundry and AIP with AI use cases in production.
 
-Running vendor strategy meant sitting through most of the enterprise AI pitches going. That's the view he now brings to clients, expert calls and investor due diligence.
+Running vendor strategy meant sitting through most of the enterprise AI pitches going. That's the view he now offers in advisory work, expert calls and investor due diligence.
 
 ## Arithim and the machine workforce
 
-Tarun founded Arithim in 2026. He tells boards to treat every AI agent like a new hire. Give it a job description that says what it must never do, a named owner, and more freedom only as it earns it. And when the model underneath changes, review it again. "A model upgrade is a re-hire," he says.
+Tarun founded Arithim in 2026. His advice to boards is to treat every AI agent like a new hire. Give it a job description that says what it must never do, a named owner, and more freedom only as it earns it. And when the model underneath changes, review it again. "A model upgrade is a re-hire," he says.
 
-Arithim builds and sells agentic AI and conventional software, publishes its own AI research, and advises boards on AI strategy.
+Arithim builds and sells agentic AI and conventional software, publishes its own AI research, and offers advice on AI strategy.
 
 ## Talks
 
@@ -5613,8 +5331,6 @@ What you send is used to reply to you. See the privacy policy.
 BASED IN
 
 London, United Kingdom
-
-Working with clients in the UK, Europe and the Gulf.
 
 Call us
 
